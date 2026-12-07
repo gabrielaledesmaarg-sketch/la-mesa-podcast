@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>La Mesa</title>
+  <link>https://gabrielaledesmaarg-sketch.github.io/la-mesa-podcast/</link>
+  <atom:link href="https://gabrielaledesmaarg-sketch.github.io/la-mesa-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+  <language>es-ar</language>
+  <description>Noticias del mundo, leídas y debatidas por Martina y Tomás. Dos ediciones por día.</description>
+  <itunes:author>La Mesa</itunes:author>
+  <itunes:summary>Noticias del mundo, leídas y debatidas por Martina y Tomás.</itunes:summary>
+  <itunes:image href="https://gabrielaledesmaarg-sketch.github.io/la-mesa-podcast/cover.png"/>
+  <image><url>https://gabrielaledesmaarg-sketch.github.io/la-mesa-podcast/cover.png</url><title>La Mesa</title><link>https://gabrielaledesmaarg-sketch.github.io/la-mesa-podcast/</link></image>
+  <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:block>Yes</itunes:block>
+  <lastBuildDate>Mon, 07 Dec 2026 20:08:25 +0100</lastBuildDate>
+  <item>
+    <title>Lunes 7 de diciembre · mañana</title>
+    <description>Eisenkot anuncia el gobierno que desplazaría a Netanyahu, Irán dice que arden dos petroleros en Ormuz, Zelenski queda afuera del G veinte, el ébola en el Congo supera los seis mil muertos y Milán abre la Scala con Otello · Eisenkot le avisa al presidente que tiene gobierno: Netanyahu queda a un voto del Parlamento de dejar el poder · Irán dice que dos petroleros se incendiaron por minas en Ormuz, y Estados Unidos admite que su propio avión derribó un F dieciséis · Zelenski, excluido de la cumbre del G veinte en Miami, le pregunta a Trump quién manda: él o Putin · Semana de alto voltaje: la Reserva Federal casi seguro sube la tasa el miércoles, y Nvidia retrasa su balance · Argentina: el peso tuvo su peor mes desde la corrida de dos mil veinticinco, aunque mejora la imagen de Milei · Milei vuelve a cargar contra Lula por su vínculo con Irán, y el Mercosur queda más fragmentado · El brote de ébola en el Congo ya supera los seis mil muertos y es el peor de la historia del país · Gambia reelige a Adama Barrow para un tercer mandato, en una elección que se vota con canicas · La hipótesis de Riemann: el Instituto Clay celebra una prueba hecha con inteligencia artificial, pero no paga el millón hasta que los humanos la entiendan · Hoy es la prima de la Scala: Otello de Verdi, con Myung-Whun Chung en su debut como director musical</description>
+    <itunes:summary>Eisenkot anuncia el gobierno que desplazaría a Netanyahu, Irán dice que arden dos petroleros en Ormuz, Zelenski queda afuera del G veinte, el ébola en el Congo supera los seis mil muertos y Milán abre la Scala con Otello · Eisenkot le avisa al presidente que tiene gobierno: Netanyahu queda a un voto del Parlamento de dejar el poder · Irán dice que dos petroleros se incendiaron por minas en Ormuz, y Estados Unidos admite que su propio avión derribó un F dieciséis · Zelenski, excluido de la cumbre del G veinte en Miami, le pregunta a Trump quién manda: él o Putin · Semana de alto voltaje: la Reserva Federal casi seguro sube la tasa el miércoles, y Nvidia retrasa su balance · Argentina: el peso tuvo su peor mes desde la corrida de dos mil veinticinco, aunque mejora la imagen de Milei · Milei vuelve a cargar contra Lula por su vínculo con Irán, y el Mercosur queda más fragmentado · El brote de ébola en el Congo ya supera los seis mil muertos y es el peor de la historia del país · Gambia reelige a Adama Barrow para un tercer mandato, en una elección que se vota con canicas · La hipótesis de Riemann: el Instituto Clay celebra una prueba hecha con inteligencia artificial, pero no paga el millón hasta que los humanos la entiendan · Hoy es la prima de la Scala: Otello de Verdi, con Myung-Whun Chung en su debut como director musical</itunes:summary>
+    <enclosure url="https://github.com/gabrielaledesmaarg-sketch/la-mesa-podcast/releases/download/2026-12-07/la-mesa-2026-12-07.mp3" length="11900012" type="audio/mpeg"/>
+    <guid isPermaLink="false">la-mesa-2026-12-07</guid>
+    <pubDate>Mon, 07 Dec 2026 06:55:00 +0100</pubDate>
+    <itunes:duration>1487</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+</channel>
+</rss>
