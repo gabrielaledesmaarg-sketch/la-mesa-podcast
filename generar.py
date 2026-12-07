@@ -1,8 +1,9 @@
 """La Mesa: convierte cada edición (ediciones/*.json) en un episodio de podcast.
 
 - Martina (A) y Tomás (B) con voces neuronales en español argentino.
-- El MP3 se sube como "release" de GitHub (no engorda el repositorio).
-- feed.xml queda en la raíz y se publica con GitHub Pages.
+- El MP3 se guarda como "release" de GitHub (no engorda el repositorio) y se
+  publica en GitHub Pages, en audio/, junto con feed.xml: la app Podcasts
+  necesita un audio servido como audio/mpeg y que responda a pedidos HEAD.
 
 Variables de entorno:
   REPO        dueño/repositorio (lo pone GitHub Actions)
@@ -50,7 +51,7 @@ def ff(*args):
 
 async def voz(texto, quien, destino):
     if SIN_VOZ:
-        ff("-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono", "-t", "1", "-q:a", "9", str(destino))
+        ff("-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono", "-t", "1", "-q:a", "9", str(destino))
         return
     import edge_tts
     for intento in range(4):
@@ -67,17 +68,17 @@ async def armar_mp3(ed, salida):
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         pausa = tmp / "pausa.wav"
-        ff("-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono", "-t", "0.45", str(pausa))
+        ff("-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono", "-t", "0.45", str(pausa))
         lista = []
         for k, (quien, texto) in enumerate(lineas(ed)):
             mp3, wav = tmp / f"{k:03d}.mp3", tmp / f"{k:03d}.wav"
             await voz(texto, quien, mp3)
-            ff("-i", str(mp3), "-ar", "24000", "-ac", "1", str(wav))
+            ff("-i", str(mp3), "-ar", "44100", "-ac", "1", str(wav))
             lista += [wav, pausa]
         (tmp / "lista.txt").write_text("".join(f"file '{p}'\n" for p in lista))
         ff("-f", "concat", "-safe", "0", "-i", str(tmp / "lista.txt"),
            "-af", "loudnorm=I=-16:TP=-1.5:LRA=11",
-           "-c:a", "libmp3lame", "-b:a", "64k", "-ar", "24000", "-ac", "1", str(salida))
+           "-c:a", "libmp3lame", "-b:a", "64k", "-ar", "44100", "-ac", "1", str(salida))
 
 
 def duracion(p):
@@ -97,13 +98,16 @@ def gh(*args):
 
 
 def publicar(etiqueta, mp3, titulo):
-    if SIN_VOZ:
-        return f"{SITIO}prueba/{mp3.name}"
-    subprocess.run(["gh", "release", "delete", etiqueta, "--yes", "--cleanup-tag", "-R", REPO],
-                   capture_output=True)
-    gh("release", "create", etiqueta, str(mp3), "-R", REPO, "--title", titulo,
-       "--notes", "Episodio de La Mesa")
-    return f"https://github.com/{REPO}/releases/download/{etiqueta}/{mp3.name}"
+    if not SIN_VOZ:
+        subprocess.run(["gh", "release", "delete", etiqueta, "--yes", "--cleanup-tag", "-R", REPO],
+                       capture_output=True)
+        gh("release", "create", etiqueta, str(mp3), "-R", REPO, "--title", titulo,
+           "--notes", "Episodio de La Mesa")
+    return url_audio(mp3.name)
+
+
+def url_audio(nombre):
+    return f"{SITIO}audio/{nombre}"
 
 
 def feed(episodios):
@@ -186,6 +190,8 @@ async def main():
                     "bytes": mp3.stat().st_size, "segundos": duracion(mp3),
                     "pubDate": email.utils.format_datetime(cuando), "orden": ed["fecha"] + " " + f"{hh}:{mm}"})
         print(f"  listo: {duracion(mp3) // 60} minutos")
+    for e in man:  # episodios viejos que apuntaban a la release
+        e["url"] = url_audio(f"la-mesa-{e['id']}.mp3")
     man.sort(key=lambda e: e["orden"], reverse=True)
     for viejo in man[MAX_EPISODIOS:]:
         if not SIN_VOZ:

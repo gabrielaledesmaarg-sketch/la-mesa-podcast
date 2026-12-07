@@ -7,6 +7,8 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: podcast
@@ -16,6 +18,9 @@ jobs:
   episodio:
     runs-on: ubuntu-latest
     timeout-minutes: 40
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -35,4 +40,27 @@ jobs:
           git config user.name "La Mesa"
           git config user.email "la-mesa@users.noreply.github.com"
           git add -A feed.xml index.html episodios.json ediciones
-          git diff --cached --quiet || git commit -m "Nuevo episodio" && git push
+          if ! git diff --cached --quiet; then
+            git commit -m "Nuevo episodio"
+            git pull --rebase origin main
+            git push
+          fi
+      - name: Armar el sitio con los audios
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          mkdir -p _site/audio _audio
+          cp feed.xml index.html cover.png _site/
+          for id in $(python -c "import json; print(' '.join(e['id'] for e in json.load(open('episodios.json'))))"); do
+            f="_audio/la-mesa-$id.mp3"
+            [ -f "$f" ] || gh release download "$id" -R "$REPO" -p "la-mesa-$id.mp3" -D _audio
+            cp "$f" _site/audio/
+          done
+          touch _site/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4
