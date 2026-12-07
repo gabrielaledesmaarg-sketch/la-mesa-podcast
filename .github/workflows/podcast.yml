@@ -1,0 +1,38 @@
+name: Podcast de La Mesa
+
+on:
+  push:
+    paths: ["ediciones/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: podcast
+  cancel-in-progress: false
+
+jobs:
+  episodio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar herramientas
+        run: |
+          pip install "edge-tts>=7,<8"
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Generar episodios nuevos
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: python generar.py
+      - name: Guardar feed
+        run: |
+          git config user.name "La Mesa"
+          git config user.email "la-mesa@users.noreply.github.com"
+          git add -A feed.xml index.html episodios.json ediciones
+          git diff --cached --quiet || git commit -m "Nuevo episodio" && git push
