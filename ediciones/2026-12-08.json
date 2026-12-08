@@ -1,0 +1,525 @@
+{
+  "fecha": "2026-12-08",
+  "hora": "07:05",
+  "turno": "mañana",
+  "hosts": {
+    "A": "Martina",
+    "B": "Tomás"
+  },
+  "titular": "Trump dice que ya no necesita negociar con Irán mientras un misil apunta a Riad, Israel se prepara para votar el gobierno de Eisenkot, la Reserva Federal empieza a decidir y OpenAI y Anthropic admiten que su inteligencia artificial encontró fallas en la criptografía",
+  "intro": [
+    {
+      "who": "A",
+      "text": "Buen día. Es martes ocho de diciembre, día de la Inmaculada, y esto es La Mesa. Soy Martina."
+    },
+    {
+      "who": "B",
+      "text": "Y yo Tomás. Hoy: Trump dice que ya no necesita negociar con Irán, Israel cuenta los días para votar el gobierno que reemplazaría a Netanyahu, la Reserva Federal empieza su última reunión del año, y dos laboratorios de inteligencia artificial confiesan que sus modelos encontraron grietas en la criptografía de internet."
+    }
+  ],
+  "notas": [
+    {
+      "id": "iran-trump-ormuz-riad",
+      "cat": "Medio Oriente",
+      "region": "Irán, Golfo Pérsico y Arabia Saudita",
+      "titulo": "Trump dice que Irán está al final del camino, Teherán ofrece reabrir Ormuz con condiciones y un misil de los hutíes apunta a Riad",
+      "resumen": "En la gala del Kennedy Center, Trump dijo que Estados Unidos ya no necesita negociar con Irán porque, según él, Irán se quedó sin petróleo. El canciller iraní, Abbas Araghchi, respondió que quiere un acuerdo de paz real, y su propuesta reabriría el estrecho de Ormuz en dos días si Washington cumple siete condiciones, entre ellas levantar sanciones y el bloqueo naval. El lunes, la coalición liderada por Arabia Saudita dijo haber interceptado un misil balístico de los hutíes de Yemen lanzado hacia Riad. La Guardia Revolucionaria iraní afirma que tres petroleros chocaron con minas, algo que no fue confirmado de forma independiente. El petróleo Brent bajó por cuarto día y quedó apenas por debajo de noventa dólares.",
+      "importa": "Cada señal sobre Ormuz se traslada al precio de la energía en Europa y en Italia. Y la guerra ya se extiende hacia Arabia Saudita y Yemen.",
+      "contexto": "Por el estrecho de Ormuz pasa cerca de una quinta parte del petróleo que se consume en el mundo. Ya hubo una guerra de los petroleros en los años ochenta, durante la guerra entre Irán e Irak: en mil novecientos ochenta y siete Estados Unidos empezó a escoltar buques kuwaitíes, y en mil novecientos ochenta y ocho una mina iraní dañó una fragata estadounidense. La respuesta fue la mayor batalla naval de Estados Unidos desde la Segunda Guerra Mundial, que duró un solo día.",
+      "fuentes": [
+        {
+          "n": "Al Jazeera",
+          "u": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
+        },
+        {
+          "n": "Sabq",
+          "u": "https://sabq.org/en/article/coalition-ballistic-missile-launched-by-terrorist-houthi-militia-toward-riyadh"
+        },
+        {
+          "n": "Bloomberg vía Swissinfo",
+          "u": "https://www.swissinfo.ch/eng/asian-stocks-to-drop-on-nvidia-woes,-oil-declines:-markets-wrap/92503536"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "Hay una contradicción interesante. Trump dice que Irán no tiene petróleo, pero el mercado no se asusta: el crudo baja porque los envíos del Golfo ya rondan el ochenta por ciento de lo que había antes de la guerra. El mercado le cree más a los barcos que a los discursos."
+        },
+        {
+          "who": "A",
+          "text": "Y las siete condiciones de Teherán tienen un aire de tratado de paz del siglo diecinueve: fondos congelados, sanciones, bloqueo. Pero ojo: el jefe nuclear iraní dijo que el líder supremo no autorizó negociar lo nuclear. Una mano ofrece abrir el estrecho y la otra cierra la puerta principal."
+        },
+        {
+          "who": "B",
+          "text": "Lo de las minas hay que tomarlo con pinzas. Lo dice la Guardia Revolucionaria, que no nombra los barcos. Lo confirmado es otra cosa: el viernes un avión estadounidense derribó por error a otro avión propio sobre Ormuz. En una guerra, el error también es un dato."
+        },
+        {
+          "who": "A",
+          "text": "Si querés entender la región, te recomiendo Todos los hombres del Sha, de Stephen Kinzer. Cuenta el golpe de mil novecientos cincuenta y tres en Irán, organizado con apoyo británico y estadounidense por el petróleo. Mucho de lo que vemos hoy empieza ahí."
+        }
+      ]
+    },
+    {
+      "id": "israel-eisenkot-votacion",
+      "cat": "Medio Oriente",
+      "region": "Israel",
+      "titulo": "Israel: el gobierno de minoría de Eisenkot tiene hasta el domingo para pasar por el Parlamento, y la guerra con Irán se mete en la votación",
+      "resumen": "El exjefe del ejército Gadi Eisenkot anunció el domingo, justo antes del plazo, que formó un gobierno de emergencia. Tiene el apoyo de unos cuarenta y seis o cuarenta y siete diputados de un Parlamento de ciento veinte, con Yesh Atid de Lapid, Israel Beitenu y los Demócratas de Yair Golan. El Parlamento debe votarlo como tarde el domingo trece, y algunos analistas esperan la votación para el miércoles. El ministro de Defensa, Israel Katz, lo acusó de formar gobierno solo para impedir un nuevo ataque contra Irán; el partido de Eisenkot dice que él apoyaría un ataque conjunto con Estados Unidos.",
+      "importa": "Netanyahu podría quedar fuera del poder, y quien gobierne Israel influye directamente en la guerra con Irán.",
+      "contexto": "En Israel, para que un gobierno asuma alcanza con tener más votos a favor que en contra; no hace falta la mayoría absoluta de sesenta y uno. Por eso existen los gobiernos de minoría, que dependen de que otros se abstengan. Hay un precedente célebre: Isaac Rabin gobernó en minoría desde mil novecientos noventa y tres, sostenido desde afuera por partidos árabes, mientras firmaba los acuerdos de Oslo. Y en dos mil veintiuno el gobierno de Bennett y Lapid se aprobó por sesenta votos contra cincuenta y nueve.",
+      "fuentes": [
+        {
+          "n": "Al Jazeera",
+          "u": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
+        },
+        {
+          "n": "Time",
+          "u": "https://time.com/article/2026/12/06/gadi-eisenkot-israel-minority-government-netanyahu/"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "La llave la tienen los siete diputados ultraortodoxos de Judaísmo Unido de la Torá. Es una paradoja israelí clásica: un partido religioso puede decidir el futuro de un gobierno laico encabezado por un general."
+        },
+        {
+          "who": "B",
+          "text": "Desde lo práctico, un gobierno de minoría es frágil: cada presupuesto, cada ley, es una negociación nueva. Y Eisenkot dijo que no sumará al partido árabe Raam, lo que le saca una fuente de votos. Gana la investidura, quizás, pero gobernar es otra cosa."
+        },
+        {
+          "who": "A",
+          "text": "Lo de Katz es una acusación política, no un hecho. Lo verificable es que Eisenkot, como exjefe del ejército, no es una paloma: su partido dice que apoyaría atacar a Irán junto con Estados Unidos. El cambio sería más de estilo y de instituciones que de política hacia Irán."
+        },
+        {
+          "who": "B",
+          "text": "Exacto. Y para los mercados, cambiar de gobierno en plena guerra suele leerse como incertidumbre, no como paz. La pregunta del miércoles es si hay votos; la del año que viene, si hay gobierno."
+        }
+      ]
+    },
+    {
+      "id": "reserva-federal-nvidia-semana",
+      "cat": "Economía",
+      "region": "Estados Unidos",
+      "titulo": "Arranca la última reunión del año de la Reserva Federal: el mercado da casi por segura una suba de tasas, mientras Nvidia corre contra el reloj",
+      "resumen": "La Reserva Federal, presidida por Kevin Warsh, se reúne hoy y mañana, y anunciará su decisión el miércoles por la noche, hora de Italia. Los mercados asignan alrededor de noventa y cinco por ciento de probabilidad a una suba de un cuarto de punto, que llevaría la tasa a entre cuatro y cuatro coma veinticinco por ciento. Trump, en cambio, pidió un recorte gigante. El informe de empleo de noviembre mostró seis mil puestos perdidos y la inflación medida por el gasto de consumo está en tres coma ocho por ciento. Nvidia tiene hasta el miércoles para presentar su informe trimestral demorado y su director, Jensen Huang, declarará el jueves a puertas cerradas ante el comité de inteligencia de la Cámara de Representantes.",
+      "importa": "Si la Reserva Federal sube tasas con el empleo cayendo, encarece el crédito en todo el mundo, desde Italia hasta Argentina, que se financian en dólares o compiten por ellos.",
+      "contexto": "El gráfico de puntos es una tabla donde cada miembro de la Reserva Federal marca dónde cree que estarán las tasas en el futuro; se publica desde dos mil doce y hoy mueve tanto como la decisión misma. Subir tasas con desempleo creciente recuerda a Paul Volcker, que a fines de los años setenta y comienzos de los ochenta llevó las tasas a casi veinte por ciento para quebrar la inflación, a costa de una recesión. El otro tema clásico es la independencia del banco central frente al presidente, una pelea que Estados Unidos ya vivió con Nixon y Arthur Burns.",
+      "fuentes": [
+        {
+          "n": "Kiplinger",
+          "u": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+        },
+        {
+          "n": "Reuters vía Yahoo Finanzas",
+          "u": "https://finance.yahoo.com/markets/stocks/articles/asia-shares-edge-down-wary-011220118.html"
+        },
+        {
+          "n": "Bloomberg vía Swissinfo",
+          "u": "https://www.swissinfo.ch/eng/asian-stocks-to-drop-on-nvidia-woes,-oil-declines:-markets-wrap/92503536"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "Es un dilema de manual. Con inflación cerca de cuatro por ciento, el banco central sube tasas. Con empleo cayendo, debería bajarlas. Warsh elige pelear contra la inflación, en parte empujada por la energía de la guerra con Irán. Lo que mira el mercado es cuántas subas más anticipa para dos mil veintisiete."
+        },
+        {
+          "who": "A",
+          "text": "Y hay un trasfondo político. Trump puso a Warsh y ahora le pide lo contrario de lo que va a hacer. La historia enseña que cuando un presidente presiona y el banco central cede, como Burns con Nixon, la inflación vuelve con más fuerza."
+        },
+        {
+          "who": "B",
+          "text": "Sobre Nvidia, separemos hechos de ruido: demoró su informe por debilidades en sus controles internos, y perdió unos dos coma cinco billones de dólares de valor desde octubre. Que Huang declare ante el Congreso no significa que haya un delito: el fiscal general dijo que no vio pruebas de eso."
+        },
+        {
+          "who": "A",
+          "text": "Y no es solo Estados Unidos: esta semana deciden también los bancos centrales de Australia, Canadá, Nueva Zelanda y Suiza. Es como un concierto donde todos tocan la misma partitura, la de la inflación energética."
+        }
+      ]
+    },
+    {
+      "id": "ia-criptografia-openai-anthropic",
+      "cat": "Inteligencia artificial",
+      "region": "Estados Unidos",
+      "titulo": "OpenAI y Anthropic confirman que sus modelos encontraron debilidades en la criptografía de internet, y la Agencia de Seguridad Nacional estudia poner límites",
+      "resumen": "En una declaración conjunta del sábado, OpenAI y Anthropic dijeron que modelos que todavía no lanzaron encontraron, por separado, debilidades en parte de la criptografía que protege internet. Aseguran que las fallas están en la matemática de fondo, que no hay una amenaza inmediata para el público y que no afectan los nuevos estándares de criptografía poscuántica. No dijeron qué algoritmos son. Ambas avisaron al gobierno estadounidense y adelantan a la primera mitad de dos mil veintisiete el cambio de sus propios sistemas a criptografía poscuántica. Según Reuters, que cita a dos fuentes anónimas, la Agencia de Seguridad Nacional evalúa exigir autorizaciones de seguridad para este tipo de investigación y ver primero cualquier hallazgo importante; eso no está confirmado oficialmente.",
+      "importa": "Todo lo que hacemos en línea, desde pagar con tarjeta hasta firmar un contrato, depende de esa matemática. Es la primera vez que una inteligencia artificial obliga a acelerar un cambio de este tamaño.",
+      "contexto": "La criptografía de clave pública nació en mil novecientos setenta y seis con Diffie y Hellman, y un año después llegó el sistema RSA, que todavía usamos. En los años noventa Estados Unidos vivió las llamadas guerras criptográficas: el gobierno trataba el cifrado fuerte casi como un arma y limitaba su exportación. Si querés una historia amena del tema, Los códigos secretos, de Simon Singh, va desde María Estuardo hasta internet.",
+      "fuentes": [
+        {
+          "n": "Help Net Security",
+          "u": "https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/"
+        },
+        {
+          "n": "The Next Web",
+          "u": "https://thenextweb.com/news/openai-anthropic-cryptography-weaknesses-joint-statement"
+        },
+        {
+          "n": "TheStreet vía Yahoo Finanzas",
+          "u": "https://finance.yahoo.com/technology/ai/articles/nsa-wants-ai-labs-pause-180818940.html"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "En términos económicos es un costo enorme y silencioso: bancos, tiendas en línea y gobiernos van a tener que cambiar su cifrado antes de lo previsto. Google ya anunció que Chrome dejará de confiar en cierto tipo de certificados en marzo de dos mil veintisiete. Hay un negocio grande de migración por delante."
+        },
+        {
+          "who": "A",
+          "text": "Hay algo casi literario: la máquina que aprendió a escribir resultó buena para leer secretos. Pero no exageremos. Las empresas no dijeron qué algoritmos están afectados ni si hace falta una computadora cuántica. Lo de que está roto todo el cifrado de internet es especulación de expertos, no un hecho."
+        },
+        {
+          "who": "B",
+          "text": "Lo de la Agencia de Seguridad Nacional abre el debate de fondo: ¿quién controla un descubrimiento matemático? Un investigador lo resumió así: no se puede tener el monopolio de la matemática. Si Estados Unidos lo restringe, otros países pueden llegar solos."
+        },
+        {
+          "who": "A",
+          "text": "Exacto. Y la historia muestra que los secretos criptográficos duran poco. Enigma fue el gran secreto de la Segunda Guerra y se mantuvo oculto treinta años. Hoy, con la inteligencia artificial, los tiempos son otros."
+        }
+      ]
+    },
+    {
+      "id": "ucrania-rusia-no-atiende-telefono",
+      "cat": "Europa",
+      "region": "Ucrania, Rusia y la OTAN",
+      "titulo": "Ucrania: la OTAN dice que Rusia no atiende el teléfono y el Kremlin descarta negociaciones a tres antes de Año Nuevo",
+      "resumen": "El secretario general de la OTAN, Mark Rutte, dijo según Politico que Rusia se niega a participar de las negociaciones de paz propuestas y que Moscú no atiende el teléfono. El cuatro de diciembre, Estados Unidos, Ucrania, la Unión Europea y la OTAN dijeron estar alineados y listos para negociar a nivel de enviados. Para atraer a Rusia, la Unión Europea dejó de lado sus líneas rojas sobre la arquitectura de seguridad europea, es decir, que ahora todos los temas están sobre la mesa. El Kremlin, por su parte, dijo que no hay acuerdo para una nueva ronda a tres con Estados Unidos y Ucrania antes de fin de año.",
+      "importa": "Es la señal de que la guerra entra en otro invierno sin negociación, mientras Europa promete misiles y discute cuánto ceder.",
+      "contexto": "Arquitectura de seguridad es el conjunto de reglas sobre quién puede tener tropas, armas y alianzas en cada lugar del continente. El gran precedente es el Acta Final de Helsinki de mil novecientos setenta y cinco, donde la Unión Soviética y Occidente aceptaron no cambiar fronteras por la fuerza. Rusia reclama desde hace años rediscutir ese orden, sobre todo la expansión de la OTAN hacia el este.",
+      "fuentes": [
+        {
+          "n": "Tilt, citando a Politico",
+          "u": "https://tilt.now/news/story/2026-12-07-russia-refuses-to-engage-in-ukraine-peace-talks-nato-chief-4vixzo0cwtoj04y91ftr6p0fz"
+        },
+        {
+          "n": "Ukrainska Pravda",
+          "u": "https://www.pravda.com.ua/eng/news/2026/12/07/8066449/"
+        },
+        {
+          "n": "IntelliNews",
+          "u": "https://www.intellinews.com/kremlin-says-no-new-ukraine-peace-talks-are-planned-before-2027/"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Que la Unión Europea abra todos los temas es un cambio enorme. Durante años dijo que no se negociaba la seguridad europea por encima de Ucrania. Ahora lo acepta para que Moscú se siente. Es una concesión antes de empezar, y eso en diplomacia tiene precio."
+        },
+        {
+          "who": "B",
+          "text": "Desde la teoría de juegos, Rusia tiene incentivos para esperar: si cree que el tiempo juega a su favor, no negocia. Por eso Londres promete misiles de largo alcance: para cambiar ese cálculo. Pero el costo lo pagan los presupuestos europeos, ya tensos."
+        },
+        {
+          "who": "A",
+          "text": "Hay que separar: lo que dijo Rutte llega por Politico, y el Kremlin habla de falta de acuerdo, no de rechazo total. Son dos maneras de describir el mismo silencio."
+        },
+        {
+          "who": "B",
+          "text": "Y el calendario importa. Sin conversaciones hasta enero, el invierno vuelve a ser un arma: ataques a la red eléctrica, precio del gas y moral de la población. Europa lo sabe desde dos mil veintidós."
+        }
+      ]
+    },
+    {
+      "id": "italia-meloni-atreju-bollette",
+      "cat": "Europa",
+      "region": "Italia",
+      "titulo": "Italia: Meloni promete dos mil quinientos millones contra las facturas de luz y asegura que el país saldrá del procedimiento europeo por déficit",
+      "resumen": "En Atreju, la fiesta política de su partido en Roma, la primera ministra Giorgia Meloni anunció una nueva intervención de unos dos mil quinientos millones de euros contra el costo de la energía, que llegaría en las próximas semanas. Todavía no se sabe quiénes la recibirán ni cuánto ahorrará cada familia. También dijo que, al final de la legislatura, Italia saldrá del procedimiento por déficit excesivo de la Unión Europea y ya no tendrá que rendir cuentas a Bruselas cada seis meses. Recordó que su gobierno destinó unos sesenta mil millones a la energía desde que asumió.",
+      "importa": "Las facturas de luz son uno de los gastos que más pesan en las familias italianas, y la guerra en el Golfo las mantiene altas.",
+      "contexto": "El procedimiento por déficit excesivo es el mecanismo con el que Bruselas vigila a los países que gastan de más. Nace de los criterios de Maastricht, de mil novecientos noventa y dos: déficit por debajo del tres por ciento del producto y deuda por debajo del sesenta. Italia, Francia y otros cinco países entraron en él en julio de dos mil veinticuatro. Y un dato cultural: Atreju toma su nombre del joven guerrero de La historia interminable, la novela de Michael Ende.",
+      "fuentes": [
+        {
+          "n": "Il Sole 24 Ore",
+          "u": "https://en.ilsole24ore.com/art/meloni-end-of-the-parliamentary-term-italia-no-longer-subject-to-the-eus-excessive-deficit-procedure-AJUIBOdC"
+        },
+        {
+          "n": "QuiFinanza",
+          "u": "https://quifinanza.it/politica/giorgia-meloni-atreju-caro-bollette/1027002/"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "Hay una tensión evidente entre las dos promesas. Gastar dos mil quinientos millones más en facturas y salir del procedimiento por déficit tiran en direcciones opuestas. Se puede, si el dinero sale de otro lado, pero el gobierno todavía no dijo de dónde."
+        },
+        {
+          "who": "A",
+          "text": "Atreju es también un escenario. Es una fiesta partidaria, con tono de campaña, y las elecciones generales están previstas para dos mil veintisiete. Lo dicho allí es un anuncio político; lo que cuenta es el decreto que llegue al Consejo de Ministros."
+        },
+        {
+          "who": "B",
+          "text": "Y un detalle: salir del procedimiento al final de la legislatura es una previsión, no un hecho. Depende del crecimiento, de los intereses de la deuda y de que la energía no vuelva a dispararse."
+        },
+        {
+          "who": "A",
+          "text": "Lo interesante es el lenguaje: ser libres de Bruselas. Es el mismo tono que se escuchó estos días con Le Pen en Roma. La discusión sobre qué Europa queremos ya no es técnica, es identitaria."
+        }
+      ]
+    },
+    {
+      "id": "venezuela-machado-petroleo",
+      "cat": "América",
+      "region": "Venezuela",
+      "titulo": "Venezuela: Machado sale a la calle con Edmundo González, Washington defiende sus contratos petroleros y China vuelve a comprar crudo venezolano",
+      "resumen": "María Corina Machado encabezó el sábado una peregrinación a la Virgen de Coromoto junto a Edmundo González, que volvió al país después de veintisiete meses de exilio. Según Axios, citado por MercoPress, Washington le advirtió que no toque los acuerdos petroleros firmados con el gobierno interino de Delcy Rodríguez, que ya firmó más de ochenta. Su asesor aclaró que un gobierno de Machado respetaría los contratos legales con empresas estadounidenses. En los últimos días hubo piedras contra la caravana de Machado e iglesias vandalizadas, y Bloomberg informa que China recibió las primeras cargas de petróleo venezolano desde la caída de Maduro.",
+      "importa": "La transición venezolana se está definiendo alrededor del petróleo, y quién lo controla puede pesar más que quién gane las elecciones.",
+      "contexto": "Venezuela tiene las mayores reservas probadas de petróleo del mundo. Nacionalizó la industria en mil novecientos setenta y seis y creó la empresa estatal PDVSA. Ya en mil novecientos treinta y seis el escritor Arturo Uslar Pietri pedía sembrar el petróleo, es decir, usar la renta para diversificar la economía, un consejo que el país casi nunca siguió. La Virgen de Coromoto es la patrona de Venezuela, y peregrinar a su santuario en Guanare es un gesto político muy cargado.",
+      "fuentes": [
+        {
+          "n": "MercoPress",
+          "u": "https://en.mercopress.com/2026/12/07/washington-warns-machado-not-to-touch-oil-deals-signed-with-venezuela"
+        },
+        {
+          "n": "Bloomberg",
+          "u": "https://www.bloomberg.com/news/articles/2026-12-07/china-imports-first-venezuelan-oil-cargoes-since-maduro-s-ouster"
+        },
+        {
+          "n": "Al Jazeera",
+          "u": "https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "En economía hay un concepto clave: la seguridad jurídica. Estados Unidos quiere que sus contratos sobrevivan a cualquier gobierno. Es razonable para un inversor, pero contratos firmados por un gobierno interino, sin elecciones, siempre van a tener discusión de legitimidad."
+        },
+        {
+          "who": "A",
+          "text": "Y hay una ironía histórica: durante el siglo veinte, la crítica latinoamericana era que las petroleras extranjeras decidían la política. Ahora lo dice abiertamente Washington. Para entender ese mundo, Oficina número uno, de Miguel Otero Silva, cuenta cómo un pueblo venezolano nace alrededor de un pozo."
+        },
+        {
+          "who": "B",
+          "text": "Lo de China es la otra punta. Pekín fue el gran prestamista de Venezuela a cambio de petróleo. Que vuelva a recibir cargas sugiere que nadie quiere quedar afuera del reparto. Es un dato de Bloomberg que conviene confirmar con otras fuentes."
+        },
+        {
+          "who": "A",
+          "text": "Y la violencia contra la caravana y las iglesias preocupa. Una transición sin fecha de elecciones, con Machado afuera de la mesa oficial que patrocina Washington, es terreno fértil para la tensión."
+        }
+      ]
+    },
+    {
+      "id": "brasil-paquete-fiscal-lula",
+      "cat": "América",
+      "region": "Brasil",
+      "titulo": "Brasil: el gobierno de Lula presenta un ajuste para ahorrar hasta setenta y ocho mil millones de reales y sube impuestos a bancos y grandes tecnológicas",
+      "resumen": "El gobierno brasileño presentó el lunes un nuevo paquete fiscal: busca ahorrar hasta setenta y ocho mil millones de reales en gastos en dos mil veintisiete y recaudar al menos veintidós mil millones más. Incluye una reforma constitucional con límites de gasto más estrictos y recortes del treinta por ciento en enmiendas parlamentarias, fondos partidarios y gastos administrativos. También sube un impuesto a los bancos del veinte al veinticinco por ciento y crea una contribución sobre las grandes tecnológicas. La deuda bruta llegó a ochenta y tres coma siete por ciento del producto, el nivel más alto desde dos mil veintiuno.",
+      "importa": "Brasil es uno de los principales socios comerciales de Argentina, y su salud fiscal define el valor del real y la estabilidad de toda la región.",
+      "contexto": "Brasil vive hace años una discusión sobre cómo atarse las manos en el gasto. En dos mil dieciséis aprobó un techo de gastos que congelaba el gasto real por veinte años, y en dos mil veintitrés lo reemplazó por un marco fiscal más flexible. Un gatillo fiscal es una regla automática: si el gasto pasa cierto límite, se activan recortes sin necesidad de nuevas leyes. La idea viene de la economía institucional: las reglas sirven para protegerse de la tentación de gastar en año electoral.",
+      "fuentes": [
+        {
+          "n": "Diário do Comércio, con Folhapress",
+          "u": "https://diariodocomercio.com.br/economia/governo-lula-apresenta-pacote-para-economizar/"
+        },
+        {
+          "n": "O Tempo",
+          "u": "https://www.otempo.com.br/politica/governo/2026/12/7/governo-lula-vai-apresentar-novas-medidas-fiscais-nesta-segunda-feira-7-12"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "Es un paquete con dos caras: recorta gastos y sube impuestos, sobre todo a bancos y tecnológicas, que políticamente son blancos fáciles. Lo clave es el límite de crecimiento del gasto, uno coma ocho por ciento real. Si el Congreso lo aprueba, el mercado lo va a leer como señal seria."
+        },
+        {
+          "who": "A",
+          "text": "Hay un gesto simbólico interesante: recortar las enmiendas de los propios legisladores y el fondo electoral. Es pedirle al Congreso que se ajuste a sí mismo, algo que la historia política sudamericana muestra como muy difícil."
+        },
+        {
+          "who": "B",
+          "text": "Para Argentina, un Brasil ordenado es buena noticia: un real estable ayuda a las exportaciones industriales argentinas. Pero ojo, todo depende de que se apruebe este año para entrar en el presupuesto de dos mil veintisiete."
+        },
+        {
+          "who": "A",
+          "text": "Y la contribución sobre las grandes tecnológicas se suma a una tendencia global. Europa, India y ahora Brasil discuten cómo cobrarles a empresas que ganan mucho en un país sin estar físicamente allí."
+        }
+      ]
+    },
+    {
+      "id": "argentina-pobreza-uca-indec",
+      "cat": "Argentina",
+      "region": "Argentina",
+      "titulo": "Argentina: uno de cada tres es pobre según el dato oficial, cuarenta y tres por ciento según la UCA, y la pelea por los números escala",
+      "resumen": "Según el dato oficial, la pobreza alcanza al treinta y dos coma tres por ciento de los argentinos, mientras que el Observatorio de la Deuda Social de la Universidad Católica la ubica en cuarenta y tres por ciento. El presidente Milei cuestionó las cifras de la universidad y a su director, Agustín Salvia, y cientos de intelectuales y profesores firmaron un pedido de disculpas hacia él. MercoPress señala que la recesión amplía la distancia entre los indicadores macroeconómicos, que mejoraron tras tres años de ajuste, y lo que viven los hogares. Mientras tanto, el gobierno prepara las sesiones extraordinarias con el presupuesto dos mil veintisiete y la reforma electoral.",
+      "importa": "Cómo se mide la pobreza define políticas, subsidios y el clima del año electoral de dos mil veintisiete.",
+      "contexto": "El organismo oficial de estadísticas mide la pobreza por ingresos: si un hogar no alcanza a pagar una canasta básica, es pobre. La universidad usa su propia encuesta y otras dimensiones, por eso los números no coinciden y no tienen por qué hacerlo. Argentina tiene una herida con este tema: entre dos mil siete y dos mil quince el organismo de estadísticas fue intervenido, y en dos mil trece el Fondo Monetario aplicó por primera vez una moción de censura a un país por la calidad de sus datos. Para profundizar, El hambre, de Martín Caparrós, es una lectura imprescindible.",
+      "fuentes": [
+        {
+          "n": "MercoPress",
+          "u": "https://en.mercopress.com/2026/12/07"
+        },
+        {
+          "n": "La Nación",
+          "u": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-presidente-anticipo-un-triunfo-en-primera-vuelta-para-las-nid07122026/"
+        },
+        {
+          "n": "El Destape",
+          "u": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-lunes-7-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261207071028"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "Separemos: que dos mediciones den distinto no significa que una mienta. Miden cosas parecidas con métodos diferentes. Lo preocupante sería atacar a quien mide. Las estadísticas creíbles son un bien público: sin ellas, nadie sabe si las políticas funcionan."
+        },
+        {
+          "who": "A",
+          "text": "Y la reacción de los intelectuales tiene historia. En Argentina, la defensa de los datos es también defensa de la memoria de los años de intervención del organismo oficial. Por eso el tema despierta tanto."
+        },
+        {
+          "who": "B",
+          "text": "Lo económico es real: la macro mejoró, con inflación más baja y cuentas ordenadas, pero con recesión el ingreso de los hogares no acompaña. Es la vieja distancia entre los números del ministerio y la heladera."
+        },
+        {
+          "who": "A",
+          "text": "Hoy, además, es feriado en Argentina. Mucha gente arma el arbolito, como manda la tradición del ocho de diciembre. Un buen día para recordar que detrás de cada porcentaje hay casas concretas."
+        }
+      ]
+    },
+    {
+      "id": "openai-poincare-sin-verificar",
+      "cat": "Inteligencia artificial",
+      "region": "Estados Unidos",
+      "titulo": "OpenAI dice que su inteligencia artificial refutó una de las grandes conjeturas de la geometría, pero ningún matemático independiente lo confirmó",
+      "resumen": "OpenAI publicó en su repositorio de matemática un conjunto de seis manuscritos, el principal de ciento setenta y siete páginas, donde afirma que la versión suave de la conjetura de Poincaré en cuatro dimensiones es falsa. Dice que su modelo, aún no lanzado, construyó esferas exóticas de cuatro dimensiones: formas que se parecen a la esfera común pero no se pueden alisar igual. El trabajo viene con un código de verificación formal de unas cuatrocientas cincuenta mil líneas. Hasta ahora no hay revisión por pares ni confirmación de topólogos independientes, y la propia empresa lo llama datos de investigación en bruto.",
+      "importa": "Si se confirma, sería la primera vez que una inteligencia artificial resuelve un problema famoso de la matemática pura. Si no, será un caso de estudio de cómo no comunicar un descubrimiento.",
+      "contexto": "Henri Poincaré planteó su conjetura en mil novecientos cuatro. Stephen Smale la demostró para cinco dimensiones o más en mil novecientos sesenta y uno, Michael Freedman resolvió una versión de la cuarta dimensión en mil novecientos ochenta y dos, y Grigori Perelman cerró la tercera dimensión hacia dos mil tres, y luego rechazó la medalla Fields y el premio de un millón de dólares. En mil novecientos cincuenta y seis John Milnor descubrió las primeras esferas exóticas, en siete dimensiones. La versión suave en cuatro dimensiones es el último gran hueco de esa historia.",
+      "fuentes": [
+        {
+          "n": "Startup Fortune",
+          "u": "https://startupfortune.com/openai-says-its-ai-disproved-the-smooth-4d-poincar-conjecture-and-nobody-has-checked-it/"
+        },
+        {
+          "n": "OfficeChai",
+          "u": "https://officechai.com/ai/openai-says-it-has-disproved-the-smooth-4d-poincare-conjecture-the-last-open-piece-of-maths-most-famous-shape-problem/"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "La matemática tiene su propio ritmo. La demostración de Perelman tardó años en ser aceptada, y él la había subido a internet sin revista. Esto se le parece, con una diferencia: aquí el autor es una empresa que compite por inversores. Hay que esperar a los topólogos."
+        },
+        {
+          "who": "B",
+          "text": "El negocio está claro: OpenAI viene de reportes de ingresos por debajo de sus metas, y un hito así vale oro para su valuación. No digo que sea falso; digo que el incentivo para anunciar antes de verificar existe."
+        },
+        {
+          "who": "A",
+          "text": "Para el marketing y los creadores hay una lección práctica. Estas herramientas pasan de escribir textos a producir trabajo verificable. Si comunicás con inteligencia artificial, mostrá cómo lo comprobaste: la credibilidad se vuelve el diferencial, no la velocidad."
+        },
+        {
+          "who": "B",
+          "text": "Totalmente. Y la verificación formal ayuda, pero no alcanza: confirma que el código es coherente con sus propias definiciones, no que esas definiciones digan lo que creemos. Si te interesa la historia humana detrás, el libro de Masha Gessen sobre Perelman, Perfect Rigor, es fascinante."
+        }
+      ]
+    },
+    {
+      "id": "notre-dame-vitrales-tabouret",
+      "cat": "Cultura",
+      "region": "Francia",
+      "titulo": "Notre-Dame presenta sus vitrales contemporáneos de Claire Tabouret, entre la polémica y una larga tradición",
+      "resumen": "La catedral de Notre-Dame de París presentó los seis nuevos vitrales de la pintora francesa Claire Tabouret, dedicados a Pentecostés, en una ceremonia con el presidente Emmanuel Macron. Irán en seis capillas del lado sur y reemplazan ventanales del siglo diecinueve diseñados en tiempos de Viollet-le-Duc, que habían sobrevivido al incendio de dos mil diecinueve. Una petición en contra reunió unas trescientas ochenta y cinco mil firmas y una asociación de patrimonio anunció acciones legales. Los originales se restaurarán para exhibirse en museos. El encargo costó unos cuatro millones de euros, pagados por el Estado.",
+      "importa": "Es la gran discusión cultural europea de la temporada: qué se conserva y qué se agrega cuando se restaura un monumento.",
+      "contexto": "Notre-Dame debe mucho a la literatura: la novela de Victor Hugo de mil ochocientos treinta y uno despertó el interés por la catedral, entonces muy deteriorada, y abrió el camino a la gran restauración de Viollet-le-Duc. Que el arte contemporáneo entre en una catedral gótica no es nuevo: Marc Chagall hizo vitrales para la catedral de Reims en los años setenta, y Pierre Soulages renovó los de la abadía de Conques en los noventa. Ambas obras fueron discutidas y hoy son parte del patrimonio.",
+      "fuentes": [
+        {
+          "n": "Euronews",
+          "u": "https://www.euronews.com/2026/12/07"
+        },
+        {
+          "n": "Euro Weekly News",
+          "u": "https://euroweeklynews.com/2026/12/03/why-notre-dames-new-windows-are-dividing-opinion-in-france/"
+        },
+        {
+          "n": "Jordan Times",
+          "u": "https://jordantimes.com/news/features/notre-dame-cathedral-unveils-controversial-new-stained-glass-windows"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Lo que se discute es filosófico: ¿restaurar es devolver algo a como era, o continuar su historia? Viollet-le-Duc creía que restaurar era completar el edificio como debió ser, y por eso agregó la aguja y las quimeras. Tabouret, en cierto modo, hace lo mismo con su época."
+        },
+        {
+          "who": "B",
+          "text": "Desde lo económico, el patrimonio es también turismo y marca país. Notre-Dame recibe millones de visitantes por año. Una polémica así, curiosamente, aumenta la curiosidad. Pero la crítica tiene peso: los vitrales viejos no estaban dañados."
+        },
+        {
+          "who": "A",
+          "text": "Y hay un dato lindo: los vitrales serán apenas el cinco por ciento de la superficie vidriada de la catedral. La artista dijo que el debate le parece fascinante. Es un buen síntoma: una sociedad que discute sus ventanas todavía cree en sus catedrales."
+        },
+        {
+          "who": "B",
+          "text": "Lo verificable por ahora es que la instalación está prevista para fines de este año y que hay una acción legal anunciada. Veremos si la justicia francesa frena algo, aunque no parece probable."
+        }
+      ]
+    }
+  ],
+  "breves": [
+    {
+      "titulo": "Inteligencia artificial: el científico jefe de OpenAI pide fijar un punto de freno",
+      "texto": "Jakub Pachocki propuso que los laboratorios acuerden un límite de capacidad que no se cruce hasta que haya salvaguardas suficientes, medido con un indicador común. Dario Amodei, de Anthropic, dijo por su parte que una pausa global es muy poco probable.",
+      "fuente": {
+        "n": "MIT Technology Review",
+        "u": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+      }
+    },
+    {
+      "titulo": "Inteligencia artificial: YouTube recorta pagos a la música generada por completo con inteligencia artificial",
+      "texto": "Según TechCrunch, citado por The Neuron, YouTube reduce lo que paga por suscripciones a la música hecha totalmente con inteligencia artificial. Para creadores y marcas es una señal clara: las plataformas empiezan a premiar el aporte humano.",
+      "fuente": {
+        "n": "The Neuron",
+        "u": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/"
+      }
+    },
+    {
+      "titulo": "Semana de bancos centrales",
+      "texto": "Además de la Reserva Federal, hoy decide el banco central de Australia, el miércoles los de Canadá y Nueva Zelanda, que podrían subir tasas, y el jueves el de Suiza.",
+      "fuente": {
+        "n": "Reuters vía Yahoo Finanzas",
+        "u": "https://finance.yahoo.com/markets/stocks/articles/asia-shares-edge-down-wary-011220118.html"
+      }
+    },
+    {
+      "titulo": "Argentina: el canciller pide votar con urgencia la ley de soberanía ligada a Malvinas",
+      "texto": "Pablo Quirno pidió que el Congreso trate de manera urgente el proyecto de Ley de Soberanía Nacional, que el gobierno vincula a la defensa de la causa Malvinas.",
+      "fuente": {
+        "n": "La Nación",
+        "u": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-presidente-anticipo-un-triunfo-en-primera-vuelta-para-las-nid07122026/"
+      }
+    },
+    {
+      "titulo": "Argentina: la venta de AySA, prevista para el diecisiete de diciembre",
+      "texto": "El Estado firmaría la venta del noventa por ciento de la empresa de agua a un consorcio privado por unos trescientos cuarenta millones de dólares, salvo una nueva postergación.",
+      "fuente": {
+        "n": "La Nación",
+        "u": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-presidente-anticipo-un-triunfo-en-primera-vuelta-para-las-nid07122026/"
+      }
+    },
+    {
+      "titulo": "Ciencia: un físico chino, entre los diez de Nature",
+      "texto": "La revista Nature incluyó al físico de partículas Huang Yanping en su lista de diez personas del año, por su trabajo sobre las glueballs, partículas hechas solo de la fuerza que une a los quarks.",
+      "fuente": {
+        "n": "The Standard",
+        "u": "https://www.thestandard.com.hk/news/article/350717/Morning-Recap-December-8-2026"
+      }
+    },
+    {
+      "titulo": "Colombia endurece las expulsiones de extranjeros",
+      "texto": "El gobierno de Abelardo de la Espriella expulsó a mil trescientos setenta y nueve extranjeros entre agosto y diciembre, la mayoría venezolanos, frente a menos de seis mil en los cuatro años de Petro.",
+      "fuente": {
+        "n": "MercoPress",
+        "u": "https://en.mercopress.com/2026/12/07"
+      }
+    }
+  ],
+  "cierre": [
+    {
+      "who": "A",
+      "text": "Hoy es la Inmaculada, feriado en Italia y en Argentina. Notre-Dame significa Nuestra Señora, así que te dejo una idea: releer unas páginas de Nuestra Señora de París, de Victor Hugo, el libro que salvó a la catedral. Y si estás en Roma, a la tarde el Papa rinde homenaje a la columna de la Inmaculada en Plaza de España."
+    },
+    {
+      "who": "B",
+      "text": "Eso es todo por esta mañana. A la tarde, nueva edición. Que tengas un muy buen feriado, Gabriela."
+    }
+  ]
+}
