@@ -1,0 +1,386 @@
+{
+  "fecha": "2026-12-08",
+  "hora": "18:35",
+  "turno": "tarde",
+  "hosts": {
+    "A": "Martina",
+    "B": "Tomás"
+  },
+  "titular": "La extrema derecha alemana gana por primera vez el gobierno de un estado, Washington aprieta a Irán con nuevas sanciones, Microsoft pide una ley para frenar la inteligencia artificial peligrosa y Milei habla de recomprar deuda",
+  "intro": [
+    {
+      "who": "A",
+      "text": "Buenas tardes. Es martes ocho de diciembre y esto es La Mesa, edición de la tarde. Soy Martina."
+    },
+    {
+      "who": "B",
+      "text": "Y yo Tomás. Esta tarde: la extrema derecha alemana llega por primera vez al gobierno de un estado, Estados Unidos anuncia nuevas sanciones contra el petróleo iraní, Microsoft le pide al Congreso una ley para poder frenar modelos de inteligencia artificial peligrosos, y Milei abre la puerta a recomprar deuda."
+    }
+  ],
+  "notas": [
+    {
+      "id": "sajonia-anhalt-siegmund",
+      "cat": "Europa",
+      "region": "Alemania",
+      "titulo": "Alemania: Alternativa para Alemania gana por primera vez el gobierno de un estado y Merz habla de un punto de inflexión",
+      "resumen": "El parlamento de Sajonia-Anhalt, en el este de Alemania, eligió hoy como primer ministro regional a Ulrich Siegmund, de Alternativa para Alemania, el partido de extrema derecha. Necesitaba cuarenta y dos votos de ochenta y tres. En la primera vuelta sacó cuarenta y uno, y en la segunda, en votación secreta, obtuvo cuarenta y cuatro. Como su partido tiene treinta y nueve bancas, al menos cinco votos vinieron de otros bloques, y nadie sabe de quién. Siegmund juró hoy mismo y nombró un gabinete de ocho ministros, todos de su partido, sin mayoría propia. Hubo protestas de miles de personas en Magdeburgo.",
+      "importa": "Es la primera vez desde la Segunda Guerra Mundial que la extrema derecha gobierna un estado alemán, y rompe el llamado cortafuegos de los partidos tradicionales a un año de otras elecciones regionales en el este.",
+      "contexto": "En Alemania se habla de cortafuegos para describir el acuerdo de no gobernar con la extrema derecha ni depender de sus votos. Ya se rompió una vez: en febrero de dos mil veinte, en Turingia, un liberal fue elegido con votos de Alternativa para Alemania y renunció a los pocos días tras un escándalo nacional. La memoria alemana pesa: en mil novecientos treinta, también en Turingia, Wilhelm Frick fue el primer nazi en llegar a ministro de un gobierno regional. Por eso la Constitución de posguerra creó la idea de democracia defensiva, que permite incluso prohibir partidos.",
+      "fuentes": [
+        {
+          "n": "Latin Times",
+          "u": "https://www.latintimes.com/afd-candidate-siegmund-saxony-anhalt-premier-vote-602388"
+        },
+        {
+          "n": "Euronews",
+          "u": "https://www.euronews.com/2026/12/08/saxony-anhalt-parliament-votes-on-afds-siegmund-as-state-premier-amid-protests"
+        },
+        {
+          "n": "Euronews",
+          "u": "https://www.euronews.com/2026/12/08/all-eyes-on-magdeburg-as-the-afd-eyes-its-first-state"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Lo más inquietante es el voto secreto. Cinco diputados de otros partidos lo votaron sin dar la cara. Los democristianos ya pidieron que se identifiquen. Y conviene ser precisos: comparar con mil novecientos treinta sirve como memoria, no como diagnóstico. Siegmund llegó por elecciones libres, con casi cuarenta y cuatro por ciento de los votos en septiembre."
+        },
+        {
+          "who": "B",
+          "text": "Hay un dato práctico: gobierna en minoría, con treinta y nueve bancas sobre ochenta y tres. Para aprobar un presupuesto va a necesitar votos ajenos. Además, el servicio de inteligencia del estado clasificó a su partido regional como extremista en dos mil veintitrés, y el partido lo discute en la justicia. Eso puede complicar su relación con la administración federal."
+        },
+        {
+          "who": "A",
+          "text": "Merz habló de un profundo punto de inflexión y dijo entender los miedos de la gente. Los críticos le van a reclamar que el cortafuegos se rompió en su propio terreno, si se confirma que los votos salieron de su partido. Eso todavía no está probado: el voto fue secreto y lo que circula son deducciones."
+        },
+        {
+          "who": "B",
+          "text": "Para Europa, la señal es que la extrema derecha ya no solo gana votos sino que administra. Y el este alemán tiene problemas reales: la producción industrial del país cayó casi tres por ciento en octubre. Gobernar con la economía floja es otra prueba. Habrá que mirar sus primeras medidas, no solo sus discursos."
+        }
+      ]
+    },
+    {
+      "id": "iran-sanciones-bessent",
+      "cat": "Medio Oriente",
+      "region": "Irán, Golfo Pérsico",
+      "titulo": "Actualización Irán: Washington sanciona una red que vendía petróleo iraní y promete que Teherán no venderá ni una gota más",
+      "resumen": "El Tesoro de Estados Unidos sancionó una red de empresas pantalla y facilitadores marítimos vinculada al exdiputado ucraniano Viktor Baranskyi, hoy ciudadano ruso, con empresas en el Reino Unido, Moldavia y Hong Kong. Bloqueó además dos petroleros con bandera de Hong Kong y de Nicaragua. El secretario del Tesoro, Scott Bessent, dijo que Irán perderá todos sus ingresos petroleros a fin de diciembre y advirtió una respuesta devastadora si ataca a fuerzas estadounidenses o aliadas. Teherán calificó las medidas como un crimen contra la humanidad. En paralelo, Qatar condenó como una grave escalada el daño a uno de sus barcos de gas en la zona de Ormuz, sin heridos.",
+      "importa": "Después de que Trump dijera que ya no necesita negociar, Washington elige la asfixia económica en lugar de la mesa, y los incidentes con barcos en Ormuz mantienen el riesgo sobre el petróleo y el gas que llegan a Europa.",
+      "contexto": "Irán ya vivió un bloqueo de su petróleo: en mil novecientos cincuenta y uno el primer ministro Mohammad Mosaddeq nacionalizó la industria petrolera, que controlaban los británicos, y Londres respondió con un embargo que hundió las exportaciones. En mil novecientos cincuenta y tres un golpe apoyado por Estados Unidos y el Reino Unido lo derrocó, y esa herida alimenta hasta hoy la desconfianza iraní hacia Occidente. Las sanciones de ahora son secundarias: castigan a terceros, en cualquier país, que hagan negocios con Irán.",
+      "fuentes": [
+        {
+          "n": "The National",
+          "u": "https://www.thenationalnews.com/news/us/2026/12/08/us-vows-iran-wont-sell-a-single-drop-of-oil-as-it-announces-new-sanctions/"
+        },
+        {
+          "n": "Euronews",
+          "u": "https://www.euronews.com/2026/12/08/bessent-threatens-iran-with-devastating-response-as-us-targets-oil-network"
+        },
+        {
+          "n": "Reuters vía Investing.com",
+          "u": "https://www.investing.com/news/economy-news/us-issues-fresh-iran-sanctions-5073919"
+        },
+        {
+          "n": "Gulf News",
+          "u": "https://gulfnews.com/world/mena/middle-east-war-9-things-uae-residents-need-to-know-today-december-8-1.500775334"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "Una sanción secundaria funciona como un peaje: si comprás petróleo iraní, perdés acceso al dólar y a los bancos estadounidenses. Por eso aparecen intermediarios en lugares como Hong Kong o Moldavia. El efecto ya se ve: el rial ronda los tres millones por dólar y la inflación iraní supera el noventa por ciento anual."
+        },
+        {
+          "who": "A",
+          "text": "Pero hay que separar hechos de promesas. Que Irán no venda ni una gota a fin de mes es un objetivo de Bessent, no un dato. Y la historia muestra que los bloqueos rara vez derriban gobiernos por sí solos; a veces los endurecen, porque les dan un enemigo externo para explicar la escasez."
+        },
+        {
+          "who": "B",
+          "text": "En el mercado, el petróleo Brent tocó por la mañana su nivel más bajo en dos semanas, cerca de ochenta y nueve dólares, y repuntó con las noticias de barcos dañados en Ormuz. Hay versiones distintas sobre cuántos petroleros fueron alcanzados por minas; la Guardia Revolucionaria habla de tres y eso no está verificado de forma independiente."
+        },
+        {
+          "who": "A",
+          "text": "Si alguien quiere entender por qué los iraníes desconfían tanto, recomiendo Todos los hombres del Sha, de Stephen Kinzer, sobre el golpe de mil novecientos cincuenta y tres. Se lee como una novela y explica mucho de lo que pasa hoy en Ormuz."
+        }
+      ]
+    },
+    {
+      "id": "microsoft-ley-seguridad-ia",
+      "cat": "Inteligencia artificial",
+      "region": "Estados Unidos",
+      "titulo": "Microsoft pide al Congreso una ley que permita al gobierno frenar el lanzamiento de modelos de inteligencia artificial peligrosos",
+      "resumen": "El presidente de Microsoft, Brad Smith, presentó hoy un plan de cinco puntos y un documento de sesenta y cinco páginas. Pide una ley federal de seguridad antes de mediados de dos mil veintisiete, con pruebas oficiales obligatorias para los modelos más avanzados y la facultad de demorar o frenar un lanzamiento considerado demasiado peligroso. Propone prohibir a las empresas privadas dos usos: sistemas diseñados para romper la criptografía y la automejora autónoma sin límites. También pide que los proveedores de nube verifiquen a sus clientes y que los incidentes graves se informen en setenta y dos horas. Según el Financial Times, el gobierno de Trump se opone a regular y una ley podría ser vetada.",
+      "importa": "Es la primera gran empresa tecnológica que pide que el Estado tenga un freno de mano sobre la inteligencia artificial, justo después de que OpenAI y Anthropic admitieran que sus modelos encontraron fallas en la criptografía de internet.",
+      "contexto": "Hay un precedente famoso de científicos que se pusieron límites a sí mismos: en mil novecientos setenta y cinco, en la conferencia de Asilomar, en California, los biólogos acordaron reglas para los primeros experimentos de ingeniería genética antes de que los gobiernos se lo exigieran. Smith compara la agencia que propone con la de medicamentos de Estados Unidos, que aprueba fármacos antes de que salgan a la venta. La idea de verificar clientes viene de la banca: se llama conozca a su cliente y se usa contra el lavado de dinero.",
+      "fuentes": [
+        {
+          "n": "GeekWire",
+          "u": "https://www.geekwire.com/2026/microsoft-calls-for-ai-safety-law-that-would-let-the-government-halt-dangerous-model-releases/"
+        },
+        {
+          "n": "The Next Web",
+          "u": "https://thenextweb.com/news/microsoft-ai-safety-law-halt-frontier-models-brad-smith"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "Leámoslo también como negocio. Microsoft vende nube e invierte en modelos de terceros. Una ley con pruebas caras favorece a los grandes que pueden pagarlas. Los economistas lo llaman captura regulatoria: las reglas terminan protegiendo a quien ya está adentro. Por eso importa que la propuesta deje fuera de las pruebas a los modelos abiertos."
+        },
+        {
+          "who": "A",
+          "text": "Hay un dato que asusta más: Smith dice que algunos laboratorios le reconocieron en privado que no están seguros de poder controlar los modelos que esperan para dentro de seis o doce meses. Eso lo afirma Microsoft; los laboratorios no lo dijeron en público. Asilomar enseña que los límites funcionan mejor si los aceptan quienes investigan."
+        },
+        {
+          "who": "B",
+          "text": "Políticamente es cuesta arriba. El gobierno de Trump prefiere no regular y un veto es posible. Pero el tema ya entró en la agenda del Congreso que asume en enero. Para las empresas que usan estas herramientas, el mensaje es prepararse: registros de uso, verificación de identidad y más papeleo para acceder a los modelos más potentes."
+        }
+      ]
+    },
+    {
+      "id": "mercados-fed-nvidia-euro",
+      "cat": "Economía",
+      "region": "Europa y Estados Unidos",
+      "titulo": "Actualización mercados: Wall Street abre en alza antes de la Reserva Federal, Nvidia corta su racha negativa y el euro sigue débil",
+      "resumen": "Las bolsas europeas tuvieron una jornada tranquila con leves subas, ayudadas por la baja del petróleo: el índice europeo Stoxx seiscientos ganaba alrededor de dos décimas al mediodía, según Reuters. Wall Street abrió en verde: el S y P quinientos subía cerca de dos décimas y el Nasdaq tres décimas. Nvidia subía alrededor de uno y medio por ciento después de cuatro jornadas de caída, aunque todavía no presentó su informe trimestral, que demoró por debilidades en sus controles internos. El euro cayó a cerca de un dólar con ocho centavos, cerca de su nivel más bajo en veinte meses, después de que la producción industrial alemana bajara dos coma ocho por ciento en octubre.",
+      "importa": "El mercado da por hecho que la Reserva Federal sube las tasas mañana; un dólar fuerte y una industria alemana débil encarecen lo que Europa compra en dólares, empezando por la energía.",
+      "contexto": "Cuando un banco central sube las tasas, los inversores buscan esos rendimientos y compran su moneda; por eso el dólar se fortalece frente al euro. No es la primera vez que el euro sufre: en el año dos mil, poco después de nacer, llegó a valer menos de ochenta y cinco centavos de dólar. Y Alemania ya cargó con un apodo incómodo: en mil novecientos noventa y nueve la revista The Economist la llamó el enfermo del euro, antes de las reformas que la volvieron la locomotora europea.",
+      "fuentes": [
+        {
+          "n": "Reuters vía Euronext",
+          "u": "https://live.euronext.com/en/financial-news/stocks-bounce-tech-selloff-eases-ahead-key-central-bank-decisions"
+        },
+        {
+          "n": "IUX",
+          "u": "https://www.iux24.com/news/wall-street-opens-higher-led-by-nvidia-rebound-ahead-of-federal-reserve-meeting-20261208/"
+        },
+        {
+          "n": "Investing.com vía Yahoo Finanzas",
+          "u": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-rise-falling-oil-084248994.html"
+        },
+        {
+          "n": "StoneX",
+          "u": "https://www.stonex.com/en-gb/news-and-analysis/nasdaq-100-forecast-ndx-rebounds-ahead-of-fomc-rate-decision-tomorrow/"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "Lo de Nvidia merece una explicación. Las empresas que cotizan en Estados Unidos tienen que presentar cada trimestre un informe auditado. Si lo demoran y admiten debilidades en sus controles internos, el mercado se pregunta si los números son confiables. Que suba hoy es alivio, no confianza recuperada. El plazo vence mañana."
+        },
+        {
+          "who": "A",
+          "text": "Lo de Alemania me parece más de fondo. Un apodo como el enfermo del euro parecía cosa del pasado, y vuelve a sonar. Coincide, además, con la llegada de la extrema derecha al gobierno de un estado del este. Economía débil y descontento político suelen ir de la mano, aunque no hay que forzar una relación directa."
+        },
+        {
+          "who": "B",
+          "text": "Para quien vive en Italia, un euro más débil significa que lo importado en dólares sale más caro, y eso puede empujar precios. La otra cara: ayuda a quien exporta fuera de Europa. Mañana a la noche, hora de Italia, la Reserva Federal decide; si el tono es más duro de lo esperado, el euro puede seguir bajando."
+        }
+      ]
+    },
+    {
+      "id": "milei-recompra-deuda",
+      "cat": "Argentina",
+      "region": "Argentina",
+      "titulo": "Milei abre la puerta a recomprar deuda si los bonos caen a precios que considera ridículos, a días de cumplir tres años de gobierno",
+      "resumen": "En una entrevista radial, el presidente Javier Milei dijo que podría explorar un rescate de deuda si los bonos argentinos llegan a precios muy bajos, y planteó como hipótesis que con unos treinta mil millones de dólares se podría comprar toda la deuda y hacer desaparecer el riesgo país. No anunció ninguna medida, ni montos ni plazos. Según Ámbito, el riesgo país ronda los mil puntos, después de haber estado cerca de cuatrocientos en julio. Milei atribuyó la caída de los bonos a las tasas internacionales altas y a la incertidumbre política. El jueves cumple tres años de mandato y el sábado viaja a Miami para la cumbre del Grupo de los Veinte.",
+      "importa": "La deuda vuelve al centro de la escena a un año de las elecciones: en enero vencen unos cuatro mil cuatrocientos millones de dólares, y cualquier anuncio sobre recompras mueve el precio de los bonos y el costo de financiarse.",
+      "contexto": "El riesgo país mide cuánto más que Estados Unidos paga un país para endeudarse: mil puntos significa unos diez puntos porcentuales extra de interés por año. Recomprar deuda con descuento suena a negocio, pero tiene una trampa conocida: en mil novecientos ochenta y ocho, a raíz de una recompra de Bolivia, los economistas Jeremy Bulow y Kenneth Rogoff mostraron que cuando un país recompra, el precio del resto de la deuda sube, y buena parte del beneficio se lo llevan los acreedores. Argentina reestructuró su deuda con el Plan Brady a principios de los noventa.",
+      "fuentes": [
+        {
+          "n": "Ámbito",
+          "u": "https://www.ambito.com/economia/javier-milei-anticipo-una-posible-recompra-bonos-desapareceria-el-riesgo-pais-n6353664"
+        },
+        {
+          "n": "Canal 26",
+          "u": "https://www.canal26.com/economia/2026/12/08/javier-milei-abrio-la-puerta-a-una-recompra-de-deuda-ante-la-caida-de-los-bonos-argentinos-desaparece-el-riesgo-pais/"
+        },
+        {
+          "n": "El Cronista",
+          "u": "https://www.elcronista.ar/milei-llega-a-sus-tres-anos-de-gobierno-con-actos-partidarios-y-otro-viaje-a-estados-unidos"
+        },
+        {
+          "n": "Perfil",
+          "u": "https://www.perfil.com/economia/marull-y-el-modelo-de-cara-a-2027-no-es-una-economia-que-le-garantiza-la-reeleccion-al-gobierno-asVD47r887g3"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "La pregunta clave es con qué plata. Treinta mil millones de dólares es una cifra enorme. Según Ámbito, el gobierno conversa con el Banco Interamericano de Desarrollo sobre una garantía de unos quinientos millones, en etapa preliminar. Por ahora es una idea, no un plan, y una señal de que el gobierno cree que los bonos están baratos."
+        },
+        {
+          "who": "A",
+          "text": "Hay una dimensión política. Milei dijo que la deuda bajó del cien al treinta y ocho por ciento del producto; es su cálculo y depende mucho de cómo se mida el tipo de cambio. A la vez culpa a la oposición por la incertidumbre. En año preelectoral, cada lado usa los bonos como termómetro de su relato."
+        },
+        {
+          "who": "B",
+          "text": "El economista Fernando Marull lo resumió bien en Perfil: no es una economía que le garantice la reelección al gobierno, pero tampoco una con la que la oposición gane caminando. Su consultora midió dos por ciento de inflación en noviembre. Los inversores van a mirar tres cosas: equilibrio fiscal, tarifas y régimen cambiario."
+        }
+      ]
+    },
+    {
+      "id": "google-nano-banana-3",
+      "cat": "Inteligencia artificial",
+      "region": "Global",
+      "titulo": "Google lanza un nuevo modelo de imágenes que edita objeto por objeto y separa las fotos en capas",
+      "resumen": "Google presentó Nano Banana tres, su nuevo modelo de generación y edición de imágenes. Según la información publicada, permite seleccionar un solo objeto de una foto con un toque, un garabato o una instrucción escrita y cambiar solo esa parte, separar la imagen en capas, recolorear con códigos exactos de color, reescribir textos y usar varias imágenes de referencia para mantener la coherencia de una marca. Llega a la aplicación Gemini, al buscador, a la plataforma para desarrolladores y a Google Ads, con integraciones en Adobe y Figma. Todas las imágenes llevan una marca de agua invisible y credenciales de contenido. No pudimos confirmar todos los detalles en una segunda fuente independiente.",
+      "importa": "La edición precisa de imágenes, antes reservada a diseñadores con programas profesionales, se vuelve una función de buscador y de plataforma publicitaria, con impacto directo en cómo se produce contenido de marca.",
+      "contexto": "Retocar fotos es casi tan viejo como la fotografía. El caso más célebre es el de Stalin: Nikolái Yezhov, jefe de la policía política, fue ejecutado en mil novecientos cuarenta y borrado de una foto en la que caminaba junto a él. El historiador del arte David King reunió esos casos en el libro El comisario desaparece. La diferencia hoy es la escala, y por eso la industria creó credenciales de contenido: una especie de etiqueta que registra cómo se hizo una imagen.",
+      "fuentes": [
+        {
+          "n": "AI Parabellum",
+          "u": "https://aiparabellum.com/google-nano-banana-3-image-model-layers-editing"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Aterricemos esto en el marketing. Para una marca o un creador, esto permite sacar un producto del fondo, cambiar el color del envase o adaptar una pieza a varios formatos en minutos. Pero ojo: las imágenes llevan marca de agua invisible y credenciales. Si un cliente presenta como fotografía real algo editado así, se puede detectar."
+        },
+        {
+          "who": "B",
+          "text": "En negocios, lo importante es dónde aparece: dentro de Google Ads. Google ya no vende solo el espacio publicitario, también la herramienta para fabricar el anuncio. Eso baja costos de producción y presiona a agencias y bancos de imágenes. El valor se corre de ejecutar a decidir: qué idea, qué mensaje, qué estrategia."
+        },
+        {
+          "who": "A",
+          "text": "Y un recordatorio de método: la mayor parte de lo que sabemos viene del anuncio de la propia empresa y de un sitio especializado que lo resume. Las promesas de precisión hay que probarlas. Para una consultora, mi consejo sería testear antes de prometerle algo a un cliente."
+        }
+      ]
+    },
+    {
+      "id": "conferencia-agua-abu-dabi",
+      "cat": "Ciencia y clima",
+      "region": "Emiratos Árabes Unidos",
+      "titulo": "Naciones Unidas abre en Abu Dabi su conferencia del agua: dos mil cien millones de personas no tienen agua potable segura",
+      "resumen": "Empezó en Abu Dabi la Conferencia del Agua de Naciones Unidas, que dura hasta el jueves y la organizan Emiratos Árabes Unidos y Senegal. Es apenas la tercera conferencia de este tipo en unos cincuenta años. El secretario general, António Guterres, recordó que dos mil cien millones de personas no tienen acceso a agua potable segura y tres mil cuatrocientos millones carecen de saneamiento seguro. La conferencia no negociará una declaración: terminará con un resumen de los dos países anfitriones.",
+      "importa": "El objetivo de Naciones Unidas de agua y saneamiento para todos vence en dos mil treinta y, según la propia organización, habría que avanzar unas cuatro veces más rápido para cumplirlo.",
+      "contexto": "La primera conferencia del agua de Naciones Unidas se hizo en mil novecientos setenta y siete en Mar del Plata, Argentina, y dejó el llamado Plan de Acción de Mar del Plata. La segunda fue en Nueva York en dos mil veintitrés. En dos mil diez, la Asamblea General reconoció el acceso al agua potable y al saneamiento como un derecho humano. El agua también genera conflictos: en el año dos mil, en Cochabamba, Bolivia, la privatización del servicio desató la llamada guerra del agua.",
+      "fuentes": [
+        {
+          "n": "Havana Times",
+          "u": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-8-2026/"
+        },
+        {
+          "n": "Smart Water Magazine",
+          "u": "https://smartwatermagazine.com/news/smart-water-magazine/un-water-conference-meets-in-abu-dhabi-with-2-1-billion-people-lacking-safely-managed-drinking-water"
+        },
+        {
+          "n": "Foro Económico Mundial",
+          "u": "https://www.weforum.org/stories/food-water-and-clean-air/what-is-un-water-conference-2026-why-important"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Me gusta el hilo que une Mar del Plata con Abu Dabi. Pasó medio siglo y el diagnóstico se parece demasiado. Y hay una ironía geográfica: la conferencia se hace en el Golfo, a pocos kilómetros de un estrecho de Ormuz en guerra, en una región donde el agua potable depende en buena parte de plantas desalinizadoras."
+        },
+        {
+          "who": "B",
+          "text": "El problema central es la plata. Según el Foro Económico Mundial, noventa por ciento de los países tiene planes de agua y saneamiento, pero solo trece por ciento tiene fondos y personal para ejecutarlos. La ayuda internacional para agua fue de unos nueve mil seiscientos millones de dólares en dos mil veinticuatro. Es poco frente a la necesidad."
+        },
+        {
+          "who": "A",
+          "text": "Y hay que bajar las expectativas: sin declaración negociada, lo que salga serán compromisos voluntarios. En la conferencia de dos mil veintitrés hubo más de ochocientos, y su cumplimiento fue desparejo. El valor puede estar en ordenar prioridades antes de la próxima, prevista en Tayikistán en dos mil veintiocho."
+        }
+      ]
+    },
+    {
+      "id": "ebola-congo-bundibugyo",
+      "cat": "África",
+      "region": "República Democrática del Congo",
+      "titulo": "Ébola en el Congo: matan a dos hombres que llevaban insumos y el brote ya supera los doce mil casos",
+      "resumen": "Dos hombres que transportaban insumos para la respuesta al ébola fueron asesinados en un ataque armado en la República Democrática del Congo. El director de la Organización Mundial de la Salud, Tedros Adhanom Ghebreyesus, advirtió que la escalada del conflicto armado complica la respuesta. Según el centro europeo de control de enfermedades, hasta el veinticuatro de noviembre había doce mil veintiún casos confirmados y cinco mil novecientas cuatro muertes, en ocho provincias. Es una variante llamada Bundibugyo, que no tiene vacuna ni tratamiento aprobados. Hubo casos importados en Kenia y Nigeria.",
+      "importa": "Ya es el segundo brote de ébola más grande registrado, solo detrás del de África occidental entre dos mil catorce y dos mil dieciséis, y la violencia dificulta cortarlo.",
+      "contexto": "El virus se identificó en mil novecientos setenta y seis en el norte del entonces Zaire y tomó el nombre del río Ébola. La variante Bundibugyo se descubrió en dos mil siete en el distrito de ese nombre, en Uganda. La única vacuna autorizada contra el ébola protege contra otra variante, la de Zaire, y por eso ahora se prueban candidatas específicas. El brote de África occidental mató a más de once mil personas y enseñó que la confianza de las comunidades es tan importante como los medicamentos.",
+      "fuentes": [
+        {
+          "n": "Havana Times",
+          "u": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-8-2026/"
+        },
+        {
+          "n": "Centro Europeo para la Prevención y el Control de las Enfermedades",
+          "u": "https://www.ecdc.europa.eu/en/public-health-events/2026-EIP-00026"
+        },
+        {
+          "n": "Organización Mundial de la Salud",
+          "u": "https://www.who.int/emergencies/situations/ebola-outbreak---drc-2026"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Esta noticia casi no aparece en las portadas europeas y debería. El este del Congo vive un conflicto que dura décadas, y donde hay guerra, la salud pública se vuelve imposible: los equipos no pueden llegar, la gente desconfía y los enfermos se mueren fuera de los centros de tratamiento. Dos tercios de las muertes confirmadas ocurren fuera de ellos."
+        },
+        {
+          "who": "B",
+          "text": "Hay un dato que muestra el ritmo: según la Organización Mundial de la Salud, se suman entre cuatrocientos y quinientos casos por semana. La capacidad de diagnóstico mejoró mucho, de dos laboratorios a más de dos docenas, y eso también explica parte del aumento de casos registrados. Hay que separar cuánto crece el brote y cuánto crece la detección."
+        },
+        {
+          "who": "A",
+          "text": "Para quien quiera entender cómo se enfrenta una epidemia así, Zona caliente, de Richard Preston, es un clásico de divulgación de los años noventa sobre el ébola. Es dramático en el estilo, pero transmite bien por qué este virus da tanto miedo."
+        }
+      ]
+    }
+  ],
+  "breves": [
+    {
+      "titulo": "Gaza: las lluvias dañaron más de cien mil carpas",
+      "texto": "Las inundaciones afectaron más de cien mil carpas y refugios desde noviembre, mientras Israel sigue restringiendo materiales de construcción y casas móviles, según Al Jazeera.",
+      "fuente": {
+        "n": "Al Jazeera",
+        "u": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
+      }
+    },
+    {
+      "titulo": "Ucrania: Zelenski en Finlandia por los refugios",
+      "texto": "El presidente ucraniano se reunió con el presidente finlandés, Alexander Stubb, en una cumbre para financiar refugios en Ucrania, y en una entrevista dijo que no considera a Trump un amigo.",
+      "fuente": {
+        "n": "Just Security",
+        "u": "https://www.justsecurity.org/177080/early-edition-december-8-2026/"
+      }
+    },
+    {
+      "titulo": "Naciones Unidas condena los ataques a hospitales",
+      "texto": "El Consejo de Seguridad aprobó una resolución que condena los ataques contra centros y personal médico, con trece votos a favor y las abstenciones de Estados Unidos y Rusia.",
+      "fuente": {
+        "n": "Just Security",
+        "u": "https://www.justsecurity.org/177080/early-edition-december-8-2026/"
+      }
+    },
+    {
+      "titulo": "Estados Unidos, al borde de otro cierre del gobierno",
+      "texto": "Si el Congreso no aprueba una ley de financiamiento, el gobierno federal cierra el viernes, y Trump amenazó con retirar tropas de Europa, Asia y África.",
+      "fuente": {
+        "n": "Havana Times",
+        "u": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-8-2026/"
+      }
+    },
+    {
+      "titulo": "Inteligencia artificial: Anthropic planea un laboratorio en India",
+      "texto": "La empresa prevé abrir un laboratorio aplicado en India con un pequeño equipo de ingenieros a principios de dos mil veintisiete.",
+      "fuente": {
+        "n": "Simplify AI Tools",
+        "u": "https://simplifyaitools.com/recent_news/ai-news-highlights-december-8-2026/"
+      }
+    },
+    {
+      "titulo": "Inteligencia artificial: ChatGPT abre una tienda temporal en Seúl",
+      "texto": "OpenAI hará su primer espacio físico temporal de ChatGPT en Seúl del diecisiete al veinte de diciembre, con ocho marcas coreanas asociadas; un ejemplo de cómo la inteligencia artificial empieza a usar el marketing de experiencias.",
+      "fuente": {
+        "n": "The Neuron",
+        "u": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
+      }
+    }
+  ],
+  "cierre": [
+    {
+      "who": "A",
+      "text": "Para esta noche les dejo una película que une dos notas de hoy, el agua y nuestra región: También la lluvia, de Icíar Bollaín, de dos mil diez. Un equipo filma en Bolivia una película sobre la conquista justo cuando estalla la guerra del agua de Cochabamba. Habla del pasado colonial y del presente, y de quién es dueño de lo que todos necesitamos."
+    },
+    {
+      "who": "B",
+      "text": "Eso es todo por esta tarde. Mañana temprano, nueva edición. Buenas noches."
+    }
+  ]
+}
