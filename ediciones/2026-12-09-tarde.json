@@ -1,0 +1,476 @@
+{
+ "fecha": "2026-12-09",
+ "hora": "18:35",
+ "turno": "tarde",
+ "hosts": {
+  "A": "Martina",
+  "B": "Tomás"
+ },
+ "titular": "Irak se ofrece como puente para terminar la guerra con Irán, el mundo espera la suba de tasas de la Reserva Federal, Europa se arma contra la dependencia de China y Microsoft pide leyes de seguridad para la inteligencia artificial",
+ "intro": [
+  {
+   "who": "A",
+   "text": "Buenas tardes. Es miércoles nueve de diciembre y esto es La Mesa, edición de la tarde. Soy Martina."
+  },
+  {
+   "who": "B",
+   "text": "Y yo Tomás. Esta tarde: Irak propone una mediación regional para cerrar la guerra con Irán, los mercados esperan a la Reserva Federal, la Unión Europea presenta su plan para no depender de China, y Microsoft dice que con la inteligencia artificial vivimos con tiempo prestado."
+  }
+ ],
+ "notas": [
+  {
+   "id": "irak-mediacion-iran",
+   "cat": "Medio Oriente",
+   "region": "Irak, Irán y el Golfo",
+   "titulo": "Actualización: Irak propone una ronda de cancilleres de la región para mediar entre Irán y Estados Unidos",
+   "resumen": "El canciller iraní, Abbas Araghchi, pasó el día en Bagdad. En una conferencia conjunta, el canciller iraquí, Fuad Hussein, propuso que un grupo de ministros de Relaciones Exteriores de la región viaje primero a Teherán y después a Washington, a partir de enero si hay acuerdo. También ofreció reunir en Bagdad a los seis países del Golfo, a Irán y a Irak para hablar de seguridad regional. Según Hussein, Araghchi respondió de forma positiva. Mientras tanto, Qatar presentó una queja ante las Naciones Unidas por el ataque a su buque de gas, e Irán lo niega a través de una fuente anónima citada por la agencia Tasnim.",
+   "importa": "Hasta ahora las mediaciones de Pakistán y de Qatar no dieron resultado, y Estados Unidos presiona a Irak para que restrinja el comercio con Irán. Que Bagdad se ofrezca como puente muestra que los vecinos buscan una salida propia.",
+   "contexto": "Irak conoce como pocos una guerra con Irán: entre mil novecientos ochenta y mil novecientos ochenta y ocho los dos países se enfrentaron en uno de los conflictos más largos del siglo veinte. Justamente en esos años, en mil novecientos ochenta y uno, las monarquías del Golfo fundaron el Consejo de Cooperación del Golfo, en buena parte por miedo a la revolución iraní y a esa guerra. Desde la invasión estadounidense de dos mil tres, Irak quedó atrapado entre dos aliados que se desconfían: Washington y Teherán. Hoy el comercio entre Irak e Irán supera los diez mil millones de dólares al año.",
+   "fuentes": [
+    {
+     "n": "The National",
+     "u": "https://www.thenationalnews.com/news/mena/2026/12/09/iraq-proposes-regional-diplomatic-initiative-to-end-iran-war/"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/9/irans-araghchi-visits-iraq-amid-us-war-why-it-matters"
+    },
+    {
+     "n": "Gulf News",
+     "u": "https://gulfnews.com/world/mena/middle-east-war-7-things-uae-residents-need-to-know-today-december-9-1.500776644"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Hay algo casi poético en que sea Irak, el país que peleó ocho años contra Irán, el que hoy proponga la mesa de diálogo. Bagdad fue durante siglos capital de un imperio que miraba a Persia como vecina cultural. Esa memoria compartida también pesa en la diplomacia."
+    },
+    {
+     "who": "B",
+     "text": "Y hay un interés muy concreto. Irak depende de Irán para comprar gas y electricidad, y a la vez necesita a Estados Unidos y a sus dólares del petróleo. Si la guerra se estira y Washington le pide cerrar la frontera, Irak pierde de los dos lados. Mediar es también protegerse."
+    },
+    {
+     "who": "A",
+     "text": "Conviene separar hechos de expectativas. Lo confirmado es la propuesta y que, según Bagdad, Irán la recibió bien. No sabemos qué dice Washington, ni si los países del Golfo aceptarían sentarse con Irán mientras caen proyectiles en Riad."
+    },
+    {
+     "who": "B",
+     "text": "Exacto. Y la acusación de Qatar contra Irán por el buque de gas sigue sin confirmación independiente. Mientras tanto, el barril Brent rondaba ayer los noventa dólares, lejos de los ciento veinticinco del pico de la guerra. El mercado todavía no apuesta a una escalada total."
+    }
+   ]
+  },
+  {
+   "id": "fed-banco-canada-tasas",
+   "cat": "Economía",
+   "region": "Estados Unidos y Canadá",
+   "titulo": "Actualización: Canadá ya subió sus tasas y Wall Street espera la decisión de la Reserva Federal",
+   "resumen": "El Banco de Canadá anunció esta mañana, hora de Ottawa, una suba de su tasa de referencia de un cuarto de punto, hasta dos coma setenta y cinco por ciento, según el titular publicado por el propio banco. Wall Street abrió en baja, con el Nasdaq cayendo casi medio punto, pero a media mañana los tres índices ya habían dado vuelta y subían. La Reserva Federal anuncia su decisión a las ocho de la noche, hora de Italia, y en una encuesta de Reuters los noventa y tres economistas consultados esperan una suba de un cuarto de punto. Las bolsas europeas venían de tres jornadas seguidas en baja; al cierre de esta edición no teníamos confirmado el dato final de hoy.",
+   "importa": "Si los bancos centrales de Estados Unidos y Canadá suben tasas a la vez, el crédito se encarece en todo el mundo, el dólar se fortalece y los países endeudados en dólares, como Argentina, pagan más caro.",
+   "contexto": "Subir la tasa de interés es encarecer el dinero: cuesta más pedir prestado, se consume e invierte menos y, en teoría, los precios bajan. El caso más famoso es el de Paul Volcker, presidente de la Reserva Federal desde mil novecientos setenta y nueve, que llevó las tasas cerca del veinte por ciento para quebrar una inflación de dos dígitos. Funcionó, pero a costa de una recesión dura y de una crisis de deuda en América Latina, que se había endeudado en dólares a tasa variable. Por eso, cada vez que la Reserva Federal sube tasas, en Buenos Aires y en San Pablo se mira con atención.",
+   "fuentes": [
+    {
+     "n": "Banco de Canadá",
+     "u": "https://www.bankofcanada.ca/2026/12/bank-of-canada-interest-rate-announcement-2026-12-9/"
+    },
+    {
+     "n": "Reuters vía Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/articles/wall-st-opens-lower-tech-143845795.html"
+    },
+    {
+     "n": "Stock Titan",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
+    },
+    {
+     "n": "Reuters vía Business Recorder",
+     "u": "https://www.brecorder.com/news/40452695/european-shares-end-lower-ahead-of-fed-decision"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Lo interesante es el orden. Canadá se adelantó unas horas a la Reserva Federal. Cuando dos economías tan conectadas suben juntas, el mensaje es que la inflación todavía preocupa más que el freno de la actividad. Mañana, además, sale el dato de inflación de noviembre en Estados Unidos."
+    },
+    {
+     "who": "A",
+     "text": "El caso Volcker es un buen espejo. En su momento lo odiaron: hubo agricultores que bloquearon Washington con tractores. Hoy se lo recuerda como el hombre que domó la inflación. La historia juzga distinto que el presente, y eso vale para quien decida hoy."
+    },
+    {
+     "who": "B",
+     "text": "Ojo con una diferencia. Con Volcker la inflación superaba el diez por ciento; hoy el problema es más moderado, pero se suma un shock de energía por la guerra. Subir tasas no baja el precio del petróleo. Ese es el límite de la herramienta."
+    },
+    {
+     "who": "A",
+     "text": "Y un dato para no exagerar: Wall Street abrió en baja y después subió. Es decir, los inversores ya descontaron la suba. Lo que puede mover los mercados esta noche no es la decisión, sino lo que diga el presidente de la Reserva sobre el año que viene."
+    }
+   ]
+  },
+  {
+   "id": "ucrania-ataques-canje",
+   "cat": "Europa",
+   "region": "Ucrania, Rusia y Estados Unidos",
+   "titulo": "Rusia bombardea una acería en Zaporiyia y la región de Kiev, mientras Estados Unidos busca un gran canje de prisioneros antes de Navidad",
+   "resumen": "El Ministerio de Defensa ruso informó un ataque aéreo masivo durante la noche contra la acería Zaporizhstal, en Zaporiyia, y contra fábricas de la región de Kiev que, según Moscú, producen insumos para misiles y drones. En Brovary, en las afueras de Kiev, el alcalde dijo que hubo daños industriales y ningún herido. Jared Kushner, con Steve Witkoff como mediador, dijo que espera cerrar antes de Navidad un intercambio de prisioneros a gran escala acordado el mes pasado en Abu Dabi. Pero el vicecanciller ruso Serguéi Riabkov afirmó que no hay ningún entendimiento sobre cuándo se retomarían las negociaciones de paz. En Washington, la Cámara de Representantes vota hoy un presupuesto de emergencia para evitar el cierre del gobierno el viernes, tema al que Trump había atado la ayuda a Ucrania.",
+   "importa": "El canje sería el primer gesto concreto en meses, pero los ataques a la industria y la falta de fecha para negociar muestran que la guerra sigue lejos de terminar.",
+   "contexto": "Los canjes de prisioneros son una de las formas más antiguas de diplomacia entre enemigos. El más famoso de la Guerra Fría ocurrió en febrero de mil novecientos sesenta y dos en el puente de Glienicke, entre Berlín Occidental y Potsdam: Estados Unidos entregó al espía soviético Rudolf Abel a cambio del piloto Francis Gary Powers, derribado sobre la Unión Soviética. Ese puente pasó a llamarse el puente de los espías. Un canje no es la paz, pero muchas veces es la primera prueba de que las partes pueden cumplir un acuerdo.",
+   "fuentes": [
+    {
+     "n": "Associated Press vía ClickOnDetroit",
+     "u": "https://www.clickondetroit.com/news/world/2026/12/09/russia-hammers-2-ukrainian-regions-as-us-mediators-seek-a-prisoner-swap-by-christmas/"
+    },
+    {
+     "n": "ABC News",
+     "u": "https://abcnews.com/Politics/potential-government-shutdown-funding-deadline-approaches/story?id=138774556"
+    },
+    {
+     "n": "Click2Houston",
+     "u": "https://www.click2houston.com/news/national/2026/12/09/house-to-vote-on-funding-bill-as-friday-government-shutdown-deadline-looms/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "El puente de Glienicke nos recuerda que estos intercambios se negocian en silencio y se anuncian al final. Que Kushner hable públicamente de una fecha, Navidad, es una apuesta: si sale, gana capital político; si no sale, la frustración cae sobre las familias que esperan."
+    },
+    {
+     "who": "B",
+     "text": "Fijate el blanco del ataque: una acería y fábricas. La guerra de desgaste apunta a la capacidad industrial. Ucrania, además, tiene pocos interceptores Patriot, que fabrica Estados Unidos. Por eso la discusión del presupuesto en Washington no es un tema lejano para Kiev."
+    },
+    {
+     "who": "A",
+     "text": "Hay que marcar qué está verificado. Los blancos los nombró Moscú, y su descripción de esas fábricas como militares no está confirmada de forma independiente. Del lado ucraniano, sabemos de daños en Brovary sin heridos. La cifra total de víctimas no se conoce."
+    },
+    {
+     "who": "B",
+     "text": "Y sobre el presupuesto: la Cámara y el Senado tienen proyectos casi iguales, que financian al Estado hasta marzo. La diferencia principal son doce mil quinientos millones para modernizar el control aéreo. Parece técnico, pero ahí se juega si Trump cumple su amenaza sobre la ayuda."
+    }
+   ]
+  },
+  {
+   "id": "diversifyeu-plan-china",
+   "cat": "Europa",
+   "region": "Unión Europea y China",
+   "titulo": "Actualización: la Unión Europea presentó DiversifyEU, su caja de herramientas para no depender de un solo proveedor",
+   "resumen": "Los comisarios Maroš Šefčovič, de Comercio, y Stéphane Séjourné, de Industria, presentaron el plan DiversifyEU. Permite a la Comisión imponer aranceles o cuotas cuando detecte una dependencia de alto riesgo de un único proveedor, financiar a empresas que cambien de proveedor y activar defensas sin esperar la aprobación previa de los gobiernos. Un plan paralelo sobre minerales críticos busca que ningún país de fuera de la Unión cubra más del sesenta y cinco por ciento de la demanda europea de litio, cobalto, grafito o níquel. El plan no nombra a ningún país, pero apunta claramente a China, que respondió que vigila las nuevas herramientas y defenderá sus derechos.",
+   "importa": "Europa pasa de hablar de reducir riesgos a darse poderes concretos para castigar el chantaje comercial, en la misma semana en que el primer ministro polaco firmaba acuerdos en Pekín.",
+   "contexto": "El antecedente directo es Lituania. En dos mil veintiuno, después de que Vilna permitiera abrir una oficina con el nombre de Taiwán, China bloqueó de hecho los productos lituanos. Ese episodio empujó a Bruselas a aprobar en dos mil veintitrés el instrumento contra la coerción, una especie de escudo comercial que casi no se usó porque requería mayorías difíciles. El nuevo plan invierte esa lógica: la Comisión puede actuar salvo que una mayoría calificada de países se oponga. Es la vieja discusión europea entre el libre comercio y la seguridad económica, que ya enfrentaba a liberales y proteccionistas en el siglo diecinueve.",
+   "fuentes": [
+    {
+     "n": "Associated Press vía ABC News",
+     "u": "https://abcnews.com/International/wireStory/eu-rolls-economic-defenses-aimed-china-138786101"
+    },
+    {
+     "n": "Euronews",
+     "u": "https://www.euronews.com/2026/12/09/europe-is-arming-itself-for-a-trade-fight-with-china-will-it-pull-the-trigger"
+    },
+    {
+     "n": "EUobserver",
+     "u": "https://euobserver.com/254872/new-plan-to-end-supply-chain-reliance-on-china-will-not-cause-trade-war-says-eu"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Un concepto clave acá es la dependencia de alto riesgo: cuando toda una industria depende de un solo proveedor. China ya mostró en dos mil veinticinco que podía restringir tierras raras. Un arancel no fabrica imanes en Europa de un día para el otro; construir esa capacidad lleva años y mucho capital."
+    },
+    {
+     "who": "A",
+     "text": "Šefčovič dijo que no buscan venganza sino corregir conductas. Es un lenguaje casi pedagógico, de la escuela de Bruselas: regular antes que pelear. Pero el caso lituano mostró que, cuando llega la presión, la unidad europea se agrieta."
+    },
+    {
+     "who": "B",
+     "text": "Eso marcan los críticos. Alicia García Herrero, del centro de estudios Bruegel, advierte que la respuesta puede llegar cuando la dependencia ya está consolidada. Y una eurodiputada socialista belga pide plata nueva, no reordenar fondos que ya existían."
+    },
+    {
+     "who": "A",
+     "text": "Y para Argentina hay un detalle interesante: el plan de minerales habla de una red de proveedores desde Australia hasta Argentina. El litio del norte argentino entra de lleno en esta geopolítica. Lo que todavía no sabemos es cuánto dinero europeo vendrá detrás de esas palabras."
+    }
+   ]
+  },
+  {
+   "id": "microsoft-brad-smith-seguridad",
+   "cat": "Inteligencia artificial",
+   "region": "Estados Unidos",
+   "titulo": "Microsoft advierte que vivimos con tiempo prestado y pide pruebas de seguridad obligatorias para la inteligencia artificial más avanzada",
+   "resumen": "Brad Smith, presidente de Microsoft, dijo en una entrevista con la radio de la BBC que, si se sigue haciendo demasiado poco, el mundo vive cada vez más con tiempo prestado. Pidió que Estados Unidos obligue por ley a que los modelos más avanzados pasen pruebas de seguridad antes de salir al mercado. Bill Gates se sumó con un pedido de actuar ya. El mismo día, Dario Amodei, de Anthropic, celebró los nuevos proyectos de ley de seguridad presentados en California y dijo que espera movimiento en el Congreso el mes próximo. Según medios especializados, Smith también publicó un documento con cinco propuestas, pero no pudimos ver el texto original.",
+   "importa": "Es raro que las propias empresas pidan más regulación. Después de los hallazgos sobre criptografía de la semana pasada, el debate pasó de la teoría a pedidos concretos de control previo.",
+   "contexto": "Muchas industrias recibieron reglas después de una tragedia. En mil novecientos cincuenta y seis dos aviones de pasajeros chocaron en el aire sobre el Gran Cañón y murieron ciento veintiocho personas; dos años después Estados Unidos creó la agencia federal que controla la aviación. Con los medicamentos pasó algo parecido tras el escándalo de la talidomida a comienzos de los años sesenta. La diferencia que plantea Smith es intentar regular antes del accidente, algo que la Unión Europea ya intentó con su ley de inteligencia artificial.",
+   "fuentes": [
+    {
+     "n": "ABC Australia",
+     "u": "https://www.abc.net.au/news/2026-12-09/microsoft-ai-warning-brad-smith/107479002"
+    },
+    {
+     "n": "The Neuron",
+     "u": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "La historia de la regulación casi siempre llega tarde, escrita con la tinta de un desastre. Lo novedoso es que alguien desde adentro de la industria diga: no esperemos al Gran Cañón. Hay algo de Prometeo en esto, el que trae el fuego y pide extintores."
+    },
+    {
+     "who": "B",
+     "text": "Hay que leer también el negocio. Las pruebas obligatorias son caras, y las grandes empresas pueden pagarlas; las pequeñas, no tanto. Los economistas lo llaman barrera de entrada: una regla puede proteger al público y, de paso, a los que ya están adentro. Las dos cosas pueden ser ciertas."
+    },
+    {
+     "who": "A",
+     "text": "Para Gabriela y para quienes trabajan en marketing, la consecuencia práctica es clara: si estas leyes avanzan, los lanzamientos de nuevos modelos pueden demorarse y habrá más reglas sobre qué se puede hacer con ellos. Planificar campañas atadas a la última herramienta va a requerir más margen."
+    },
+    {
+     "who": "B",
+     "text": "Un cuidado: lo que confirmamos es la entrevista y sus frases. El detalle de las cinco propuestas viene de un sitio especializado y no vimos el documento de Microsoft. Y los proyectos de California recién se presentan; falta todo el trámite legislativo."
+    }
+   ]
+  },
+  {
+   "id": "afganistan-pakistan-reko-diq",
+   "cat": "Asia",
+   "region": "Pakistán y Afganistán",
+   "titulo": "Pakistán y Afganistán se cruzan ataques después del atentado contra una gran mina de cobre y oro",
+   "resumen": "El sábado, un ataque contra la mina Reko Diq, en la provincia pakistaní de Baluchistán, mató a ocho trabajadores y contratistas según la empresa canadiense Barrick, que suspendió las operaciones; otras fuentes hablan de nueve muertos, entre ellos dos sudafricanos y un australiano. Lo reivindicó un grupo separatista baluchi. Pakistán culpó a militantes con base en Afganistán y a la inteligencia india, algo que Kabul y Nueva Delhi niegan. El primer ministro Shehbaz Sharif dice que sus bombardeos en la provincia afgana de Nimruz mataron a treinta y siete militantes; las autoridades afganas hablan de tres policías muertos. Hoy el gobierno talibán afirmó haber atacado un objetivo militar en Pakistán, y Pakistán niega que haya víctimas.",
+   "importa": "Un choque abierto entre dos vecinos, uno de ellos con armas nucleares, y un golpe a una de las mayores inversiones mineras de Asia, clave para el cobre que necesita la transición energética.",
+   "contexto": "La frontera entre Pakistán y Afganistán es la línea Durand, trazada en mil ochocientos noventa y tres por el diplomático británico Mortimer Durand para separar el imperio de la India británica del emirato afgano. Afganistán nunca la reconoció del todo, porque corta en dos al pueblo pastún. Baluchistán, por su parte, es la provincia más grande y más pobre de Pakistán, rica en minerales y con una insurgencia separatista de larga data. Es el viejo drama de las regiones que tienen la riqueza bajo tierra y la pobreza en la superficie.",
+   "fuentes": [
+    {
+     "n": "Euronews",
+     "u": "https://www.euronews.com/2026/12/09/taliban-run-afghanistan-claims-strikes-on-pakistan-after-deadly-attack-on-mining-project"
+    },
+    {
+     "n": "Arab News Pakistan",
+     "u": "https://www.arabnews.pk/pakistan/pm-sharif-says-pakistan-killed-dozens-in-afghanistan-after-barrick-mine-attack-3009332"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Reko Diq es uno de los yacimientos de cobre y oro sin explotar más grandes del mundo. El cobre es el metal de los cables, los autos eléctricos y los centros de datos. Cuando un proyecto así se frena por violencia, sube la prima de riesgo de invertir en toda la región."
+    },
+    {
+     "who": "A",
+     "text": "Y hay una lección de historia: la línea Durand es una de esas fronteras trazadas por imperios con regla y lápiz, como tantas en África y Medio Oriente. Más de un siglo después, sigue generando muertos. Para profundizar recomiendo la novela Kim, de Rudyard Kipling, ambientada en ese mundo del Gran Juego."
+    },
+    {
+     "who": "B",
+     "text": "Sobre los números hay que ser muy prudentes. Treinta y siete militantes según Pakistán, tres policías según Afganistán. Ninguna de las dos cifras está verificada de forma independiente, y tampoco lo está la acusación contra la inteligencia india."
+    },
+    {
+     "who": "A",
+     "text": "Lo que sí es un hecho es la escalada: bombardeos de un lado y represalias del otro en pocos días. La pregunta es si algún mediador, quizás Qatar o Turquía, que ya intervinieron antes entre estos dos países, logra frenar el espiral."
+    }
+   ]
+  },
+  {
+   "id": "milei-carta-organica-banco-central",
+   "cat": "Argentina",
+   "region": "Argentina",
+   "titulo": "Milei promulga esta tarde la nueva carta orgánica del Banco Central, que le prohíbe financiar al Tesoro",
+   "resumen": "En la víspera de cumplir tres años de gobierno, el presidente promulga hoy a las seis de la tarde, hora argentina, la nueva ley del Banco Central, aprobada por el Congreso el veintiséis de noviembre. La norma fija como misión principal preservar el valor de la moneda, prohíbe financiar al Tesoro, a las provincias y a los municipios, y exige mayoría absoluta del Senado para nombrar o remover a sus autoridades. Antes, el presidente recibe a Vicuña, la empresa de BHP y Lundin Mining, que anuncia una inversión de dieciocho mil millones de dólares en cobre, oro y plata en San Juan. Del lado de la actividad, la Organización para la Cooperación y el Desarrollo Económicos recortó al cero coma ocho por ciento su previsión de crecimiento para este año.",
+   "importa": "El gobierno busca dejar atado por ley lo que considera la causa de la inflación argentina, la emisión para cubrir déficit, justo cuando la economía entra en recesión técnica.",
+   "contexto": "El Banco Central argentino nació en mil novecientos treinta y cinco, y su primer gerente general fue un joven economista llamado Raúl Prebisch, que después sería la figura central de la Comisión Económica para América Latina de las Naciones Unidas. La reforma de dos mil doce, bajo Cristina Kirchner, amplió sus objetivos e hizo más fácil prestarle al Tesoro; es esa carta la que ahora se reemplaza. En el mundo, el modelo del banco central independiente se consolidó en los años noventa, con casos como Nueva Zelanda, pionera en fijar metas de inflación, y el Banco Central Europeo, diseñado a imagen del Bundesbank alemán.",
+   "fuentes": [
+    {
+     "n": "El Cronista",
+     "u": "https://www.cronista.com/economia-politica/milei-baja-la-insignia-kirchnerista-del-banco-central-y-sube-al-escenario-bonaerense-rumbo-al-2027/"
+    },
+    {
+     "n": "EFE vía Infobae",
+     "u": "https://www.infobae.com/america/agencias/2026/12/09/milei-entra-en-su-cuarto-ano-con-la-mira-en-la-reeleccion-y-una-economia-que-hace-aguas/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "El concepto es la dominancia fiscal: cuando el Tesoro gasta más de lo que recauda y el Banco Central imprime para cubrirlo, la inflación es casi inevitable. Prohibirlo por ley apunta a eso. Pero una ley se puede cambiar con otra ley; lo que da credibilidad es que se respete en las malas."
+    },
+    {
+     "who": "A",
+     "text": "Hay una ironía histórica linda: Prebisch, el primer gerente del Banco Central, fue después el gran teórico del desarrollo industrial latinoamericano, muy lejos de las ideas de Milei. Para profundizar, el libro de Edgar Dosman sobre su vida cuenta muy bien esa Argentina de los años treinta."
+    },
+    {
+     "who": "B",
+     "text": "En los números hay tensión. El gobierno tiene superávit fiscal, pero la economía tuvo dos trimestres de caída y la Universidad Católica mide una pobreza del cuarenta y tres por ciento, contra un treinta y dos por ciento oficial. Son metodologías distintas, y conviene mirar las dos."
+    },
+    {
+     "who": "A",
+     "text": "La inversión minera en San Juan conecta con lo que contamos de Europa: el cobre y el litio argentinos están en el centro de la disputa global. Lo anunciado es la intención de invertir; habrá que ver cuánto se concreta y en qué plazos."
+    }
+   ]
+  },
+  {
+   "id": "nano-banana-3-canva-cora",
+   "cat": "Inteligencia artificial",
+   "region": "Global",
+   "titulo": "Google lanza Nano Banana 3, su modelo de imágenes que edita por capas, y Canva presenta su propio agente de diseño",
+   "resumen": "Google presentó Nano Banana 3, un modelo de imágenes derivado de Gemini pensado para editar paso a paso en lugar de regenerar todo. Según medios especializados, puede modificar un objeto por vez, separar una imagen en capas editables, generar fondos transparentes, escribir texto editable y ampliar a muy alta resolución. Ya llega a la aplicación Gemini, al buscador y a Workspace, y se integra con herramientas como Adobe Firefly y Figma. En paralelo, Canva lanzó Cora, un agente de inteligencia artificial que arma proyectos editables dentro de la plataforma, para usuarios gratuitos y pagos.",
+   "importa": "La inteligencia artificial de imágenes pasa de generar una foto lista y cerrada a trabajar como un diseñador, con capas que se pueden corregir. Eso cambia el flujo de trabajo de agencias y creadores.",
+   "contexto": "Las capas parecen algo obvio hoy, pero llegaron a Photoshop recién en su versión tres, a mediados de los años noventa, y cambiaron el diseño gráfico: por primera vez se podía corregir una parte sin destruir el resto. Una década antes, en mil novecientos ochenta y cinco, el programa PageMaker había inaugurado la autoedición, que permitió que una sola persona con una computadora hiciera lo que antes requería una imprenta. Cada una de esas herramientas democratizó el diseño y, al mismo tiempo, transformó oficios enteros.",
+   "fuentes": [
+    {
+     "n": "Google",
+     "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+     "n": "The Neuron",
+     "u": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/"
+    },
+    {
+     "n": "Canva",
+     "u": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Esto es muy concreto para el marketing. Hasta ahora, si la imagen generada tenía un error en el logo o en el texto, había que empezar de nuevo. Con capas editables, una pieza para redes se corrige en minutos. Baja el costo por pieza y sube la cantidad de variantes para probar."
+    },
+    {
+     "who": "A",
+     "text": "Y para los creadores de contenido, la competencia ya no es quién sabe usar el programa, sino quién tiene criterio. Pasó lo mismo con la fotografía en el siglo diecinueve: cuando cualquiera pudo sacar fotos, lo valioso pasó a ser la mirada."
+    },
+    {
+     "who": "B",
+     "text": "Desde el negocio, Google y Canva compiten por el mismo cliente: la pyme o el freelance que diseña sin ser diseñador. Que Google se integre con Adobe y Figma indica que prefiere ser el motor dentro de otras herramientas antes que pelear solo."
+    },
+    {
+     "who": "A",
+     "text": "Una aclaración: las características de Nano Banana 3 las tomamos de medios especializados y del anuncio de Google; no las probamos. Y la página de Canva sobre Cora no la pudimos leer completa, así que lo que contamos es lo básico."
+    }
+   ]
+  },
+  {
+   "id": "planeta-enano-claude",
+   "cat": "Ciencia y clima",
+   "region": "Sistema solar",
+   "titulo": "Un estudiante usa inteligencia artificial para encontrar un posible planeta enano más allá de Neptuno",
+   "resumen": "Anthropic contó que Nolan Koblischke, estudiante de doctorado en astrofísica de la Universidad de Toronto, le pidió a su modelo Claude que buscara en datos públicos de telescopios el hipotético Planeta Nueve. No lo encontró, pero el programa que escribió para alinear imágenes a lo largo de órbitas posibles detectó un objeto de entre setecientos y novecientos kilómetros de diámetro, alrededor de un tercio de Plutón. Un equipo del Instituto Tecnológico de Massachusetts lo había identificado por su cuenta, y al combinar los datos la órbita se calculó con mucha más precisión. Es un candidato, todavía no un planeta enano reconocido. A fines de noviembre, tres aficionados ya habían reportado otro candidato de unos quinientos noventa kilómetros con código escrito por la misma herramienta.",
+   "importa": "Muestra a la inteligencia artificial no solo como asistente, sino como herramienta para revisar archivos científicos gigantes que nadie tuvo tiempo de mirar.",
+   "contexto": "En mil novecientos treinta, Clyde Tombaugh descubrió Plutón en el Observatorio Lowell comparando a ojo pares de placas fotográficas del mismo pedazo de cielo, buscando un punto que se moviera. Este hallazgo usa la misma idea, pero con miles de órbitas probadas por un programa. En dos mil seis, la Unión Astronómica Internacional, reunida en Praga, creó la categoría de planeta enano y Plutón dejó de ser el noveno planeta, en parte porque se había descubierto Eris, de tamaño parecido. El astrónomo Mike Brown, que encontró Eris, lo contó con humor en un libro cuyo título se traduce como Cómo maté a Plutón y por qué se lo merecía.",
+   "fuentes": [
+    {
+     "n": "Anthropic",
+     "u": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+    },
+    {
+     "n": "The Neuron",
+     "u": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/"
+    },
+    {
+     "n": "GeekBlog",
+     "u": "https://geekblog.net/tech-news/amateur-astronomers-claude-dwarf-planet-candidate-rubin-observatory/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Me encanta la continuidad: Tombaugh, con veinticuatro años y sin título universitario, pasaba noches comparando placas. Hoy un estudiante delega esa paciencia en una máquina. El método es el mismo, buscar lo que se mueve contra el fondo fijo de las estrellas. Cambia la escala."
+    },
+    {
+     "who": "B",
+     "text": "El punto económico es que el dato ya existía y era público. Durante años nadie tuvo las horas para revisarlo. La inteligencia artificial baja el costo de la paciencia, y eso abre la puerta a aficionados y a laboratorios chicos que antes no podían competir."
+    },
+    {
+     "who": "A",
+     "text": "Hay que separar bien los dos casos. El de Toronto lo cuenta Anthropic, la empresa que hace Claude, que tiene interés en difundirlo; un equipo independiente encontró el mismo objeto, lo que suma credibilidad. El de los aficionados es otro objeto y otra historia."
+    },
+    {
+     "who": "B",
+     "text": "Y ninguno es todavía un planeta enano oficial. Para eso hacen falta más observaciones y que la Unión Astronómica Internacional lo reconozca. Hoy es un candidato serio, no un descubrimiento cerrado."
+    }
+   ]
+  },
+  {
+   "id": "registro-nacional-cine",
+   "cat": "Cultura",
+   "region": "Estados Unidos",
+   "titulo": "La Biblioteca del Congreso suma veinticinco películas a su registro de cine para preservar, desde mil novecientos seis hasta Los Vengadores",
+   "resumen": "La Biblioteca del Congreso de Estados Unidos anunció las veinticinco películas que entran este año a su Registro Nacional de Cine, que ya reúne novecientos cincuenta títulos. La más antigua es Three American Beauties, de mil novecientos seis, y la más reciente Los Vengadores, de dos mil doce. Entre las elegidas están Cuenta conmigo, Rain Man, El joven manos de tijera, Aladdin, Buscando a Nemo, Moulin Rouge, Petróleo sangriento y La edad de la inocencia, además de las películas etnográficas que filmó la escritora Zora Neale Hurston a fines de los años veinte.",
+   "importa": "El registro decide qué parte de la memoria audiovisual se protege, y cada año reabre la discusión sobre qué es valioso: el gran cine de autor, el éxito popular o el documento histórico.",
+   "contexto": "El registro nació con una ley de mil novecientos ochenta y ocho, en plena polémica por el coloreado de películas clásicas en blanco y negro. Detrás hay una urgencia material: el cine de los primeros tiempos se filmaba en película de nitrato, que se degrada y es inflamable, y según la propia Biblioteca se perdió alrededor de la mitad de las películas estadounidenses anteriores a mil novecientos cincuenta. Zora Neale Hurston, figura del Renacimiento de Harlem, filmó a comunidades negras del sur de Estados Unidos con mirada de antropóloga, discípula de Franz Boas.",
+   "fuentes": [
+    {
+     "n": "Biblioteca del Congreso",
+     "u": "https://blogs.loc.gov/now-see-hear/2026/12/announcing-the-2026-national-film-registry/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Lo que más me emociona es Hurston. Es conocida por su novela Sus ojos miraban a Dios, pero también filmó, con una cámara propia, bailes, juegos y trabajos de comunidades negras de los años veinte. Que esos fragmentos estén junto a Los Vengadores dice mucho de cómo se construye un canon."
+    },
+    {
+     "who": "B",
+     "text": "Hay también una lectura económica: preservar cuesta dinero, y el mercado solo restaura lo que puede volver a vender. Por eso hace falta una institución pública que proteja lo que no es rentable, como un noticiero de mil novecientos seis. Es un bien público de manual."
+    },
+    {
+     "who": "A",
+     "text": "Y no es solo un problema estadounidense. En Argentina se perdió una parte enorme del cine mudo, incluida El apóstol, de mil novecientos diecisiete, considerada uno de los primeros largometrajes de animación del mundo, de la que no queda copia conocida."
+    },
+    {
+     "who": "B",
+     "text": "Un detalle para quien quiera verlas: el canal TCM emitirá un especial con las elegidas a fines de enero. Y la lista mezcla clásicos con películas de los noventa que muchos vimos en el cine, lo que muestra que el patrimonio también se forma en tiempo presente."
+    }
+   ]
+  }
+ ],
+ "breves": [
+  {
+   "titulo": "Italia: reunión maratónica por el perdón a la construcción irregular",
+   "texto": "En el Palacio Chigi, técnicos de todos los ministerios pasaron horas buscando un acuerdo sobre la enmienda del perdón a las construcciones irregulares, que el gobierno debe presentar mañana dentro del presupuesto. Los socios de la coalición siguen divididos.",
+   "fuente": {
+    "n": "ANSA",
+    "u": "https://www.ansa.it/sito/notizie/politica/2026/12/09/manovra-riunione-fiume-con-i-tecnici-a-palazzo-chigi.-si-tenta-di-trovare-la-quadra_ade02969-16f2-47c6-bce1-02b05c884626.html"
+   }
+  },
+  {
+   "titulo": "Brasil: el Banco Central decide esta noche y el Senado vota el ajuste",
+   "texto": "Se espera que el Banco Central de Brasil mantenga su tasa en trece coma setenta y cinco por ciento; el mercado mira el mensaje sobre el futuro. La bolsa de San Pablo acumula seis caídas seguidas.",
+   "fuente": {
+    "n": "The Rio Times",
+    "u": "https://www.riotimesonline.com/brazils-financial-morning-call-for-wednesday-december-9-2026/"
+   }
+  },
+  {
+   "titulo": "India: alerta por el virus Nipah en Telangana",
+   "texto": "Dos personas murieron por el virus Nipah en el distrito de Jagtial y unas trescientas cincuenta están bajo vigilancia. Como posible origen se investiga savia de palmera fermentada contaminada por murciélagos, y se suspendió su venta.",
+   "fuente": {
+    "n": "The South First",
+    "u": "https://thesouthfirst.com/health/two-confirmed-nipah-deaths-in-telanganas-jagtial-toddy-sales-halted-350-people-under-surveillance/"
+   }
+  },
+  {
+   "titulo": "África empieza a fabricar sus propias drogas sintéticas, advierte Naciones Unidas",
+   "texto": "La oficina de Naciones Unidas contra la droga alertó que redes criminales latinoamericanas aportan conocimientos y químicos. El mes pasado Nigeria incautó más de una tonelada y media de metanfetamina.",
+   "fuente": {
+    "n": "Africanews",
+    "u": "https://www.africanews.com/2026/12/09/pix-of-the-day-9th-december-2026-un-warns-against-africas-role-in-drug-trade/"
+   }
+  },
+  {
+   "titulo": "Kenia: la justicia frena un acuerdo de salud con Estados Unidos",
+   "texto": "El Tribunal Superior declaró inconstitucional un acuerdo sanitario de dos mil quinientos millones de dólares con Estados Unidos. El gobierno keniano anunció que apelará.",
+   "fuente": {
+    "n": "allAfrica",
+    "u": "https://allafrica.com/stories/202612090170.html"
+   }
+  },
+  {
+   "titulo": "Chile: Kast nombra un nuevo ministro de Vivienda",
+   "texto": "El presidente José Antonio Kast designa un reemplazo tras haber destituido la semana pasada al arquitecto Iván Poduje.",
+   "fuente": {
+    "n": "EFE vía Infobae",
+    "u": "https://www.infobae.com/america/agencias/2026/12/09/agenda-informativa-multisoporte-america-para-el-miercoles-9-de-diciembre-de-2026/"
+   }
+  }
+ ],
+ "cierre": [
+  {
+   "who": "A",
+   "text": "Para esta noche, ya que hablamos del canje de prisioneros: mirá Puente de espías, de Steven Spielberg, con Tom Hanks como el abogado que negoció el intercambio de Abel por Powers en el puente de Glienicke. Es una lección sobre cómo se negocia con un enemigo sin dejar de lado los propios principios."
+  },
+  {
+   "who": "B",
+   "text": "Eso es todo por esta tarde. Mañana temprano, nueva edición. Buenas noches."
+  }
+ ]
+}
