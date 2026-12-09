@@ -1,0 +1,488 @@
+{
+ "fecha": "2026-12-09",
+ "hora": "06:58",
+ "turno": "mañana",
+ "hosts": {
+  "A": "Martina",
+  "B": "Tomás"
+ },
+ "titular": "La guerra del Golfo llega a la torre más alta de Riad, la Reserva Federal decide hoy una suba de tasas, Anthropic prohíbe usar su inteligencia artificial para romper códigos y Milei cumple tres años con los bonos en alza",
+ "intro": [
+  {
+   "who": "A",
+   "text": "Buen día. Es miércoles nueve de diciembre y esto es La Mesa. Soy Martina."
+  },
+  {
+   "who": "B",
+   "text": "Y yo Tomás. Hoy: un proyectil golpea la Kingdom Tower de Riad e Irán ataca un buque de gas de Qatar, la Reserva Federal anuncia esta noche una suba de tasas casi segura, Anthropic prohíbe usar su inteligencia artificial para romper códigos, y Milei llega a sus tres años con los bonos repuntando."
+  }
+ ],
+ "notas": [
+  {
+   "id": "golfo-riad-umm-slal",
+   "cat": "Medio Oriente",
+   "region": "Arabia Saudita, Qatar e Irán",
+   "titulo": "Un proyectil golpea la Kingdom Tower de Riad, con trece heridos, e Irán ataca un buque de gas de Qatar en Ormuz",
+   "resumen": "Un proyectil impactó en la Kingdom Tower, el rascacielos de noventa y nueve pisos de Riad, y dejó trece heridos, siete saudíes y seis extranjeros. La defensa civil saudí lo atribuyó a los hutíes de Yemen, aunque aclaró que el proyectil todavía se estaba identificando. Es el tercer edificio emblemático alcanzado en la capital en menos de una semana. En paralelo, Qatar denunció un ataque iraní contra su buque de gas licuado Umm Slal en el estrecho de Ormuz, sin heridos, e Irán dijo que otros tres petroleros que violaban sus reglas chocaron con minas. Esa última afirmación es solo de Teherán y no fue verificada por fuentes independientes.",
+   "importa": "La guerra deja de ser una amenaza lejana para el corazón financiero de Arabia Saudita y para el gas de Qatar, que abastece a Europa e Italia. Cada ataque en Ormuz sostiene el petróleo por encima de noventa dólares.",
+   "contexto": "El estrecho de Ormuz mide unos treinta y tres kilómetros en su punto más angosto y por ahí pasaba, antes de la guerra, cerca de una quinta parte del petróleo del mundo. En los años ochenta, durante la guerra entre Irán e Irak, ya hubo una guerra de los petroleros, con minas y ataques a buques neutrales, que terminó con la Marina de Estados Unidos escoltando barcos kuwaitíes. La Kingdom Tower, del príncipe Alwaleed bin Talal, es un símbolo de la Arabia moderna, y golpear símbolos es una forma clásica de guerra psicológica.",
+   "fuentes": [
+    {
+     "n": "Euronews",
+     "u": "https://www.euronews.com/2026/12/09/houthi-strike-on-saudi-kingdom-tower-causes-damage-and-injures-13"
+    },
+    {
+     "n": "Euronews",
+     "u": "https://www.euronews.com/2026/12/08/iran-strikes-qatari-tanker-as-gulf-states-project-new-regional-security-reality"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
+    },
+    {
+     "n": "Xinhua",
+     "u": "https://english.news.cn/20261209/7fd457ac43a140d899eb1f65a0433fe7/c.html"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Lo que me impresiona es el mensaje simbólico. Primero la Faisaliah, ahora la Kingdom Tower: son las postales de Riad. Y en el Foro de Doha, el portavoz qatarí dijo algo muy sensato: vamos a vivir al lado de noventa millones de iraníes para siempre. La geografía no se negocia."
+    },
+    {
+     "who": "B",
+     "text": "Y la economía tampoco perdona. El secretario del Tesoro, Scott Bessent, dice que Irán perderá todos sus ingresos petroleros a fin de mes por el bloqueo. Si es así, Teherán tiene incentivos para encarecer el paso de todos. Es la lógica de quien no tiene nada que perder."
+    },
+    {
+     "who": "A",
+     "text": "Separemos hechos de versiones. El ataque a Riad y el daño al Umm Slal están confirmados. La autoría del proyectil, según los propios saudíes, todavía se está identificando. Y lo de las minas contra tres petroleros es una afirmación iraní sin confirmación independiente."
+    },
+    {
+     "who": "B",
+     "text": "Para Europa el dato clave es el gas. Qatar es uno de los grandes proveedores de gas licuado del continente. Si sus buques se vuelven blanco, el seguro marítimo se dispara y eso termina, meses después, en la factura de luz de una casa en Milán."
+    }
+   ]
+  },
+  {
+   "id": "reserva-federal-decide-hoy",
+   "cat": "Economía",
+   "region": "Estados Unidos",
+   "titulo": "La Reserva Federal anuncia hoy su decisión y casi todos esperan una suba de tasas, aunque el empleo ya cae",
+   "resumen": "La Reserva Federal anuncia hoy a las veinte, hora de Italia, su última decisión del año. Una encuesta de Reuters encontró que los noventa y tres economistas consultados esperan una suba de un cuarto de punto, que llevaría la tasa a entre cuatro y cuatro coma veinticinco por ciento. La inflación subyacente que mira el banco central está en tres coma tres por ciento anual, muy lejos del objetivo de dos. Pero en noviembre la economía perdió seis mil empleos. Trump, en cambio, reclama bajar las tasas.",
+   "importa": "Una suba en Estados Unidos fortalece el dólar y encarece el crédito en todo el mundo: pega en los bonos argentinos, en el real brasileño y en el costo de financiarse de Italia.",
+   "contexto": "Desde una ley de mil novecientos setenta y siete, la Reserva Federal tiene un mandato doble: máximo empleo y precios estables. Casi siempre los dos objetivos van juntos, pero cuando hay inflación con economía débil, lo que los economistas llaman estanflación, chocan de frente. Es exactamente el dilema que dejó la crisis del petróleo de los años setenta, también nacida en el Golfo Pérsico.",
+   "fuentes": [
+    {
+     "n": "FX Broker Trust",
+     "u": "https://www.fxbrokertrust.com/insights/fed-december-rate-decision-25bp-hike-expected-2027-path-in-focus"
+    },
+    {
+     "n": "Interest Rate Decision",
+     "u": "https://interestratedecision.com/fed/december-2026/"
+    },
+    {
+     "n": "EFE vía Infobae",
+     "u": "https://www.infobae.com/america/agencias/2026/12/09/miercoles-9-de-diciembre-de-2026-0200-gmt/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "El mandato doble es como manejar con dos espejos que muestran cosas opuestas. La inflación pide frenar, el empleo pide acelerar. Kevin Warsh parece elegir la inflación. El dato fino de esta noche será el gráfico de puntos: si anticipa más subas en dos mil veintisiete, el dólar se fortalece todavía más."
+    },
+    {
+     "who": "A",
+     "text": "Y me parece interesante el eco histórico. La inflación de los setenta nació de un shock petrolero en el Golfo, y la de hoy también tiene mucho de energía cara por la guerra con Irán. Subir tasas no abre el estrecho de Ormuz, eso hay que decirlo."
+    },
+    {
+     "who": "B",
+     "text": "Exacto, la tasa no produce petróleo. Lo que busca es que la inflación de la energía no contagie salarios y precios en general. Un matiz: el empleo cayó solo seis mil puestos, es debilidad, no derrumbe. Mañana sale el índice de precios de noviembre, que dirá si la apuesta fue acertada."
+    },
+    {
+     "who": "A",
+     "text": "Y queda la tensión política. El presidente pide bajar, el banco central sube. Ver cómo se resuelve esa pulseada dice mucho sobre la salud de las instituciones."
+    }
+   ]
+  },
+  {
+   "id": "anthropic-prohibe-romper-codigos",
+   "cat": "Inteligencia artificial",
+   "region": "Estados Unidos",
+   "titulo": "Anthropic prohíbe a sus clientes usar su inteligencia artificial para crear nuevas formas de romper la criptografía",
+   "resumen": "Anthropic, la empresa que desarrolla Claude, anunció que empezará a prohibir que sus clientes usen sus modelos para crear técnicas nuevas o mejores de romper códigos. La regla cubre los algoritmos actuales, los nuevos algoritmos pensados para resistir computadoras cuánticas y los problemas matemáticos en los que se apoya la criptografía, e incluye a los investigadores de seguridad verificados. Llega dos días después de que Reuters revelara que la Agencia de Seguridad Nacional de Estados Unidos propuso reglas a las empresas de inteligencia artificial, entre ellas limitar este tipo de investigación. El senador Ron Wyden criticó la idea y dijo que el país no estará más seguro si se frena esa investigación.",
+   "importa": "La criptografía protege los pagos, los mensajes y los datos de todos. Que una empresa de inteligencia artificial la trate como un área de riesgo dice cuánto creen que avanzaron sus modelos.",
+   "contexto": "La historia de la criptografía es también la historia de la guerra: en Bletchley Park, Alan Turing y su equipo descifraron la máquina Enigma alemana, y ese secreto se guardó durante décadas. En los años noventa, Estados Unidos trató la criptografía fuerte casi como un arma y restringió su exportación, en lo que se llamó las guerras criptográficas. Hoy el debate vuelve con otra pregunta: quién decide qué puede investigar una máquina.",
+   "fuentes": [
+    {
+     "n": "Reuters vía Yahoo Finanzas",
+     "u": "https://finance.yahoo.com/news/us-nsa-says-collaborating-ai-163647655.html"
+    },
+    {
+     "n": "The Korea Herald",
+     "u": "https://www.koreaherald.com/article/10963741"
+    },
+    {
+     "n": "Cryptopolitan",
+     "u": "https://www.cryptopolitan.com/anthropic-bans-claude-users-from-developing-new-ways-to-break-cryptography/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Hay una ironía histórica: en los noventa el Estado quería controlar quién podía cifrar, y hoy quiere controlar quién puede descifrar. El cofundador de Anthropic, Sam McCandlish, dijo que las capacidades en matemática y criptografía mejoran rápido y que las salvaguardas tienen que seguir el ritmo."
+    },
+    {
+     "who": "B",
+     "text": "En clave de negocio, es una decisión con costo: Anthropic se cierra un mercado, el de la investigación en seguridad, incluso para clientes verificados. A cambio gana algo valioso con el gobierno, que es confianza. La pregunta es si OpenAI y Google, que no respondieron, harán lo mismo."
+    },
+    {
+     "who": "A",
+     "text": "Y la crítica de Wyden merece escucharse. Si los que defienden no pueden investigar las debilidades, quizás las encuentre primero alguien que no respeta ninguna regla. Es un dilema genuino, no una pelea de buenos y malos."
+    },
+    {
+     "who": "B",
+     "text": "Ojo con lo no verificado: se habla de una amenaza significativa contra algún tipo de criptografía, pero nadie dijo públicamente cuál. Lo concreto es que Google y Mozilla estarían dejando una forma de criptografía de curvas elípticas. Eso sí afecta, con el tiempo, a cada navegador."
+    }
+   ]
+  },
+  {
+   "id": "publicidad-busqueda-generativa",
+   "cat": "Inteligencia artificial",
+   "region": "Mundo",
+   "titulo": "La publicidad mundial crece once por ciento este año y los anuncios dentro de las respuestas de la inteligencia artificial se duplicarán en dos mil veintisiete",
+   "resumen": "WPP Media, el brazo de medios del grupo publicitario WPP, subió su pronóstico: la inversión publicitaria mundial crecerá once por ciento en dos mil veintiséis, hasta un billón trescientos mil millones de dólares. En junio esperaba ocho coma nueve. Las redes sociales ya son más de un tercio del total. La novedad es la búsqueda generativa, es decir, los anuncios dentro de las respuestas de la inteligencia artificial: casi diez mil millones de dólares este año y casi veintitrés mil millones el próximo. El informe no incluye lo que las marcas pagan directamente a los creadores de contenido.",
+   "importa": "Es la primera señal fuerte de que la inteligencia artificial empieza a mover dinero publicitario real, y redefine dónde una marca tiene que aparecer para ser encontrada.",
+   "contexto": "Cada gran cambio de medio redistribuyó la publicidad: la radio en los años veinte, la televisión en los cincuenta, Google con los anuncios por palabra clave desde dos mil. Los diarios vivieron un siglo de los avisos clasificados y los perdieron en pocos años frente a internet. Ahora la pregunta es si la respuesta de un asistente reemplaza a la lista de enlaces, igual que la lista de enlaces reemplazó a las páginas amarillas.",
+   "fuentes": [
+    {
+     "n": "PPC Land",
+     "u": "https://ppc.land/ad-market-beats-forecasts-again-as-wpp-media-lifts-2026-growth-to-11/"
+    },
+    {
+     "n": "Marketing Dive",
+     "u": "https://www.marketingdive.com/news/ad-growth-for-2026-gets-an-upgrade-but-resilience-will-be-tested/876558/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Pongamos escala: diez mil millones en anuncios de búsqueda generativa es poco frente a casi doscientos ochenta mil millones de la búsqueda tradicional. Pero duplicarse en un año es la curva típica de un mercado que nace. Y ojo, es un pronóstico de una agencia, no un dato cerrado."
+    },
+    {
+     "who": "A",
+     "text": "Para el marketing y los creadores, el cambio es de fondo. Antes se competía por aparecer primero en una lista. Ahora se compite por ser la marca que el asistente menciona en su respuesta. Eso premia el contenido claro, citable y confiable, más que el truco para posicionar."
+    },
+    {
+     "who": "B",
+     "text": "Y un dato que el informe deja afuera: los pagos directos a creadores. Marketing Dive lo describe como un gasto grande y creciente. O sea, la cifra real del negocio de la influencia es mayor que lo que muestran estos números."
+    },
+    {
+     "who": "A",
+     "text": "Lo resumiría así: los medios cambian, pero la necesidad de confianza no. El aviso clasificado, el comercial de televisión y la respuesta de un asistente funcionan si el público cree en quien habla."
+    }
+   ]
+  },
+  {
+   "id": "trump-ucrania-cierre-gobierno",
+   "cat": "Europa",
+   "region": "Ucrania y Estados Unidos",
+   "titulo": "Trump amenaza con cortar la ayuda a Ucrania y retirar tropas de Europa si el Congreso deja cerrar el gobierno",
+   "resumen": "Donald Trump escribió en su red social que, si los demócratas fuerzan un cierre del gobierno, Estados Unidos movería tropas de Asia, Europa y África, y no podría dar más ayuda exterior, incluida la de Ucrania. El plazo para aprobar el financiamiento vence el once de diciembre. Los demócratas, que ganaron las elecciones de medio mandato de noviembre, quieren usar esa ley para presionar sobre la guerra con Irán. Zelenski respondió pidiendo más presión sobre Rusia.",
+   "importa": "La ayuda a Ucrania y la presencia militar estadounidense en Europa quedan atadas a una pelea presupuestaria interna en Washington, algo que preocupa a todos los gobiernos europeos.",
+   "contexto": "El cierre del gobierno es una rareza de Estados Unidos: si el Congreso no aprueba el presupuesto, buena parte del Estado federal deja de funcionar. El más largo de la historia duró cuarenta y tres días, en octubre y noviembre de dos mil veinticinco, ya con Trump en su segundo mandato. Detrás está el poder de la bolsa, la idea de que el Parlamento controla el dinero, que viene de las luchas del Parlamento inglés contra los reyes en el siglo diecisiete.",
+   "fuentes": [
+    {
+     "n": "Euronews",
+     "u": "https://www.euronews.com/2026/12/07/trump-threatens-troop-and-ukraine-cuts-if-us-government-shuts-down"
+    },
+    {
+     "n": "Kyiv Independent",
+     "u": "https://kyivindependent.com/trump-says-us-could-halt-ukraine-aid-withdraw-troops-overseas-if-government-shuts-down/"
+    },
+    {
+     "n": "The Washington Times",
+     "u": "https://www.washingtontimes.com/news/2026/dec/8/volodymyr-zelenskyy-urges-pressure-russia-trump-threatened-cut-us-aid/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Esto es negociación por amenaza. Trump quiere su presupuesto de defensa, que idealmente sería de un billón y medio de dólares, y usa a Ucrania y a las tropas como fichas. Lo paradójico es que amenaza con debilitar justo lo que dice querer fortalecer, el poder militar."
+    },
+    {
+     "who": "A",
+     "text": "Para Europa es una lección que se repite. Desde el fin de la Segunda Guerra la seguridad del continente descansó en Washington. Cada vez que esa garantía depende del humor de una votación en el Congreso, crece el argumento de los que piden una defensa europea propia."
+    },
+    {
+     "who": "B",
+     "text": "Una aclaración importante: es una amenaza condicionada, no una decisión. Si hay acuerdo antes del once, no pasa nada. Y en el pasado varias amenazas parecidas no se cumplieron. Lo que sí es real es la incertidumbre que siembra."
+    },
+    {
+     "who": "A",
+     "text": "Y del otro lado, Moscú mira. El Kremlin ya descartó negociaciones a tres antes de Año Nuevo. Cualquier señal de división en Occidente le da tiempo, y en una guerra de desgaste el tiempo es un arma."
+    }
+   ]
+  },
+  {
+   "id": "italia-manovra-condono",
+   "cat": "Europa",
+   "region": "Italia",
+   "titulo": "Italia: el presupuesto de dos mil veintisiete se traba por un nuevo perdón a las construcciones irregulares",
+   "resumen": "La mayoría de gobierno todavía no se pone de acuerdo sobre el condono edilizio, el perdón para construcciones irregulares que la Liga de Salvini quiere ampliar incluso a zonas con vínculos paisajísticos o riesgo hidrogeológico. El ministro de Protección Civil, Nello Musumeci, señaló críticas y la oposición verde se opone. Las enmiendas deben presentarse hasta mañana jueves. Además, el ministro de Economía, Giancarlo Giorgetti, confirmó que el Estado pagará los créditos heredados del Superbonus, y el gobierno busca unos seiscientos millones de euros más para la salud.",
+   "importa": "Es la ley más importante del año en Italia: define impuestos, jubilaciones, salud y la ayuda contra las facturas de luz que Meloni prometió para los primeros meses de dos mil veintisiete.",
+   "contexto": "Italia tuvo tres grandes perdones de construcción: en mil novecientos ochenta y cinco, en mil novecientos noventa y cuatro y en dos mil tres. Cada uno recaudó dinero rápido, pero los críticos sostienen que alimentan la expectativa de que construir sin permiso tarde o temprano se perdona. El tema es especialmente sensible en un país donde los aludes y las inundaciones golpean seguido a casas construidas donde no se debía.",
+   "fuentes": [
+    {
+     "n": "Sky TG24",
+     "u": "https://tg24.sky.it/economia/2026/12/08/manovra-2027-legge-di-bilancio-news"
+    },
+    {
+     "n": "Stato Quotidiano",
+     "u": "https://www.statoquotidiano.it/08/12/2026/manovra-tensioni-su-pensioni-sanita-e-bollette-il-governo-cerca-500-milioni-per-evitare-nuovi-tagli/1371752/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Un perdón así es dinero rápido para el fisco: el dueño paga una multa y regulariza. El problema es el incentivo. Si cada década hay un perdón, construir sin permiso se vuelve una apuesta racional. Los economistas lo llaman riesgo moral."
+    },
+    {
+     "who": "A",
+     "text": "Y el paisaje italiano es patrimonio, no solo propiedad privada. La Constitución de mil novecientos cuarenta y ocho, en su artículo nueve, protege el paisaje. Ampliar el perdón a zonas con vínculos paisajísticos toca algo que los constituyentes quisieron poner fuera del juego político."
+    },
+    {
+     "who": "B",
+     "text": "Para ser justos con el gobierno, el texto todavía es un borrador y Protección Civil ya marcó reparos, así que puede salir recortado. Lo concreto hoy es la fecha: enmiendas hasta mañana, y la ley tiene que estar aprobada antes de fin de año."
+    },
+    {
+     "who": "A",
+     "text": "Lo que conviene seguir es si el perdón sobrevive y con qué límites. Ahí se va a ver cuánto pesa la Liga dentro de la coalición."
+    }
+   ]
+  },
+  {
+   "id": "tusk-xi-pekin",
+   "cat": "Europa",
+   "region": "Polonia y China",
+   "titulo": "Tusk se reúne con Xi en Pekín, firma tres acuerdos y la Unión Europea presenta hoy su plan para depender menos de China y de Estados Unidos",
+   "resumen": "El primer ministro polaco, Donald Tusk, se reunió con Xi Jinping en el Gran Palacio del Pueblo. Firmaron tres acuerdos, entre ellos uno agrícola, y Polonia consiguió el compromiso de restablecer vuelos directos entre Varsovia y Pekín. Tusk habló de conversaciones muy prometedoras y pidió que Polonia participe en toda negociación sobre Ucrania. Según la televisión estatal china, Xi dijo que las diferencias con Europa son temporales. Hoy, además, la Comisión Europea presenta una estrategia para diversificar sus exportaciones y reducir dependencias de China o de Estados Unidos.",
+   "importa": "Un aliado duro frente a Rusia, como Polonia, busca su propio canal con Pekín en un momento en que Washington es menos previsible. Es una señal de cómo Europa intenta cubrirse por varios lados.",
+   "contexto": "Polonia es la puerta de entrada del tren de carga entre China y Europa: por el paso de Małaszewicze, en la frontera con Bielorrusia, entra la mayor parte de esos convoyes, que forman parte de la Nueva Ruta de la Seda. El nombre evoca las rutas comerciales que durante siglos unieron China con el Mediterráneo, y que Marco Polo hizo famosas en Occidente. Pero los vínculos con Pekín se enfriaron en Europa del Este por el apoyo chino a Rusia: Lituania abandonó el foro de cooperación entre China y Europa central en dos mil veintiuno, y Estonia y Letonia lo hicieron al año siguiente.",
+   "fuentes": [
+    {
+     "n": "Euronews",
+     "u": "https://www.euronews.com/2026/12/08/tusk-hails-promising-talks-with-chinese-president-xi-jinping"
+    },
+    {
+     "n": "Xinhua",
+     "u": "https://english.news.cn/20261209/7fd457ac43a140d899eb1f65a0433fe7/c.html"
+    },
+    {
+     "n": "EFE vía Infobae",
+     "u": "https://www.infobae.com/america/agencias/2026/12/09/miercoles-9-de-diciembre-de-2026-0200-gmt/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Me parece un gesto muy de época. Polonia, que ve a Rusia como amenaza existencial, va a Pekín, el principal socio de Moscú. No es ingenuidad: es la idea de que no conviene tener una sola puerta abierta cuando no sabés quién la va a cerrar."
+    },
+    {
+     "who": "B",
+     "text": "En números, Europa tiene un déficit comercial enorme con China, y lo que busca Bruselas con su estrategia de hoy es justamente no depender de un solo comprador ni de un solo proveedor. Es el viejo consejo de no poner todos los huevos en la misma canasta, aplicado a la geopolítica."
+    },
+    {
+     "who": "A",
+     "text": "Hay que distinguir palabras de hechos. Muy prometedoras y diferencias temporales son frases diplomáticas. Lo concreto son tres acuerdos y la promesa de vuelos. El resto, incluido el papel de China en Ucrania, sigue sin cambios visibles."
+    },
+    {
+     "who": "B",
+     "text": "Y la estrategia europea de hoy todavía hay que leerla. Si incluye herramientas más rápidas de defensa comercial, puede ser tanto un escudo como una nueva fuente de tensión con los dos gigantes."
+    }
+   ]
+  },
+  {
+   "id": "milei-tres-anios-bonos",
+   "cat": "Argentina",
+   "region": "Argentina",
+   "titulo": "Milei cumple mañana tres años de gobierno: los bonos repuntan por la idea de recomprar deuda, pero la economía sigue estancada",
+   "resumen": "La idea de Milei de recomprar bonos si caen a precios que considera ridículos hizo subir la deuda argentina: el riesgo país bajó cincuenta y tres puntos, hasta ochocientos noventa y ocho, según Infobae. Mañana se cumplen tres años de su gestión. La inflación anual pasó de doscientos once por ciento en dos mil veintitrés a unos treinta y uno, pero el crecimiento esperado para este año es menor a uno por ciento. La pobreza oficial fue treinta y dos coma tres por ciento en el primer semestre y la Universidad Católica Argentina la estima en cuarenta y tres. La Confederación General del Trabajo convocó un paro de cuatro horas para el veintiuno de diciembre.",
+   "importa": "El balance de tres años muestra el logro principal, bajar la inflación, junto con los problemas pendientes: crecimiento, empleo y acceso al crédito externo.",
+   "contexto": "El riesgo país mide cuánto más que Estados Unidos paga un país por endeudarse: ochocientos noventa y ocho puntos son casi nueve puntos porcentuales extra por año. Recomprar deuda barata es lo que hizo Ecuador en dos mil nueve, cuando, tras declarar ilegítima parte de su deuda, recompró la mayoría de esos bonos a cerca de un tercio de su valor. La diferencia es que Ecuador lo hizo después de un default, y Argentina dice que lo haría pagando a tiempo.",
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "u": "https://www.infobae.com/economia/2026/12/09/el-anuncio-de-recompra-de-deuda-ato-el-escenario-externo-y-el-interno/"
+    },
+    {
+     "n": "La Capital de Mar del Plata",
+     "u": "https://www.lacapitalmdp.com/la-economia-de-milei-como-evolucionaron-los-principales-indicadores-a-tres-anos-de-su-gestion/"
+    },
+    {
+     "n": "BAE Negocios",
+     "u": "https://www.baenegocios.com/tapasbae/reservas-del-bcra-milei-vs-salvia-y-transferencias-a-las-provincias-los-temas-del-dia-en-bae-negocios/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Recomprar barato tiene lógica: si un bono vale sesenta y lo devolvés a sesenta, achicás la deuda. Pero necesitás dólares, y el Banco Central compra cada vez menos reservas y las usa para pagar deuda. Por eso Milei menciona apoyo de Estados Unidos y del Banco Interamericano. Sin ese respaldo, el plan es más anuncio que hecho."
+    },
+    {
+     "who": "A",
+     "text": "Y hay un dato que no cierra entre fuentes: Infobae habla de ochocientos noventa y ocho puntos de riesgo país y un análisis del mismo día menciona más de mil cien. Probablemente midan momentos distintos. Lo seguro es que está más alto que a mitad de año, cuando estaba debajo de cuatrocientos cincuenta."
+    },
+    {
+     "who": "B",
+     "text": "Sobre el balance, los números conviven. Bajar la inflación de más de doscientos a treinta es un logro enorme. Al mismo tiempo, el desempleo subió de cinco coma siete a siete coma nueve, y el consumo está flojo. Ambas cosas son ciertas."
+    },
+    {
+     "who": "A",
+     "text": "Y la pelea por la pobreza ya no es solo económica, es sobre quién mide. Milei atacó al investigador de la Universidad Católica. En la historia argentina, cuando se discutió la credibilidad de las estadísticas, como con la intervención del instituto oficial de estadísticas desde dos mil siete, el costo fue la confianza."
+    }
+   ]
+  },
+  {
+   "id": "scala-otello-chung",
+   "cat": "Cultura",
+   "region": "Italia",
+   "titulo": "La Scala abre su temporada con el Otello de Verdi, la primera inauguración de Myung-Whun Chung y un homenaje a la Ópera de Kiev",
+   "resumen": "El Teatro alla Scala de Milán abrió el lunes su temporada con Otello, de Giuseppe Verdi. Fue la primera inauguración de Myung-Whun Chung, de setenta y tres años, como director musical, sucesor de Riccardo Chailly. La puesta es de Damiano Michieletto, con una escenografía de espejos, y el elenco incluye a Brian Jagde como Otello, sin maquillaje oscuro, Eleonora Buratto como Desdemona y Luca Salsi como Yago. La función empezó con un mensaje de solidaridad con la Ópera de Kiev, alcanzada por un dron ruso el dos de diciembre. Afuera, un centenar de trabajadores del sindicato Cub protestó por contratos vencidos.",
+   "importa": "La Prima del siete de diciembre, día de San Ambrosio, es el gran rito cultural de Milán y de Italia, y este año combinó tradición, cambio de director y la guerra en Ucrania.",
+   "contexto": "Otello se estrenó en la misma Scala en mil ochocientos ochenta y siete, con libreto de Arrigo Boito sobre la tragedia de Shakespeare, y marcó el regreso de Verdi a la ópera después de dieciséis años de silencio desde Aida. Boito condensó la obra quitando el primer acto veneciano y empezando en medio de una tormenta en Chipre. La decisión de no oscurecer la piel del protagonista sigue un consenso reciente en los grandes teatros del mundo.",
+   "fuentes": [
+    {
+     "n": "Euronews Italia",
+     "u": "https://it.euronews.com/2026/12/07/prima-della-scala-verdi-protagonista-con-lotello-e-la-direzione-di-chung"
+    },
+    {
+     "n": "Il Giorno",
+     "u": "https://www.ilgiorno.it/magazine/prima-scala-domingo-smith-ghali-bolle-manni-sl42ec0c"
+    },
+    {
+     "n": "Euronews en español",
+     "u": "https://es.euronews.com/2026/12/07/otello-de-verdi-inaugura-la-prima-de-la-scala-con-chung-como-nuevo-director-musical"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Otello es una tragedia sobre los celos, pero sobre todo sobre la manipulación. Yago no necesita pruebas, le alcanza con sembrar dudas. Shakespeare escribió hace más de cuatrocientos años algo que hoy se parece mucho a la desinformación: una mentira bien contada que el otro termina completando solo."
+    },
+    {
+     "who": "B",
+     "text": "Y la Scala también es economía. La Prima diffusa ofrece unas diez mil entradas gratis en treinta y nueve lugares de la ciudad. Es una manera de ampliar el público de un arte caro. Al mismo tiempo, la protesta sindical recuerda que detrás del glamour hay trabajadores con contratos sin renovar."
+    },
+    {
+     "who": "A",
+     "text": "En el público estaba Plácido Domingo, que cantó Otello en la Scala en mil novecientos setenta y seis con Carlos Kleiber y hoy es mentor de Jagde. Es lindo ver esa cadena de transmisión entre generaciones, que es la esencia de la ópera."
+    },
+    {
+     "who": "B",
+     "text": "Un dato para ser precisos: las notas que leímos se escribieron antes del telón, así que no tenemos todavía un balance confiable de cómo la recibió la crítica. Eso lo vamos a buscar para la próxima edición."
+    }
+   ]
+  },
+  {
+   "id": "brasil-ajuste-banco-central",
+   "cat": "América",
+   "region": "Brasil",
+   "titulo": "Brasil: los inversores rechazan el ajuste de Lula, cae la bolsa y hoy decide el Banco Central con la economía en contracción",
+   "resumen": "El plan de ajuste fiscal que presentó esta semana el gobierno de Lula no convenció a los inversores: la bolsa de San Pablo cayó cero coma sesenta y ocho por ciento y el real se debilitó a cinco coma setenta y uno por dólar, según Infobae. Los legisladores resisten recortar treinta por ciento sus enmiendas presupuestarias. Hoy el Banco Central decide su tasa, hoy en trece coma setenta y cinco por ciento, con un producto bruto que cayó cero coma cuatro por ciento en el tercer trimestre y una inflación de cuatro coma sesenta y tres.",
+   "importa": "Brasil es el principal socio comercial de Argentina: un real más débil abarata sus productos y complica a la industria argentina.",
+   "contexto": "Las enmiendas parlamentarias son partidas del presupuesto que cada legislador dirige a su provincia o su municipio, y en Brasil se volvieron una pieza clave del poder del Congreso. Es un fenómeno que tiene antecedentes en casi todas las democracias: en Estados Unidos se los llama barriles de cerdo, una imagen del siglo diecinueve. Recortarlas exige votos de los mismos que las reciben.",
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "u": "https://www.infobae.com/economia/2026/12/09/el-anuncio-de-recompra-de-deuda-ato-el-escenario-externo-y-el-interno/"
+    },
+    {
+     "n": "EFE vía Infobae",
+     "u": "https://www.infobae.com/america/agencias/2026/12/09/miercoles-9-de-diciembre-de-2026-0200-gmt/"
+    },
+    {
+     "n": "The Rio Times",
+     "u": "https://www.riotimesonline.com/latin-american-pulse-for-tuesday-december-8-2026/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Brasil está en una trampa conocida: tasas altísimas para frenar la inflación, economía que se contrae y un gobierno que quiere sostener el gasto social. El mercado no cree en el ajuste porque depende del Congreso, y el Congreso no quiere tocar su propio dinero."
+    },
+    {
+     "who": "A",
+     "text": "Y con la Reserva Federal subiendo hoy en Washington, el Banco Central brasileño tiene poco margen para bajar. Es la lección de siempre en América Latina: muchas decisiones que parecen locales se toman mirando a Estados Unidos."
+    },
+    {
+     "who": "B",
+     "text": "Un detalle de rigor: la caída de la bolsa y del real son datos de mercado de un día. No hay que leer en eso un juicio final sobre el plan. Lo que va a definir es si el Congreso aprueba los recortes."
+    },
+    {
+     "who": "A",
+     "text": "Y para Argentina importa, porque cada vez que el real se debilita, los productos brasileños entran más baratos y la industria local lo siente."
+    }
+   ]
+  }
+ ],
+ "breves": [
+  {
+   "titulo": "Estados Unidos acusa a un empresario chino de desviar chips de Nvidia a China",
+   "texto": "La Justicia estadounidense acusó a un empresario chino de trabajar con la firma Megaspeed, de Singapur, para enviar a China servidores con chips de Nvidia, violando los controles de exportación.",
+   "fuente": {
+    "n": "The Standard",
+    "u": "https://www.thestandard.com.hk/news/article/350843/Morning-Recap-December-9-2026"
+   }
+  },
+  {
+   "titulo": "Inteligencia artificial: Cohere lanza modelos abiertos de transcripción de voz",
+   "texto": "Cohere presentó Transcribe 2 y una versión Nano, de código abierto, que reconocen catorce idiomas y pueden correr en dispositivos comunes. Útil para subtitular y transcribir contenido.",
+   "fuente": {
+    "n": "TechCrunch",
+    "u": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+   }
+  },
+  {
+   "titulo": "Corea del Sur: piden juicio político al presidente de la Corte Suprema",
+   "texto": "El Partido Democrático presentó una moción de juicio político contra el presidente de la Corte Suprema, Cho Hee-dae, y la oposición conservadora pidió retirarla.",
+   "fuente": {
+    "n": "SBS",
+    "u": "https://news.sbs.co.kr/english/article.do?news_id=N1008884760"
+   }
+  },
+  {
+   "titulo": "Unión Europea: propuesta para prohibir las jaulas en la cría de gallinas",
+   "texto": "La Comisión Europea presenta una propuesta para prohibir las jaulas en la cría de gallinas ponedoras y otras aves, y terminar con la eliminación sistemática de pollitos machos.",
+   "fuente": {
+    "n": "EFE vía Infobae",
+    "u": "https://www.infobae.com/america/agencias/2026/12/09/miercoles-9-de-diciembre-de-2026-0200-gmt/"
+   }
+  },
+  {
+   "titulo": "Somalia: zonas con condiciones cercanas a la hambruna",
+   "texto": "El Programa Mundial de Alimentos advierte que algunas zonas de Somalia ya muestran condiciones similares a la hambruna, por recortes de ayuda, precios en alza y el fenómeno de El Niño.",
+   "fuente": {
+    "n": "EFE vía Infobae",
+    "u": "https://www.infobae.com/america/agencias/2026/12/09/miercoles-9-de-diciembre-de-2026-0200-gmt/"
+   }
+  },
+  {
+   "titulo": "Venezuela: denuncian la detención forzada de un dirigente sindical",
+   "texto": "El sindicalista Rubén González y otros cuatro trabajadores de Ferrominera fueron sacados por la fuerza de oficinas estatales en Puerto Ordaz; la organización Provea dice que no se sabe dónde están.",
+   "fuente": {
+    "n": "El Diario",
+    "u": "https://eldiario.com/2026/12/08/resumen-noticias-venezuela-martes-8-diciembre/"
+   }
+  }
+ ],
+ "cierre": [
+  {
+   "who": "A",
+   "text": "Para el día, ya que hablamos de la Scala: si tenés un rato, leé el tercer acto del Otello de Shakespeare, el momento en que Yago convence a Otello con un simple pañuelo. Y si querés escucharlo, la versión de Verdi está en RaiPlay. Es una clase magistral sobre cómo se fabrica una sospecha."
+  },
+  {
+   "who": "B",
+   "text": "Eso es todo por esta mañana. A la tarde, nueva edición, con la decisión de la Reserva Federal en el horizonte. Que tengas un muy buen miércoles, Gabriela."
+  }
+ ]
+}
