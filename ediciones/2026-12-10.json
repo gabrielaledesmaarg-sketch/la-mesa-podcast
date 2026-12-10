@@ -1,0 +1,464 @@
+{
+ "fecha": "2026-12-10",
+ "hora": "07:00",
+ "turno": "mañana",
+ "hosts": {
+  "A": "Martina",
+  "B": "Tomás"
+ },
+ "titular": "Israel vota hoy a Eisenkot para sacar a Netanyahu, la Reserva Federal sube las tasas y avisa que vendrán más, Trump dice que no puede salir de la guerra con Irán y Milei cumple tres años con un nuevo Banco Central",
+ "intro": [
+  {
+   "who": "A",
+   "text": "Buen día. Es jueves diez de diciembre y esto es La Mesa. Soy Martina."
+  },
+  {
+   "who": "B",
+   "text": "Y yo Tomás. Hoy: Israel vota a su nuevo primer ministro, la Reserva Federal sube las tasas, Estados Unidos a un día de cerrar el gobierno, Milei cumple tres años con un Banco Central nuevo, y la inteligencia artificial de Google se mete en la oficina."
+  }
+ ],
+ "notas": [
+  {
+   "id": "israel-eisenkot-voto",
+   "cat": "Medio Oriente",
+   "region": "Israel",
+   "titulo": "Israel vota hoy a Gadi Eisenkot como primer ministro tras un acuerdo con los ultraortodoxos que deja afuera a Netanyahu",
+   "resumen": "El partido de Gadi Eisenkot firmó ayer un acuerdo de coalición con Judaísmo Unido de la Torá, el partido ultraortodoxo que durante años sostuvo a Benjamín Netanyahu. El Parlamento vota hoy a la tarde la confianza al nuevo gobierno. El pacto da unos dos mil trescientos millones de shekels a instituciones religiosas, ministerios clave y un poder de veto fuerte al socio ultraortodoxo. Se espera un gobierno de minoría, con apoyo o abstención de partidos árabes, aunque no está claro qué acordaron. Netanyahu pasaría a la oposición y llamó a protestar.",
+   "importa": "Sería el fin de la era Netanyahu en plena guerra con Irán, pero con un gobierno frágil que depende de un socio con capacidad de irse a los diez días.",
+   "contexto": "La exención del servicio militar para los estudiantes religiosos nace en mil novecientos cuarenta y ocho, cuando David Ben Gurión aceptó eximir a unos cuatrocientos alumnos de las escuelas talmúdicas. Hoy son decenas de miles y el tema divide a la sociedad israelí. Eisenkot fue jefe del Estado Mayor del ejército entre dos mil quince y dos mil diecinueve, y había prometido que todos sirvieran. El Parlamento israelí tiene ciento veinte bancas y casi nunca un partido gobernó solo.",
+   "fuentes": [
+    {
+     "n": "The Times of Israel",
+     "u": "https://www.timesofisrael.com/eisenkots-yashar-inks-coalition-deal-with-utj-breaking-its-longtime-alliance-with-netanyahu/"
+    },
+    {
+     "n": "Jewish Telegraphic Agency",
+     "u": "https://www.jta.org/2026/12/09/israel/eisenkot-likely-to-be-sworn-in-as-prime-minister-thursday-following-deal-with-utj"
+    },
+    {
+     "n": "The Washington Post",
+     "u": "https://www.washingtonpost.com/world/2026/12/09/eisenkot-netanyahu-israel-knesset-politics-ultraorthodox-vote/871a7c94-f3bb-11f1-86fa-1c77a3d526b5_story.html"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Hay una ironía histórica. Eisenkot hizo campaña con la idea de que todos sirvan en el ejército, y para llegar al poder firma con el partido que defiende la exención. Las agrupaciones de reservistas ya dijeron que van a pelear el acuerdo. Es la vieja tensión israelí entre Estado judío y Estado democrático."
+    },
+    {
+     "who": "B",
+     "text": "En números, el acuerdo es caro: más de mil millones de shekels extra por año para las escuelas religiosas en dos mil veintisiete y dos mil veintiocho. Y el socio puede romper si en diez días no se firma un anexo. Es un gobierno con fecha de vencimiento escrita en el contrato."
+    },
+    {
+     "who": "A",
+     "text": "Lo que todavía no sabemos es qué acordó Eisenkot con los partidos árabes, si es que acordó algo. Eso lo marcan los propios medios israelíes como dato abierto. Si votan a favor o se abstienen, sería una novedad política importante."
+    },
+    {
+     "who": "B",
+     "text": "Y la pregunta de fondo: si cambia la política hacia Irán. Eisenkot viene del ejército, no del pacifismo. No hay que esperar un giro brusco en la guerra; sí, quizás, otra relación con Washington y con la justicia, que investiga a Netanyahu."
+    }
+   ]
+  },
+  {
+   "id": "reserva-federal-sube-tasas",
+   "cat": "Economía",
+   "region": "Estados Unidos",
+   "titulo": "La Reserva Federal sube las tasas un cuarto de punto, desafía otra vez a Trump y anticipa más subas en dos mil veintisiete",
+   "resumen": "La Reserva Federal de Estados Unidos subió ayer su tasa de referencia al rango de cuatro a cuatro coma veinticinco por ciento, por unanimidad. Es la segunda suba desde septiembre. Las proyecciones de sus miembros anticipan al menos medio punto más el año que viene. Su presidente, Kevin Warsh, dijo que la inflación no empeora, pero que sigue siendo demasiado alta, más de un punto por encima de la meta del dos por ciento. Trump había pedido lo contrario: un recorte grande.",
+   "importa": "Tasas más altas en Estados Unidos encarecen el crédito en todo el mundo, fortalecen el dólar y presionan a los países endeudados en esa moneda, como Argentina.",
+   "contexto": "Un banco central sube las tasas para enfriar la economía: si pedir prestado cuesta más, se gasta menos y los precios se calman. El ejemplo clásico es Paul Volcker, que a comienzos de los años ochenta llevó las tasas cerca del veinte por ciento para vencer la inflación, a costa de una recesión dura. La Reserva Federal tiene un doble mandato, precios estables y pleno empleo, y su independencia del presidente es una convención que hoy está bajo presión.",
+   "fuentes": [
+    {
+     "n": "Reuters vía WHTC",
+     "u": "https://whtc.com/2026/12/09/fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-in-2027/"
+    },
+    {
+     "n": "NationPress",
+     "u": "https://www.nationpress.com/international/fed-hikes-again-eyes-higher-rates-in-2027"
+    },
+    {
+     "n": "The Standard",
+     "u": "https://www.thestandard.com.hk/finance/article/350937/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Lo llamativo es que Warsh fue elegido por Trump, y aun así sube. Las proyecciones dicen que la economía crece casi tres por ciento este año y que la inflación bajaría de tres coma siete a dos coma cuatro. Con ese crecimiento, el banco cree que tiene margen para apretar sin romper nada."
+    },
+    {
+     "who": "A",
+     "text": "Me interesa el gesto institucional. Votaron doce a cero. Cuando un presidente presiona en público y el banco responde por unanimidad en sentido contrario, el mensaje es político aunque se presente como técnico: la moneda no se maneja desde la Casa Blanca."
+    },
+    {
+     "who": "B",
+     "text": "Para nosotros, el efecto concreto es el dólar fuerte: Warsh mencionó que ganó casi cinco por ciento desde septiembre. Eso abarata las importaciones de Estados Unidos y encarece las deudas de los emergentes. En Europa, un euro débil ayuda a exportar pero importa inflación vía energía."
+    },
+    {
+     "who": "A",
+     "text": "Un dato de contexto: el mismo día, Canadá también subió y Brasil mantuvo. El mundo rico está volviendo a pelear contra la inflación, en parte por el petróleo caro de la guerra con Irán. Para profundizar, recomiendo leer sobre Volcker: la historia de cómo un banquero se volvió el hombre más impopular de su país."
+    }
+   ]
+  },
+  {
+   "id": "iran-trump-no-puede-salir",
+   "cat": "Medio Oriente",
+   "region": "Irán, Estados Unidos, estrecho de Ormuz",
+   "titulo": "Trump dice que Estados Unidos no puede retirar sus tropas de la guerra con Irán, y Teherán cierra un día su administración para ahorrar combustible",
+   "resumen": "Trump rechazó los pedidos de la oposición demócrata de traer las tropas a casa y dijo que Estados Unidos está ganando la guerra, porque Irán no puede tener un arma nuclear. El secretario de Estado, Marco Rubio, afirmó que la presión económica seguirá por un tiempo indefinido y que Washington protege el paso de petróleo por Ormuz, bloqueando solo el iraní. Irán, en cambio, declaró un día de cierre de su administración pública el miércoles para ahorrar combustible y advierte faltantes de gas. El ministro de Petróleo iraní interino acusó a Washington de exagerar.",
+   "importa": "Sin salida a la vista, la guerra sigue empujando el precio de la energía, que es una de las razones por las que los bancos centrales suben las tasas.",
+   "contexto": "No es la primera guerra por los barcos en Ormuz. Durante la guerra entre Irán e Irak, en los años ochenta, hubo una 'guerra de los petroleros' y Estados Unidos escoltó buques kuwaitíes con su bandera entre mil novecientos ochenta y siete y mil novecientos ochenta y ocho. Por ese estrecho pasa cerca de una quinta parte del petróleo que se consume en el mundo. Que un gran productor de crudo tenga que racionar combustible muestra cuánto pesan las sanciones y los ataques a su infraestructura.",
+   "fuentes": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue"
+    },
+    {
+     "n": "Benzinga",
+     "u": "https://www.benzinga.com/news/politics/26/12/64021407/were-in-the-process-of-winning-trump-rejects-democrats-calls-to-bring-us-troops-home-from-the-iran-war"
+    },
+    {
+     "n": "Mezha",
+     "u": "https://mezha.net/eng/news/mezha-d853cc5984093bc35281134d_trump_says_the"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Hay que separar declaraciones de datos. Que Estados Unidos 'está ganando' es la interpretación de Trump. Lo verificable es que Irán cerró un día su administración para ahorrar combustible y que advierte faltantes de gas. Eso sí habla de una economía bajo mucha presión."
+    },
+    {
+     "who": "A",
+     "text": "Y del otro lado, el ministro iraní dice que su situación petrolera no es la que describe Washington. En las guerras la información también es un frente. Lo prudente es decir que ninguna de las dos versiones se puede confirmar del todo."
+    },
+    {
+     "who": "B",
+     "text": "Lo económico es claro: un bloqueo prolongado mantiene alto el petróleo, y eso se traslada a la nafta, al transporte y a los alimentos. Por eso la guerra aparece en las decisiones de la Reserva Federal. Una guerra lejana termina en el ticket del supermercado."
+    },
+    {
+     "who": "A",
+     "text": "Y en Washington crece la pregunta política: los demócratas piden retirada y el financiamiento de la guerra es uno de los puntos que traban el presupuesto. Ahí se cruza con la otra noticia de hoy, el posible cierre del gobierno."
+    }
+   ]
+  },
+  {
+   "id": "estados-unidos-cierre-gobierno",
+   "cat": "América",
+   "region": "Estados Unidos",
+   "titulo": "Estados Unidos, a un día de un nuevo cierre del gobierno: Diputados aprobó una prórroga hasta marzo y el Senado está trabado",
+   "resumen": "El financiamiento del gobierno federal vence mañana, viernes once. La Cámara de Representantes aprobó por amplia mayoría una prórroga que extiende los fondos hasta el diecinueve de marzo. Pero en el Senado fracasó un paquete más grande, que sumaba el presupuesto de defensa y la ley agrícola, por cuarenta y cinco votos contra cincuenta. Entre los puntos de discordia están los fondos para la guerra con Irán. El Senado tiene que aprobar el texto de Diputados para evitar el cierre.",
+   "importa": "Un cierre deja sin sueldo a cientos de miles de empleados públicos y frena servicios; además, Trump amenazó con usarlo para recortar la ayuda a Ucrania.",
+   "contexto": "Los cierres del gobierno son casi una rareza estadounidense. Vienen de una ley del siglo diecinueve que prohíbe gastar sin autorización del Congreso, y desde una interpretación de mil novecientos ochenta se aplican de forma estricta: sin presupuesto, se apaga lo no esencial. El cierre más largo de la historia fue el del año pasado, de más de cuarenta días. En la mayoría de los países parlamentarios, el presupuesto anterior simplemente se prorroga.",
+   "fuentes": [
+    {
+     "n": "The Fiscal Times",
+     "u": "https://www.thefiscaltimes.com/2026/12/09/House-Passes-Bill-Avert-Shutdown-Senate-Megabill-Fails-Advance"
+    },
+    {
+     "n": "ABC News",
+     "u": "https://abcnews.com/Politics/potential-government-shutdown-funding-deadline-approaches/story?id=138774556"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "El concepto clave es la diferencia entre una prórroga y un presupuesto. Una prórroga mantiene el gasto del año anterior; no decide nada nuevo. Estados Unidos lleva meses gobernando así: ninguna de las doce leyes de gasto del año está aprobada. Es como manejar una empresa con el presupuesto del año pasado."
+    },
+    {
+     "who": "A",
+     "text": "Y hay algo simbólico: la ley de defensa se aprueba hace sesenta y cinco años seguidos, y esa racha está en riesgo. Las instituciones también viven de rituales, y cuando se rompen, se nota que algo cambió en la política."
+    },
+    {
+     "who": "B",
+     "text": "Lo más probable, según la votación de ayer en Diputados, es que haya una salida de último momento, porque esa prórroga tuvo apoyo de los dos partidos. Pero eso es una lectura, no un hecho: hasta que vote el Senado, el cierre sigue sobre la mesa."
+    }
+   ]
+  },
+  {
+   "id": "ucrania-ataques-canje",
+   "cat": "Europa",
+   "region": "Ucrania, Rusia",
+   "titulo": "Rusia ataca de noche varias ciudades ucranianas mientras Washington busca un gran canje de prisioneros antes de Navidad",
+   "resumen": "Durante la noche hubo ataques rusos sobre Chernígov, donde encontraron a una mujer muerta bajo los escombros, y sobre Zaporiyia, con tres heridos, entre ellos un chico de trece años. En Ternópil parte de la ciudad quedó sin luz ni agua. En paralelo, el negociador estadounidense Jared Kushner dijo que trabajan para cerrar un gran intercambio de prisioneros antes de Navidad, y Ucrania habla de más de mil personas. El Kremlin dijo que espera otra ronda de negociaciones a fin de año o a comienzos de dos mil veintisiete, sin fecha.",
+   "importa": "El canje sería la señal concreta más importante de la diplomacia en meses, aunque las diferencias sobre territorio siguen abiertas.",
+   "contexto": "Los prisioneros de guerra están protegidos por la Tercera Convención de Ginebra, de mil novecientos cuarenta y nueve, que obliga a tratarlos con humanidad y a liberarlos al terminar las hostilidades. En esta guerra, los canjes fueron uno de los pocos canales que nunca se cortaron del todo. Chernígov, en el norte, es una de las ciudades más antiguas de la Rus de Kiev, el primer Estado de los eslavos del este, que es también el origen de la disputa histórica entre Rusia y Ucrania.",
+   "fuentes": [
+    {
+     "n": "Kyiv Post",
+     "u": "https://www.kyivpost.com/post/92475"
+    },
+    {
+     "n": "The Defense Post",
+     "u": "https://thedefensepost.com/2026/12/09/us-russia-ukraine-prisoner-swap/"
+    },
+    {
+     "n": "Mezha",
+     "u": "https://mezha.net/eng/news/mezha-ede6b26865fff1da3fc0f54d_night_attacks_on"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "El canje tiene una dimensión humana enorme, pero también simbólica: es lo único en lo que las dos partes logran ponerse de acuerdo. En la historia de las guerras, el intercambio de prisioneros muchas veces fue el primer paso de confianza antes de cualquier tregua."
+    },
+    {
+     "who": "B",
+     "text": "Ojo con las fechas: Ucrania habló de concretarlo antes del catorce de diciembre, Washington dice antes de Navidad, y Moscú no da fecha para negociar. Todavía no está confirmado. Mientras tanto, los ataques a la red eléctrica siguen, justo en el comienzo del invierno."
+    },
+    {
+     "who": "A",
+     "text": "Kushner describe un marco único que mezcla temas militares, diplomáticos y económicos, con Europa a cargo de la seguridad de posguerra. En los próximos días se reúnen en Bruselas representantes militares de varios países europeos, incluida Italia. Eso nos toca de cerca."
+    }
+   ]
+  },
+  {
+   "id": "ue-impuesto-digital-presupuesto",
+   "cat": "Europa",
+   "region": "Unión Europea, Italia",
+   "titulo": "El centro del Parlamento Europeo amenaza con vetar el próximo presupuesto de la Unión si no incluye un impuesto a las grandes digitales",
+   "resumen": "Los tres grandes grupos de centro del Parlamento Europeo, populares, socialistas y liberales, firmaron un acuerdo para trabajar juntos hasta dos mil veintinueve y pusieron una condición: no aprobarán el presupuesto de la Unión de dos mil veintiocho a dos mil treinta y cuatro sin un impuesto europeo a las grandes empresas digitales. Juntos suman trescientas noventa y ocho de setecientas veinte bancas. El acuerdo deja afuera migración y clima, los temas que los dividen. Irlanda se opone al impuesto y los líderes discuten el presupuesto en la cumbre del diecisiete y dieciocho de diciembre, donde Meloni ya advirtió que Italia no pagará más sin un retorno justo.",
+   "importa": "Define quién paga la Europa de la próxima década: los Estados, o las grandes plataformas tecnológicas.",
+   "contexto": "El presupuesto europeo se financia sobre todo con aportes de cada país según su ingreso nacional, y crear un 'recurso propio' nuevo exige la unanimidad de los veintisiete. Las peleas por quién pone y quién recibe son viejas: en mil novecientos ochenta y cuatro Margaret Thatcher consiguió en Fontainebleau un reembolso para el Reino Unido tras reclamar que le devolvieran su dinero. Italia y Francia ya cobran desde hace años un impuesto nacional del tres por ciento a ciertos servicios digitales.",
+   "fuentes": [
+    {
+     "n": "Euronews",
+     "u": "https://www.euronews.com/2026/12/09/european-parliaments-centrists-strike-deal-but-dodge-divisive-issues"
+    },
+    {
+     "n": "Mezha",
+     "u": "https://mezha.net/eng/news/mezha-458bc8291b5b21764b4658cb_european_parliament_centrists"
+    },
+    {
+     "n": "Euronews",
+     "u": "https://www.euronews.com/2026/12/04/meloni-to-von-der-leyen-eu-2028-2034-budget-must-be-more-balanced"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Las cifras varían mucho según el diseño. La Comisión estima unos cinco mil millones de euros por año con la versión acotada; el Parlamento habla de hasta veinticinco mil millones con una más amplia. Es la diferencia entre un gesto y una fuente real de financiamiento."
+    },
+    {
+     "who": "A",
+     "text": "Italia está en una posición curiosa. Meloni dice que la nueva propuesta empeora el saldo italiano en más de veinte mil millones, y al mismo tiempo celebra haber cumplido todas las metas del plan de recuperación. Roma quiere más Europa en los fondos y menos en la factura."
+    },
+    {
+     "who": "B",
+     "text": "Para quien trabaja en marketing digital, esto importa: un impuesto a las plataformas suele trasladarse en parte a los anunciantes. Francia lo vivió con su tasa del tres por ciento y algunas plataformas subieron sus tarifas publicitarias. No es seguro que pase igual, pero conviene seguirlo."
+    },
+    {
+     "who": "A",
+     "text": "Y lo que el acuerdo no dice también es noticia: no usa la palabra coalición y no obliga a los populares a evitar alianzas con la extrema derecha. Es una mayoría a la carta, tema por tema."
+    }
+   ]
+  },
+  {
+   "id": "argentina-banco-central-tres-anos",
+   "cat": "Argentina",
+   "region": "Argentina",
+   "titulo": "Milei cumple tres años de gobierno con una nueva ley del Banco Central que le prohíbe financiar al Tesoro",
+   "resumen": "Milei promulgó ayer en la sede del Banco Central la ley que reforma su carta orgánica. La norma deja un único mandato, preservar el valor de la moneda, prohíbe el financiamiento directo al Tesoro y refuerza la independencia de la institución. En el acto, Milei descolgó el cartel con el artículo que desde dos mil doce incluía el empleo y el desarrollo con equidad social entre los objetivos del banco, y habló del fin de una estafa de noventa y un años. Hoy se cumplen tres años de su asunción, con la reelección de dos mil veintisiete en el horizonte y una economía que, según distintos análisis, sigue estancada.",
+   "importa": "Es un cambio institucional de fondo: si se cumple, limita la herramienta que más usaron los gobiernos argentinos para financiar el déficit, la emisión de dinero.",
+   "contexto": "El Banco Central argentino se creó en mil novecientos treinta y cinco, de ahí los noventa y un años, con Raúl Prebisch como primer gerente general. Su carta se reescribió en mil novecientos noventa y dos, en plena convertibilidad, y en dos mil doce se amplió su mandato. Cuando un banco central financia al Tesoro con emisión, aparece lo que los economistas llaman impuesto inflacionario: el Estado se financia licuando el ahorro de la gente. Y el diez de diciembre es además una fecha cargada: en mil novecientos ochenta y tres, Raúl Alfonsín asumió y volvió la democracia.",
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "u": "https://www.infobae.com/america/agencias/2026/12/10/milei-promulga-la-reforma-del-banco-central-de-argentina-para-poner-fin-a-una-estafa-de-91-anos/"
+    },
+    {
+     "n": "Casa Rosada",
+     "u": "https://www.argentina.gob.ar/noticias/milei-es-mision-primaria-y-fundamental-del-banco-central-de-la-republica-argentina"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "En economía hay consenso amplio en que un banco central que imprime para pagar el gasto termina en inflación; Argentina es casi un caso de manual. Pero una ley no alcanza: la carta de mil novecientos noventa y dos también prohibía cosas, y se reformó cuando la política lo necesitó. La credibilidad se construye con años de cumplimiento."
+    },
+    {
+     "who": "A",
+     "text": "El gesto de bajar el cartel es puro teatro político, en el buen y el mal sentido. Los símbolos importan: el texto de dos mil doce hablaba de empleo y equidad, y quitarlo es una declaración ideológica. Para unos es sensatez monetaria; para otros, renunciar a que el banco mire la economía real."
+    },
+    {
+     "who": "B",
+     "text": "Muchos bancos centrales del mundo, como la Reserva Federal, tienen doble mandato: precios y empleo. El Banco Central Europeo tiene uno solo, la estabilidad de precios, por herencia del Bundesbank alemán. Argentina elige el modelo europeo. Ninguno es dogma; es una decisión sobre prioridades."
+    },
+    {
+     "who": "A",
+     "text": "Para profundizar, recomiendo El ciclo de la ilusión y el desencanto, de Pablo Gerchunoff y Lucas Llach: una historia económica argentina que explica por qué la moneda siempre fue un campo de batalla."
+    }
+   ]
+  },
+  {
+   "id": "google-gemini-agente-workspace",
+   "cat": "Inteligencia artificial",
+   "region": "Global",
+   "titulo": "Google lleva su agente de inteligencia artificial a Gmail, Documentos y Hojas de cálculo, con pequeños asistentes y modelos de la competencia adentro",
+   "resumen": "Google empezó a desplegar en todo el mundo su agente Gemini para empresas, que automatiza tareas de varios pasos en la nube y puede seguir trabajando después de cerrar el navegador. Suma 'minis', pequeños asistentes con personalidad visual para Gmail, Documentos, Hojas de cálculo, Chat y Calendario, que se encargan de tareas continuas como seguir pendientes o preparar documentos. Lo llamativo es que, además de sus propios modelos, ofrece desde el lanzamiento modelos de Anthropic, y anuncia que sumará los de OpenAI. El despliegue empieza por clientes empresariales nuevos y llega al resto en las próximas semanas.",
+   "importa": "La inteligencia artificial deja de ser un chat aparte y se mete en las herramientas donde ya trabaja la gente; además, Google acepta que el cliente quiere elegir el modelo.",
+   "contexto": "La idea de un asistente simpático dentro del software de oficina no es nueva: en mil novecientos noventa y siete Microsoft lanzó a Clippy, el clip animado de Office, que fue tan odiado que se retiró en dos mil siete. La diferencia es que Clippy solo sugería; estos agentes ejecutan tareas. También es un giro de estrategia: durante décadas, las grandes tecnológicas buscaron encerrar al usuario en su propio ecosistema, y abrirse a modelos rivales es reconocer que el mercado cambió.",
+   "fuentes": [
+    {
+     "n": "Crypto Briefing",
+     "u": "https://cryptobriefing.com/google-launches-gemini-minis-workspace/"
+    },
+    {
+     "n": "ForkLog",
+     "u": "https://forklog.com/en/google-launches-global-rollout-of-gemini-ai-agent-for-enterprises/"
+    },
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "El modelo de negocio es la clave. Google ya no vende solo su inteligencia artificial: vende la plataforma donde se usan todas. Es lo que hizo la tienda de aplicaciones con los celulares. Si el agente vive en tu correo y tu calendario, el que controla esa capa controla la relación con el cliente."
+    },
+    {
+     "who": "A",
+     "text": "Y hay una carrera de mascotas: Meta tiene sus avatares Muse, OpenAI sus Dots, y ahora Google sus minis. Las empresas descubrieron que a la gente le cuesta confiar en una máquina abstracta, y le ponen cara. Es antropomorfismo como estrategia de producto."
+    },
+    {
+     "who": "B",
+     "text": "Para marketing y creadores de contenido, el cambio es práctico: un agente que prepara reportes en Hojas de cálculo, redacta borradores en Documentos y sigue campañas desde el correo. El trabajo de un analista junior empieza a automatizarse. La ventaja será saber qué pedir y revisar bien lo que entrega."
+    },
+    {
+     "who": "A",
+     "text": "Una cautela: todavía no hay fecha firme para los agentes personales, y lo que vimos son anuncios de la empresa. Habrá que ver cómo funciona en el día a día antes de sacar conclusiones."
+    }
+   ]
+  },
+  {
+   "id": "openai-consumo-energia-agua",
+   "cat": "Inteligencia artificial",
+   "region": "Global",
+   "titulo": "OpenAI publica cuánta electricidad y agua gasta cada consulta a ChatGPT",
+   "resumen": "OpenAI publicó un informe que estima que una consulta promedio a ChatGPT usa casi un mililitro de agua en sus centros de datos y dos coma nueve vatios hora de electricidad, con datos de julio. La consulta típica, la mediana, gasta muchísimo menos; las tareas complejas son las que suben el promedio. Si se cuenta el agua usada para generar la electricidad en Estados Unidos, se suman unos once mililitros por consulta. Según la empresa, entre marzo y julio el consumo eléctrico por consulta bajó veintisiete por ciento y el de agua casi la mitad. El estudio no incluye el entrenamiento de los modelos ni la fabricación de chips.",
+   "importa": "Por primera vez una de las grandes empresas pone números propios a un debate que hasta ahora se llenaba con estimaciones de terceros.",
+   "contexto": "Dos coma nueve vatios hora es más o menos lo que gasta una lamparita de bajo consumo encendida diecisiete minutos: poco por consulta, mucho multiplicado por cientos de millones de usuarios. En mil ochocientos sesenta y cinco, el economista inglés William Stanley Jevons observó que las máquinas de vapor más eficientes no reducían el uso de carbón, sino que lo aumentaban, porque abarataban su uso. Esa 'paradoja de Jevons' es la pregunta central aquí: si cada consulta gasta menos, ¿terminaremos consumiendo más?",
+   "fuentes": [
+    {
+     "n": "WorldAttention",
+     "u": "https://worldattention.com/stories/openai-ai-query-resource-consumption-study-december-2026-4116b4b400"
+    },
+    {
+     "n": "OpenAI",
+     "u": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Hay que leer bien la letra chica: los datos los mide y publica la propia empresa, y cubren solo una parte de su capacidad. Dejan afuera el entrenamiento, que es una de las etapas más intensivas. Es un avance en transparencia, pero no es una auditoría independiente."
+    },
+    {
+     "who": "A",
+     "text": "Me parece interesante que eligieran el agua como tema. Los centros de datos se instalan muchas veces en zonas secas, y el conflicto por el agua es tan antiguo como las ciudades. Los acueductos romanos eran, en el fondo, infraestructura de poder."
+    },
+    {
+     "who": "B",
+     "text": "En economía, la paradoja de Jevons se cumple seguido. Si las empresas logran bajar el costo por consulta, lo usan para ofrecer agentes que trabajan horas solos, como el que acaba de lanzar Google. El gasto total puede crecer aunque cada pregunta sea más barata."
+    }
+   ]
+  },
+  {
+   "id": "nobel-anne-carson",
+   "cat": "Cultura",
+   "region": "Suecia, Canadá",
+   "titulo": "Hoy se entregan los premios Nobel en Estocolmo: la poeta canadiense Anne Carson recibe el de Literatura",
+   "resumen": "Este jueves, en la Sala de Conciertos de Estocolmo, se entregan los premios Nobel de Física, Química, Medicina, Literatura y Economía. La ceremonia se hace cada diez de diciembre, aniversario de la muerte de Alfred Nobel. La canadiense Anne Carson recibe el de Literatura, otorgado por una obra audaz e inventiva que, en diálogo lúdico con la tradición clásica, creó nuevas formas para la literatura contemporánea. El de la Paz se entrega el mismo día en Oslo.",
+   "importa": "Es un reconocimiento a una literatura que demuestra que los clásicos griegos y latinos siguen siendo una lengua viva para hablar del presente.",
+   "contexto": "Alfred Nobel, el inventor de la dinamita, murió el diez de diciembre de mil ochocientos noventa y seis en San Remo, en la Riviera italiana, y dejó su fortuna para estos premios. Anne Carson es poeta, ensayista y profesora de lenguas clásicas. Su libro más conocido, Autobiografía de Rojo, de mil novecientos noventa y ocho, es una novela en verso que reescribe un mito tratado por el poeta griego Estesícoro. También tradujo los fragmentos de Safo en Si no, el invierno, y en Nox hizo una elegía a su hermano a partir de un poema de Catulo.",
+   "fuentes": [
+    {
+     "n": "Premio Nobel",
+     "u": "https://www.nobelprize.org/prizes/literature/2026/press-release/"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/amp/news/2026/10/8/canadian-anne-carson-wins-2026-nobel-prize-in-literature"
+    },
+    {
+     "n": "Premio Nobel",
+     "u": "https://www.nobelprize.org/ceremonies/nobel-prize-award-ceremony-2026/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Carson hace algo que me fascina: trata los fragmentos de Safo como fragmentos, con los huecos a la vista. En vez de rellenar lo que el tiempo borró, deja el silencio en la página. Es una lección sobre cómo leer el pasado: con honestidad sobre lo que no sabemos."
+    },
+    {
+     "who": "B",
+     "text": "Y el detalle italiano es lindo: el premio sueco más famoso del mundo nació de un hombre que murió en San Remo. Nobel hizo su fortuna con explosivos y quiso dejar un legado de paz y conocimiento. La relación entre ciencia, dinero y culpa está en el origen mismo del premio."
+    },
+    {
+     "who": "A",
+     "text": "Para quien quiera empezar con ella, Autobiografía de Rojo es la puerta de entrada: un monstruo mitológico convertido en un adolescente tímido que se enamora. Es poesía, pero se lee como una novela."
+    }
+   ]
+  }
+ ],
+ "breves": [
+  {
+   "titulo": "Brasil mantiene la tasa en trece coma setenta y cinco por ciento",
+   "texto": "El Banco Central de Brasil dejó su tasa sin cambios por unanimidad, por segunda vez seguida, y no dio señales de cuándo volverá a bajarla.",
+   "fuente": {
+    "n": "Suno Notícias",
+    "u": "https://www.suno.com.br/noticias/copom-mantem-selic-dezembro-2026/"
+   }
+  },
+  {
+   "titulo": "Nvidia presenta su informe trimestral demorado",
+   "texto": "La empresa de chips entregó a la autoridad bursátil de Estados Unidos su informe trimestral atrasado, después de reconocer debilidades en sus controles financieros detectadas en investigaciones internas.",
+   "fuente": {
+    "n": "The Standard",
+    "u": "https://www.thestandard.com.hk/finance/article/350948/Nvidia-files-delayed-quarterly-report-as-governance-China-chip-scrutiny-mounts"
+   }
+  },
+  {
+   "titulo": "OpenAI prueba que su agente haga llamadas telefónicas por el usuario",
+   "texto": "Un grupo reducido de usuarios de ChatGPT prueba que el agente Dots llame por teléfono, por ejemplo a atención al cliente, siempre aclarando que es una inteligencia artificial. No hay fecha de lanzamiento.",
+   "fuente": {
+    "n": "AI Weekly",
+    "u": "https://aiweekly.co/alerts/openai-tests-chatgpts-dots-agent-making-outbound-phone-calls"
+   }
+  },
+  {
+   "titulo": "ChatGPT cortará conversaciones obsesionadas con la violencia",
+   "texto": "OpenAI anunció que advertirá, cortará conversaciones y en algunos casos pausará cuentas por veinticuatro horas cuando detecte fijación con la violencia, en medio de una demanda judicial en California.",
+   "fuente": {
+    "n": "AI Weekly",
+    "u": "https://aiweekly.co/alerts/openai-adds-chatgpt-violence-interventions-with-moonshot"
+   }
+  },
+  {
+   "titulo": "México sube el salario mínimo y acorta la semana laboral",
+   "texto": "La presidenta Claudia Sheinbaum anunció una suba del diez coma cinco por ciento del salario mínimo desde enero y una reducción de la semana legal de cuarenta y ocho a cuarenta y seis horas.",
+   "fuente": {
+    "n": "The Rio Times",
+    "u": "https://www.riotimesonline.com/latin-american-pulse-for-wednesday-december-9-2026/"
+   }
+  },
+  {
+   "titulo": "Rusia prolonga la detención de un periodista japonés",
+   "texto": "Un tribunal de Moscú extendió al menos tres meses la prisión preventiva del periodista japonés Yuki Imai, acusado de espionaje.",
+   "fuente": {
+    "n": "The Standard",
+    "u": "https://www.thestandard.com.hk/world/article/350947/Russia-extends-pre-trial-detention-of-Japanese-journalist"
+   }
+  }
+ ],
+ "cierre": [
+  {
+   "who": "A",
+   "text": "Mi recomendación para hoy, día del Nobel: buscar Autobiografía de Rojo, de Anne Carson. Y si tienen cinco minutos, leer un fragmento de Safo y mirar los huecos: a veces lo que falta dice tanto como lo que queda."
+  },
+  {
+   "who": "B",
+   "text": "Eso es todo por esta mañana. A la tarde, nueva edición, con la votación en Israel y el desenlace del presupuesto en Washington. Que tengan un muy buen jueves."
+  }
+ ]
+}
