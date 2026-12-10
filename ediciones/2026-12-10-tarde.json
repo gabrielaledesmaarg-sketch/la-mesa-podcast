@@ -1,0 +1,452 @@
+{
+ "fecha": "2026-12-10",
+ "hora": "18:45",
+ "turno": "tarde",
+ "hosts": {
+  "A": "Martina",
+  "B": "Tomás"
+ },
+ "titular": "Israel se prepara para jurar a Eisenkot esta noche, la pausa de un centro de datos de inteligencia artificial hunde a las bolsas, Putin acelera en Ucrania y Meloni rechaza el presupuesto europeo",
+ "intro": [
+  {
+   "who": "A",
+   "text": "Buenas tardes. Es jueves diez de diciembre y esto es La Mesa, edición de la tarde. Soy Martina."
+  },
+  {
+   "who": "B",
+   "text": "Y yo Tomás. Esta tarde: el Parlamento israelí debate hasta la noche el gobierno de Eisenkot, las bolsas caen por las dudas sobre cómo se financia la inteligencia artificial, Putin hace su balance de fin de año, Meloni dice que no al presupuesto europeo y Corea del Sur destituye por primera vez a su máximo juez."
+  }
+ ],
+ "notas": [
+  {
+   "id": "israel-eisenkot-sesion",
+   "cat": "Medio Oriente",
+   "region": "Israel",
+   "titulo": "Actualización: el Parlamento israelí debate el gobierno de Eisenkot y la votación se estira hasta la noche",
+   "resumen": "La sesión para dar la confianza al gobierno de Gadi Eisenkot empezó a las cinco y media de la tarde, hora de Israel, y la votación se espera recién después de las ocho, probablemente mucho más tarde. El nuevo gabinete tendrá veinticinco ministros, diez de ellos mujeres, un récord, y Liran Avisar Ben Horin sería la primera mujer al frente de Finanzas. La coalición suma cincuenta y cuatro bancas sobre ciento veinte y los partidos árabes prometieron abstenerse, lo que le alcanza con una mayoría simple. Netanyahu llamó al nuevo gobierno 'de la izquierda y de los que apoyan el terror' y Eisenkot le respondió que profundiza el odio con mentiras. Al cierre de esta edición no había resultado.",
+   "importa": "Si se confirma, termina la era más larga de Netanyahu en el poder y Eisenkot se convierte en el decimoquinto primer ministro de Israel, con un gobierno de minoría que depende de la abstención de los partidos árabes.",
+   "contexto": "No es la primera vez que un gobierno israelí vive gracias a votos que no forman parte de la coalición. En mil novecientos noventa y tres, cuando el partido religioso Shas abandonó el gobierno de Isaac Rabin, los partidos árabes lo sostuvieron desde afuera, con el llamado 'bloque obstructor', y así se aprobaron los Acuerdos de Oslo. En dos mil veintiuno, el gobierno de Naftali Bennett y Yair Lapid fue el primero en incluir formalmente a un partido árabe, Raam.",
+   "fuentes": [
+    {
+     "n": "The Times of Israel",
+     "u": "https://www.timesofisrael.com/knesset-to-vote-on-eisenkots-coalition-today-paving-way-for-new-era-of-israeli-politics/"
+    },
+    {
+     "n": "The Times of Israel, en vivo",
+     "u": "https://www.timesofisrael.com/liveblog_entry/knesset-session-to-approve-new-government-set-to-last-late-into-the-night/"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/10/ahead-of-eisenkots-vote-of-confidence-who-stands-where-in-the-knesset"
+    },
+    {
+     "n": "The Jerusalem Post",
+     "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917786"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Lo que me parece interesante es la paradoja. Netanyahu acusa al nuevo gobierno de depender de los partidos árabes, pero en la historia de Israel ese apoyo externo ya sostuvo a Rabin en el momento de Oslo. La pregunta de fondo es quién cuenta como parte legítima de la mayoría."
+    },
+    {
+     "who": "B",
+     "text": "Y hay un problema práctico. Un gobierno de minoría tiene que negociar cada ley. Además, el pacto con los ultraortodoxos sobre el servicio militar choca con un fallo de la Corte Suprema de dos mil veinticuatro. Ahí puede haber conflicto institucional rápido, y también con el presupuesto."
+    },
+    {
+     "who": "A",
+     "text": "Separemos hechos de pronósticos: los medios israelíes dan por probable que gane, pero hay diputados que todavía no dijeron qué van a votar. Hasta que no se cuente el último voto, no hay gobierno nuevo."
+    },
+    {
+     "who": "B",
+     "text": "Una de sus primeras promesas es una comisión de investigación sobre el ataque del siete de octubre, que el gobierno anterior resistió. Si la crea, va a ser una señal clara de cambio de época."
+    }
+   ]
+  },
+  {
+   "id": "mercados-caida-ia",
+   "cat": "Economía",
+   "region": "Europa y Estados Unidos",
+   "titulo": "Las bolsas caen fuerte por las dudas sobre la financiación de la inteligencia artificial",
+   "resumen": "Las bolsas europeas cerraron con bajas de alrededor de uno coma dos por ciento. Frankfurt perdió uno coma cuatro, París uno coma cuatro y Milán uno coma tres. El software fue lo peor: la alemana SAP cayó más de tres por ciento. Solo subieron las de defensa, como Rheinmetall. En Wall Street, a media jornada, el Dow Jones perdía más de dos por ciento y los otros grandes índices alrededor de dos. El detonante fue la pausa de un gran centro de datos para inteligencia artificial en Estados Unidos. La inflación de noviembre en Estados Unidos salió como se esperaba, tres coma siete por ciento anual. El euro bajó a cerca de un dólar con ocho centavos.",
+   "importa": "El mercado empieza a preguntarse no si la inteligencia artificial funciona, sino quién paga las enormes obras que necesita, justo cuando la Reserva Federal sube las tasas y el crédito se encarece.",
+   "contexto": "Las grandes revoluciones tecnológicas suelen venir con burbujas de inversión. En la década de mil ochocientos cuarenta, Gran Bretaña vivió la 'manía ferroviaria': se aprobaron cientos de líneas de tren con dinero de pequeños ahorristas y en mil ochocientos cuarenta y siete vino el derrumbe. Muchos inversores perdieron todo, pero las vías quedaron y transformaron el país. La pregunta de hoy es parecida: si la infraestructura sobrevive aunque los primeros financistas pierdan.",
+   "fuentes": [
+    {
+     "n": "MLQ, con datos de CNBC",
+     "u": "https://mlq.ai/news/european-stocks-fall-12-at-the-close-as-sap-drops-and-ncc-sinks-25/"
+    },
+    {
+     "n": "Eurasia Business News",
+     "u": "https://eurasiabusinessnews.com/2026/12/10/stock-market-today-december-10-2026-stocks-set-to-open-lower-as-nscale-pause-rattles-ai-trade/"
+    },
+    {
+     "n": "Newsquawk vía StockNow",
+     "u": "https://stocknow.ai/en/breaking-news/sh6sb8bgoyrpc6fmf670rphu/newsquawk-european-market-wrap-10th-december-2026"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Hay que juntar dos cosas. Ayer la Reserva Federal subió las tasas y anticipó más. Hoy aparece una empresa que no consigue financiar un centro de datos. Con tasas altas, los proyectos que dependen de deuda enorme se vuelven más difíciles. El mercado lo leyó enseguida."
+    },
+    {
+     "who": "A",
+     "text": "Y es simbólico que las únicas que suben sean las empresas de defensa. En una Europa con dos guerras cerca, el dinero busca refugio en tanques y no en programas de computadora."
+    },
+    {
+     "who": "B",
+     "text": "Un matiz: los números de Wall Street son de media jornada, el cierre puede ser distinto. Y una caída de dos por ciento es fuerte para un día, pero no es un derrumbe histórico. Conviene no exagerar."
+    }
+   ]
+  },
+  {
+   "id": "nscale-anthropic-pausa",
+   "cat": "Inteligencia artificial",
+   "region": "Estados Unidos y Europa",
+   "titulo": "Nscale frena la construcción del centro de datos para Anthropic en Virginia Occidental por falta de financiación",
+   "resumen": "Nscale, una empresa británica que alquila capacidad de cómputo y tiene a Nvidia entre sus inversores, anunció que reduce de manera escalonada las obras de su campus Monarch, en Virginia Occidental. Dice que todavía no cerró la financiación y que espera hacerlo en el primer trimestre de dos mil veintisiete. Según Bloomberg, terminar el campus costaría al menos treinta mil millones de dólares. Anthropic, la creadora de Claude, se comprometió a gastar cuarenta y cinco mil millones de dólares en seis años allí, y puede retirarse si la capacidad llega tarde. Nscale además canceló la compra de la empresa de software Anyscale. Anthropic no hizo comentarios públicos.",
+   "importa": "Es la primera señal fuerte de que la cadena de financiación de la inteligencia artificial tiene eslabones débiles: las empresas intermedias que construyen los centros de datos dependen de crédito que hoy es más caro y más escaso.",
+   "contexto": "Estas empresas se llaman 'neonubes': compran chips, levantan centros de datos y alquilan esa potencia a los laboratorios de inteligencia artificial. Suelen financiarse con 'financiación de proyecto', un préstamo que se paga con los ingresos futuros de la propia obra, como se hizo históricamente con represas, puertos o el Eurotúnel. Funciona bien si el cliente es sólido y la obra se termina a tiempo; si se demora, la deuda pesa antes de que entre un peso.",
+   "fuentes": [
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+    },
+    {
+     "n": "The Next Web",
+     "u": "https://thenextweb.com/news/nscale-monarch-campus-pause-anthropic-anyscale-deal-ends"
+    },
+    {
+     "n": "Stock Analysis",
+     "u": "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "El dato clave está en el propio informe de Nvidia: reconoce que sus socios de nube tuvieron demoras para conseguir capital y problemas con tierra y energía. Es decir, el que vende las palas avisa que algunos mineros no pueden pagar la excavación."
+    },
+    {
+     "who": "A",
+     "text": "Ojo con sacar conclusiones grandes. Que una empresa no consiga financiación no significa que la demanda de inteligencia artificial se haya caído. Puede ser un problema de esta empresa, que además tiene deuda alta y postergó su salida a bolsa."
+    },
+    {
+     "who": "B",
+     "text": "Coincido, por eso hay que mirar el primer trimestre: si Nscale cierra el crédito, esto queda como un susto. Si no, Anthropic tendrá que buscar capacidad en otro lado y eso puede encarecer sus costos."
+    },
+    {
+     "who": "A",
+     "text": "Para quien trabaja en marketing con estas herramientas, la lección es práctica: no depender de un solo proveedor. Si la capacidad se encarece, los precios de las suscripciones también pueden subir."
+    }
+   ]
+  },
+  {
+   "id": "putin-conferencia-kaliningrado",
+   "cat": "Europa",
+   "region": "Rusia y Ucrania",
+   "titulo": "Putin dice que la ofensiva se acelera y Zelenski advierte que Rusia arma un nuevo ejército en Kaliningrado",
+   "resumen": "En su conferencia anual de fin de año, Vladímir Putin dijo que sus tropas avanzan con total confianza, que el ritmo de la ofensiva se acelera y que la toma completa de la región de Donetsk es inevitable, solo una cuestión de tiempo. No dio plazos para reparar el puente de Crimea y prometió reforzar las fuerzas en Kaliningrado. Volodímir Zelenski, citando a su inteligencia militar, dijo que Rusia planea allí un ejército de más de cuarenta mil soldados, donde hoy hay unos tres mil, y que prepara más sabotajes en Europa. Esas cifras no pudieron verificarse de forma independiente. Las negociaciones con mediación de Estados Unidos siguen sin avances.",
+   "importa": "Kaliningrado está entre Polonia y Lituania, dos miembros de la Alianza Atlántica, así que cualquier refuerzo ruso allí es una señal directa hacia Europa, no solo hacia Ucrania.",
+   "contexto": "Kaliningrado fue durante siete siglos Königsberg, una ciudad fundada por los caballeros teutónicos y joya de Prusia. Allí nació y vivió toda su vida Immanuel Kant. Al final de la Segunda Guerra Mundial, la conferencia de Potsdam la entregó a la Unión Soviética, que expulsó a la población alemana y en mil novecientos cuarenta y seis la rebautizó con el nombre de Mijaíl Kalinin, un dirigente soviético. Hoy es un enclave ruso sin frontera terrestre con Rusia.",
+   "fuentes": [
+    {
+     "n": "Associated Press vía Action News Jax",
+     "u": "https://www.actionnewsjax.com/news/world/zelenskyy-says/ZD4HPUP77Y25TNPRXSJXOSSCDM/"
+    },
+    {
+     "n": "Just Security, con Reuters",
+     "u": "https://www.justsecurity.org/178053/early-edition-december-10-2026/"
+    },
+    {
+     "n": "The Kyiv Independent",
+     "u": "https://kyivindependent.com/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Hay una ironía dolorosa: la ciudad de Kant, el filósofo que escribió sobre cómo lograr una paz perpetua entre los Estados, es hoy uno de los puntos más militarizados de Europa."
+    },
+    {
+     "who": "B",
+     "text": "Hay que leer las dos conferencias como lo que son: mensajes. Putin le habla a Washington para mostrar que el tiempo juega a su favor y negociar con ventaja. Zelenski le habla a Europa para que no baje la guardia, justo cuando siente que Estados Unidos presiona menos a Moscú."
+    },
+    {
+     "who": "A",
+     "text": "Y separemos: que la ofensiva 'se acelera' lo dice Putin; Ucrania lo niega. Que habrá cuarenta mil soldados en Kaliningrado lo dice la inteligencia ucraniana. Ninguna de las dos cosas está confirmada por fuentes independientes."
+    }
+   ]
+  },
+  {
+   "id": "meloni-presupuesto-ue",
+   "cat": "Europa",
+   "region": "Italia y Unión Europea",
+   "titulo": "Meloni dice en el Parlamento que la propuesta de presupuesto europeo 'no es aceptable' porque recorta los fondos para las regiones pobres",
+   "resumen": "Antes del Consejo Europeo del diecisiete y dieciocho de diciembre, Giorgia Meloni dijo en la Cámara de Diputados que la última propuesta de presupuesto de la Unión para dos mil veintiocho a dos mil treinta y cuatro no es aceptable para Italia y que ve lejano un acuerdo. Su objeción central: por primera vez se recortan los fondos de cohesión asignados a cada país. Armó con Rumania un grupo de diecisiete países, 'Amigos de la Cohesión', y dijo que no firmará cualquier cosa para cumplir un plazo que considera artificial. Sobre Ucrania, sostuvo que el apoyo sigue, pero que no debe volverse un gasto permanente del presupuesto europeo. También criticó un ataque ucraniano a un barco ruso en el puerto libio de Bengasi.",
+   "importa": "Italia es una de las mayores receptoras de fondos de cohesión, sobre todo para el sur. Su veto puede trabar todo el presupuesto, que necesita unanimidad, y enfrentarla con Alemania, que quiere atar la ayuda a Ucrania al acuerdo.",
+   "contexto": "La idea de reducir las diferencias entre regiones está en el corazón del proyecto europeo: el Tratado de Roma, firmado en mil novecientos cincuenta y siete en el Capitolio romano, ya hablaba de reducir el atraso de las regiones menos favorecidas. El Fondo Europeo de Desarrollo Regional nació en mil novecientos setenta y cinco. Italia tenía antes su propia herramienta, la Caja para el Mezzogiorno, creada en mil novecientos cincuenta para industrializar el sur. En marzo de dos mil veintisiete, Roma recibirá un Consejo Europeo por los setenta años de aquel tratado.",
+   "fuentes": [
+    {
+     "n": "LaPresse",
+     "u": "https://www.lapresse.it/politica/2026/12/10/meloni-in-parlamento-in-vista-del-consiglio-ue-accordo-sul-bilancio-lontano-proposta-irricevibile-la-diretta/"
+    },
+    {
+     "n": "Euronews Italia",
+     "u": "https://it.euronews.com/2026/12/10/la-posizione-di-roma-su-bilancio-ue-migranti-e-politica-estera-lintervento-di-meloni-in-pa"
+    },
+    {
+     "n": "Askanews",
+     "u": "https://askanews.it/2026/12/10/meloni-a-camera-boccia-proposta-e-scadenza-bilancio-ue-paletti-su-ucraina/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Es una negociación clásica: se sube el tono antes de la cumbre para llegar con más fuerza. Meloni también rechaza financiar el presupuesto con lo que se recauda del mercado de emisiones de carbono, porque dice que Italia pagaría mucho más que su peso económico."
+    },
+    {
+     "who": "A",
+     "text": "Y hay una cuestión de identidad. Para el sur de Italia, los fondos europeos fueron durante décadas sinónimo de Europa. Recortarlos es tocar la promesa original de mil novecientos cincuenta y siete, y Meloni lo sabe."
+    },
+    {
+     "who": "B",
+     "text": "Ninguna de las fuentes da cifras del recorte, así que no sabemos cuánto está en juego. Esta mañana contamos que el Parlamento Europeo también amenaza con vetar. El presupuesto tiene enemigos por varios lados a la vez."
+    }
+   ]
+  },
+  {
+   "id": "corea-juez-destituido",
+   "cat": "Asia",
+   "region": "Corea del Sur",
+   "titulo": "Corea del Sur somete a juicio político a su presidente de la Corte Suprema, algo inédito en su historia",
+   "resumen": "La Asamblea Nacional surcoreana aprobó con ciento sesenta y nueve votos el juicio político contra el presidente de la Corte Suprema, Jo Hee-de. Lo acusan de no defender la independencia judicial durante la ley marcial de diciembre de dos mil veinticuatro, de irregularidades en una causa electoral contra el actual presidente, Lee Jae Myung, y de negarse a declarar bajo juramento. Jo queda suspendido y ahora decide la Corte Constitucional, que tiene hasta ciento ochenta días y necesita seis votos para destituirlo. La oposición boicoteó la votación, hubo forcejeos en el Parlamento y una relatora de Naciones Unidas se dijo alarmada.",
+   "importa": "Es un choque frontal entre el Parlamento y el Poder Judicial en una de las democracias más dinámicas de Asia, y abre el debate sobre si se está castigando una falta real o presionando a los jueces.",
+   "contexto": "La Corte Constitucional surcoreana nació en mil novecientos ochenta y ocho, con la Constitución que cerró décadas de dictaduras militares. Ya destituyó a dos presidentes: Park Geun-hye en dos mil diecisiete y Yoon Suk-yeol en dos mil veinticinco, tras su ley marcial. La tensión de fondo es la que describió Montesquieu en 'El espíritu de las leyes', de mil setecientos cuarenta y ocho: el poder debe frenar al poder, pero ¿quién controla a los jueces sin destruir su independencia?",
+   "fuentes": [
+    {
+     "n": "Al Jazeera, con Reuters",
+     "u": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice"
+    },
+    {
+     "n": "The Korea Herald",
+     "u": "https://www.koreaherald.com/article/10966022"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Los números son contundentes, pero porque la oposición no votó. El oficialismo tiene mayoría propia, así que esto también es una medición de fuerzas. Y Jo se jubila en junio: aunque la Corte rechace el juicio, la suspensión puede comerse casi todo lo que le queda de mandato."
+    },
+    {
+     "who": "A",
+     "text": "Lo que llama la atención es que jueces de todo el mundo, colegios de abogados internacionales y Naciones Unidas advirtieron antes de la votación. Cuando un gobierno sanciona a un juez por cómo falló en causas que lo afectan, la sospecha de revancha es inevitable."
+    },
+    {
+     "who": "B",
+     "text": "Del otro lado, el argumento es que la Corte tardó en reaccionar a la ley marcial y redujo condenas de quienes la apoyaron. Son dos lecturas legítimas, y la Corte Constitucional tendrá que decidir con pruebas."
+    }
+   ]
+  },
+  {
+   "id": "colombia-dron-presidente",
+   "cat": "América",
+   "region": "Colombia",
+   "titulo": "Un dron con explosivos apuntó contra el helicóptero del presidente colombiano en Pasto y mató al menos a una persona",
+   "resumen": "El presidente Abelardo de la Espriella dijo que un dron cargado con explosivos intentó alcanzar su helicóptero en Pasto, en el departamento de Nariño, cerca de la frontera con Ecuador. El aparato terminó cayendo sobre una casa a pocas cuadras: murió una mujer, según la agencia France Presse, y algunos medios hablan de dos víctimas. El gobierno culpó a una facción disidente de las antiguas guerrillas de las Fuerzas Armadas Revolucionarias de Colombia, vinculada a Iván Mordisco, sin presentar pruebas todavía. De la Espriella dijo que los responsables terminarán 'en la cárcel o en la tumba'.",
+   "importa": "Es la escalada más grave contra un jefe de Estado colombiano en años y muestra que los drones, usados masivamente en Ucrania, ya son un arma de los grupos armados de América Latina.",
+   "contexto": "En dos mil dieciséis, el gobierno de Juan Manuel Santos firmó la paz con la principal guerrilla, que dejó las armas; Santos recibió el Nobel de la Paz ese año. Pero varios frentes rechazaron el acuerdo y se convirtieron en disidencias que hoy controlan zonas de cultivos de coca y rutas de contrabando en el suroeste. Para entender cómo el narcotráfico y la violencia política marcaron al país, vale 'Noticia de un secuestro', la crónica de Gabriel García Márquez sobre los años de Pablo Escobar.",
+   "fuentes": [
+    {
+     "n": "Courthouse News, con France Presse",
+     "u": "https://www.courthousenews.com/colombian-president-says-his-helicopter-targeted-by-drone-strike-one-dead/"
+    },
+    {
+     "n": "Colombia Reports",
+     "u": "https://colombiareports.com/colombias-president-claims-farc-dissident-tried-to-kill-him/"
+    },
+    {
+     "n": "Latin Times",
+     "u": "https://www.latintimes.com/pasto-drone-attack-kills-family-members-602502"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Hay que marcar lo no verificado: el relato es del presidente y las versiones difieren. Una agencia dice que el dron erró el helicóptero; otro medio, que lo desvió la defensa antiaérea. Y la autoría todavía no tiene pruebas públicas."
+    },
+    {
+     "who": "B",
+     "text": "Lo que sí es un hecho es la víctima civil. Y el dato estratégico: un dron con explosivos cuesta poco y puede amenazar a un presidente. Eso cambia los costos de la seguridad para cualquier Estado."
+    },
+    {
+     "who": "A",
+     "text": "El riesgo político es que la respuesta, 'cárcel o tumba', empuje a una espiral de mano dura. Colombia ya probó la guerra total y la negociación. Ninguna terminó del todo con la violencia en zonas como Nariño."
+    }
+   ]
+  },
+  {
+   "id": "argentina-dia-democracia",
+   "cat": "Argentina",
+   "region": "Argentina",
+   "titulo": "Día de la Democracia: Milei cierra un congreso de su partido en Pilar mientras sigue su pelea con la Universidad Católica por la pobreza",
+   "resumen": "Para esta tarde, hora argentina, está previsto que Milei cierre en Pilar el congreso bonaerense de La Libertad Avanza, donde Sebastián Pareja le presentará un plan para la provincia que propone eliminar el Senado bonaerense y achicar un setenta por ciento la estructura del Ejecutivo provincial. En el Senado nacional se esperan hoy dictámenes sobre la ley de alianza estratégica con Estados Unidos y sobre el presupuesto universitario, que los rectores rechazan por insuficiente. Sigue el choque con el Observatorio de la Deuda Social de la Universidad Católica, que midió cuarenta y tres por ciento de pobreza: Milei llamó 'mentiroso' a su director, Agustín Salvia, y cientos de investigadores lo respaldaron.",
+   "importa": "En el aniversario de la democracia, el debate pasa por la calidad de las estadísticas, el rol de las universidades y una ley de defensa que organizaciones civiles cuestionan por sancionar a entidades con financiamiento extranjero.",
+   "contexto": "El diez de diciembre de mil novecientos ochenta y tres asumió Raúl Alfonsín y terminó la última dictadura. Coincide con el Día de los Derechos Humanos, porque la Declaración Universal se aprobó en París el diez de diciembre de mil novecientos cuarenta y ocho. Sobre las estadísticas, la Argentina tiene un antecedente sensible: entre dos mil siete y dos mil quince la intervención del instituto oficial de estadística hizo que muchos confiaran más en mediciones privadas y académicas, como la de la Universidad Católica.",
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "u": "https://www.infobae.com/politica/2026/12/09/milei-planea-llevar-a-todo-el-gabinete-al-acto-de-pareja-en-pilar-pero-no-convocara-a-la-militancia-violeta/"
+    },
+    {
+     "n": "La Nación",
+     "u": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-mandatario-dijo-que-la-medicion-de-la-pobreza-de-la-uca-es-un-nid09122026/"
+    },
+    {
+     "n": "NEA Hoy",
+     "u": "https://neahoy.com/2026/12/10/dia-de-la-democracia-en-la-argentina-de-milei-el-proyecto-malvinas-y-las-alarmas-por-el-avance-del-control-estatal/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Sobre la pobreza, la diferencia es grande: el instituto oficial dio treinta y dos por ciento para el primer semestre y la Universidad Católica cuarenta y tres para el tercer trimestre. El gobierno dice que la muestra se achicó. Eso se discute con datos técnicos, no con insultos."
+    },
+    {
+     "who": "A",
+     "text": "Y es curioso el día elegido para la pelea. La democracia de mil novecientos ochenta y tres se construyó también sobre la idea de que la sociedad civil, las universidades y la Iglesia pueden criticar al poder sin ser tratadas como enemigas."
+    },
+    {
+     "who": "B",
+     "text": "Una aclaración importante: el acto de Pilar y los dictámenes del Senado estaban previstos para hoy, pero al cierre de esta edición todavía no habían ocurrido. Lo que se anuncie ahí lo contamos mañana."
+    }
+   ]
+  },
+  {
+   "id": "mazda-openai-astra",
+   "cat": "Inteligencia artificial",
+   "region": "Estados Unidos y Japón",
+   "titulo": "OpenAI y Mazda prueban agentes de inteligencia artificial que rediseñan piezas de autos en simulación",
+   "resumen": "OpenAI publicó un experimento con Mazda en el que su agente Astra, que trabaja dentro de la herramienta Codex, usó programas de ingeniería para diseñar y simular piezas. Una pieza que absorbe choques llegó a absorber casi el doble de energía que la forma inicial. Un panel frontal redujo pérdidas de aire locales casi trece por ciento, pero empeoró el arrastre total del auto. Después, cuatro equipos de cuatro agentes encontraron para una Mazda CX-5 un diseño con unos nueve por ciento menos de resistencia al aire. Todo es en simulación: no son autos fabricados.",
+   "importa": "Muestra a la inteligencia artificial pasando de escribir textos a hacer trabajo de ingeniería con herramientas profesionales, probando decenas de variantes en horas en lugar de semanas.",
+   "contexto": "La aerodinámica en los autos tiene una historia instructiva. En mil novecientos treinta y cuatro, Chrysler lanzó el Airflow, uno de los primeros autos diseñados con túnel de viento. Era más eficiente, pero al público le pareció raro y fue un fracaso comercial. La lección sirve hoy: que algo sea óptimo en un cálculo no garantiza que la gente lo acepte, ni que funcione igual en el mundo real.",
+   "fuentes": [
+    {
+     "n": "OpenAI",
+     "u": "https://openai.com/index/mazda-openai-automotive-design-astra/"
+    },
+    {
+     "n": "Sulat",
+     "u": "https://news.sulat.com/2026/12/10/openai-mazda-astra/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Lo interesante para el negocio es el costo de iterar. Si un agente prueba decenas de diseños en un día, el cuello de botella deja de ser el ingeniero que dibuja y pasa a ser quien decide qué vale la pena fabricar."
+    },
+    {
+     "who": "A",
+     "text": "Pero el propio informe muestra un límite: el panel mejoraba su parte y empeoraba el conjunto. Y un análisis independiente encontró que el modelo que predice resultados era algo optimista. Optimizar una parte no es entender el todo."
+    },
+    {
+     "who": "B",
+     "text": "Para marketing y creadores de contenido, la analogía es directa: un agente puede generar cien versiones de un anuncio y predecir cuál funcionará, pero la predicción no es el resultado. Hay que probar con público real antes de invertir, como Mazda tendrá que probar en el túnel de viento."
+    }
+   ]
+  },
+  {
+   "id": "met-office-2027-calor",
+   "cat": "Ciencia y clima",
+   "region": "Mundo",
+   "titulo": "El servicio meteorológico británico prevé que dos mil veintisiete será el año más caluroso jamás registrado",
+   "resumen": "La Oficina Meteorológica del Reino Unido pronosticó que dos mil veintisiete será muy probablemente el año más cálido desde que hay registros, en mil ochocientos cincuenta, y por un margen amplio. Estima un grado coma setenta por encima del promedio preindustrial, con un rango de entre uno coma cincuenta y ocho y uno coma ochenta y dos. El récord actual es de dos mil veinticuatro, con uno coma cincuenta y cinco. La causa de fondo son los gases de efecto invernadero, potenciada por un fenómeno de El Niño que describe como el más fuerte jamás observado.",
+   "importa": "Sería el quinto año seguido al menos uno coma cuatro grados por encima del nivel preindustrial, lo que pone bajo presión las metas del Acuerdo de París y anticipa más olas de calor, sequías e inundaciones.",
+   "contexto": "El Niño debe su nombre a los pescadores peruanos, que notaban que el agua caliente llegaba a sus costas cerca de Navidad, y lo asociaron con el Niño Jesús. Es un calentamiento periódico del Pacífico que altera el clima de medio mundo: en Argentina suele traer más lluvias en el Litoral. Un detalle técnico: el límite de uno coma cinco grados del Acuerdo de París de dos mil quince se mide como promedio de muchos años, así que un año por encima no significa todavía haberlo cruzado.",
+   "fuentes": [
+    {
+     "n": "Met Office",
+     "u": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2027-heading-for-a-global-temperature-record"
+    },
+    {
+     "n": "STV News",
+     "u": "https://news.stv.tv/world/2027-set-to-be-hottest-year-on-record-says-met-office"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Lo importante es separar las dos causas. El Niño explica el salto de un año a otro, pero según la propia agencia, aun sin El Niño dos mil veintisiete estaría entre los más cálidos. El piso sube por los gases que emitimos."
+    },
+    {
+     "who": "B",
+     "text": "Y tiene costo económico concreto. Hoy mismo en Europa se habla de precios récord de la electricidad en días de niebla y sin viento. El clima ya no es solo un tema ambiental: es energía, seguros, cosechas y precios."
+    },
+    {
+     "who": "A",
+     "text": "Es un pronóstico, no un hecho consumado, pero el historial de estas previsiones anuales es bueno. Conviene tomarlo como una advertencia seria."
+    }
+   ]
+  }
+ ],
+ "breves": [
+  {
+   "titulo": "Estados Unidos, a horas del cierre del gobierno",
+   "texto": "El Senado no logró avanzar su paquete de financiación y votaría recién el viernes la prórroga de Diputados, cuando vence el plazo; los demócratas quieren limitar las operaciones ofensivas contra Irán y se habla de un puente de una semana.",
+   "fuente": {
+    "n": "The Boston Report",
+    "u": "https://thebostonreport.com/2026/12/10/government-shutdown-update-senate-house-stopgap"
+   }
+  },
+  {
+   "titulo": "Nvidia presenta su informe demorado y baja el sueldo de Jensen Huang a un dólar",
+   "texto": "El informe revela investigaciones de la Comisión de Valores, el Departamento de Justicia y el de Comercio sobre su director ejecutivo, ocho demandas de accionistas y fallas en los controles internos; Huang cobrará un dólar de salario base hasta dos mil veintiocho.",
+   "fuente": {
+    "n": "Benzinga",
+    "u": "https://www.benzinga.com/markets/tech/26/12/64020513/nvidias-delayed-10-q-is-in-control-lapses-eight-lawsuits-1-ceo-salary-and-more"
+   }
+  },
+  {
+   "titulo": "Navi Pillay recibe hoy en Oslo el Nobel de la Paz",
+   "texto": "La jurista sudafricana y ex alta comisionada de Naciones Unidas para los Derechos Humanos recibe el premio el mismo día en que, en Estocolmo, se entregan los demás Nobel.",
+   "fuente": {
+    "n": "Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/2026_Nobel_Peace_Prize"
+   }
+  },
+  {
+   "titulo": "Estados Unidos pide a las navieras más tránsito por Ormuz",
+   "texto": "En una reunión en Londres, funcionarios estadounidenses presionaron a navieras y comerciantes de petróleo para que crucen más barcos por el estrecho, sin ofrecer más protección militar, según la agencia Reuters.",
+   "fuente": {
+    "n": "Business Recorder, con Reuters",
+    "u": "https://www.brecorder.com/news/40453019/us-pushes-for-hormuz-traffic-increase-at-industry-meeting-sources-say"
+   }
+  },
+  {
+   "titulo": "Un modelo abierto ayuda a diagnosticar enfermedades raras",
+   "texto": "En un ensayo publicado en Nature Medicine, médicos que usaron el modelo de inteligencia artificial RaDaR acertaron veintiún puntos más que quienes solo buscaron en internet; los autores aclaran que es un asistente, no un reemplazo del médico.",
+   "fuente": {
+    "n": "Nature Medicine",
+    "u": "https://www.nature.com/articles/s41591-026-04765-0"
+   }
+  },
+  {
+   "titulo": "Exa, el buscador para agentes de inteligencia artificial, recauda quinientos millones",
+   "texto": "La empresa, que construye búsquedas pensadas para que las usen agentes y no personas, triplicó su valuación a siete mil millones de dólares en siete meses.",
+   "fuente": {
+    "n": "TechCrunch",
+    "u": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
+   }
+  }
+ ],
+ "cierre": [
+  {
+   "who": "A",
+   "text": "Mi recomendación para esta noche, pensando en Kaliningrado: 'Hacia la paz perpetua', de Immanuel Kant, escrito en mil setecientos noventa y cinco en la ciudad que hoy Rusia militariza. Es un ensayo breve, se lee en una noche, y propone algo que sigue vigente: que la paz no es una pausa entre guerras, sino algo que se construye con instituciones."
+  },
+  {
+   "who": "B",
+   "text": "Eso es todo por esta tarde. Mañana temprano, nueva edición. Buenas noches."
+  }
+ ]
+}
