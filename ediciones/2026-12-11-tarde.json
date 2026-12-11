@@ -1,0 +1,365 @@
+{
+ "fecha": "2026-12-11",
+ "hora": "18:36",
+ "turno": "tarde",
+ "hosts": {
+  "A": "Martina",
+  "B": "Tomás"
+ },
+ "titular": "Un coche bomba en Kyiv mata a un general, las bolsas europeas cierran una semana negra, Nvidia queda bajo investigación y MrBeast desata una pelea por el Coliseo",
+ "intro": [
+  {
+   "who": "A",
+   "text": "Buenas tardes. Es viernes once de diciembre y esto es La Mesa, edición de la tarde. Soy Martina."
+  },
+  {
+   "who": "B",
+   "text": "Y yo Tomás. Esta tarde: un coche bomba en el centro de Kyiv, una semana negra en las bolsas europeas con el petróleo en baja, Nvidia bajo la lupa de la justicia, y MrBeast filmando en el Coliseo."
+  }
+ ],
+ "notas": [
+  {
+   "id": "kyiv-coche-bomba-general",
+   "cat": "Europa",
+   "region": "Ucrania",
+   "titulo": "Un coche bomba en el centro de Kyiv mata a cuatro personas, entre ellas un general, después de una noche de misiles",
+   "resumen": "Un auto explotó este viernes en la calle Velyka Zhytomyrska, en pleno centro de Kyiv. Murieron cuatro personas y una mujer quedó herida, según el alcalde Vitali Klitschko. Medios ucranianos, citando fuentes no oficiales, identifican entre los muertos al general de brigada Serhii Sirchenko, subcomandante del Comando Operativo Norte, y a otros dos oficiales; las autoridades todavía no lo confirmaron. La fiscalía abrió una causa por acto terrorista. Horas antes, Rusia lanzó veintiocho misiles y más de ciento cincuenta drones contra Ucrania: el puente del Sur de Kyiv quedó dañado y la embajada de Estados Unidos cerró al público hasta el lunes.",
+   "importa": "Llega un día después de que Putin dijera que la guerra solo termina con todo el Donbás en manos rusas: mientras se habla de negociar, la presión militar y los ataques dentro de las ciudades siguen.",
+   "contexto": "Kyiv está partida en dos por el río Dniéper. En la orilla derecha, la más alta, nació hace más de mil años la Rus de Kiev, el primer gran Estado de los eslavos orientales; la orilla izquierda es sobre todo la ciudad moderna. Por eso los puentes son su sistema circulatorio, y dañarlos corta la vida diaria. Los atentados con explosivos contra militares se volvieron un rasgo de esta guerra en ambos bandos: en Moscú murieron así varios generales rusos.",
+   "fuentes": [
+    {
+     "n": "Euromaidan Press",
+     "u": "https://euromaidanpress.com/2026/12/11/car-blast-in-central-kyiv-kills-four-reportedly-including-a-brigadier-general/"
+    },
+    {
+     "n": "Meduza",
+     "u": "https://meduza.io/en/news/2026/12/11/car-bomb-in-kyiv-kills-senior-military-officers-including-ukrainian-brigadier-general-serhiy-sirchenko"
+    },
+    {
+     "n": "Interfax Ucrania",
+     "u": "https://en.interfax.com.ua/news/general/1250815.html"
+    },
+    {
+     "n": "Interfax Ucrania",
+     "u": "https://en.interfax.com.ua/news/general/1250659.html"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Lo primero es separar lo confirmado de lo que circula. Los cuatro muertos los confirmó el alcalde. Los nombres, incluido el del general Sirchenko, vienen de fuentes citadas por la prensa, y el vocero militar no los confirmó ni los desmintió. Para entender por qué Kyiv importa tanto, recomiendo Las puertas de Europa, del historiador Serhii Plokhy."
+    },
+    {
+     "who": "B",
+     "text": "Hay dos guerras superpuestas. La de los misiles golpea infraestructura: un puente cortado es tiempo, combustible y comercio perdido para una ciudad de millones de personas. La otra es la infiltración, más barata y difícil de frenar. La semana pasada, por otro coche bomba en Zhitómir, el servicio de seguridad detuvo a dos jóvenes que, según dijo, reclutó Rusia."
+    },
+    {
+     "who": "A",
+     "text": "Ojo con la atribución. El servicio de seguridad ucraniano lo enmarca en la política rusa de desestabilización, pero todavía no hay sospechosos públicos ni pruebas presentadas. Como hipótesis es razonable, porque hay antecedentes, pero por ahora es una acusación, no un hecho probado."
+    },
+    {
+     "who": "B",
+     "text": "Y el clima diplomático: Putin habló ayer de quedarse con todo el Donbás, y la embajada estadounidense pasó a teletrabajo sin explicar por qué. Cuando las embajadas se repliegan, gobiernos y mercados leen que nadie espera calma en el corto plazo."
+    }
+   ]
+  },
+  {
+   "id": "bolsas-europa-petroleo-semana",
+   "cat": "Economía",
+   "region": "Europa y Estados Unidos",
+   "titulo": "Actualización: Europa cierra una semana negra en la bolsa y el petróleo cae a su nivel más bajo desde agosto",
+   "resumen": "La ola de ventas que golpeó ayer a Wall Street y esta madrugada a Asia llegó hoy a Europa. El índice europeo Stoxx seiscientos cayó cerca de un dos por ciento, a su nivel más bajo en más de dos semanas, y va camino de perder más de un tres por ciento en la semana. Bancos y petroleras fueron los más castigados, y Milán estuvo entre las plazas que más cayeron. El petróleo Brent bajó alrededor de un cinco por ciento, hasta unos ochenta y seis dólares, por la expectativa de que la guerra con Irán termine antes. En Nueva York, a media mañana, los índices subían levemente.",
+   "importa": "Se suman tres miedos: dudas sobre cómo se financia la inteligencia artificial, una inflación estadounidense del tres coma siete por ciento anual y bancos centrales que suben tasas. Se espera que el Banco Central Europeo suba las suyas la semana próxima, y eso pega en hipotecas y deudas.",
+   "contexto": "El precio del petróleo incluye una prima de riesgo: un sobreprecio por el miedo a que una guerra corte el suministro, en este caso por el estrecho de Ormuz, por donde pasa una parte enorme del crudo mundial. Cuando la paz parece más cerca, esa prima se desinfla. Pasó algo parecido en enero de mil novecientos noventa y uno: cuando empezó la operación Tormenta del Desierto y quedó claro que los pozos sauditas estaban a salvo, el crudo tuvo una de las mayores caídas diarias de su historia.",
+   "fuentes": [
+    {
+     "n": "Reuters, vía Euronext",
+     "u": "https://live.euronext.com/en/financial-news/european-shares-hit-two-week-low-energy-and-banks-lead-selloff"
+    },
+    {
+     "n": "Associated Press, vía CP24",
+     "u": "https://www.cp24.com/news/money/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/"
+    },
+    {
+     "n": "TheStreet",
+     "u": "https://pro.thestreet.com/stock-market-today/2026-12-11"
+    },
+    {
+     "n": "24/7 Wall St.",
+     "u": "https://247wallst.com/investing/2026/12/11/stock-market-today-dow-sp-500-and-nasdaq-in-focus-heading-into-noon-trading/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "La paradoja del día: un petróleo más barato es buena noticia para la inflación, pero en la bolsa arrastra a las petroleras, que pesan mucho en los índices europeos. Y los bancos caen porque, con tasas más altas y una economía que se enfría, crece el riesgo de que algunos créditos no se paguen."
+    },
+    {
+     "who": "A",
+     "text": "Distingamos lo que sabemos de lo que el mercado apuesta. Lo que sabemos: Netanyahu salió del gobierno y la Cámara de Representantes votó contra la guerra. Lo que el mercado apuesta: que eso acorta el conflicto. Pero el partido de Eisenkot dijo esta semana que está abierto a nuevos ataques contra Irán, así que esa lectura puede ser prematura."
+    },
+    {
+     "who": "B",
+     "text": "Sobre las tasas: la Reserva Federal subió el miércoles un cuarto de punto, a una franja de entre cuatro y cuatro coma veinticinco por ciento, y anticipa más subas. Subir la tasa encarece el crédito para frenar los precios. El riesgo es pasarse y enfriar demasiado la economía: es lo que los economistas llaman un aterrizaje forzoso."
+    },
+    {
+     "who": "A",
+     "text": "Para Italia, que tiene una de las deudas públicas más altas de Europa, cada suba de tasas pesa doble, porque el Estado paga más intereses. No es casual que la bolsa de Milán esté entre las que más sufrieron hoy."
+    }
+   ]
+  },
+  {
+   "id": "nvidia-investigaciones-huang",
+   "cat": "Inteligencia artificial",
+   "region": "Estados Unidos",
+   "titulo": "Nvidia, la empresa que fabrica los chips de la inteligencia artificial, revela investigaciones federales y su jefe pide disculpas",
+   "resumen": "Nvidia presentó con demora su informe trimestral ante el regulador bursátil estadounidense y reveló que la investigan la Comisión de Bolsa y Valores, el Departamento de Justicia, el de Comercio y autoridades estatales, por temas ligados a clientes, controles de exportación y a su director, Jensen Huang. También admitió debilidades materiales en sus controles financieros internos. El jueves, en una entrevista a puertas cerradas con el comité de inteligencia de la Cámara de Representantes, Huang pidió disculpas por su mal juicio en temas de seguridad, en relación con un ejecutivo de la empresa Megaspeed sospechado de vínculos con China. La acción cayó más de un cinco por ciento ese día.",
+   "importa": "Sobre Nvidia descansa buena parte del auge de la inteligencia artificial y de las bolsas mundiales. Si su gobierno corporativo queda en duda, el golpe va mucho más allá de una sola empresa.",
+   "contexto": "La obligación de que las empresas que cotizan certifiquen sus controles financieros internos viene de la ley Sarbanes Oxley, aprobada en Estados Unidos en dos mil dos tras los escándalos contables de Enron y WorldCom. Y los controles de exportación de tecnología tienen larga historia: durante la Guerra Fría, Occidente creó un comité conocido como CoCom para impedir que el bloque soviético accediera a computadoras avanzadas. Hoy los chips de inteligencia artificial ocupan ese lugar estratégico frente a China.",
+   "fuentes": [
+    {
+     "n": "Comisión de Bolsa y Valores, informe trimestral de Nvidia",
+     "u": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+    },
+    {
+     "n": "Democracy Now",
+     "u": "https://www.democracynow.org/2026/12/11/headlines"
+    },
+    {
+     "n": "Just Security",
+     "u": "https://www.justsecurity.org/178219/early-edition-december-11-2026/"
+    },
+    {
+     "n": "South China Morning Post",
+     "u": "https://www.scmp.com/tech/big-tech/article/3376975/nvidia-crisis-deepens-material-weaknesses-financial-controls-emerge-delays-filing"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Una debilidad material no significa fraude. Significa que los controles no alcanzan para garantizar que los números sean confiables. Pero en una empresa de este tamaño es una señal seria. Los inversores pagan por Nvidia un precio altísimo basado en la confianza en su futuro, y la confianza es justamente lo que se resiente."
+    },
+    {
+     "who": "A",
+     "text": "Marquemos los límites: hay investigaciones abiertas, no acusaciones formales ni condenas. Según Democracy Now, el directorio le bajó el sueldo base a Huang a un dólar, pero es un dato que vimos en un solo medio. Y la sesión con los legisladores fue a puertas cerradas: conocemos versiones, no la transcripción completa."
+    },
+    {
+     "who": "B",
+     "text": "Lo más interesante es el cambio de negocio. Huang dijo que dejarán de vender chips directamente a intermediarios en el exterior y que, en cambio, alquilarán supercomputadoras ya armadas. Es pasar de vender un producto a vender un servicio, para controlar dónde terminan los chips. Menos ventas rápidas, más control."
+    },
+    {
+     "who": "A",
+     "text": "Para agencias de marketing y creadores que usan herramientas de inteligencia artificial, mañana no cambia nada. Pero toda la cadena depende de un proveedor casi único, y si los chips se encarecen o escasean, usar estos servicios puede costar más. Esa concentración es un riesgo que conviene tener en el radar."
+    }
+   ]
+  },
+  {
+   "id": "argentina-diputado-espanol-ezeiza",
+   "cat": "Argentina",
+   "region": "Argentina y España",
+   "titulo": "Argentina le negó la entrada a un diputado español que venía al encuentro del Grupo de Puebla",
+   "resumen": "Migraciones rechazó el jueves en el aeropuerto de Ezeiza el ingreso de Enrique Santiago, diputado español de Izquierda Unida y secretario general del Partido Comunista de España, y lo devolvió a Madrid. El acta oficial invoca la sospecha fundada de que era un falso turista. Santiago venía como invitado al undécimo encuentro del Grupo de Puebla, que se hace de viernes a domingo en La Rioja. En un video denunció que lo deportaron sin explicación pese a acreditarse como diputado, y su partido habló de una excusa arbitraria con motivos políticos. No encontramos una explicación pública del gobierno argentino ni una reacción oficial del gobierno español.",
+   "importa": "Toca la relación con España, que ya tuvo choques fuertes con el gobierno de Milei, y abre la discusión sobre cuándo un Estado puede negar la entrada a un legislador extranjero por motivos que suenan políticos.",
+   "contexto": "Todo Estado tiene la potestad soberana de decidir quién entra a su territorio, aunque el visitante no necesite visa, como los españoles en Argentina. Usar esa potestad contra un legislador extranjero es poco común y suele leerse como un mensaje político. El Grupo de Puebla nació en dos mil diecinueve en esa ciudad mexicana, como foro de dirigentes progresistas de América Latina y España. Y la relación entre Milei y el gobierno de Pedro Sánchez ya tuvo una crisis en dos mil veinticuatro, cuando España retiró a su embajadora en Buenos Aires.",
+   "fuentes": [
+    {
+     "n": "Perfil",
+     "u": "https://www.perfil.com/politica/migraciones-no-dejo-entrar-al-pais-a-un-diputado-espanol-que-venia-al-grupo-de-puebla-falso-turista-aOlcc1F1Clfs"
+    },
+    {
+     "n": "elDiario.es",
+     "u": "https://www.eldiario.es/politica/enrique-santiago-denuncia-deportacion-argentina-gobierno-milei_1_13729047.html"
+    },
+    {
+     "n": "Prensa Latina",
+     "u": "https://www.prensa-latina.cu/2026/12/11/gobierno-argentino-expulsa-a-parlamentario-espanol/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Desde el derecho, el rechazo en frontera es una facultad del Estado, y la figura de falso turista existe para quien entra como turista pero viene a hacer otra actividad. Ahora, participar en un congreso político, ¿es turismo o no? Esa ambigüedad es lo que permite usar la norma con criterio político, y eso es lo que se discute."
+    },
+    {
+     "who": "A",
+     "text": "Separemos versiones. Del lado de Santiago tenemos su video y el comunicado de su partido, que hablan de autoritarismo. Del lado argentino solo tenemos el acta de Migraciones, que no menciona el encuentro ni su condición de diputado. Falta la explicación del gobierno, y sin ella no podemos afirmar cuál fue el motivo real."
+    },
+    {
+     "who": "B",
+     "text": "En términos de costo y beneficio, la jugada puede salir mal. Un diputado deportado se vuelve noticia y le da al encuentro de La Rioja una visibilidad que quizás no tenía. Es el llamado efecto Streisand: intentar frenar algo y terminar amplificándolo."
+    },
+    {
+     "who": "A",
+     "text": "Habrá que ver si Madrid pide explicaciones. Mientras tanto, Milei pasó el día en Mar del Plata inaugurando un centro de capacitación laboral, con un tono que ya suena a campaña para dos mil veintisiete."
+    }
+   ]
+  },
+  {
+   "id": "meta-whatsapp-asistentes-rivales",
+   "cat": "Inteligencia artificial",
+   "region": "Reino Unido",
+   "titulo": "El Reino Unido investiga a Meta por cerrarle WhatsApp a los asistentes de inteligencia artificial rivales",
+   "resumen": "La autoridad británica de competencia abrió esta semana una investigación para determinar si Meta abusa de su posición dominante al limitar el uso de asistentes y agentes de inteligencia artificial de otras empresas dentro de WhatsApp. El regulador evalúa medidas provisorias para que esos servicios puedan seguir funcionando mientras dure el caso, aunque todavía no decidió ni encontró ninguna infracción. Meta lanzó su propio agente, llamado Muse, en el Reino Unido a fines de noviembre. La Comisión Europea ya le había ordenado en junio restablecer el acceso de los asistentes rivales en WhatsApp.",
+   "importa": "WhatsApp es el canal de mensajería de miles de millones de personas y de muchísimos negocios. Quien decida qué asistentes funcionan ahí controla una puerta de entrada clave a los clientes.",
+   "contexto": "Abusar de una posición dominante no es lo mismo que ser grande: es usar ese tamaño para cerrarles el paso a los competidores. El caso clásico en Europa fue Microsoft: en dos mil cuatro la Comisión Europea la multó con casi quinientos millones de euros por atar su reproductor multimedia a Windows. La lógica es la misma: el dueño de una plataforma no debería favorecer sus propios productos dentro de ella.",
+   "fuentes": [
+    {
+     "n": "Autoridad de Competencia y Mercados del Reino Unido",
+     "u": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"
+    },
+    {
+     "n": "Euronews",
+     "u": "https://www.euronews.com/2026/12/09/uk-launches-investigation-into-metas-ai-dominance-on-whatsapp"
+    },
+    {
+     "n": "Associated Press, vía WTOP",
+     "u": "https://wtop.com/europe/2026/06/eu-orders-meta-to-restore-whatsapp-access-for-rival-ai-chatbots/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "En economía esto se llama guardián de acceso: una plataforma tan grande que todos necesitan pasar por ella. Si Meta deja entrar solo a su agente, se queda con todo el valor. Si se la obliga a abrir, la competencia baja precios y mejora la calidad. El costo para Meta es perder la exclusividad en un negocio que recién empieza."
+    },
+    {
+     "who": "A",
+     "text": "El matiz importa: el regulador dice que está inclinado a imponer medidas, pero no hay ninguna conclusión de que Meta haya violado la ley. Meta puede argumentar razones de seguridad o de privacidad de los usuarios, y eso también hay que escucharlo antes de juzgar."
+    },
+    {
+     "who": "B",
+     "text": "Para el marketing esto es muy concreto. Muchas marcas atienden ventas y consultas por WhatsApp. Si mañana solo funciona el asistente de Meta, la empresa queda atada a sus reglas y a sus precios. Si hay apertura, cada marca podrá elegir el agente que más le convenga. La lección: no construir toda la estrategia sobre un canal que controla otro."
+    },
+    {
+     "who": "A",
+     "text": "Y para los creadores la enseñanza es parecida: las plataformas cambian las reglas sin avisar. Diversificar canales y tener una comunidad propia, por ejemplo una lista de correo, sigue siendo el mejor seguro."
+    }
+   ]
+  },
+  {
+   "id": "mrbeast-coliseo-roma",
+   "cat": "Cultura",
+   "region": "Italia",
+   "titulo": "MrBeast filmó en el Coliseo y desató una pelea entre el municipio de Roma y el Ministerio de Cultura",
+   "resumen": "El youtuber estadounidense MrBeast grabó en el Coliseo la final de la tercera temporada de su programa de competencia Beast Games, que se estrena el dieciséis de diciembre en Prime Video. El responsable de Cultura de la ciudad de Roma, Massimiliano Smeriglio, dijo que el municipio se enteró recién el jueves y que le sorprendió no haber sido consultado. El Ministerio de Cultura, que administra el monumento, defendió la grabación como expresión de la cultura popular global y no como actividad comercial, y dijo que aportó otros dos millones de euros para un nuevo museo. El director del parque arqueológico aseguró que se filmó de noche, en verano, sin afectar a los visitantes.",
+   "importa": "Plantea una pregunta que atraviesa a Italia: cómo financiar un patrimonio enorme sin convertir sus monumentos en escenografía de marcas. Y muestra el peso que hoy tienen los creadores de contenido frente a las instituciones.",
+   "contexto": "El Coliseo, en realidad Anfiteatro Flavio, empezó a construirse bajo el emperador Vespasiano y lo inauguró su hijo Tito en el año ochenta con cien días de juegos. Fue pensado como espectáculo de masas: el poeta Juvenal se burlaba de que el pueblo romano solo pedía pan y circo. En las últimas décadas el monumento recibió fondos privados, como la restauración pagada por la empresa Tod's, y hoy tiene un acuerdo de patrocinio con Airbnb para recrear combates de gladiadores.",
+   "fuentes": [
+    {
+     "n": "Associated Press, vía CP24",
+     "u": "https://cp24.com/news/entertainment/2026/12/11/decision-to-film-mrbeast-reality-competition-in-colosseum-sparks-feud-in-rome"
+    },
+    {
+     "n": "Associated Press, vía CTV News",
+     "u": "https://www.ctvnews.ca/entertainment/article/decision-to-film-mrbeast-reality-competition-in-colosseum-sparks-feud-in-rome/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Hay una ironía histórica: el Coliseo nació como un enorme programa de competencia del poder imperial, con premios, castigos y un público masivo. MrBeast, en algún sentido, lo devuelve a su función original. La diferencia es que antes el espectáculo lo organizaba el Estado, y ahora lo organiza una plataforma privada."
+    },
+    {
+     "who": "B",
+     "text": "Mirémoslo en números. Mantener el patrimonio italiano cuesta muchísimo y el presupuesto público no alcanza. Dos millones de euros por una filmación nocturna es dinero real. El riesgo es otro: que la marca Coliseo, construida durante casi dos mil años, se alquile barata y sin reglas claras."
+    },
+    {
+     "who": "A",
+     "text": "La pelea también es política: el municipio y el gobierno nacional son de signos opuestos, y eso tiñe las declaraciones. Además, la nota de la agencia no detalla quién firmó el permiso ni si hubo un pago directo por usar el monumento, así que hay preguntas abiertas."
+    },
+    {
+     "who": "B",
+     "text": "Para el marketing y los creadores es un caso de manual: el escenario es el mensaje, y un lugar icónico multiplica el alcance. Pero también muestra el riesgo reputacional: si la comunidad local siente que se usó su patrimonio sin consultarla, la marca paga el costo. Sumar a todos los actores también es parte de la estrategia."
+    }
+   ]
+  },
+  {
+   "id": "guggenheim-abu-dabi-abre",
+   "cat": "Cultura",
+   "region": "Emiratos Árabes Unidos",
+   "titulo": "Abre el Guggenheim de Abu Dabi, diseñado por Frank Gehry, casi veinte años después de anunciado",
+   "resumen": "El museo Guggenheim de Abu Dabi abre hoy al público en el distrito cultural de la isla de Saadiyat. Lo diseñó el fallecido arquitecto Frank Gehry, autor del Guggenheim de Bilbao, y tiene once mil seiscientos metros cuadrados de galerías. Su colección, que se arma desde dos mil nueve, reúne a más de quinientos artistas de más de ochenta países, ordenados por temas y no por cronología. Hay obras de Anish Kapoor, Louise Bourgeois, Mark Rothko, Jean-Michel Basquiat y del pionero emiratí Hassan Sharif. El proyecto se anunció en dos mil seis.",
+   "importa": "Es una pieza central de la estrategia de los Emiratos para usar la cultura como poder blando y diversificar una economía que dependió del petróleo. Y confirma que el mapa del arte contemporáneo ya no gira solo alrededor de Nueva York, Londres y París.",
+   "contexto": "En mil novecientos noventa y siete, el Guggenheim de Gehry transformó Bilbao, una ciudad industrial en crisis, en destino turístico mundial; desde entonces se habla del efecto Bilbao. Abu Dabi quiso repetir la fórmula a escala de país: en la misma isla abrió en dos mil diecisiete el Louvre Abu Dabi, del arquitecto Jean Nouvel. La idea de que el arte da prestigio al poder político es antigua: los Médici lo hicieron en la Florencia del Renacimiento.",
+   "fuentes": [
+    {
+     "n": "The National",
+     "u": "https://www.thenationalnews.com/arts-culture/2026/12/10/inside-guggenheim-abu-dhabi-a-museum-nearly-two-decades-in-the-making/"
+    },
+    {
+     "n": "Departamento de Cultura y Turismo de Abu Dabi, vía PR Newswire",
+     "u": "https://www.prnewswire.co.uk/news-releases/department-of-culture-and-tourism--abu-dhabi-announces-11-december-2026-opening-of-guggenheim-abu-dhabi-302836424.html"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Me interesa que la colección se ordene por temas, como retratos, lenguaje o materiales, y no siguiendo la historia del arte occidental. Eso permite poner a un artista árabe o africano a la misma altura que Rothko. Es una manera de discutir quién escribe el canon, es decir, la lista de lo que se considera arte importante."
+    },
+    {
+     "who": "B",
+     "text": "El cálculo económico es claro: los Emiratos se preparan para un mundo con menos petróleo, y el turismo cultural es una apuesta. Bilbao demostró que un edificio puede cambiar la economía de una ciudad. Pero no siempre funciona: hay muchos museos espectaculares que no lograron atraer al público prometido."
+    },
+    {
+     "who": "A",
+     "text": "También hay que recordar la crítica. Durante años, artistas agrupados en la campaña Gulf Labor denunciaron las condiciones de los trabajadores migrantes en las obras de la isla de Saadiyat y llamaron a boicotear este museo. Las autoridades sostienen que mejoraron las normas laborales; las organizaciones de derechos humanos siguieron reclamando."
+    },
+    {
+     "who": "B",
+     "text": "Y un dato de marketing: Guggenheim es una marca global que se asocia con un gobierno, igual que el Louvre en la misma isla. Es el modelo de franquicia aplicado a la cultura. El nombre atrae visitantes, pero también obliga a cuidar la reputación de las dos partes."
+    }
+   ]
+  }
+ ],
+ "breves": [
+  {
+   "titulo": "Xi Jinping irá a la cumbre del Grupo de los Veinte en Miami y la Unión Europea busca reunirse con él",
+   "texto": "Xi Jinping asistirá la semana próxima a la cumbre del Grupo de los Veinte en Miami, donde volverá a ver a Trump. Según el South China Morning Post, Ursula von der Leyen y António Costa buscan reunirse con él al margen de la cumbre, aunque todavía no está confirmado.",
+   "fuente": {
+    "n": "South China Morning Post",
+    "u": "https://www.scmp.com/news/china/article/3377483/eu-leaders-aim-meet-chinas-xi-jinping-g20-miami"
+   }
+  },
+  {
+   "titulo": "Un proyecto en Estados Unidos quiere registrar a quien descargue modelos de inteligencia artificial de países rivales",
+   "texto": "Los legisladores Josh Gottheimer y John Moolenaar presentaron el proyecto TRACE, que obligaría a plataformas como Hugging Face o GitHub a registrar a quienes suban o bajen ciertos modelos y herramientas de China, Irán o Corea del Norte. Por ahora es solo una propuesta.",
+   "fuente": {
+    "n": "Oficina del representante Josh Gottheimer",
+    "u": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools"
+   }
+  },
+  {
+   "titulo": "Google DeepMind publica más de ciento cincuenta millones de predicciones sobre el cableado interno de la célula",
+   "texto": "Junto con el Instituto Europeo de Bioinformática, Google DeepMind liberó predicciones sobre qué enzimas, llamadas quinasas, actúan sobre cada proteína en seis especies, incluido el ser humano. Son gratuitas para la investigación sin fines comerciales.",
+   "fuente": {
+    "n": "Google DeepMind",
+    "u": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+   }
+  },
+  {
+   "titulo": "Milei mantiene su alineamiento con Israel tras la salida de Netanyahu",
+   "texto": "La Cancillería saludó a las nuevas autoridades israelíes y el embajador Axel Wahnish dijo que la relación va más allá de los líderes; Milei podría hacer en dos mil veintisiete su cuarta visita oficial a Israel.",
+   "fuente": {
+    "n": "Voces Críticas",
+    "u": "https://www.vocescriticas.com/noticias/2026/12/11/230211-javier-milei-mantendra-su-alineamiento-con-israel-tras-la-llegada-de-gadi-eisenkot-al-poder"
+   }
+  },
+  {
+   "titulo": "Canadá crea su primer servicio de inteligencia exterior",
+   "texto": "El primer ministro Mark Carney anunció el jueves la creación de un servicio de espionaje en el exterior, algo que Canadá nunca tuvo; la ley correspondiente se presentará el año próximo.",
+   "fuente": {
+    "n": "Just Security",
+    "u": "https://www.justsecurity.org/178219/early-edition-december-11-2026/"
+   }
+  }
+ ],
+ "cierre": [
+  {
+   "who": "A",
+   "text": "Mi recomendación para esta noche: SPQR, de la historiadora británica Mary Beard, una historia de la antigua Roma escrita con rigor y con humor. Sirve para entender por qué el Coliseo fue, desde el principio, una máquina de espectáculo y de poder, y por qué la pelea de hoy tiene casi dos mil años."
+  },
+  {
+   "who": "B",
+   "text": "Eso es todo por esta tarde. Mañana temprano, nueva edición. Buenas noches."
+  }
+ ]
+}
