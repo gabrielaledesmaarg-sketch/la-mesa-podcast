@@ -1,0 +1,525 @@
+{
+  "fecha": "2026-12-11",
+  "hora": "07:00",
+  "turno": "mañana",
+  "hosts": {
+    "A": "Martina",
+    "B": "Tomás"
+  },
+  "titular": "Eisenkot jura como primer ministro de Israel, Putin exige todo el Donbás antes de negociar, la caída de las bolsas llega a Asia y Time elige a Dario Amodei como persona del año",
+  "intro": [
+    {
+      "who": "A",
+      "text": "Buen día. Es viernes once de diciembre y esto es La Mesa. Soy Martina."
+    },
+    {
+      "who": "B",
+      "text": "Y yo Tomás. Hoy: Israel ya tiene nuevo primer ministro después de casi veinte años de Netanyahu, Putin dice que la guerra sigue hasta quedarse con todo el Donbás, el miedo por la financiación de la inteligencia artificial golpea a Wall Street y a Asia, y la revista Time elige al jefe de Anthropic como persona del año."
+    }
+  ],
+  "notas": [
+    {
+      "id": "israel-eisenkot-jura",
+      "cat": "Medio Oriente",
+      "region": "Israel",
+      "titulo": "Gadi Eisenkot jura como primer ministro de Israel y termina la era Netanyahu",
+      "resumen": "El Parlamento israelí aprobó anoche el nuevo gobierno por cincuenta y ocho votos contra cincuenta, con once abstenciones y una ausencia. Gadi Eisenkot, exjefe del ejército, de sesenta y seis años, juró como primer ministro al frente de un gobierno de minoría que reúne a partidos de centro, derecha, izquierda y ultraortodoxos, con apoyo externo del partido árabe Raam. Avigdor Lieberman será ministro de Defensa, Yair Lapid canciller y Yair Golan reemplaza a Itamar Ben Gvir en Seguridad Nacional. Netanyahu y casi todo su bloque se retiraron antes de la jura; calificó al gobierno de peligroso y prometió derribarlo pronto.",
+      "importa": "Cambia el liderazgo de Israel en medio de las guerras con Hamás e Irán, pero con una mayoría muy frágil que depende de socios que piensan muy distinto.",
+      "contexto": "Eisenkot sigue una tradición israelí: los exjefes del Estado Mayor que llegan a primer ministro, como Isaac Rabin en mil novecientos setenta y cuatro y Ehud Barak en mil novecientos noventa y nueve. Su hijo Gal murió combatiendo en Gaza, y eso marca su perfil público. El Parlamento israelí tiene ciento veinte bancas y casi nunca un partido gobernó solo, por eso las coaliciones son tan heterogéneas. Netanyahu sumó unos diecinueve años en el cargo, más que cualquier otro primer ministro, incluido David Ben Gurión.",
+      "fuentes": [
+        {
+          "n": "The Times of Israel",
+          "u": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era"
+        },
+        {
+          "n": "Al Jazeera",
+          "u": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+        },
+        {
+          "n": "NBC News",
+          "u": "https://www.nbcnews.com/world/middle-east/gadi-eisenkot-key-vote-israels-new-leader-netanyahu-rcna612331"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Lo que me llama la atención es el programa: una comisión estatal para investigar el siete de octubre, el servicio militar para los ultraortodoxos y límites al mandato del primer ministro. Son temas que tocan la identidad misma del país, el viejo equilibrio entre Estado judío y Estado democrático."
+        },
+        {
+          "who": "B",
+          "text": "Pero hay que separar las promesas de la aritmética. Cincuenta y ocho votos no son mayoría absoluta, que es sesenta y uno. El gobierno sobrevive porque una parte de los ultraortodoxos y los árabes de Raam lo apoyan desde afuera. Cualquiera de ellos puede bajarle el pulgar en la primera ley difícil."
+        },
+        {
+          "who": "A",
+          "text": "Y sobre Gaza no hay un giro de fondo. Eisenkot dijo que dos Estados para dos pueblos sería un error y que los frentes de guerra siguen abiertos. Hamás respondió que nada cambia. El Ministerio de Salud de Gaza, que depende de Hamás, habla de más de setenta y cuatro mil muertos."
+        },
+        {
+          "who": "B",
+          "text": "En lo internacional, Trump lo llamó y dijo que cree que será excelente. Para Washington es un interlocutor más previsible. La pregunta es cuánto dura: Netanyahu prometió volver y sigue enfrentando tres causas por fraude, soborno y abuso de confianza."
+        }
+      ]
+    },
+    {
+      "id": "putin-conferencia-donbas",
+      "cat": "Europa",
+      "region": "Rusia y Ucrania",
+      "titulo": "Putin dice que la guerra solo termina cuando Rusia tome todo el Donbás",
+      "resumen": "En su conferencia anual de fin de año, de unas cuatro horas, Vladímir Putin afirmó que la toma completa del Donbás es inevitable y que solo después se podrá hablar seriamente de un acuerdo. Dijo que Rusia ganó unos ocho mil cien kilómetros cuadrados este año y que la guerra podría terminar en pocos meses si Occidente dejara de ayudar a Ucrania. Advirtió sobre supuestos planes europeos contra Kaliningrado, basados en una transcripción de origen dudoso. Por su parte, el secretario de Estado Marco Rubio llamó desagradecido a Zelenski, después de que el presidente ucraniano sugiriera que Washington no quiere que Ucrania gane.",
+      "importa": "Las condiciones de Moscú no se mueven y la relación entre Kiev y Washington atraviesa su peor momento, justo antes de la cumbre del Grupo de los Veinte en Miami.",
+      "contexto": "Donbás es la abreviatura de cuenca del Donets, una región de carbón y acero que fue el corazón industrial del Imperio ruso y luego de la Unión Soviética. La ciudad de Donetsk nació en mil ochocientos sesenta y nueve alrededor de la fábrica del industrial galés John Hughes, y por eso se llamó Yúzovka. Desde dos mil catorce es el centro de la guerra. Las cifras de territorio que da Putin no están verificadas: según estimaciones independientes citadas por la prensa, Ucrania todavía controla alrededor de una quinta parte de la región de Donetsk.",
+      "fuentes": [
+        {
+          "n": "The Moscow Times",
+          "u": "https://www.themoscowtimes.com/2026/12/10/putin-doubles-down-on-ukraine-war-demands-in-annual-press-conference-a812500"
+        },
+        {
+          "n": "ABC News",
+          "u": "https://abcnews.com/International/putin-hold-annual-press-conference-ukraine-war-topics/story?id=138782845"
+        },
+        {
+          "n": "The Kyiv Independent",
+          "u": "https://kyivindependent.com/rubio-calls-zelensky-ungrateful-for-questioning-trumps-g20-snub/"
+        },
+        {
+          "n": "Euronews",
+          "u": "https://www.euronews.com/2026/12/10/europe-tonight-eu-budget-talks-delayed-transatlantic-war-of-words-over-ukraine-and-a-pivot"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "Conviene leer esta conferencia como un mensaje de negociación. Putin pone el precio en el máximo: todo el Donbás, sin alto el fuego en la línea actual. Además, ni mencionó las conversaciones con mediación de Estados Unidos. Eso sugiere que hoy no ve incentivos para ceder."
+        },
+        {
+          "who": "A",
+          "text": "Y hay un detalle que no es menor: el formato. Desde dos mil uno, la línea directa con Putin es un ritual televisado, casi una puesta en escena del poder. Para entender de dónde viene esta guerra, recomiendo Las puertas de Europa, del historiador Serhii Plokhy, una historia de Ucrania muy clara."
+        },
+        {
+          "who": "B",
+          "text": "En economía, Putin habló de una economía estable, pero reconoció problemas. Los drones ucranianos sobre refinerías generan faltantes de combustible. Una economía de guerra puede crecer un tiempo gastando en armas, pero eso no es bienestar: es producción que se destruye en el frente."
+        },
+        {
+          "who": "A",
+          "text": "Lo de Rubio y Zelenski también es un dato. Cuando un aliado acusa públicamente de ingratitud, cambia el tono de toda la relación. Lo que no está claro es si es un enojo pasajero o un cambio real de política. Por ahora son palabras, no decisiones."
+        }
+      ]
+    },
+    {
+      "id": "bolsas-caida-asia-fed",
+      "cat": "Economía",
+      "region": "Estados Unidos y Asia",
+      "titulo": "La caída de Wall Street por las dudas sobre la inteligencia artificial llega a Asia",
+      "resumen": "Las bolsas de Nueva York cayeron ayer cerca de un tres por ciento, una de las peores jornadas del año. El disparador fue un aviso de Nvidia: sus socios de centros de datos tienen problemas para conseguir financiación, terrenos y energía, y Nscale frenó un proyecto en Virginia Occidental. Nvidia bajó alrededor de un cinco por ciento. A eso se sumó la Reserva Federal, que el miércoles subió la tasa un cuarto de punto, a un rango de entre cuatro y cuatro coma veinticinco por ciento, y anticipó más subas. Esta mañana, la bolsa de Corea del Sur cayó más de un cuatro por ciento.",
+      "importa": "Si el dinero para construir la infraestructura de la inteligencia artificial se encarece justo cuando suben las tasas, el motor de la bolsa de los últimos años puede frenarse.",
+      "contexto": "Las acciones tecnológicas se valúan por las ganancias que se esperan a futuro. Cuando sube la tasa de interés, ese dinero futuro vale menos hoy, y por eso son las que más sufren. No es la primera vez que una revolución tecnológica genera una burbuja de inversión: pasó con los ferrocarriles en Gran Bretaña en la década de mil ochocientos cuarenta y con internet en el año dos mil, cuando el índice Nasdaq perdió casi cuatro quintas partes de su valor en dos años. En ambos casos la tecnología sobrevivió, pero muchos inversores no.",
+      "fuentes": [
+        {
+          "n": "Reuters vía GV Wire",
+          "u": "https://gvwire.com/2026/12/10/wall-street-tumbles-almost-3-as-ai-fears-jolt-tech-more-rate-hikes-seen/"
+        },
+        {
+          "n": "Fox Business",
+          "u": "https://www.foxbusiness.com/markets/stocks-12-10-2026"
+        },
+        {
+          "n": "J.P. Morgan Chase",
+          "u": "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points"
+        },
+        {
+          "n": "SBS News",
+          "u": "https://news.sbs.co.kr/english/article.do?news_id=N1008888655"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "Hay dos fuerzas juntas. Una es la tasa: la inflación en Estados Unidos sigue alta y la Reserva Federal, con Kevin Warsh, va a contramano de lo que pide Trump, que llamó a su política una locura. La otra es el crédito: construir centros de datos cuesta fortunas y alguien tiene que prestar ese dinero."
+        },
+        {
+          "who": "A",
+          "text": "Me interesa la palabra burbuja, porque se usa con ligereza. En la fiebre ferroviaria inglesa quebraron muchos inversores, pero las vías quedaron y transformaron el país. La pregunta no es si la tecnología es real, sino si los precios de hoy ya descuentan un futuro demasiado optimista."
+        },
+        {
+          "who": "B",
+          "text": "Exacto, y hay que ser prudentes: un día malo no es un derrumbe. Bancos como Morgan Stanley y Barclays ahora esperan al menos dos subas de tasas el año que viene. Si se confirma, el costo de financiar proyectos largos sube, y eso pega primero en las empresas más endeudadas."
+        },
+        {
+          "who": "A",
+          "text": "Y para quien vive en Europa, como muchos de nuestros oyentes, conviene mirar el contagio. Asia ya lo sintió esta mañana. Veremos cómo abren Milán, Fráncfort y París, y si el Banco Central Europeo, que tiene otra inflación, sigue un camino distinto."
+        }
+      ]
+    },
+    {
+      "id": "time-amodei-persona-del-ano",
+      "cat": "Inteligencia artificial",
+      "region": "Estados Unidos",
+      "titulo": "La revista Time elige a Dario Amodei, jefe de Anthropic, como persona del año",
+      "resumen": "La revista Time nombró ayer a Dario Amodei, cofundador y director ejecutivo de Anthropic, como su persona del año dos mil veintiséis. Anthropic es la empresa que desarrolla a Claude, uno de los principales modelos de inteligencia artificial del mundo. El año pasado Time había elegido de forma colectiva a los arquitectos de la inteligencia artificial. La elección fue confirmada por la propia revista y por varios medios estadounidenses.",
+      "importa": "Por segundo año seguido, la revista más asociada a este título pone a la inteligencia artificial en el centro del año, ahora en una persona y una empresa concreta.",
+      "contexto": "La tradición empezó en mil novecientos veintisiete con el aviador Charles Lindbergh, como hombre del año, y recién en mil novecientos noventa y nueve pasó a llamarse persona del año. El título premia la influencia, no la virtud: Time eligió a Hitler en mil novecientos treinta y ocho y a Stalin dos veces. En mil novecientos ochenta y dos la revista eligió por primera vez a una máquina: la computadora personal.",
+      "fuentes": [
+        {
+          "n": "Time",
+          "u": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/"
+        },
+        {
+          "n": "ABC News",
+          "u": "https://abcnews.com/US/anthropics-dario-amodei-named-times-2026-person-year/story?id=138815382"
+        },
+        {
+          "n": "The Hollywood Reporter",
+          "u": "https://www.hollywoodreporter.com/news/general-news/time-2026-person-of-the-year-anthropic-ceo-dario-amodei-1236773743/"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Lo primero que hay que aclarar es qué significa este título. No es un premio a la bondad, es un reconocimiento a quién marcó el año, para bien o para mal. Por eso sirve como termómetro cultural: nos dice dónde cree una gran revista que está el poder."
+        },
+        {
+          "who": "B",
+          "text": "En términos de negocio, el mensaje es fuerte. Las empresas de inteligencia artificial compiten por clientes, talento e inversores, y la reputación pesa. Pero ojo: el mismo día que salió la tapa, las bolsas castigaron al sector por dudas sobre la financiación. El prestigio no paga centros de datos."
+        },
+        {
+          "who": "A",
+          "text": "Y hay una tensión de fondo. Amodei construyó su perfil público advirtiendo sobre los riesgos de la tecnología que él mismo desarrolla. Es una paradoja vieja: pensemos en los científicos del proyecto Manhattan que después pidieron controlar la bomba. Los críticos dicen que ese discurso también es una estrategia."
+        },
+        {
+          "who": "B",
+          "text": "Una aclaración de transparencia para quien nos escucha: esta mesa se arma con herramientas de inteligencia artificial, entre ellas Claude, de Anthropic. Por eso preferimos quedarnos en los hechos: la elección está confirmada y las razones de la revista están en su propio artículo, que vale la pena leer completo."
+        }
+      ]
+    },
+    {
+      "id": "ue-presupuesto-cumbre-suspendida",
+      "cat": "Europa",
+      "region": "Unión Europea",
+      "titulo": "La política española frena las negociaciones del presupuesto europeo hasta enero",
+      "resumen": "El presidente del Consejo Europeo, António Costa, canceló la cumbre del diecisiete y dieciocho de diciembre que debía cerrar el próximo presupuesto plurianual de la Unión. Lo hizo después de una carta de Pedro Sánchez: su gobierno está en funciones tras perder las elecciones y dice que no tiene mandato para comprometer a España. Su sucesor, Alberto Núñez Feijóo, todavía tiene que formar coalición con la extrema derecha y asumiría a principios de enero. Las negociaciones vuelven en la segunda mitad de enero; según Euronews, la italiana Giorgia Meloni y el neerlandés Rob Jetten se mostraron poco comprometidos con el plazo.",
+      "importa": "Es el presupuesto que reparte durante siete años cientos de miles de millones para el campo, las regiones, la energía y la defensa, e Italia es uno de los países que más se juega en esos fondos.",
+      "contexto": "Los presupuestos de siete años nacieron en mil novecientos ochenta y ocho con Jacques Delors, para terminar con las peleas anuales por el dinero. Necesitan unanimidad de los veintisiete países, así que un solo gobierno puede trabar todo. Un gobierno en funciones, en la tradición parlamentaria española, solo puede ocuparse de la gestión ordinaria. El nuevo marco empieza en dos mil veintiocho.",
+      "fuentes": [
+        {
+          "n": "Euronews",
+          "u": "https://www.euronews.com/2026/12/10/brussels-stunned-as-toxic-spanish-politics-derail-eu-budget-talks"
+        },
+        {
+          "n": "Euronews",
+          "u": "https://www.euronews.com/2026/12/10/europe-tonight-eu-budget-talks-delayed-transatlantic-war-of-words-over-ukraine-and-a-pivot"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "Para entender el dinero: este presupuesto es como el contrato de alquiler de la Unión por siete años. Define cuánto pone cada país y cuánto recibe. Italia es contribuyente neta, pero recibe mucho en fondos para el sur y para el campo. Cada coma del texto vale miles de millones."
+        },
+        {
+          "who": "A",
+          "text": "Lo interesante es cómo la política nacional entra en Bruselas. Un cambio de gobierno en Madrid paraliza a veintisiete países. Es el precio de la unanimidad, que protege la soberanía de cada Estado pero vuelve lenta a la Unión. Es un debate tan viejo como el propio proyecto europeo."
+        },
+        {
+          "who": "B",
+          "text": "Un diplomático citado por Euronews dijo que en enero será más difícil, no más fácil. Hay que tomarlo como opinión, no como hecho. Pero es lógico: en abril hay elecciones presidenciales en Francia, y nadie quiere cerrar un acuerdo impopular en plena campaña."
+        },
+        {
+          "who": "A",
+          "text": "Y hay quien sospecha que el plazo de diciembre era artificial. Si es así, la demora no es grave. Si no lo es, Europa llega a la cumbre de enero con un nuevo gobierno español que todavía no se sabe qué posición va a tener."
+        }
+      ]
+    },
+    {
+      "id": "gemini-agente-minis",
+      "cat": "Inteligencia artificial",
+      "region": "Global",
+      "titulo": "Google lanza su agente Gemini para empresas y los minis, asistentes que trabajan como compañeros de equipo",
+      "resumen": "Google empezó a lanzar en su paquete de oficina Workspace el agente Gemini, que recibe un objetivo general y ejecuta tareas de varios pasos en Gmail, Documentos, Drive, Hojas de cálculo y Chat, incluso con la computadora apagada. Llega primero a nuevos clientes de los planes Business y en las próximas semanas al resto de las empresas. También presentó los minis: asistentes personalizados para una función o un proyecto. Los minis de equipo tienen su propia cuenta, correo, Drive y calendario. Además, el agente permite usar modelos de Anthropic y, según distintos medios, pronto o ya, también de OpenAI.",
+      "importa": "La competencia entre gigantes ya no es por el mejor chat, sino por el agente que se queda adentro de la oficina de cada empresa.",
+      "contexto": "La idea de delegar tareas en un asistente automático no es nueva: Microsoft lo intentó en los años noventa con Clippy, el clip de Office, que terminó siendo una broma. La diferencia hoy es que estos sistemas pueden actuar en varias aplicaciones a la vez. Los medios especializados no coinciden en algunos detalles, como el orden de lanzamiento de los minis y la fecha de los modelos de OpenAI.",
+      "fuentes": [
+        {
+          "n": "9to5Google",
+          "u": "https://9to5google.com/2026/12/09/gemini-agent-google-workspace/"
+        },
+        {
+          "n": "Android Central",
+          "u": "https://www.androidcentral.com/apps-software/ai/googles-new-gemini-minis-can-work-alongside-your-team"
+        },
+        {
+          "n": "Android Headlines",
+          "u": "https://www.androidheadlines.com/2026/12/google-workspace-gemini-agent-minis-rollout.html"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "Lo económico está en un detalle: Google deja elegir modelos de la competencia dentro de su propio agente. Es la lógica del centro comercial: no importa qué marca compres, mientras compres en mi edificio. Google apuesta a ser la plataforma donde trabajan los agentes, no solo el fabricante del modelo."
+        },
+        {
+          "who": "A",
+          "text": "Para el marketing y los creadores de contenido esto cambia la rutina. Un mini puede encargarse de tareas recurrentes: armar el informe semanal de campañas, ordenar comentarios de clientes, preparar borradores. Lo valioso pasa a ser saber definir bien el encargo y revisar el resultado con criterio propio."
+        },
+        {
+          "who": "B",
+          "text": "Y un punto de cautela: un mini de equipo con su propio correo puede mandar mensajes hacia afuera. Google dice que los minis personales necesitan aprobación expresa para comunicaciones externas. Las empresas van a tener que decidir quién responde si un agente se equivoca frente a un cliente."
+        },
+        {
+          "who": "A",
+          "text": "Hay algo casi literario en eso de darles un avatar y un nombre. Es la vieja fantasía del autómata, de los mitos griegos a la palabra robot, que inventó el escritor checo Karel Čapek en mil novecientos veinte. Ahora el autómata tiene casilla de correo."
+        }
+      ]
+    },
+    {
+      "id": "eeuu-iran-poderes-de-guerra",
+      "cat": "América",
+      "region": "Estados Unidos e Irán",
+      "titulo": "La Cámara de Representantes vota por cuarta vez para obligar a Trump a terminar la guerra con Irán",
+      "resumen": "La Cámara de Representantes aprobó por doscientos trece votos contra doscientos ocho una resolución que ordena al presidente retirar a las fuerzas estadounidenses de las hostilidades con Irán, salvo que el Congreso las autorice. Votaron a favor todos los demócratas y cuatro republicanos: Thomas Massie, Nancy Mace, Warren Davidson y Brian Fitzpatrick. Es la cuarta vez que la Cámara vota una medida así. Su efecto práctico depende del Senado y de la Casa Blanca.",
+      "importa": "Muestra que dentro del propio partido de Trump crece la incomodidad con una guerra que el Congreso nunca autorizó formalmente.",
+      "contexto": "La Constitución de Estados Unidos le da al Congreso el poder de declarar la guerra y al presidente el mando de las fuerzas armadas, y esa tensión atraviesa toda su historia. La última declaración formal de guerra fue en mil novecientos cuarenta y dos. Después de Vietnam, en mil novecientos setenta y tres, el Congreso aprobó la Ley de Poderes de Guerra, incluso contra el veto de Richard Nixon, para limitar las operaciones militares sin autorización.",
+      "fuentes": [
+        {
+          "n": "The Washington Post",
+          "u": "https://www.washingtonpost.com/politics/2026/12/10/house-votes-fourth-time-block-new-strikes-iran/"
+        },
+        {
+          "n": "Al Jazeera",
+          "u": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans"
+        },
+        {
+          "n": "CBS News",
+          "u": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Es un ejemplo de manual de división de poderes. Los padres fundadores desconfiaban de los reyes que iban a la guerra por decisión propia, y por eso pusieron esa facultad en el Congreso. En la práctica, desde Corea, los presidentes encontraron caminos para combatir sin declaración formal."
+        },
+        {
+          "who": "B",
+          "text": "Hay que medir bien el alcance. Cinco votos de diferencia es muy poco, y Trump puede vetar. Para superar un veto hacen falta dos tercios en ambas cámaras, algo que hoy no está a la vista. Es más una señal política que un freno real."
+        },
+        {
+          "who": "A",
+          "text": "Pero las señales importan. Cuatro republicanos rompieron con su presidente en un tema de guerra, y eso suele anticipar cambios en la opinión pública. Y el costo humano de la guerra pesa cada vez más en ese debate."
+        },
+        {
+          "who": "B",
+          "text": "Y hay economía detrás. Una guerra con Irán afecta el paso de petróleo por el estrecho de Ormuz, y eso pega en el precio de la energía y en la inflación. Es una de las razones por las que la Reserva Federal sigue preocupada."
+        }
+      ]
+    },
+    {
+      "id": "francia-nuclear-epr2",
+      "cat": "Europa",
+      "region": "Francia",
+      "titulo": "Francia pone en marcha seis nuevos reactores nucleares y anuncia ocho más",
+      "resumen": "El Consejo de Política Nuclear francés, reunido el martes con Emmanuel Macron, confirmó la primera fase del nuevo programa: seis reactores de nueva generación en Penly, Gravelines y Bugey. La empresa pública Electricidad de Francia dijo que la Comisión Europea dio un acuerdo de principio a la ayuda estatal y que su directorio iba a tomar esta semana la decisión final de inversión; según Reuters, la tomó el jueves. El gobierno pidió además preparar ocho reactores más en Chinon, Nogent, Creys-Malville y Blayais, con decisión prevista para dos mil treinta, y un primer reactor pequeño en Tricastin.",
+      "importa": "Es la mayor apuesta nuclear de Europa en décadas, con un costo que supera los cien mil millones de euros, y define cómo Francia piensa abastecerse de energía hasta fin de siglo.",
+      "contexto": "Francia se volvió nuclear después de la crisis del petróleo de mil novecientos setenta y tres, con el plan del primer ministro Pierre Messmer, y hoy produce alrededor de dos tercios de su electricidad con reactores. Pero la experiencia reciente fue dura: el reactor de Flamanville empezó a construirse en dos mil siete y se conectó recién en dos mil veinticuatro, con doce años de demora. Por eso los analistas consideran optimista la fecha de dos mil treinta y ocho para el primer reactor nuevo.",
+      "fuentes": [
+        {
+          "n": "EDF",
+          "u": "https://www.edf.fr/en/the-edf-group/dedicated-sections/journalists/all-press-releases/edf-welcomes-the-outcomes-of-the-sixth-nuclear-policy-council"
+        },
+        {
+          "n": "S&P Global",
+          "u": "https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/120826-france-signals-green-light-for-6-new-reactors-macron-announces-sites-for-next-14"
+        },
+        {
+          "n": "The Standard, con Reuters",
+          "u": "https://www.thestandard.com.hk/news/article/351072/Morning-Recap-December-11-2026"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "Una central nuclear es la inversión de largo plazo por excelencia: se paga durante sesenta años. Por eso el costo del dinero es clave. Con tasas en suba, el Estado francés tiene que poner garantías, y eso es lo que Bruselas tuvo que aprobar como ayuda estatal."
+        },
+        {
+          "who": "A",
+          "text": "Para Italia el contraste es fuerte. Los italianos votaron contra la energía nuclear en el referéndum de mil novecientos ochenta y siete, después de Chernóbil, y otra vez en dos mil once. Hoy el debate volvió, y Francia, el vecino, muestra un camino opuesto."
+        },
+        {
+          "who": "B",
+          "text": "Hay que separar los argumentos. A favor: energía estable y con pocas emisiones. En contra: costos que suelen dispararse, plazos larguísimos y residuos. Ninguno de los dos lados tiene toda la razón, y la experiencia de Flamanville le da munición a los críticos."
+        },
+        {
+          "who": "A",
+          "text": "Y hay una dimensión cultural. En Francia la energía nuclear fue durante décadas un símbolo de independencia nacional, en la línea de De Gaulle. No es solo una decisión técnica: es una idea de soberanía."
+        }
+      ]
+    },
+    {
+      "id": "argentina-universidades-presupuesto",
+      "cat": "Argentina",
+      "region": "Argentina",
+      "titulo": "El Gobierno y las universidades acercan posiciones por el presupuesto dos mil veintisiete",
+      "resumen": "El Consejo Interuniversitario Nacional, que reúne a los rectores, valoró el texto del presupuesto dos mil veintisiete que trata el Senado: según su comunicado, prevé fondos desde el primero de enero para la recomposición salarial fijada por la Ley de Financiamiento Universitario. El total para las universidades rondaría los nueve coma siete billones de pesos, contando aportes indirectos. Horas antes, la oferta oficial de nueve coma tres billones había sido considerada insuficiente por los rectores; el proyecto original preveía siete coma cuatro y Diputados lo había subido a once. Mientras tanto, el Fondo Monetario Internacional revisaría la semana próxima el programa, lo que liberaría unos novecientos millones de dólares.",
+      "importa": "Es uno de los conflictos más sensibles del gobierno de Milei y define los salarios de docentes e investigadores el año próximo.",
+      "contexto": "La universidad pública argentina tiene una larga tradición: la Reforma Universitaria de Córdoba de mil novecientos dieciocho impulsó la autonomía y el cogobierno, y se extendió a toda América Latina. De la Universidad de Buenos Aires salieron tres premios Nobel de ciencia: Bernardo Houssay, Luis Federico Leloir y César Milstein. Por eso el financiamiento universitario es en Argentina mucho más que una partida contable.",
+      "fuentes": [
+        {
+          "n": "Noticias Argentinas",
+          "u": "https://noticiasargentinas.com/politica/universidades--el-cin-destaco-que-el-presupuesto-permitiria-recomponer-salarios-desde-enero_a6b1b2446326e2e861e47765a"
+        },
+        {
+          "n": "La Nación",
+          "u": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-le-ponemos-un-cepo-a-la-decadencia-dijo-el-mandatario-durante-el-nid10122026/"
+        },
+        {
+          "n": "La Gaceta",
+          "u": "https://www.lagaceta.com.ar/nota/1165933/economia/inflacion-noviembre-2026-cuanto-aumentaron-precios-segun-consultoras.html"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "Las cifras se mueven rápido y conviene ordenarlas: siete coma cuatro billones en el proyecto original, once en Diputados, nueve coma tres en la última oferta, y casi nueve coma siete contando aportes indirectos. Todavía no hay un acuerdo firmado: lo que hay es un comunicado de los rectores y falta la votación del Senado."
+        },
+        {
+          "who": "A",
+          "text": "Lo interesante es que el comunicado habla de esfuerzo colectivo y de un avance que no resuelve todo. Es el lenguaje de una tregua, no de una victoria. Y en Argentina la universidad es un tema identitario: las marchas universitarias de los últimos años fueron de las más grandes desde la vuelta de la democracia."
+        },
+        {
+          "who": "B",
+          "text": "En lo macro, el dato a mirar es la inflación de noviembre, que el instituto oficial de estadísticas publica el martes. Las consultoras la estiman entre uno coma seis y uno coma nueve por ciento mensual, por debajo del dos coma dos de octubre. Si baja, el Gobierno tiene más margen para cerrar estos acuerdos."
+        },
+        {
+          "who": "A",
+          "text": "Y el contexto político: Milei acaba de promulgar la reforma del Banco Central, que prohíbe financiar al Tesoro con emisión. Dijo que le pone un cepo a la decadencia. Es un cambio de reglas de fondo, pero su efecto se va a ver con el tiempo, no en un acto."
+        }
+      ]
+    },
+    {
+      "id": "ebola-congo-tregua",
+      "cat": "Ciencia y salud",
+      "region": "República Democrática del Congo",
+      "titulo": "La Organización Mundial de la Salud pide una tregua de seis meses en el Congo para frenar el ébola",
+      "resumen": "El director de la Organización Mundial de la Salud, Tedros Adhanom Ghebreyesus, pidió al Consejo de Seguridad de las Naciones Unidas que exija una tregua de al menos seis meses en el este de la República Democrática del Congo. Dijo que noventa días no alcanzan. El brote ya suma más de doce mil setecientos casos confirmados y más de seis mil trescientos muertos en ocho provincias. Se verificaron ciento diecinueve ataques contra personal y centros de salud desde mayo, y la cepa, llamada Bundibugyo, no tiene vacuna ni tratamiento aprobados.",
+      "importa": "Es una de las peores epidemias de ébola de la historia, y la violencia armada impide contenerla.",
+      "contexto": "El ébola se identificó en mil novecientos setenta y seis cerca del río Ébola, en el entonces Zaire, hoy República Democrática del Congo. La cepa Bundibugyo se describió en dos mil siete en Uganda, y por eso no tiene las vacunas que sí existen para la cepa Zaire. La mayor epidemia conocida fue la de África occidental, entre dos mil catorce y dos mil dieciséis, con más de once mil muertos. El este del Congo vive conflictos armados casi sin pausa desde los años noventa.",
+      "fuentes": [
+        {
+          "n": "Associated Press vía AJC",
+          "u": "https://www.ajc.com/news/2026/12/un-health-chief-urges-un-to-demand-a-truce-to-tackle-ebola-epidemic-in-congo/"
+        },
+        {
+          "n": "Al Jazeera",
+          "u": "https://aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Hay un concepto viejo detrás de este pedido: las treguas sanitarias. En los años ochenta, en El Salvador, se pactaron días de tranquilidad en plena guerra civil para vacunar a los chicos. La idea es que una epidemia no distingue bandos."
+        },
+        {
+          "who": "B",
+          "text": "Y es también un tema económico y global. Un brote sin control cruza fronteras, frena el comercio y obliga a gastar mucho más después. Prevenir es casi siempre más barato que curar. El problema es quién paga, y la ayuda internacional para salud viene en baja."
+        },
+        {
+          "who": "A",
+          "text": "Para profundizar, recomiendo La peste, de Albert Camus. No es sobre el ébola, pero muestra como pocos libros qué hace una epidemia con una sociedad: el miedo, la burocracia y también la solidaridad de los que se quedan a trabajar."
+        },
+        {
+          "who": "B",
+          "text": "Un dato a seguir: el mandato de la misión de paz de las Naciones Unidas en el Congo vence el veinte de diciembre. Lo que decida el Consejo de Seguridad en estos días puede pesar tanto como cualquier medida sanitaria."
+        }
+      ]
+    },
+    {
+      "id": "el-nino-sudamerica",
+      "cat": "Ciencia y clima",
+      "region": "Paraguay y Ecuador",
+      "titulo": "El Niño golpea a Sudamérica: emergencia en Paraguay y decenas de muertos en Ecuador",
+      "resumen": "En Paraguay, una tormenta con ráfagas de más de cien kilómetros por hora dejó al menos once muertos, cortó la luz en gran parte del área de Asunción y más de ochocientas mil personas se quedaron sin agua potable. El presidente Pedro Alliana declaró la emergencia por treinta días en cinco departamentos. En Ecuador, las lluvias asociadas a El Niño dejaron al menos cuarenta y seis muertos y más de ciento setenta y ocho mil afectados desde fines de agosto, según el balance del siete de diciembre. Se esperan más tormentas esta semana.",
+      "importa": "El Niño de este año es uno de los más intensos de los que se tiene registro y sus efectos se van a sentir durante todo el verano austral, también en la economía y la producción de alimentos.",
+      "contexto": "El nombre viene de los pescadores del norte del Perú, que notaban que el agua del Pacífico se calentaba cerca de Navidad y lo llamaron el Niño, por el niño Jesús. Es un fenómeno natural que se superpone al calentamiento global. El servicio meteorológico británico prevé que dos mil veintisiete sea el año más caluroso registrado. Para el Río de la Plata, El Niño suele traer más lluvias, lo que ayuda al campo pero aumenta el riesgo de inundaciones.",
+      "fuentes": [
+        {
+          "n": "Al Jazeera",
+          "u": "https://www.aljazeera.com/news/2026/12/9/thunderstorm-leaves-11-dead-and-800000-without-drinking-water-in-paraguay"
+        },
+        {
+          "n": "Primicias",
+          "u": "https://www.primicias.ec/sociedad/elnino-balance-muertos-ecuador-santo-domingo-sanvicente-riesgos-138806/"
+        },
+        {
+          "n": "El Nuevo Día",
+          "u": "https://www.elnuevodia.com/noticias/mundo/notas/temporal-potenciado-por-el-nino-deja-al-menos-11-muertos-en-paraguay/"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "El costo económico se mide en infraestructura. Que ochocientas mil personas se queden sin agua por una tormenta habla de redes eléctricas y de agua muy vulnerables. Invertir en adaptación cuesta, pero reconstruir cuesta más, y los países de la región tienen poco margen fiscal."
+        },
+        {
+          "who": "A",
+          "text": "En la literatura latinoamericana la lluvia es casi un personaje. En Cien años de soledad, García Márquez hace llover sobre Macondo cuatro años, once meses y dos días. Es una exageración poética, pero dice algo verdadero: hay lluvias que cambian la historia de un pueblo."
+        },
+        {
+          "who": "B",
+          "text": "Una aclaración: no toda tormenta se puede atribuir a El Niño o al cambio climático. Los científicos hacen estudios específicos para eso, y llevan tiempo. Lo que sí está claro es que El Niño aumenta la probabilidad de estos eventos en la costa del Pacífico y en la cuenca del Plata."
+        },
+        {
+          "who": "A",
+          "text": "Y hay un dato político: el presidente paraguayo suspendió un viaje al Vaticano para quedarse a gestionar la emergencia. En estos momentos, la presencia del Estado también es un mensaje."
+        }
+      ]
+    }
+  ],
+  "breves": [
+    {
+      "titulo": "El ciclón Kaani amenaza a las Maldivas",
+      "texto": "El ciclón Kaani avanzaba hacia las Maldivas con vientos de hasta ciento treinta kilómetros por hora; podría ser la tormenta más fuerte en casi ciento cincuenta años. El gobierno activó protocolos de emergencia y los hoteles trasladaron turistas.",
+      "fuente": {
+        "n": "Arab News",
+        "u": "https://www.arabnews.pk/world/maldives-suspends-water-sports-ahead-of-rare-cyclonic-storm-3009507"
+      }
+    },
+    {
+      "titulo": "Trump extenderá la tregua comercial con China",
+      "texto": "Según Reuters, Trump dijo que Estados Unidos va a extender la tregua comercial con China antes de su reunión con Xi Jinping la semana próxima. La tregua actual vence el diez de enero.",
+      "fuente": {
+        "n": "The Standard, con Reuters",
+        "u": "https://www.thestandard.com.hk/news/article/351072/Morning-Recap-December-11-2026"
+      }
+    },
+    {
+      "titulo": "Los hutíes vuelven a atacar Riad",
+      "texto": "Un proyectil de los rebeldes hutíes de Yemen impactó en la Torre del Reino, uno de los rascacielos más conocidos de Riad, y dejó trece heridos. Es el segundo ataque a un edificio de la capital saudita en menos de una semana.",
+      "fuente": {
+        "n": "Al Jazeera",
+        "u": "https://www.aljazeera.com/amp/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site"
+      }
+    },
+    {
+      "titulo": "OpenAI publica cuánta agua y electricidad consumen ChatGPT y Codex",
+      "texto": "OpenAI difundió estimaciones del consumo de agua, electricidad y emisiones de sus servicios, con datos de julio. La propia empresa aclara que son estimaciones y que valen solo para sus sistemas.",
+      "fuente": {
+        "n": "OpenAI",
+        "u": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+      }
+    },
+    {
+      "titulo": "El Reino Unido propone prácticas voluntarias de seguridad para la inteligencia artificial",
+      "texto": "El Instituto de Seguridad de la Inteligencia Artificial británico presentó borradores de tres prácticas técnicas para los modelos más avanzados, antes de la cumbre del Grupo de los Veinte. Son guías voluntarias, no leyes.",
+      "fuente": {
+        "n": "Gobierno del Reino Unido",
+        "u": "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice"
+      }
+    }
+  ],
+  "cierre": [
+    {
+      "who": "A",
+      "text": "Mi recomendación para este viernes de lluvia en el sur del mundo: volver a Cien años de soledad, aunque sea el capítulo del diluvio sobre Macondo. Y si prefieren algo más corto, La peste, de Camus, para pensar el ébola con otra mirada."
+    },
+    {
+      "who": "B",
+      "text": "Eso es todo por esta mañana. A la tarde, nueva edición, con la apertura de los mercados europeos y los primeros pasos del gobierno de Eisenkot. Que tengan un muy buen viernes."
+    }
+  ]
+}
