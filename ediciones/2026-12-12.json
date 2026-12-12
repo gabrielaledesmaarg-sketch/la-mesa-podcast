@@ -1,0 +1,436 @@
+{
+  "fecha": "2026-12-12",
+  "hora": "07:15",
+  "turno": "mañana",
+  "hosts": {
+    "A": "Martina",
+    "B": "Tomás"
+  },
+  "titular": "Rusia mata a veinticinco civiles en dos colectivos mientras Putin acepta treguas para las fiestas, Anthropic dice que los riesgos de la inteligencia artificial crecieron y frena su próximo modelo, y Estados Unidos esquiva otro cierre del gobierno",
+  "intro": [
+    {
+      "who": "A",
+      "text": "Buen día. Es sábado doce de diciembre y esto es La Mesa. Soy Martina."
+    },
+    {
+      "who": "B",
+      "text": "Y yo Tomás. Hoy: un ataque ruso contra dos colectivos en Zaporiyia el mismo día en que Putin acepta treguas para Año Nuevo y la Navidad ortodoxa, una empresa de inteligencia artificial que frena su propio desarrollo por seguridad, Japón a punto de subir tasas, la semana decisiva de Milei en el Congreso y un nuevo campeón mundial de ajedrez de veintiún años."
+    }
+  ],
+  "notas": [
+    {
+      "id": "zaporiyia-colectivos-tregua",
+      "cat": "Europa",
+      "region": "Ucrania y Rusia",
+      "titulo": "Rusia ataca dos colectivos en Zaporiyia y mata a veinticinco personas, el mismo día en que Putin acepta dos treguas para las fiestas",
+      "resumen": "El viernes, ataques rusos alcanzaron dos colectivos en la ciudad ucraniana de Zaporiyia. Según el gobernador regional, murieron al menos veinticinco personas: cinco en un minibús y veinte en un colectivo urbano. Zelenski calificó el ataque de deliberado. Horas después, Trump anunció que Putin aceptó dos treguas en todo el frente: del treinta y uno de diciembre al dos de enero, y del seis al ocho de enero, por la Navidad ortodoxa. El Kremlin lo confirmó y también se anunció un canje de tres mil cuatrocientos cuatro prisioneros, previsto para el quince y dieciséis de diciembre.",
+      "importa": "Sería el mayor intercambio de prisioneros de la guerra y la primera tregua acordada en meses. Pero llega en un día de violencia extrema y con antecedentes de treguas violadas.",
+      "contexto": "La idea de una pausa navideña tiene un antecedente famoso: la tregua de Navidad de mil novecientos catorce, cuando soldados británicos y alemanes salieron de las trincheras en el frente occidental sin orden de sus generales. Las fechas de enero responden al calendario juliano, que usa la Iglesia ortodoxa rusa para celebrar la Navidad el siete de enero. Un detalle revelador: en dos mil veintitrés Ucrania trasladó su Navidad oficial al veinticinco de diciembre, como gesto de alejamiento de Moscú. Por eso Kiev pidió sumar también los días veinticuatro a veintiséis.",
+      "fuentes": [
+        {
+          "n": "Malay Mail (AFP)",
+          "u": "https://www.malaymail.com/news/world/2026/12/12/russia-kills-25-in-ukraine-bus-strikes-as-putin-agrees-to-holiday-truce/246892"
+        },
+        {
+          "n": "The Kyiv Independent",
+          "u": "https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations"
+        },
+        {
+          "n": "Radio Free Europe",
+          "u": "https://www.rferl.org/a/ukrainian-general-killed-kyiv-car-explosion-trump-putin-holiday-ceasefire/33918073.html"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Hay que separar hechos de anuncios. El ataque y las víctimas están confirmados por las autoridades ucranianas y por agencias internacionales. La tregua, en cambio, por ahora es una promesa. En abril, la tregua de Pascua ortodoxa registró miles de violaciones en apenas un día y medio, según el ejército ucraniano."
+        },
+        {
+          "who": "B",
+          "text": "Desde la teoría de la negociación, las treguas cortas sirven para medir confianza: si se cumplen, se puede pedir más. El canje de prisioneros es más concreto, porque cada parte recibe algo verificable. Ojo, Putin dijo en su conferencia de fin de año que sus tropas seguirán avanzando sobre el este de Ucrania."
+        },
+        {
+          "who": "A",
+          "text": "Y ese mismo viernes un coche bomba mató en el centro de Kiev a cuatro personas, entre ellas un general de brigada. Ucrania lo llamó atentado terrorista. Es decir, la guerra no solo sigue en el frente, también en las ciudades."
+        },
+        {
+          "who": "B",
+          "text": "Para quien quiera profundizar, recomiendo Las puertas de Europa, del historiador Serhii Plokhy. Explica por qué Ucrania, durante siglos, fue frontera y puente entre imperios. Ayuda a entender por qué hasta el calendario de la Navidad es político."
+        }
+      ]
+    },
+    {
+      "id": "anthropic-riesgos-pausa",
+      "cat": "Inteligencia artificial",
+      "region": "Estados Unidos",
+      "titulo": "Anthropic dice que los riesgos catastróficos de la inteligencia artificial aumentaron y retrasa seis semanas el entrenamiento de su próximo modelo",
+      "resumen": "La empresa Anthropic, creadora del asistente Claude, publicó una evaluación de ochenta y una páginas en la que eleva su estimación de dos riesgos graves. Uno es la desalineación, es decir, que un sistema persiga objetivos distintos de los que le dieron sus creadores. El otro es que la inteligencia artificial automatice la propia investigación en inteligencia artificial. La revisión surge de avances de un modelo interno todavía no lanzado. Como respuesta, la empresa retrasa al menos seis semanas el entrenamiento de su próximo gran modelo y reasigna a más de cien empleados a tareas de alineación y seguridad.",
+      "importa": "Es raro que una empresa que cotiza en bolsa y compite por el liderazgo frene voluntariamente su propio desarrollo. Marca un precedente para el resto de la industria y para los reguladores.",
+      "contexto": "Hay un antecedente célebre en la historia de la ciencia. En mil novecientos setenta y cuatro, los biólogos que acababan de aprender a combinar ADN de distintos organismos pidieron una pausa voluntaria en ciertos experimentos, y al año siguiente, en la conferencia de Asilomar, en California, acordaron reglas para retomarlos. Fue un caso de autorregulación antes de que llegara la ley. La comparación tiene límites: aquella era investigación académica, y esta es una industria de billones de dólares con competidores que no están obligados a frenar.",
+      "fuentes": [
+        {
+          "n": "Al Jazeera",
+          "u": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment"
+        },
+        {
+          "n": "The Washington Post",
+          "u": "https://www.washingtonpost.com/technology/2026/12/11/anthropic-pauses-training-next-ai-model-by-six-weeks-over-safety-fears/"
+        },
+        {
+          "n": "AI Weekly",
+          "u": "https://aiweekly.co/alerts/anthropic-lifts-misalignment-risk-to-low-delays-pretraining"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "En términos de negocio, seis semanas en esta carrera es mucho tiempo. Anthropic salió a la bolsa en noviembre y en su prospecto ya advertía a los inversores sobre estos riesgos. Ahí hay un incentivo legal: si una empresa cotizada oculta riesgos, se expone a demandas. Ser transparente también es una forma de protegerse."
+        },
+        {
+          "who": "A",
+          "text": "Conviene leer con precisión. La empresa no dice que haya un peligro inminente: subió un riesgo de muy bajo a bajo, y otro de bajo a incierto. Es una señal de prudencia, no de alarma. Lo que no podemos verificar desde afuera es el modelo interno que motivó el cambio, porque no es público."
+        },
+        {
+          "who": "B",
+          "text": "La pregunta de fondo es si la pausa de una sola empresa sirve de algo cuando las demás siguen. Los economistas lo llaman problema de acción colectiva: a cada uno le conviene que frenen los otros. Por eso muchos piden reglas comunes, no solo buena voluntad."
+        },
+        {
+          "who": "A",
+          "text": "Y para quien quiera ir más allá de los titulares, un libro claro es el ensayo de Brian Christian sobre el problema del alineamiento. Explica, con historias de laboratorio, por qué es tan difícil que una máquina haga exactamente lo que queremos."
+        }
+      ]
+    },
+    {
+      "id": "eeuu-evita-cierre-gobierno",
+      "cat": "América",
+      "region": "Estados Unidos",
+      "titulo": "Estados Unidos evita a último momento el cierre del gobierno con una ley de fondos provisoria hasta marzo",
+      "resumen": "El Senado aprobó el viernes, horas antes de la medianoche, la ley provisoria que mantiene financiado al gobierno federal, según coincidieron varios medios estadounidenses. La Cámara de Representantes ya la había votado el miércoles por amplia mayoría y extiende los fondos hasta el diecinueve de marzo. La norma pasa ahora a la firma de Trump. Durante la negociación, senadores demócratas habían reclamado límites al financiamiento de la guerra con Irán.",
+      "importa": "Evita que cientos de miles de empleados públicos queden suspendidos en plenas fiestas. Pero solo patea el problema tres meses.",
+      "contexto": "Un cierre del gobierno ocurre porque en Estados Unidos ninguna agencia puede gastar dinero sin una ley de presupuesto aprobada por el Congreso. La regla viene de una ley del siglo diecinueve, pero recién en mil novecientos ochenta se interpretó de forma estricta, y desde entonces los cierres se volvieron un arma de negociación política. El más largo de la historia fue el de octubre y noviembre de dos mil veinticinco, que duró cuarenta y tres días.",
+      "fuentes": [
+        {
+          "n": "Al-Monitor (Reuters)",
+          "u": "https://al-monitor.com/originals/2026/12/us-house-votes-avert-shutdown-senate-fails-advance-its-own-package"
+        },
+        {
+          "n": "NPR",
+          "u": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+        },
+        {
+          "n": "The Washington Times",
+          "u": "https://washingtontimes.com/news/2026/dec/11/government-shutdown-averted-senate-clears-stopgap-spending-bill"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "Una ley de este tipo se llama resolución de continuidad: congela el gasto en los niveles actuales. Es como pagar el alquiler mes a mes sin firmar contrato. Funciona, pero nadie puede planificar a largo plazo. Para la economía, la incertidumbre tiene un costo, aunque no haya cierre."
+        },
+        {
+          "who": "A",
+          "text": "Lo político es interesante: la guerra con Irán se metió en la discusión del presupuesto. Es una vieja herramienta del Congreso. Durante la guerra de Vietnam, los legisladores también usaron el control del dinero para limitar las operaciones militares."
+        },
+        {
+          "who": "B",
+          "text": "Hay un dato que todavía no podemos confirmar con detalle: el texto final y si incluye alguna restricción sobre Irán. Varios medios dieron la aprobación, pero los números exactos de la votación del Senado los vamos a confirmar en la edición de la tarde."
+        }
+      ]
+    },
+    {
+      "id": "japon-tasas-asia-bolsas",
+      "cat": "Economía",
+      "region": "Asia",
+      "titulo": "Otro viernes negro en Asia y Japón se prepara para subir su tasa al nivel más alto en treinta y un años",
+      "resumen": "Las bolsas asiáticas volvieron a caer el viernes por las dudas sobre cómo se financia la expansión de la inteligencia artificial. Según la televisión surcoreana, el índice de Seúl perdió más de cinco por ciento y los inversores extranjeros vendieron en un solo día acciones por casi tres billones de wones. Taiwán también tuvo una caída fuerte. Mientras tanto, el Banco de Japón le comunicó al gobierno que subirá su tasa de uno coma veinticinco a uno coma cinco por ciento en la reunión del diecisiete y dieciocho de diciembre. Sería la tercera suba del año y el nivel más alto desde mediados de los años noventa.",
+      "importa": "Cuando sube la tasa en Japón, se encarece una de las fuentes de dinero barato más usadas por los inversores del mundo. Eso puede amplificar las caídas de las bolsas.",
+      "contexto": "Durante casi tres décadas, después del estallido de su burbuja financiera en mil novecientos ochenta y nueve, Japón vivió con tasas cercanas a cero e incluso negativas, que recién abandonó en marzo de dos mil veinticuatro. Eso alimentó el llamado carry trade: pedir prestado en yenes, casi gratis, para invertir en activos que rinden más en otros países. Cuando ese mecanismo se desarma de golpe, como pasó en agosto de dos mil veinticuatro, los mercados de todo el mundo tiemblan.",
+      "fuentes": [
+        {
+          "n": "SBS News",
+          "u": "https://news.sbs.co.kr/english/article.do?news_id=N1008889600"
+        },
+        {
+          "n": "The Nation Thailand (Jiji Press)",
+          "u": "https://www.nationthailand.com/news/world/40074498"
+        },
+        {
+          "n": "investingLive",
+          "u": "https://investinglive.com/central-banks/boj-tells-tokyo-it-will-lift-rates-to-1-5-next-week-with-2-in-sight-by-june/"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "Lo explico simple. Si yo pido prestado en yenes al cero coma algo y compro acciones tecnológicas en Nueva York, gano la diferencia. Pero si la tasa japonesa sube y el yen se fortalece, mi deuda se encarece y tengo que vender. Por eso una decisión en Tokio puede mover a Wall Street y a Seúl."
+        },
+        {
+          "who": "A",
+          "text": "Hay algo casi simbólico. Japón se convirtió en el ejemplo de manual de la deflación, con sus décadas perdidas. Que hoy suba tasas porque la inflación llegó a su meta del dos por ciento es un cambio de época para su sociedad, acostumbrada a precios quietos durante una generación."
+        },
+        {
+          "who": "B",
+          "text": "Una aclaración: las cifras exactas del cierre del viernes en Asia las tomamos de pocas fuentes, así que hay que tomarlas como aproximadas. Lo que sí está claro es la tendencia: Estados Unidos subió tasas el miércoles, Japón lo hará la semana próxima, y el dinero barato se está terminando."
+        }
+      ]
+    },
+    {
+      "id": "argentina-semana-congreso",
+      "cat": "Argentina",
+      "region": "Argentina",
+      "titulo": "Semana decisiva para Milei: la suspensión de las primarias en Diputados, el presupuesto en el Senado y viaje a la cumbre del Grupo de los Veinte en Miami",
+      "resumen": "El Gobierno encara una semana cargada. El lunes y martes, Milei viaja a la cumbre del Grupo de los Veinte en Doral, cerca de Miami. El miércoles dieciséis, Diputados tratará la reforma electoral que suspende las primarias abiertas, la ley de biocombustibles y la ley de defensa de la soberanía. El jueves diecisiete, el Senado vota el presupuesto dos mil veintisiete, que ya tiene dictamen. Ese dictamen baja los fondos universitarios de once a nueve coma tres billones de pesos, y como cambia el texto, el proyecto deberá volver a Diputados.",
+      "importa": "Si salen las leyes, el Gobierno cierra el año con su primer presupuesto aprobado en tiempo y con un cambio importante en las reglas electorales antes de dos mil veintisiete.",
+      "contexto": "Las primarias abiertas, simultáneas y obligatorias nacieron con una ley de dos mil nueve y se usaron por primera vez en dos mil once. La idea era que los ciudadanos, y no solo las cúpulas, eligieran a los candidatos de cada partido. Con los años, muchos las criticaron por caras y porque funcionaban como una gran encuesta nacional sin competencia real dentro de los partidos. Suspenderlas cambia la estrategia de todos los frentes para la próxima elección.",
+      "fuentes": [
+        {
+          "n": "Infobae",
+          "u": "https://www.infobae.com/politica/2026/12/11/el-gobierno-encarara-una-semana-con-varias-victorias-al-alcance-de-la-mano/"
+        },
+        {
+          "n": "Conclusión",
+          "u": "https://www.conclusion.com.ar/politica/el-senado-dictamino-el-presupuesto-2027-con-cambios-en-las-partidas-universitarias/12/2026/"
+        },
+        {
+          "n": "Letra P",
+          "u": "https://www.letrap.com.ar/congreso/presupuesto-2027-patricia-bullrich-anuncio-un-acuerdo-las-universidades-respaldo-los-aliados-n5428894/amp"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "En lo económico, el Gobierno defiende que con nueve coma tres billones para universidades mantiene un pequeño superávit, mientras que con la versión de Diputados habría déficit. Un presupuesto no es solo una lista de gastos: es una promesa sobre qué prioridades tiene un país y cómo las va a pagar."
+        },
+        {
+          "who": "A",
+          "text": "Hay que marcar una diferencia entre fuentes. Medios cercanos al Gobierno dan por cerrado el acuerdo con las universidades. Otros dicen que el dictamen se firmó sin confirmación formal de los rectores, aunque el consejo de universidades habló de un cambio sustancial. Hasta el jueves, eso no está verificado."
+        },
+        {
+          "who": "B",
+          "text": "Sobre las primarias, el oficialismo cuenta entre ciento treinta y seis y ciento cuarenta votos, y necesita ciento veintinueve. Si salen, la oposición pierde una herramienta para ordenar sus candidaturas. Los defensores dicen que se ahorra dinero; los críticos, que se debilita la participación."
+        }
+      ]
+    },
+    {
+      "id": "agentes-duet-muse",
+      "cat": "Inteligencia artificial",
+      "region": "Mundo y Unión Europea",
+      "titulo": "La carrera de los agentes personales: Claude Duet se abre en ciento cincuenta países y Muse, de Meta, encabeza las tiendas de aplicaciones en Europa",
+      "resumen": "Anthropic sacó de la etapa de prueba a Claude Duet, un agente que revisa el correo y el calendario durante el día y toma tareas sin que se lo pidan. Ya está disponible sin lista de espera en más de ciento cincuenta países, aunque todavía no en la Unión Europea, el Reino Unido ni Suiza. Del otro lado, Muse, el agente personal de Meta, llegó a la Unión Europea el siete de diciembre y en dos días quedó primero en la tienda de Apple en veintiséis de los veintisiete países del bloque. Meta asegura que separa los datos de Muse de su sistema de publicidad.",
+      "importa": "Los asistentes dejan de esperar preguntas y empiezan a actuar en nombre de las personas: reservan, ordenan, compran. Eso cambia cómo las marcas llegan a sus clientes.",
+      "contexto": "En mil novecientos setenta y uno, el economista Herbert Simon escribió que una abundancia de información genera una pobreza de atención. Toda la publicidad digital de los últimos veinte años se construyó sobre esa escasez: competir por unos segundos de mirada humana. Si un agente filtra el correo y elige por nosotros, la atención que hay que ganar ya no es solo la de la persona, sino también la de su asistente. Es un cambio comparable a la llegada de los buscadores a fines de los años noventa.",
+      "fuentes": [
+        {
+          "n": "Let's Data Science",
+          "u": "https://letsdatascience.com/news/anthropic-takes-claude-duet-out-of-research-preview-295b501b"
+        },
+        {
+          "n": "All-AI.de",
+          "u": "https://www.all-ai.de/news/news26/meta-muse-agent-europa-erfolg"
+        },
+        {
+          "n": "9to5Mac",
+          "u": "https://9to5mac.com/2026/12/07/metas-muse-ai-agent-expands-to-the-eu-following-us-charm-hardware-release/"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "Para el negocio, la pelea es por ser la puerta de entrada. Quien controla el agente controla qué producto se recomienda, qué mail se lee primero y qué compra se hace. Es el mismo valor que tuvo Google con la búsqueda. Por eso Meta, Anthropic y OpenAI invierten tanto en esto."
+        },
+        {
+          "who": "A",
+          "text": "Y para quienes trabajan en marketing o crean contenido, hay una consecuencia práctica. Un mail promocional que un agente archiva automáticamente nunca llega a la persona. Habrá que escribir para dos lectores: el humano y la máquina que decide qué le muestra. Información clara, ofertas verificables y menos trucos de urgencia."
+        },
+        {
+          "who": "B",
+          "text": "Un matiz europeo: que Duet no esté todavía en la Unión Europea refleja que las reglas de privacidad del bloque pesan. Y lo de Muse hay que leerlo con cuidado: ser primero en descargas no es lo mismo que uso sostenido. Las cifras de ranking vienen de medios especializados, no de datos públicos de Meta."
+        }
+      ]
+    },
+    {
+      "id": "venezuela-quinta-ronda",
+      "cat": "América",
+      "region": "Venezuela",
+      "titulo": "Venezuela abre la quinta ronda de diálogo con apoyo de Estados Unidos, pero todavía sin fecha de elecciones",
+      "resumen": "El gobierno venezolano y una delegación opositora iniciaron el jueves una nueva ronda de negociaciones respaldada por Washington. Del lado oficial la encabeza el presidente de la Asamblea Nacional, Jorge Rodríguez. La oposición está representada por diputados de la asamblea elegida en dos mil quince, mientras María Corina Machado y Edmundo González quedaron afuera. El secretario de Estado, Marco Rubio, habló de renovar el Tribunal Supremo y el consejo electoral y, recién después, empezar a contar plazos para una elección.",
+      "importa": "Casi un año después de la captura de Nicolás Maduro por Estados Unidos, la transición sigue sin calendario electoral, con cientos de presos políticos y una inflación altísima.",
+      "contexto": "La Asamblea elegida en dos mil quince fue la última votación que la oposición venezolana ganó con claridad, y por eso conserva un peso simbólico. En muchas transiciones negociadas, la discusión sobre quién arbitra, es decir, los tribunales y la autoridad electoral, se da antes de fijar la fecha de votación, porque sin árbitros confiables nadie acepta el resultado. El riesgo es que esa etapa previa se alargue indefinidamente.",
+      "fuentes": [
+        {
+          "n": "Al Jazeera",
+          "u": "https://www.aljazeera.com/news/2026/12/10/fifth-round-of-us-backed-talks-begin-in-venezuela-but-no-elections-in-sight"
+        },
+        {
+          "n": "Latin Times",
+          "u": "https://www.latintimes.com/venezuela-locks-fifth-dialogue-round-elections-prisoners-remain-off-table-601795"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Un dato a tener en cuenta: analistas citados por Al Jazeera sostienen que la delegación opositora fue elegida en buena medida por Washington. Eso es una interpretación, no un hecho probado, pero explica por qué parte de la oposición desconfía del proceso."
+        },
+        {
+          "who": "B",
+          "text": "En lo económico, la organización Foro Penal cuenta más de trescientos presos políticos y la inflación ronda el trescientos por ciento anual. Sin reglas claras, la inversión no vuelve, ni siquiera al petróleo. La estabilidad política es, en sí misma, una condición económica."
+        },
+        {
+          "who": "A",
+          "text": "Para entender el país más allá de la coyuntura, recomiendo la novela Patria o muerte, de Alberto Barrera Tyszka. Retrata con humor y tristeza la Caracas de los últimos días de Chávez."
+        }
+      ]
+    },
+    {
+      "id": "atreju-derecha-europea",
+      "cat": "Europa",
+      "region": "Italia",
+      "titulo": "Atreju, la fiesta del partido de Meloni, cierra en Roma con Santiago Abascal y con aire de campaña para dos mil veintisiete",
+      "resumen": "Termina en el Circo Máximo de Roma Atreju, el festival anual de Hermanos de Italia, el partido de Giorgia Meloni. Hoy sábado cierra con un discurso de Santiago Abascal, líder de Vox, que según la prensa italiana está por sumarse a un gobierno en España. Por el escenario pasó también Marine Le Pen, que propuso una alianza entre Italia, Francia y España. Meloni dio el tono con una lista de rechazos, entre ellos al Pacto Verde europeo y al uso de bases italianas para la guerra con Irán.",
+      "importa": "Muestra cómo las derechas europeas se coordinan en un momento en que España está en transición política y el presupuesto de la Unión Europea quedó trabado hasta enero.",
+      "contexto": "El nombre del festival viene de Atreyu, el joven guerrero de La historia interminable, la novela de Michael Ende de mil novecientos setenta y nueve. En el libro, el enemigo es la Nada, un vacío que va devorando el mundo de la fantasía. El lema de este año, contra la nada que avanza, toma esa imagen, y Meloni repitió la palabra nada once veces en su discurso. Es un ejemplo de cómo la política usa la literatura para construir identidad.",
+      "fuentes": [
+        {
+          "n": "L'Espresso",
+          "u": "https://lespresso.it/c/politica/2026/12/10/atreju-meloni-salvini-tajani-opposizioni/66360"
+        },
+        {
+          "n": "Euronews",
+          "u": "https://www.euronews.com/2026/12/07/europes-right-gathers-in-rome-as-italy-showcases-the-meloni-model"
+        },
+        {
+          "n": "Borsa Italiana (Radiocor)",
+          "u": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/economia-e-finanza-gli-avvenimenti-di-sabato-12-dicembre-nRC_11122026_1935_610948525.html"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Lo interesante es la tensión dentro de la propia coalición italiana. La prensa leyó la alfombra roja para Le Pen como un desaire a sus socios: Salvini la llama amiga, pero Tajani advirtió que un triunfo de Le Pen pondría en riesgo a Europa. Son tres miradas distintas dentro del mismo gobierno."
+        },
+        {
+          "who": "B",
+          "text": "En lo económico, Meloni prometió para un eventual segundo mandato una medida de unos dos mil quinientos millones de euros para bajar las facturas de luz. Es una propuesta de campaña, todavía sin detalle de cómo se financiaría, así que hay que tomarla como promesa."
+        },
+        {
+          "who": "A",
+          "text": "Y un dato de agenda: hay diferencias entre fuentes sobre si el festival terminaba hoy o mañana. La agenda oficial difundida por la prensa económica ubica el cierre hoy, con Abascal a las siete de la tarde. Meloni, por su parte, viaja a la cumbre del Grupo de los Veinte en Miami."
+        }
+      ]
+    },
+    {
+      "id": "rushdie-condena-federal",
+      "cat": "Justicia internacional",
+      "region": "Estados Unidos",
+      "titulo": "El hombre que apuñaló a Salman Rushdie recibe diez años más de prisión por apoyar a Hezbolá",
+      "resumen": "Un tribunal federal de Estados Unidos condenó el jueves a Hadi Matar, de veintinueve años, a treinta años de prisión por delitos de terrorismo, entre ellos apoyo material a Hezbolá. Diez de esos años se suman a los veinticinco que ya cumple por el ataque de dos mil veintidós. En total, pasará unos treinta y cinco años en prisión. El ataque, sobre un escenario en el estado de Nueva York, dejó al escritor ciego de un ojo.",
+      "importa": "La justicia reconoce el ataque no solo como un crimen individual, sino como un acto ligado a una organización armada. Es también un recordatorio del precio que todavía se paga por escribir.",
+      "contexto": "En mil novecientos ochenta y ocho, Rushdie publicó Los versos satánicos. Al año siguiente, el ayatolá Jomeini, líder de Irán, emitió una fatua que llamaba a matarlo. El escritor vivió años escondido, y su traductor japonés fue asesinado en mil novecientos noventa y uno. Más de treinta años después, la condena seguía viva. Rushdie contó el ataque y su recuperación en Cuchillo, publicado en dos mil veinticuatro.",
+      "fuentes": [
+        {
+          "n": "Al-Monitor (AFP)",
+          "u": "https://www.al-monitor.com/originals/2026/12/rushdie-attacker-sentenced-additional-10-years-us-prison"
+        },
+        {
+          "n": "Cyprus Mail",
+          "u": "https://cyprus-mail.com/2026/12/10/salman-rushdie-attacker-is-sentenced-to-additional-10-years-in-prison"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Cuchillo es un libro extraordinario porque no es un libro de odio. Rushdie lo usa para pensar el arte como respuesta a la violencia. Dice, en esencia, que el lenguaje también es un cuchillo, capaz de abrir el mundo y encontrar la verdad."
+        },
+        {
+          "who": "B",
+          "text": "Desde lo jurídico, la diferencia importa. Una condena estatal castiga el ataque; una federal por terrorismo castiga el vínculo con una organización. Eso permite usar herramientas legales más amplias, aunque también abre debates sobre cómo se prueba ese vínculo."
+        },
+        {
+          "who": "A",
+          "text": "Y un punto para la reflexión: este caso conecta literatura, religión y geopolítica. Lo que empezó como una novela se convirtió en un conflicto diplomático entre Irán y Occidente que dura décadas."
+        }
+      ]
+    },
+    {
+      "id": "sindarov-campeon-ajedrez",
+      "cat": "Cultura",
+      "region": "Uzbekistán y Suiza",
+      "titulo": "Javokhir Sindarov, de Uzbekistán, es el nuevo campeón mundial de ajedrez a los veintiún años",
+      "resumen": "El gran maestro uzbeko Javokhir Sindarov se consagró campeón del mundo en Ginebra al derrotar al indio Gukesh Dommaraju por siete y medio a cinco y medio, con una partida de sobra. Es el decimonoveno campeón mundial de la historia y el primero de su país. Había cumplido veintiún años dos días antes. Es el segundo campeón más joven, solo detrás del propio Gukesh, que ganó el título a los dieciocho.",
+      "importa": "Confirma el ascenso de Asia Central y de la India como nuevas potencias del ajedrez, un juego que durante el siglo veinte fue casi monopolio soviético.",
+      "contexto": "Hay una justicia poética en este título. En Afrasiab, el sitio de la antigua Samarcanda, en el actual Uzbekistán, los arqueólogos encontraron piezas de ajedrez de hace más de mil doscientos años, de las más antiguas conocidas. El juego nació en la India, pasó a Persia y viajó por la Ruta de la Seda hasta Europa. Y en dos mil veintidós, Uzbekistán ya había ganado la Olimpíada de ajedrez.",
+      "fuentes": [
+        {
+          "n": "Chess.com",
+          "u": "https://chess.com/news/view/2026-fide-world-chess-championship-game-13"
+        },
+        {
+          "n": "Meduza",
+          "u": "https://meduza.io/en/news/2026/12/10/21-year-old-uzbek-grandmaster-javokhir-sindarov-becomes-the-19th-world-chess-champion"
+        },
+        {
+          "n": "Kun.uz",
+          "u": "https://kun.uz/en/news/2026/12/11/javokhir-sindarov-makes-history-as-uzbekistans-first-world-chess-champion-64285"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "El duelo India contra Uzbekistán en Ginebra es casi un mapa de la Ruta de la Seda. Y es lindo pensar que el juego vuelve a la región que lo vio crecer, ahora con computadoras e inteligencia artificial como entrenadoras."
+        },
+        {
+          "who": "B",
+          "text": "Hay también una lectura económica. El ajedrez hoy es una industria global de transmisiones y plataformas en línea. El premio fue de un millón cuatrocientos cincuenta mil dólares para el ganador. Los países que invierten en escuelas de ajedrez, como India y Uzbekistán, cosechan ahora esos frutos."
+        },
+        {
+          "who": "A",
+          "text": "Para el fin de semana, nada mejor que Novela de ajedrez, de Stefan Zweig. Es breve, se lee en una tarde, y muestra cómo el juego puede ser a la vez refugio y obsesión."
+        }
+      ]
+    }
+  ],
+  "breves": [
+    {
+      "titulo": "Black Forest Labs compra la suiza Mimic Robotics",
+      "texto": "La empresa alemana de inteligencia artificial que creó los modelos de imágenes FLUX compró la firma de manos robóticas Mimic, surgida del Instituto Tecnológico de Zúrich, en una operación de nueve cifras. Sería la mayor compra de una empresa emergente de robótica en Europa.",
+      "fuente": {
+        "n": "Tech.eu",
+        "u": "https://tech.eu/2026/12/10/black-forest-labs-buys-mimic-robotics-in-a-nine-figure-deal/"
+      }
+    },
+    {
+      "titulo": "Un temporal agrava la crisis humanitaria en Gaza",
+      "texto": "Una tormenta mató a cuatro palestinos en la ciudad de Gaza y dañó más de treinta y un mil carpas de desplazados, según las autoridades locales. Defensa civil advierte que más de dos mil edificios corren riesgo de derrumbe.",
+      "fuente": {
+        "n": "Al Jazeera",
+        "u": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue"
+      }
+    },
+    {
+      "titulo": "Hezbolá bloquea calles de Beirut y frena una reunión del gabinete libanés",
+      "texto": "Manifestantes cercanos a Hezbolá cortaron por primera vez el centro de Beirut y el primer ministro Nawaf Salam tuvo que postergar la reunión de su gabinete. La protesta rechaza que militantes del grupo sean juzgados por un caso de explosivos de contrabando.",
+      "fuente": {
+        "n": "Al Jazeera",
+        "u": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue"
+      }
+    },
+    {
+      "titulo": "El Tesoro argentino renovó algo más del noventa por ciento de sus vencimientos",
+      "texto": "En su última licitación, la Secretaría de Finanzas colocó deuda por unos trece coma seis billones de pesos y logró renovar alrededor del noventa y uno por ciento de lo que vencía. El resto vuelve al mercado como pesos.",
+      "fuente": {
+        "n": "La Nación",
+        "u": "https://lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-mandatario-brindo-un-acto-ante-su-militancia-y-los-invito-a-nid11122026"
+      }
+    }
+  ],
+  "cierre": [
+    {
+      "who": "A",
+      "text": "Mi recomendación para este sábado: Novela de ajedrez, de Stefan Zweig, para celebrar al nuevo campeón. Y si tienen más tiempo, La historia interminable, de Michael Ende, para descubrir de dónde sale el nombre de la fiesta política de Roma. Es un libro sobre el poder de la imaginación contra la nada."
+    },
+    {
+      "who": "B",
+      "text": "Eso es todo por esta mañana. A la tarde, nueva edición, con la firma de Trump a la ley de fondos y lo que deje el cierre de Atreju. Que tengan un muy buen sábado."
+    }
+  ]
+}
