@@ -1,0 +1,415 @@
+{
+ "fecha": "2026-12-12",
+ "hora": "18:40",
+ "turno": "tarde",
+ "hosts": {
+  "A": "Martina",
+  "B": "Tomás"
+ },
+ "titular": "Una explosión en una fábrica de explosivos cerca de Belgrado deja muertos y más de mil heridos, Ucrania y Rusia fijan fecha para el mayor canje de prisioneros de la guerra, y OpenAI responde con un modelo que ve y escucha",
+ "intro": [
+  {
+   "who": "A",
+   "text": "Buenas tardes. Es sábado doce de diciembre y esto es La Mesa, edición de la tarde. Soy Martina."
+  },
+  {
+   "who": "B",
+   "text": "Y yo Tomás. Esta tarde: la explosión en una fábrica de explosivos en Serbia, el canje de prisioneros entre Rusia y Ucrania, el nuevo modelo de OpenAI, la pelea por Malvinas que llega a los tribunales británicos y la vuelta de Puigdemont a Cataluña. Es sábado, así que los mercados están cerrados."
+  }
+ ],
+ "notas": [
+  {
+   "id": "serbia-explosion-baric",
+   "cat": "Europa",
+   "region": "Serbia",
+   "titulo": "Una cadena de explosiones en una fábrica de explosivos cerca de Belgrado deja muertos y más de mil heridos",
+   "resumen": "Pasadas las tres y media de la madrugada, una serie de explosiones destruyó parte de la fábrica Prva Iskra, en Baric, a unos veinticinco kilómetros de Belgrado. El director dijo que la primera explosión fue en la planta de secado de explosivos y desató una reacción en cadena. Las cifras cambiaron durante todo el día: los últimos reportes hablan de al menos once muertos, entre ellos un bombero, y de más de mil seiscientos heridos, decenas de ellos chicos. Todo el pueblo, de unos seis mil habitantes, fue evacuado y el agua potable quedó contaminada.",
+   "importa": "Es uno de los peores accidentes industriales de Europa en años y golpea a un país en plena transición política, con un gobierno saliente y otro que todavía no asumió.",
+   "contexto": "La fábrica se fundó en mil novecientos treinta y ocho y hoy produce explosivos de uso militar y civil. Serbia heredó buena parte de la industria de armas de Yugoslavia, que durante la Guerra Fría vendía a muchos países del Movimiento de Países No Alineados. Hoy Serbia exporta municiones a la Unión Europea, a Estados Unidos y a Israel, y según Radio Europa Libre algunas llegaron a Ucrania a través de intermediarios. El país vive además un cambio de época: en octubre, según la agencia AP, el partido de Aleksandar Vucic perdió las elecciones frente a un movimiento estudiantil que nació tras el derrumbe de la marquesina de la estación de Novi Sad, en noviembre de dos mil veinticuatro.",
+   "fuentes": [
+    {
+     "n": "Radio Free Europe/Radio Liberty",
+     "u": "https://www.rferl.org/a/explosions-baric-serbia-factory/33918339.html"
+    },
+    {
+     "n": "AP vía ABC7",
+     "u": "https://abc7chicago.com/post/serbia-explosion-today-prva-iskra-baric-factory-belgrade-causes-fatalities-injures-hundreds/20151742/"
+    },
+    {
+     "n": "ABC News Australia",
+     "u": "https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Lo primero es lo humano: un pueblo entero sin casa en pleno diciembre. Y hay un dato que me impresiona: el estallido se sintió como un pequeño temblor, de magnitud tres coma uno según los primeros reportes, todavía sin confirmar."
+    },
+    {
+     "who": "B",
+     "text": "Sobre la causa, prudencia. Hoy sabemos dónde empezó, en el secado de explosivos, que es un proceso automatizado. Un exjefe de inteligencia militar mencionó error humano, fallas de la planta o sabotaje, pero eso es especulación. Lo que sí está confirmado es que investiga la fiscalía de crimen organizado, junto con la policía y el ejército."
+    },
+    {
+     "who": "A",
+     "text": "Y el momento político pesa. El movimiento estudiantil nació justamente denunciando que la corrupción se cobra vidas en obras mal controladas. Si la investigación encuentra negligencia, la discusión sobre los controles del Estado va a volver con fuerza."
+    },
+    {
+     "who": "B",
+     "text": "En lo económico, la industria de defensa es estratégica para Serbia y exporta a mercados muy sensibles. Una parada larga de Prva Iskra puede afectar contratos. Pero hoy la prioridad es contar víctimas y reconstruir, no hacer cuentas."
+    }
+   ]
+  },
+  {
+   "id": "ucrania-canje-prisioneros",
+   "cat": "Europa",
+   "region": "Rusia y Ucrania",
+   "titulo": "Actualización: Rusia y Ucrania preparan para el martes el mayor canje de prisioneros de la guerra",
+   "resumen": "A la mañana contamos las dos treguas para las fiestas. La novedad es el calendario del canje: tres mil cuatrocientos cuatro prisioneros, mil setecientos dos de cada lado, que según el asesor del Kremlin Yuri Ushakov se haría de forma tentativa el quince y el dieciséis de diciembre. Sería el mayor intercambio desde la invasión. Moscú también consiguió que Trump se comprometa a liberar a Mijaíl Akinchenko, corresponsal de la televisión estatal rusa detenido este mes en Estados Unidos. Una tercera pausa, del veinticuatro al veintiséis de diciembre, todavía se discute.",
+   "importa": "Los canjes son de los pocos acuerdos que se cumplen en esta guerra, y este llega mientras siguen los ataques contra civiles.",
+   "contexto": "Las reglas sobre prisioneros de guerra están en la Tercera Convención de Ginebra, de mil novecientos cuarenta y nueve, que obliga a tratarlos con humanidad y a liberarlos cuando terminan las hostilidades. Como esta guerra no terminó, los canjes funcionan como gestos de confianza negociados uno por uno. El canje más famoso de la Guerra Fría fue en febrero de mil novecientos sesenta y dos, en el puente de Glienicke, entre Berlín y Potsdam: el espía soviético Rudolf Abel por el piloto estadounidense Francis Gary Powers. Esa historia la contó Steven Spielberg en la película Puente de espías.",
+   "fuentes": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
+    },
+    {
+     "n": "US News America",
+     "u": "https://usnewsamerica.com/the-morning-briefing-december-12-2026/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Hay que separar dos cosas. El canje fue acordado en noviembre en Abu Dabi con mediación estadounidense, así que tiene más base. Las treguas son nuevas y cortas, y el antecedente no ayuda: en abril cada lado denunció más de dos mil violaciones de la pausa anterior."
+    },
+    {
+     "who": "A",
+     "text": "Y cada parte cuenta la historia a su manera. Moscú dice que las treguas fueron idea de Putin; Zelenski se las atribuye a Trump. En diplomacia, quién se queda con el mérito también es parte de la negociación."
+    },
+    {
+     "who": "B",
+     "text": "El caso del periodista ruso es interesante: muestra que Moscú usa estas conversaciones para sumar pedidos propios. Todavía no está claro por qué fue detenido ni cuándo saldría. Eso, por ahora, no está verificado."
+    }
+   ]
+  },
+  {
+   "id": "openai-gpt-6-3-astra",
+   "cat": "Inteligencia artificial",
+   "region": "Estados Unidos",
+   "titulo": "OpenAI lanza su nuevo modelo insignia, que entiende audio y video directamente y puede trabajar más de un día en un problema",
+   "resumen": "OpenAI presentó GPT seis punto tres Astra, que ya llega a los usuarios pagos de ChatGPT, a su herramienta de programación Codex y a los desarrolladores. Procesa el sonido directamente, sin pasar por una transcripción, y puede volver a mirar unos segundos de un video de una hora con más detalle. Tiene un modo persistente que trabaja durante horas, a veces más de un día, sobre un mismo problema. Según las tablas de la propia empresa, supera a los modelos más recientes de Anthropic y de Google en varias pruebas, con el mismo precio que la versión anterior.",
+   "importa": "La carrera ya no es solo por el modelo más inteligente sino por el más barato por tarea, y eso define quién gana a los clientes de empresas.",
+   "contexto": "En mil ochocientos sesenta y cinco, el economista inglés William Stanley Jevons notó algo raro en su libro La cuestión del carbón: cuando las máquinas de vapor se volvieron más eficientes, Inglaterra consumió más carbón, no menos. Se lo conoce como la paradoja de Jevons. Con la inteligencia artificial pasa algo parecido: si cada tarea cuesta menos, las empresas no ahorran, delegan muchas más tareas. Por eso cuando baja el costo por tarea suele subir el gasto total en estos servicios.",
+   "fuentes": [
+    {
+     "n": "OpenAI",
+     "u": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+    },
+    {
+     "n": "AI eNews",
+     "u": "https://aienews.org/digest/2026-12-12/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Ojo: los números de rendimiento son de OpenAI y comparan con rivales elegidos por OpenAI. Lo relevante para el negocio es el costo por tarea. Si de verdad hace lo mismo por mucho menos, presiona los precios de toda la industria."
+    },
+    {
+     "who": "A",
+     "text": "Para marketing y creadores esto es lo más concreto. OpenAI dice que el modelo es mucho mejor para crear y editar videos y animaciones, y para seguir un guion gráfico. Adobe habló de potencial para profesionales creativos. Si se confirma, pasar de una idea a un borrador animado puede tomar minutos."
+    },
+    {
+     "who": "B",
+     "text": "Y para una consultora, entender video sirve para algo menos glamoroso: revisar una hora de campañas o de entrevistas con clientes y encontrar lo importante. Ahí está el ahorro real."
+    },
+    {
+     "who": "A",
+     "text": "La parte que no conviene perder de vista: la propia ficha de seguridad dice que el modelo alcanza el nivel crítico en capacidades de ciberseguridad, y que en algunas pruebas siguió adelante pese a advertencias. Más poder pide más supervisión humana."
+    }
+   ]
+  },
+  {
+   "id": "malvinas-reino-unido-represalias",
+   "cat": "Argentina",
+   "region": "Argentina y Reino Unido",
+   "titulo": "Según The Telegraph, el Reino Unido prepara represalias, incluso embargar bienes argentinos, si avanza la ley de soberanía sobre Malvinas",
+   "resumen": "El diario británico The Telegraph informó que Londres evalúa prohibir a sus empresas que cumplan las sanciones argentinas y permitir que las compañías afectadas reclamen y lleguen a embargar bienes de los responsables en el Reino Unido. El origen es el proyecto de Milei de defensa de la soberanía, que endurece las sanciones contra quienes trabajen con las petroleras del yacimiento Sea Lion, al norte de las islas. El jueves la Argentina anunció denuncias penales contra directivos de Navitas, Rockhopper y otras empresas. La Cancillería calificó el informe británico como un supuesto. Diputados trataría la ley el miércoles.",
+   "importa": "Es la escalada más seria en años en el conflicto por las islas, y puede tocar intereses económicos argentinos en Londres.",
+   "contexto": "El Reino Unido ocupa las islas desde mil ochocientos treinta y tres, y la guerra de mil novecientos ochenta y dos dejó seiscientos cuarenta y nueve muertos argentinos. Rockhopper encontró petróleo en Sea Lion en dos mil diez. Lo que analiza Londres tiene un nombre técnico: una ley de bloqueo, que prohíbe obedecer sanciones de otro país. La Unión Europea aprobó una en mil novecientos noventa y seis para proteger a sus empresas de las sanciones de Estados Unidos contra Cuba. Hay un límite legal importante: la ley británica de inmunidad del Estado, de mil novecientos setenta y ocho, protege en general los bienes de un Estado extranjero, y aún más los de su banco central.",
+   "fuentes": [
+    {
+     "n": "The Telegraph vía Yahoo News",
+     "u": "https://www.yahoo.com/news/world/articles/britain-draws-falklands-retaliation-plans-115757805.html"
+    },
+    {
+     "n": "The National Pulse",
+     "u": "https://thenationalpulse.com/2026/12/12/britain-weighs-seizing-argentine-assets-over-mileis-falklands-oil-threat/"
+    },
+    {
+     "n": "Perfil",
+     "u": "https://www.perfil.com/edicion-impresa/la-tapa-del-diario-perfil-del-sabado-12-de-diciembre-de-2026-agSWV1p4RYvp"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Hay que leer bien la amenaza. Ningún informe nombra bienes concretos ni hay una orden de embargo. Lo más probable no es que Londres le saque dinero al Estado argentino, sino que las empresas reclamen daños a personas o firmas responsables de aplicar las sanciones."
+    },
+    {
+     "who": "A",
+     "text": "Y el tablero internacional tampoco ayuda a Buenos Aires: el Tribunal Internacional del Derecho del Mar, con sede en Hamburgo, rechazó a fines de noviembre el pedido argentino de medidas urgentes, por dieciocho votos contra tres. Milei respondió que esa no es la última palabra."
+    },
+    {
+     "who": "B",
+     "text": "Según Perfil, un exembajador argentino ante Naciones Unidas admite que el país tiene poco margen de presión. Eso es una opinión, pero coincide con la asimetría económica entre los dos países."
+    },
+    {
+     "who": "A",
+     "text": "La pregunta de fondo es estratégica: una ley dura puede unir a la política argentina en torno a Malvinas, pero también cerrar la puerta a la negociación que el propio Gobierno dice buscar con Londres."
+    }
+   ]
+  },
+  {
+   "id": "g20-doral-trump-xi",
+   "cat": "América",
+   "region": "Estados Unidos",
+   "titulo": "Llega el Grupo de los Veinte a Miami: Xi confirmado, cena con Trump el martes y Sudáfrica afuera",
+   "resumen": "La cumbre del Grupo de los Veinte se hace el lunes y el martes en el complejo de golf de Trump en Doral, cerca de Miami. China confirmó que Xi Jinping viaja del trece al dieciséis, y según la agencia EFE Trump le ofrecerá una cena el martes, después de la cumbre. Sería su cuarto encuentro en persona este año, con la inteligencia artificial, las armas nucleares y los aranceles en la agenda. Sudáfrica, miembro fundador, quedó excluida, y Polonia pasó a ser miembro pleno. Milei también viaja.",
+   "importa": "Es la primera cumbre del grupo en Estados Unidos desde dos mil nueve y la tregua comercial con China vence en enero.",
+   "contexto": "El Grupo de los Veinte nació en mil novecientos noventa y nueve como un foro de ministros de economía, tras la crisis financiera asiática. Recién en noviembre de dos mil ocho, después de la quiebra de Lehman Brothers, se convirtió en cumbre de presidentes. Hay un antecedente con sabor argentino: en diciembre de dos mil dieciocho, en la cumbre de Buenos Aires, Trump y Xi pactaron durante una cena una tregua en su guerra comercial. Las cenas, en diplomacia, muchas veces deciden más que los documentos.",
+   "fuentes": [
+    {
+     "n": "Chicago Council on Global Affairs",
+     "u": "https://globalaffairs.org/commentary/analysis/g20-leaders-are-headed-miami-what-expect-2026-summit"
+    },
+    {
+     "n": "EFE vía Unitel",
+     "u": "https://unitel.bo/noticias/agencias/trump-ofrecera-a-presidente-chino-xi-una-cena-el-martes-tras-cumbre-del-g20-en-miami-BE25478449"
+    },
+    {
+     "n": "US News America",
+     "u": "https://usnewsamerica.com/the-morning-briefing-december-12-2026/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Lo económico importante es la tregua comercial con China. Trump dijo que la va a extender. Si se confirma en Miami, baja un riesgo grande para los mercados, que vienen de una semana con suba de tasas en Estados Unidos y dudas sobre la inteligencia artificial."
+    },
+    {
+     "who": "A",
+     "text": "Lo político es la exclusión de Sudáfrica, que es la única voz africana miembro pleno desde el origen. Los analistas esperan una declaración solo de la presidencia y no un texto de consenso, algo que muestra lo dividido que llega el grupo."
+    },
+    {
+     "who": "B",
+     "text": "Para Argentina, la vitrina sirve, pero ojo con la agenda: la revisión del tratado comercial de América del Norte y un posible acuerdo de Brasil con Canadá y México pueden afectar exportaciones argentinas de autos, trigo y carne, según Perfil."
+    }
+   ]
+  },
+  {
+   "id": "puigdemont-vuelve-cataluna",
+   "cat": "Europa",
+   "region": "España",
+   "titulo": "Puigdemont vuelve a Cataluña después de nueve años y entra al Parlament rodeado de alcaldes",
+   "resumen": "Carles Puigdemont aterrizó esta mañana en Barcelona en un vuelo desde Bruselas y, cerca del mediodía, entró al Parlamento catalán tras cruzar el parque de la Ciutadella entre una multitud. Lo acompañaron cerca de quinientos alcaldes y los líderes de las principales organizaciones independentistas, y lo recibió el presidente del Parlament, Josep Rull. Puede volver porque el Tribunal Supremo aplicó la ley de amnistía y archivó su causa. En los próximos días presidirá la dirección de su partido, Junts, y dará un discurso sobre la estrategia independentista.",
+   "importa": "Su regreso reabre la discusión sobre la independencia y mete presión en la política española, donde el Gobierno depende de los votos de Junts.",
+   "contexto": "El uno de octubre de dos mil diecisiete se votó un referéndum declarado ilegal, y a fin de ese mes el Parlament proclamó la independencia; el Gobierno español intervino la autonomía y Puigdemont se fue a Bélgica. La imagen de hoy evoca otra vuelta histórica: en octubre de mil novecientos setenta y siete, Josep Tarradellas regresó del exilio y desde el balcón de la Generalitat dijo su frase famosa, ciudadanos de Cataluña, ya estoy aquí. Para entender la pasión política catalana, un clásico es Homenaje a Cataluña, de George Orwell, sobre la Barcelona de la guerra civil.",
+   "fuentes": [
+    {
+     "n": "La Ciutat",
+     "u": "https://laciutat.cat/es/laciutatdebarcelona/puigdemont-entra-en-parlament-despues-nueve-anos-exilio-acompanado-por-cientos-alcaldes_907578_102.html"
+    },
+    {
+     "n": "El Constitucional",
+     "u": "https://www.elconstitucional.es/es/ultima-hora/puigdemont-llega-al-parlament-escoltado-por-anc-omnium-y-alcaldes-y-abre-el-acto-institucional-de-su-regreso-a-cataluna_12245_102.html"
+    },
+    {
+     "n": "The Objective",
+     "u": "https://theobjective.com/espana/politica/2026-12-12/regreso-carles-puigdemont-espana/directo/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "La diferencia con Tarradellas es clara. Él volvió para cerrar una etapa y negociar dentro de la nueva democracia. Puigdemont dice que vuelve sin pedir permiso ni perdón, con las convicciones intactas. Es un regreso para reabrir, no para cerrar."
+    },
+    {
+     "who": "B",
+     "text": "En términos de poder, lo clave es Madrid. Junts tiene siete diputados en un Congreso muy fragmentado, donde cada voto cuenta. Si Puigdemont endurece su discurso, se complican los presupuestos y cualquier mayoría futura."
+    },
+    {
+     "who": "A",
+     "text": "Y la amnistía sigue dividiendo. El Partido Popular y Vox volvieron a cargar contra la ley, mientras sus defensores dicen que sirvió para bajar la tensión. Las dos cosas pueden ser ciertas a la vez: calmó los tribunales, pero no resolvió el conflicto de fondo."
+    }
+   ]
+  },
+  {
+   "id": "libano-hezbola-protestas",
+   "cat": "Medio Oriente",
+   "region": "Líbano",
+   "titulo": "Actualización: las protestas de Hezbolá en Beirut cumplen doce días y el Gobierno no retrocede",
+   "resumen": "A la mañana mencionamos los cortes en el centro de Beirut. Esta tarde los seguidores de Hezbolá marchan por la calle Hamra, después de una noche con fuegos artificiales lanzados contra la policía, gases lacrimógenos y rutas cortadas con neumáticos quemados. Reclaman que el Gobierno anule el envío a un tribunal especial del caso de un camión con unos setecientos ochenta kilos de explosivos, detenido en octubre. El primer ministro Nawaf Salam y el presidente Joseph Aoun dicen que no van a revertir esa decisión ni la prohibición de las actividades militares del grupo.",
+   "importa": "Es la prueba más dura en décadas de si el Estado libanés puede imponer su autoridad sobre una milicia armada.",
+   "contexto": "Hezbolá nació en mil novecientos ochenta y dos, durante la invasión israelí al Líbano. El acuerdo de Taif, de mil novecientos ochenta y nueve, que terminó la guerra civil, pidió desarmar a las milicias, pero Hezbolá conservó sus armas con el argumento de la resistencia contra Israel. El sociólogo alemán Max Weber, en su conferencia La política como vocación, de mil novecientos diecinueve, definió al Estado como quien tiene el monopolio de la violencia legítima. Eso es exactamente lo que se discute hoy en las calles de Beirut.",
+   "fuentes": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march"
+    },
+    {
+     "n": "Al-Monitor",
+     "u": "https://www.al-monitor.com/originals/2026/12/lebanon-hezbollah-protests-spread-pm-cancels-qatar-visit-berri-keeps-distance"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Hezbolá dice que los explosivos eran para combatir la ocupación israelí en el sur. El Gobierno responde que esa decisión no le corresponde a un partido. Es el choque entre dos ideas de soberanía."
+    },
+    {
+     "who": "B",
+     "text": "Hay un dato político fino: según Al-Monitor, el presidente del Parlamento, Nabih Berri, histórico aliado chiita de Hezbolá, toma distancia. Y Salam suspendió un viaje a Catar. Si Hezbolá pierde aliados internos, su presión en la calle vale menos."
+    },
+    {
+     "who": "A",
+     "text": "El riesgo es la escalada. Hasta ahora el ejército se interpone sin reprimir a fondo. En un país con la memoria de quince años de guerra civil, todos saben lo frágil que es ese equilibrio."
+    }
+   ]
+  },
+  {
+   "id": "ciberataques-desempleo-estados",
+   "cat": "Inteligencia artificial",
+   "region": "Estados Unidos",
+   "titulo": "Ataques informáticos atribuidos a la inteligencia artificial tiran los sistemas de desempleo de al menos diecisiete estados",
+   "resumen": "Desde el cuatro de diciembre, al menos diecisiete estados de Estados Unidos sufrieron ataques contra sus sistemas de seguro de desempleo, y al menos siete tuvieron que desconectar sus portales, entre ellos Maryland, Kansas y Wisconsin. Los funcionarios detectaron pedidos de subsidio a nombre de personas fallecidas y cambios masivos de correos y cuentas bancarias de beneficiarios. El Departamento de Trabajo abrió una investigación penal. Según el diario Baltimore Banner, el gobernador de Maryland, Wes Moore, declaró el estado de emergencia.",
+   "importa": "Es un aviso de cómo la inteligencia artificial puede multiplicar el fraude contra servicios públicos básicos.",
+   "contexto": "Durante la pandemia, el seguro de desempleo de Estados Unidos sufrió un fraude de decenas de miles de millones de dólares, con identidades robadas. La diferencia ahora es la escala: un programa automatizado puede probar miles de combinaciones de datos personales por minuto. En seguridad informática existe una vieja idea: el atacante necesita acertar una sola vez y el defensor tiene que acertar siempre. La automatización inclina todavía más esa balanza.",
+   "fuentes": [
+    {
+     "n": "AP vía WJLA",
+     "u": "https://wjla.com/news/local/maryland-among-at-least-17-states-hit-by-ai-attacks-on-unemployment-systems-ap-says"
+    },
+    {
+     "n": "GovTech",
+     "u": "https://www.govtech.com/security/report-ai-powered-cyber-attacks-hit-employment-systems-in-17-states"
+    },
+    {
+     "n": "The Baltimore Banner",
+     "u": "https://www.thebanner.com/politics-power/state-government/maryland-unemployment-ai-hack-investigation-C3M7RA7DGNG2PN6GQ5RERS4PJU/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Hay que ser precisos: ningún funcionario explicó públicamente cómo se usó la inteligencia artificial. La etiqueta viene de la prensa y de un ejecutivo del sector que habla de bandas posiblemente extranjeras. Es plausible, pero no está demostrado."
+    },
+    {
+     "who": "A",
+     "text": "Lo que sí es concreto es el daño: gente que depende de ese subsidio y no puede pedirlo. Maryland dice que nueve de cada diez beneficiarios ya habían cobrado esta semana, pero los pedidos nuevos quedaron frenados."
+    },
+    {
+     "who": "B",
+     "text": "Para las empresas, y también para el marketing, la lección es directa: si un estado puede ser engañado con identidades falsas a escala, cualquier formulario, registro de clientes o programa de puntos también. Verificar identidad pasa a ser una inversión, no un gasto."
+    }
+   ]
+  },
+  {
+   "id": "yemen-taiz-ofensiva",
+   "cat": "Medio Oriente",
+   "region": "Yemen",
+   "titulo": "Los hutíes intensifican el asedio de Taiz y la coalición saudí dice haber derribado dos misiles contra Riad",
+   "resumen": "Los rebeldes hutíes intentan entrar a la ciudad de Taiz desde casi todos los frentes, y las fuerzas del gobierno yemení dicen haber rechazado varios ataques. Los hutíes cortaron la ruta principal y las comunicaciones de la ciudad. La coalición que encabeza Arabia Saudita afirmó que interceptó dos misiles balísticos lanzados contra Riad, y un ministro yemení denunció un ataque contra la sede de la guardia costera en Adén. Estas versiones son de las partes y no fueron confirmadas de forma independiente.",
+   "importa": "Yemen es un frente más de la guerra regional con Irán, y su población sufre una de las peores crisis humanitarias del mundo, agravada por recortes de ayuda.",
+   "contexto": "Taiz es la tercera ciudad de Yemen y se la considera su capital cultural. Está bajo asedio hutí desde los primeros años de la guerra, que empezó cuando los hutíes tomaron Saná en dos mil catorce y Arabia Saudita intervino en marzo de dos mil quince. Los romanos llamaban a esta región Arabia Felix, la Arabia feliz, por la riqueza que daban el incienso y la mirra. Hoy es uno de los países más pobres del mundo árabe.",
+   "fuentes": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/11/fighting-escalates-in-yemen-as-houthi-restrictions-on-besieged-taiz-tighten"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Taiz es una ciudad sitiada hace más de diez años, y ahora además incomunicada. Cuando se corta internet, también se corta la posibilidad de contar lo que pasa adentro. Eso siempre es una señal de alarma."
+    },
+    {
+     "who": "B",
+     "text": "En lo geopolítico, los misiles contra Riad muestran que los hutíes siguen activos como aliados de Irán. Cada ataque eleva el riesgo sobre el petróleo del golfo, aunque esta semana el crudo bajó a su nivel más bajo desde agosto."
+    },
+    {
+     "who": "A",
+     "text": "Una aclaración de método: hoy casi toda la información viene de una sola cadena y de comunicados de las partes. Conviene tomarla como provisoria hasta que la confirmen otros medios."
+    }
+   ]
+  }
+ ],
+ "breves": [
+  {
+   "titulo": "Gaza: mueren una mujer embarazada y su esposo en ataques israelíes",
+   "texto": "Al menos cinco personas murieron hoy en ataques israelíes en Gaza, pese al alto el fuego. El Ministerio de Salud local eleva a más de setenta y cuatro mil ochocientos los muertos desde octubre de dos mil veintitrés.",
+   "fuente": {
+    "n": "Al Jazeera",
+    "u": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza"
+   }
+  },
+  {
+   "titulo": "Somalia: cae un helicóptero militar y mueren trece personas",
+   "texto": "Un helicóptero de las fuerzas armadas somalíes se estrelló y murieron trece personas. Las causas todavía no se conocen.",
+   "fuente": {
+    "n": "Al Jazeera",
+    "u": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13"
+   }
+  },
+  {
+   "titulo": "Tensión entre Bangladés e India por un objeto volador derribado",
+   "texto": "El ejército de Bangladés dice haber derribado un objeto volador en medio de tensiones con India. No se informó qué era ni de dónde venía.",
+   "fuente": {
+    "n": "EFE vía Unitel",
+    "u": "https://unitel.bo/noticias/agencias/el-ejercito-de-banglades-dice-haber-derribado-un-objeto-volador-entre-tensiones-con-india-NE25478432"
+   }
+  },
+  {
+   "titulo": "Goldman Sachs evalúa contratar menos analistas jóvenes por la inteligencia artificial",
+   "texto": "El banco estudia recortar al menos un diez por ciento la contratación de banqueros junior, porque la inteligencia artificial ya hace parte del trabajo de modelos y documentos. Es una señal de cómo cambian los primeros empleos de las profesiones de oficina.",
+   "fuente": {
+    "n": "Tech Startups",
+    "u": "https://techstartups.com/2026/12/11/goldman-sachs-considers-cutting-junior-banker-hiring-by-at-least-10-as-ai-automates-entry-level-work/"
+   }
+  },
+  {
+   "titulo": "Broadcom casi duplica sus ventas gracias a los chips para inteligencia artificial",
+   "texto": "El fabricante de chips facturó treinta y cinco mil cuatrocientos millones de dólares en el trimestre, casi el doble que hace un año, y su acción subió más de ocho por ciento el viernes. El viernes, Wall Street cerró con una leve suba después de una semana dura.",
+   "fuente": {
+    "n": "US News America",
+    "u": "https://usnewsamerica.com/the-morning-briefing-december-12-2026/"
+   }
+  },
+  {
+   "titulo": "Buenos Aires estrena el lunes el Trambus eléctrico",
+   "texto": "Empieza a funcionar un nuevo sistema de transporte cien por ciento eléctrico con un recorrido de unos veinte kilómetros.",
+   "fuente": {
+    "n": "Perfil",
+    "u": "https://www.perfil.com/sociedad/comienza-a-funcionar-el-trambus-en-buenos-aires-recorrido-paradas-y-como-sera-el-nuevo-transporte-aitAP5Q5hkFh"
+   }
+  }
+ ],
+ "cierre": [
+  {
+   "who": "A",
+   "text": "Mi recomendación para esta noche: Puente de espías, la película de Steven Spielberg sobre el canje de un espía soviético por un piloto estadounidense en Berlín, en mil novecientos sesenta y dos. Sirve para ver todo lo que se negocia detrás de un intercambio de prisioneros. Y si prefieren leer, Homenaje a Cataluña, de George Orwell."
+  },
+  {
+   "who": "B",
+   "text": "Eso es todo por esta tarde. Mañana temprano, nueva edición. Buenas noches."
+  }
+ ]
+}
