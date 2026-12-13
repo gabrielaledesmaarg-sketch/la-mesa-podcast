@@ -1,0 +1,202 @@
+{
+  "fecha": "2026-12-13",
+  "hora": "18:45",
+  "turno": "tarde",
+  "hosts": {"A": "Martina", "B": "Tomás"},
+  "titular": "En la víspera del Grupo de los Veinte, el Kremlin confirma a Putin por video, Irán dice que otros tres petroleros chocaron con minas en Ormuz, Israel crea la comisión sobre el siete de octubre y Haití llega sin elecciones al día en que debía votar",
+  "intro": [
+    {"who": "A", "text": "Buenas tardes. Es domingo trece de diciembre y esto es La Mesa, edición de la tarde. Soy Martina."},
+    {"who": "B", "text": "Y yo Tomás. Esta tarde: Putin participará por video en la cumbre de Miami, Irán suma petroleros atacados en Ormuz, Israel investigará el siete de octubre y Milei ya vuela hacia Florida. Además, la pelea por las pruebas matemáticas de la inteligencia artificial y una lluvia de estrellas para esta noche."}
+  ],
+  "notas": [
+    {
+      "id": "g20-putin-video",
+      "cat": "América",
+      "region": "Estados Unidos",
+      "titulo": "Actualización: el Kremlin confirma que Putin participará por video en la cumbre de Miami y el príncipe saudí cancela su viaje",
+      "resumen": "La cumbre del Grupo de los Veinte empieza mañana lunes en el club de golf de Trump en Doral, cerca de Miami, y termina el martes. Trump dijo el sábado que Vladímir Putin se conectará por videoconferencia, y hoy el Kremlin lo confirmó, aunque todavía no se sabe en qué sesiones participará. En persona, Rusia estará representada por el canciller Serguéi Lavrov. El príncipe heredero saudí, Mohammed bin Salmán, canceló su viaje por los ataques casi diarios de los hutíes contra su país. Xi Jinping salió hoy de Pekín, Trump firmaría un acuerdo comercial con Vietnam y habría buenas chances de otro con India. La cena de gala será el lunes en Mar-a-Lago, la residencia de Trump en Palm Beach.",
+      "importa": "Es la primera cumbre del grupo en Estados Unidos desde dos mil nueve y llega marcada por las ausencias: Sudáfrica no fue invitada, tampoco Zelenski ni los jefes de Naciones Unidas, el Fondo Monetario y el Banco Mundial. Lo que se decida sobre Ucrania y el comercio con China puede pesar más que la declaración final.",
+      "contexto": "Rusia fue expulsada del Grupo de los Ocho en dos mil catorce, después de anexar Crimea, pero siguió siendo miembro del Grupo de los Veinte. Las cumbres a distancia no son nuevas: la de Riad, en dos mil veinte, fue totalmente virtual por la pandemia, y en noviembre de dos mil veintitrés Putin ya participó de una reunión virtual del grupo. Mar-a-Lago, donde será la cena, fue construida en los años veinte por la heredera Marjorie Merriweather Post, que la dejó al gobierno federal para que fuera un retiro presidencial; el Estado la devolvió y Trump la compró en mil novecientos ochenta y cinco.",
+      "fuentes": [
+        {"n": "Kuwait Times (AFP)", "u": "https://kuwaittimes.com/article/55455/world/trump-hosts-g20-with-putin-on-video-link-xi-dinner-on-agenda/"},
+        {"n": "Nacionale", "u": "https://www.nacionale.com/en/articles/is-putin-going-to-g20-miami-joining-by-zoom-video-kremlin-confirms-lavrov-doral"},
+        {"n": "Taipei Times", "u": "https://www.taipeitimes.com/News/front/archives/2026/12/14/2003869419"},
+        {"n": "Al Jazeera", "u": "https://www.aljazeera.com/news/2026/12/8/south-africa-ukraine-un-whos-not-on-trumps-g20-invite-list"}
+      ],
+      "debate": [
+        {"who": "A", "text": "Hay una ironía histórica: el mismo grupo que sacó a Rusia de su club más chico en dos mil catorce ahora le reserva una pantalla, mientras Ucrania, que no es miembro, queda afuera. Trump lo justifica justamente así, Zelenski no integra el grupo. Zelenski respondió pidiendo a los líderes que no olviden quién es el agresor."},
+        {"who": "B", "text": "En lo económico, miremos lo concreto: un acuerdo con Vietnam, quizás uno con India y la cena con Xi el martes. La tregua comercial entre Estados Unidos y China es lo que mueve los mercados. Pero la propia Casa Blanca bajó las expectativas: una vocera dijo que no esperan anuncios de ese encuentro."},
+        {"who": "A", "text": "Un dato que conviene separar: que Putin evaluó viajar y desistió por temor a que también invitaran a Zelenski lo publicó Bloomberg citando a una fuente cercana al Kremlin. No está confirmado. Lo confirmado es la participación por video y que nadie dijo todavía cómo funcionará."},
+        {"who": "B", "text": "Y hay un detalle práctico que no es menor: se pronostican tormentas fuertes en el sur de Florida durante la cumbre, y la cena en Palm Beach obliga a cortar rutas a ciento diez kilómetros de la sede. Varias delegaciones además prefirieron no alojarse en el hotel de Trump, por las críticas de conflicto de intereses."}
+      ]
+    },
+    {
+      "id": "ormuz-cuatro-petroleros",
+      "cat": "Medio Oriente",
+      "region": "Estrecho de Ormuz",
+      "titulo": "Actualización: Irán dice que otros tres petroleros chocaron con minas en Ormuz, pero nadie lo confirmó de forma independiente",
+      "resumen": "Después del superpetrolero que denunció el sábado, la Guardia Revolucionaria iraní afirmó que entre la noche del sábado y la madrugada de hoy otros tres petroleros chocaron con minas y se incendiaron: uno en el este del estrecho y dos al norte de la isla de Ghanam, frente a la península omaní de Musandam. Dijo que navegaban por rutas no autorizadas, escoltados por aviones estadounidenses, pero no dio nombres ni banderas. También afirmó haber derribado dos drones estadounidenses. La agencia marítima británica solo confirmó que el viernes un petrolero fue alcanzado por un proyectil desconocido cerca de Khasab, en Omán, sin heridos.",
+      "importa": "El estrecho lleva doscientos ochenta y siete días prácticamente cerrado. Antes de la guerra pasaba por ahí cerca de una quinta parte del petróleo que consume el mundo. El barril Brent cerró el viernes en unos ochenta y cinco dólares, contra unos setenta y dos antes del conflicto, y los mercados reabren mañana con estas noticias.",
+      "contexto": "La idea de que el mar debe ser libre para todos tiene autor: el jurista holandés Hugo Grocio publicó Mare Liberum en mil seiscientos nueve para defender el derecho de su país a comerciar en Asia. Esa tradición desembocó en la Convención de Naciones Unidas sobre el Derecho del Mar, de mil novecientos ochenta y dos, que creó el paso en tránsito: en los estrechos internacionales, los barcos pueden pasar y el Estado ribereño no puede suspender ese paso. Irán firmó la convención pero nunca la ratificó, y Estados Unidos tampoco, aunque Washington acepta esas reglas de navegación como costumbre.",
+      "fuentes": [
+        {"n": "CNBC", "u": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html"},
+        {"n": "NewsCubby", "u": "https://www.newscubby.com/briefings/iran-claims-tankers-hit-mines-hormuz-us-drone-unverified-december-2026"},
+        {"n": "Straits", "u": "https://straits.live/"}
+      ],
+      "debate": [
+        {"who": "B", "text": "Hay que leer los números con cuidado. Según el monitor del Fondo Monetario, el seis de diciembre cruzaron el estrecho dos barcos, cuando lo normal eran ochenta y cinco por día. El seguro de guerra cuesta decenas de veces más que antes. Cada anuncio de minas, aunque no se confirme, encarece el flete y el petróleo."},
+        {"who": "A", "text": "Y justamente por eso la información es un arma. En septiembre, Irán dijo que un petrolero había chocado con una mina y Estados Unidos sostuvo que lo había alcanzado un misil iraní. Hoy tenemos cuatro petroleros en los dichos de Irán y uno solo confirmado por una agencia independiente, sin nombre del barco ni del atacante."},
+        {"who": "B", "text": "El derribo de drones también es solo una afirmación iraní: los Guardianes hablan de su dron número cincuenta y nueve, sin pruebas, y Washington no respondió en público. Lo que sí es un hecho es el bloqueo naval estadounidense a los puertos iraníes y la exigencia de Teherán de levantarlo antes de reabrir."},
+        {"who": "A", "text": "Grocio escribió su libro defendiendo a una compañía comercial, no a la humanidad. Cuatro siglos después, la libertad de los mares sigue dependiendo de quién tiene barcos para imponerla. El estrecho mide unos pocos kilómetros de ancho en sus carriles de navegación, y ahí se juega buena parte de la economía mundial."}
+      ]
+    },
+    {
+      "id": "israel-comision-7-octubre",
+      "cat": "Medio Oriente",
+      "region": "Israel",
+      "titulo": "Eisenkot anuncia que su gobierno aprobará mañana una comisión estatal para investigar el siete de octubre",
+      "resumen": "El nuevo primer ministro israelí, Gadi Eisenkot, le comunicó hoy al presidente de la Corte Suprema, Isaac Amit, que el gabinete aprobará el lunes una comisión estatal de investigación sobre el ataque de Hamás del siete de octubre de dos mil veintitrés. Según el acuerdo de coalición, revisará la conducta de las autoridades políticas, militares y civiles en la década anterior al ataque y durante la guerra, y deberá presentar un informe preliminar en un año. Por ley, el gobierno fija el alcance y el presidente de la Corte elige a los miembros. Medios israelíes informan que Amit pensaría en la ex presidenta de la Corte Esther Hayut para encabezarla.",
+      "importa": "Netanyahu, desplazado del poder el jueves, se negó durante años a una comisión estatal independiente y propuso otra designada por el gobierno, que la oposición llamó un intento de encubrimiento. Las encuestas muestran que más del setenta por ciento de los israelíes apoya esta investigación.",
+      "contexto": "Israel tiene una ley de comisiones de investigación desde mil novecientos sesenta y ocho, y su historia muestra que pueden tumbar gobiernos. Tras la guerra de Iom Kipur de mil novecientos setenta y tres, la comisión Agranat publicó un informe preliminar en abril de mil novecientos setenta y cuatro, y días después Golda Meir renunció bajo presión pública. En mil novecientos ochenta y tres, la comisión Kahan concluyó que Ariel Sharon tenía responsabilidad personal por la masacre de Sabra y Chatila, y Sharon dejó el Ministerio de Defensa.",
+      "fuentes": [
+        {"n": "The Times of Israel", "u": "https://www.timesofisrael.com/eisenkot-says-cabinet-will-approve-october-7-state-commission-of-inquiry-monday/"},
+        {"n": "Al-Monitor (Reuters)", "u": "https://al-monitor.com/originals/2026/12/netanyahu-may-face-october-7-reckoning-eisenkot-lines-state-probe"},
+        {"n": "Euronews", "u": "https://www.euronews.com/video/2026/12/13/latest-news-bulletin-december-13th-2026-midday"}
+      ],
+      "debate": [
+        {"who": "A", "text": "La diferencia entre una comisión estatal y una del gobierno es el corazón de la discusión. La estatal tiene poderes casi judiciales: puede obligar a declarar y pedir documentos, y sus miembros no los elige el poder político. Por eso los precedentes de Agranat y Kahan pesan tanto en la memoria israelí."},
+        {"who": "B", "text": "Conviene no adelantar conclusiones. Los juristas citados por Reuters aclaran que sus conclusiones no son prueba en un juicio penal, aunque pueden abrir una investigación. Y el trabajo podría llevar años. Un dato incómodo para el propio Eisenkot: fue jefe del Ejército entre dos mil quince y dos mil diecinueve, dentro del período a investigar."},
+        {"who": "A", "text": "Lo de Esther Hayut como presidenta es un trascendido de medios israelíes, no una designación. Hayut presidió la Corte durante la pelea por la reforma judicial de Netanyahu, así que su nombre, si se confirma, será leído políticamente por la derecha, que ya acusa a la Corte de parcialidad."},
+        {"who": "B", "text": "El gobierno además cambió el lugar de la reunión: iba a hacerse en el kibutz Nir Oz, uno de los más golpeados el siete de octubre, y finalmente será en Jerusalén. Los símbolos importan, pero lo que medirá la seriedad de la comisión es su alcance real y su independencia."}
+      ]
+    },
+    {
+      "id": "milei-miami-g20",
+      "cat": "Argentina",
+      "region": "Argentina y Estados Unidos",
+      "titulo": "Milei viaja a Miami para el Grupo de los Veinte, con la cena de Trump confirmada y la reunión a solas todavía en duda",
+      "resumen": "Javier Milei despegó esta mañana rumbo a Miami, donde iba a aterrizar a las siete de la tarde, hora argentina. Se quedará seis días en Florida, hasta el viernes dieciocho. En la cumbre tiene previstas tres intervenciones: el lunes sobre crecimiento y desregulación, y el martes sobre energía e innovación. Irá a la cena del lunes en Mar-a-Lago, pero una reunión bilateral con Trump no está confirmada. Mientras tanto, el Senado debatiría el jueves el presupuesto dos mil veintisiete.",
+      "importa": "El Gobierno busca una foto de respaldo de Trump antes de un año de vencimientos pesados: unos cuatro mil quinientos millones de dólares en enero y más de veintitrés mil millones en todo dos mil veintisiete, según iProfesional. En Miami Milei también coincidirá con el primer ministro británico, Andy Burnham, en plena tensión por el petróleo de Malvinas.",
+      "contexto": "Recomprar bonos es una herramienta clásica: si los títulos de un país cotizan por debajo de su valor, comprarlos reduce la deuda a precio de descuento, pero hacen falta dólares, y por eso importa el apoyo externo. Hay precedentes recientes: El Salvador y Ecuador hicieron operaciones así con garantías de la agencia estadounidense de financiamiento para el desarrollo. Argentina conoce el otro extremo de la historia: en diciembre de dos mil uno declaró el mayor default de su época y recién en dos mil cinco hizo un gran canje de deuda.",
+      "fuentes": [
+        {"n": "Canal 26", "u": "https://www.canal26.com/politica/2026/12/13/javier-milei-viajo-a-miami-para-la-cumbre-del-g20-la-agenda-de-seis-dias-sus-tres-exposiciones-y-la-cena-con-donald-trump/"},
+        {"n": "Ámbito", "u": "https://ambito.com/politica/javier-milei-viaja-eeuu-el-g20-expectativa-una-reunion-donald-trump-y-medio-la-tension-el-reino-unido-n6355292"},
+        {"n": "iProfesional", "u": "https://www.iprofesional.com/politica/471586-milei-busca-el-apoyo-de-trump-antes-de-lanzar-plan-recompra-de-bonos"}
+      ],
+      "debate": [
+        {"who": "B", "text": "Hay que separar hechos de rumores. Es un hecho que el país enfrenta vencimientos grandes en dos mil veintisiete. Que se negocie un apoyo de Estados Unidos para recomprar deuda, y por hasta cuatro mil millones de dólares, es especulación de operadores: el propio artículo aclara que no hay confirmación oficial del monto ni de las condiciones."},
+        {"who": "A", "text": "La coincidencia con el Reino Unido tiene su peso simbólico: el martes Estados Unidos le pasa a Londres la presidencia del grupo para dos mil veintisiete. No hay reunión prevista entre Milei y Burnham, y la disputa por el yacimiento Sea Lion, al norte de Malvinas, sigue abierta tras las sanciones argentinas a empresas del proyecto."},
+        {"who": "B", "text": "Las versiones británicas sobre posibles represalias, como habilitar juicios para embargar bienes argentinos, salieron en The Telegraph y no fueron anunciadas oficialmente. Para los inversores, la señal que importa es otra: si la foto con Trump llega y si el presupuesto sale del Senado con las cuentas que pide el Gobierno."},
+        {"who": "A", "text": "Y en casa, la agenda no se detiene: el jueves el Senado trataría el presupuesto con el acuerdo con las universidades, y Diputados volvería a intentar la ley de soberanía. Milei va a seguir la semana parlamentaria a la distancia, desde Florida."}
+      ]
+    },
+    {
+      "id": "haiti-carrefour-sin-elecciones",
+      "cat": "América",
+      "region": "Haití",
+      "titulo": "Haití debía votar hoy, pero llega al día en plena ofensiva contra las pandillas y con miles de desplazados en Carrefour",
+      "resumen": "Las elecciones haitianas estaban previstas para este domingo y fueron postergadas: la primera vuelta pasó al dieciocho de julio de dos mil veintisiete y la segunda al cuatro de octubre. Desde principios de diciembre, las fuerzas haitianas, con tropas salvadoreñas y la empresa privada Vectus Global, fundada por Erik Prince, avanzan sobre Carrefour, junto a la capital, controlada por pandillas desde hace tres años. Según la Organización Internacional para las Migraciones, al menos dos mil quinientas ochenta y seis personas dejaron sus casas allí desde el treinta de noviembre. El Gobierno anunció entre diez mil y quince mil raciones de alimentos y comedores comunitarios.",
+      "importa": "Carrefour es paso obligado de la ruta hacia el suroeste del país. Naciones Unidas describe condiciones extremadamente difíciles para quienes siguen atrapados, sin acceso seguro a agua, comida ni salud, y documenta el reclutamiento forzado de menores por parte de las pandillas.",
+      "contexto": "Haití fue el primer país nacido de una revolución de esclavos: se independizó de Francia en mil ochocientos cuatro, tras la lucha encabezada por Toussaint Louverture y Jean-Jacques Dessalines. En mil ochocientos veinticinco, Francia le impuso una indemnización de ciento cincuenta millones de francos, luego reducida a noventa, que el país pagó durante décadas. La última elección presidencial fue en dos mil dieciséis, y desde el asesinato del presidente Jovenel Moïse, en julio de dos mil veintiuno, Haití no tiene un presidente electo.",
+      "fuentes": [
+        {"n": "Demócrata", "u": "https://www.democrata.es/en/international/violence-at-carrefour-in-haiti-displaces-nearly-2-600-people-in-less-than-two-weeks/"},
+        {"n": "The Rio Times", "u": "https://riotimesonline.com/haiti-food-aid-plan-carrefour-families-flee"},
+        {"n": "Al Jazeera", "u": "https://aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege"}
+      ],
+      "debate": [
+        {"who": "A", "text": "Haití carga una paradoja histórica: fue la primera república negra libre y terminó pagando por su libertad a la antigua metrópoli. Muchos historiadores ven en esa deuda una de las raíces de su pobreza. Hoy el país ni siquiera puede votar, y eso dice mucho del vacío de poder que aprovechan las pandillas."},
+        {"who": "B", "text": "Los números de la ofensiva hay que tomarlos con pinzas. Las autoridades hablan de al menos cien pandilleros muertos, pero es una cifra que nadie verificó de forma independiente; una liga haitiana de derechos humanos contó ocho hombres armados muertos en dos días. Y la fuerza internacional contra las pandillas tiene poco más de dos mil efectivos de los cinco mil quinientos previstos."},
+        {"who": "A", "text": "El uso de tropas salvadoreñas y de una empresa militar privada abre otra discusión. Para unos es la única manera de recuperar territorio rápido; para otros, plantea quién rinde cuentas si hay abusos. Son miradas distintas, y ambas aparecen en la cobertura internacional."},
+        {"who": "B", "text": "El costo económico es enorme: con la ruta al suroeste cortada, encarecen la comida y el combustible en todo el país. Naciones Unidas estima un millón y medio de desplazados en Haití. Sin seguridad no hay elecciones, y sin un gobierno legítimo es difícil sostener la seguridad. Es un círculo que ya lleva años."}
+      ]
+    },
+    {
+      "id": "ia-guerra-matematica",
+      "cat": "Inteligencia artificial",
+      "region": "Estados Unidos",
+      "titulo": "Actualización: la guerra de las pruebas matemáticas entre OpenAI y Anthropic suma doce manuscritos nuevos y muchas dudas",
+      "resumen": "OpenAI publicó doce nuevos manuscritos matemáticos generados con su inteligencia artificial, entre ellos una prueba propuesta de unas ciento cincuenta páginas de la hipótesis de Riemann extendida. El matemático Abhishek Saha la describió como un sueño psicodélico conjurado por una inteligencia artificial sobrehumana, una frase que mezcla asombro y desconcierto. Scientific American habla de una guerra matemática en la que OpenAI busca restar peso a los anuncios de Anthropic. Días atrás, Levent Alpöge, investigador de Anthropic, dijo haber resuelto con ayuda de Claude la conjetura abc y otros problemas, pero todavía no publicó las pruebas, y el matemático Andrew Sutherland, del Instituto Tecnológico de Massachusetts, las considera no verificadas.",
+      "importa": "Las dos empresas compiten por prestigio científico, que se traduce en talento, inversión y clientes. Pero en matemática una prueba vale solo cuando otros la revisan y la entienden, y ninguno de estos anuncios pasó todavía por revisión de pares.",
+      "contexto": "La historia enseña a desconfiar de los anuncios rápidos. En mil novecientos noventa y tres, Andrew Wiles presentó su prueba del último teorema de Fermat; se encontró un error, lo corrigió con Richard Taylor en mil novecientos noventa y cuatro, y la publicación llegó en mil novecientos noventa y cinco. Grigori Perelman subió su prueba de la conjetura de Poincaré a internet sin pasar por una revista, y la verificación llevó años. Y la conjetura abc ya tuvo su drama: en dos mil doce, Shinichi Mochizuki dijo haberla probado, y en dos mil dieciocho Peter Scholze y Jakob Stix señalaron un hueco que la mayoría de los especialistas sigue considerando sin resolver.",
+      "fuentes": [
+        {"n": "Scientific American", "u": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/"},
+        {"n": "The Decoder", "u": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"},
+        {"n": "AI Briefs", "u": "https://aibriefs.news/card/e4ce452e-1b9d-4b79-a53a-db55e6fa1392"}
+      ],
+      "debate": [
+        {"who": "A", "text": "Lo interesante es que la inteligencia artificial choca con la cultura de la matemática, que es lenta y colectiva. Perelman rechazó la medalla Fields y el millón del Instituto Clay; no le interesaba el premio sino la verdad. Acá vemos lo contrario: anuncios en cadena, con valor de marketing, y pruebas que casi nadie puede leer."},
+        {"who": "B", "text": "Desde lo económico, esto se parece a la carrera espacial: el prestigio atrae a los mejores investigadores y a los inversores. Pero también hay que marcar los límites. En octubre, de más de setecientos manuscritos que publicó OpenAI, solo un veintidós por ciento tenía el resultado principal verificado por computadora, según Decrypt."},
+        {"who": "A", "text": "Y hay tensiones éticas de fondo. En septiembre, el matemático Tristan Buckmaster acusó a OpenAI de aprovechar una línea de trabajo suya con Alpöge, y Terence Tao advirtió que esta competencia puede hacer que los investigadores dejen de compartir sus ideas. La ciencia vive de compartir."},
+        {"who": "B", "text": "Para quien quiera entrar en este mundo sin fórmulas, El último teorema de Fermat, de Simon Singh, cuenta la historia de Wiles como una novela. Y una regla práctica para leer estas noticias: un anuncio de empresa no es una prueba aceptada, aunque venga de un laboratorio famoso."}
+      ]
+    },
+    {
+      "id": "ia-busqueda-voz-visual",
+      "cat": "Inteligencia artificial",
+      "region": "Mundo",
+      "titulo": "Google suma respuestas visuales a su búsqueda por voz: hablás con el buscador y en pantalla aparecen pasos, comparaciones y comercios",
+      "resumen": "Google anunció esta semana que Search Live, la función que permite conversar en voz alta con el buscador desde la aplicación de Google, ahora muestra respuestas visuales en pantalla mientras habla. Funciona con su nuevo modelo Gemini 4 Live y presenta listas de pasos, comparaciones de productos y comercios cercanos, con enlaces a sitios web para seguir leyendo. Google dice que está disponible en todos los países e idiomas donde funciona su Modo con inteligencia artificial. Android Authority aclara que el despliegue es gradual y que en su teléfono todavía no aparecía.",
+      "importa": "Cambia la forma de buscar: menos escribir y elegir entre diez enlaces, más conversar y recibir una respuesta armada. Para las marcas, la pregunta es quién aparece en esa respuesta y si el usuario llega a hacer clic.",
+      "contexto": "La búsqueda en internet ya cambió de piel varias veces. A mediados de los noventa se buscaba en directorios armados a mano, como el de Yahoo; en mil novecientos noventa y ocho Google impuso un algoritmo que ordenaba las páginas según los enlaces que recibían. En dos mil once, Siri popularizó hablarle al teléfono. Hoy el concepto clave es la búsqueda sin clic: el usuario obtiene la respuesta sin visitar ningún sitio, algo que preocupa a medios y comercios que viven del tráfico.",
+      "fuentes": [
+        {"n": "Google", "u": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"},
+        {"n": "Android Authority", "u": "https://androidauthority.com/google-app-search-live-visual-responses-3745314"}
+      ],
+      "debate": [
+        {"who": "B", "text": "El negocio de Google se construyó sobre los anuncios junto a los resultados. Si la respuesta pasa a ser una conversación, Google tiene que reinventar dónde mete la publicidad sin arruinar la experiencia. Por eso cada cambio de formato en el buscador redistribuye dinero entre anunciantes, medios y comercios."},
+        {"who": "A", "text": "Aterricémoslo para el marketing y los creadores de contenido. Si alguien pregunta en voz alta cómo hacer algo o qué producto conviene, la respuesta mostrará pasos y comparaciones. El contenido que mejor se adapta es el bien estructurado: guías paso a paso, tablas claras, datos del negocio local actualizados, preguntas frecuentes reales."},
+        {"who": "B", "text": "Y medir se vuelve más difícil. Una marca puede aparecer en la respuesta sin recibir la visita. Conviene seguir menciones, búsquedas de marca y consultas directas, no solo clics. Ojo: Google no dio números de uso ni de impacto en el tráfico, así que cualquier estimación hoy es especulación."},
+        {"who": "A", "text": "Hay también una pregunta cultural: durante siglos, buscar fue un acto activo, de bibliotecas y fichas. Ahora la máquina elige por nosotros qué mostrar. Que la respuesta incluya enlaces a las fuentes es una buena noticia; que la gente los abra es otra historia."}
+      ]
+    },
+    {
+      "id": "texas-centros-de-datos",
+      "cat": "Economía",
+      "region": "Estados Unidos",
+      "titulo": "Dos de cada tres centros de datos proyectados en Texas no tienen cliente: la red eléctrica pone a prueba la fiebre de la inteligencia artificial",
+      "resumen": "El operador de la red eléctrica de Texas publicó el jueves un relevamiento de cuatrocientos veintinueve centros de datos y granjas de minería de criptomonedas que piden conectarse. Dos tercios no tienen un cliente final con contrato. Entre todos piden unos ciento setenta y siete gigavatios, casi el doble del récord de demanda del estado, de noventa y un gigavatios, marcado este verano. Planean invertir unos cuatro billones de dólares y esperan unos doscientos catorce mil millones en ayudas públicas. El regulador texano se reúne el jueves diecisiete para tratar el tema.",
+      "importa": "Con los mercados cerrados por el fin de semana, el dato alimenta la discusión de estas semanas sobre si hay una burbuja en la inteligencia artificial. Y plantea quién paga la infraestructura eléctrica si parte de esa demanda nunca llega.",
+      "contexto": "Las grandes tecnologías suelen llegar con euforia de inversión. En la década de mil ochocientos cuarenta, la manía ferroviaria británica llevó a proyectar muchas más líneas de las que el país necesitaba, y muchos inversores se arruinaron, aunque quedaron las vías. Con las empresas de internet, el índice Nasdaq tocó su máximo en marzo de dos mil y perdió cerca del setenta y ocho por ciento hasta octubre de dos mil dos. Buena parte de la fibra óptica tendida entonces quedó apagada durante años, y después sirvió de base para la internet que usamos hoy.",
+      "fuentes": [
+        {"n": "Utility Dive", "u": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/"},
+        {"n": "Gadget Review", "u": "https://www.gadgetreview.com/two-thirds-of-texass-proposed-data-centres-have-no-end-use-customers"},
+        {"n": "ERCOT", "u": "https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf"}
+      ],
+      "debate": [
+        {"who": "B", "text": "Un concepto útil: la sobreinversión. Cuando el crédito es fácil y todos temen quedarse afuera, se construye para una demanda que se imagina, no para la que existe. Que dos tercios de los proyectos no tengan cliente no prueba que sean falsos, pero sí que hay mucha apuesta especulativa."},
+        {"who": "A", "text": "Conviene ser justos con los desarrolladores: muchos piden la conexión antes de firmar con un inquilino, porque sin acceso a la red nadie les firma. El propio informe aclara que los planes de las empresas no son un pronóstico. Es una foto de intenciones, no de demanda real."},
+        {"who": "B", "text": "El riesgo concreto está en las tarifas. Si se construyen centrales y líneas para una demanda que no llega, alguien termina pagando, y suele ser el usuario común. Por eso los reguladores discuten exigir garantías o contratos firmes antes de reservar capacidad."},
+        {"who": "A", "text": "La historia de los ferrocarriles deja una lección ambigua: fue una ruina para muchos inversores y, a la vez, dejó una infraestructura que transformó un país. Con la inteligencia artificial puede pasar algo parecido. La pregunta no es solo si hay burbuja, sino qué queda en pie cuando se desinfla."}
+      ]
+    },
+    {
+      "id": "geminidas-esta-noche",
+      "cat": "Ciencia y clima",
+      "region": "Mundo",
+      "titulo": "Esta noche llega el pico de las Gemínidas, la lluvia de estrellas más intensa del año, con el cielo oscuro a favor",
+      "resumen": "La lluvia de meteoros de las Gemínidas alcanza su máximo esta noche, entre el domingo y la madrugada del lunes. Según la NASA, con cielo despejado y oscuro se pueden ver unos cincuenta meteoros por hora, y en lugares muy oscuros casi uno por minuto. El mejor momento es alrededor de las dos o tres de la madrugada, aunque conviene empezar antes de medianoche. Este año la Luna ayuda: es una fina medialuna creciente que se pone temprano, alrededor de las nueve de la noche. No hace falta telescopio: basta con alejarse de las luces de la ciudad y esperar media hora a que la vista se acostumbre.",
+      "importa": "Es uno de los espectáculos astronómicos más accesibles del año y en dos mil veintiséis se da en condiciones muy favorables. Desde Europa el horario es especialmente bueno.",
+      "contexto": "A diferencia de casi todas las lluvias de estrellas, que nacen de cometas, las Gemínidas vienen de un asteroide, el tres mil doscientos Faetón, de unos cinco kilómetros, cuya órbita lo acerca mucho al Sol. Su nombre viene del mito que cuenta Ovidio en las Metamorfosis: Faetón, hijo del Sol, quiso conducir el carro de su padre, perdió el control y Júpiter lo derribó con un rayo. Los meteoros parecen salir de la constelación de Géminis, cerca de la estrella Cástor, y de ahí su nombre. La agencia espacial japonesa planea lanzar en dos mil veintiocho la misión Destiny Plus para estudiar a Faetón.",
+      "fuentes": [
+        {"n": "NASA", "u": "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/"},
+        {"n": "Universe Today", "u": "https://www.universetoday.com/articles/from-frost-to-fire-catching-the-december-2026-geminid-meteors"},
+        {"n": "EarthSky", "u": "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower/embed/"}
+      ],
+      "debate": [
+        {"who": "A", "text": "Me encanta que un fenómeno científico lleve el nombre de un mito sobre la soberbia: Faetón quiso manejar algo más grande que él y cayó envuelto en fuego. Ovidio lo cuenta con una belleza enorme. Y cada diciembre, los restos de un asteroide con ese nombre se queman en nuestra atmósfera."},
+        {"who": "B", "text": "Un dato para no frustrarse: las cifras varían según la fuente. La NASA habla de unos cincuenta por hora con buen cielo; otros calculan más de ciento cincuenta en condiciones ideales, con el punto de origen justo encima. En una ciudad con luz, se verán muchos menos. La contaminación lumínica es el gran enemigo."},
+        {"who": "A", "text": "El consejo práctico es mirar una zona amplia del cielo, no fijamente hacia Géminis, porque los meteoros aparecen en cualquier parte. Si se sigue su trayectoria hacia atrás y apunta a Géminis, es una Gemínida. Y nada de pantallas mientras se espera: arruinan la adaptación de los ojos."},
+        {"who": "B", "text": "Y un detalle científico abierto: todavía no se sabe bien cómo un asteroide suelta tanto material. Puede ser por el calor extremo cuando pasa cerca del Sol, por un choque antiguo o por su rotación rápida. Para eso servirá la misión japonesa. La ciencia también avanza mirando al cielo con paciencia."}
+      ]
+    }
+  ],
+  "breves": [
+    {"titulo": "Google pausa su trabajo con Mercor, proveedor de datos para inteligencia artificial", "texto": "Según Forbes, Google suspendió su trabajo con Mercor, una empresa que provee datos para entrenar modelos, por denuncias de que habría entregado datos a firmas chinas. No hay confirmación oficial y otras fuentes mencionan una filtración de datos como motivo.", "fuente": {"n": "The Daily Star", "u": "https://www.thedailystar.net/news/technology/news/google-reportedly-pauses-work-ai-data-labelling-startup-mercor-4359901"}},
+    {"titulo": "El temor a una burbuja de la inteligencia artificial llega a Xi Jinping", "texto": "Bloomberg informa que el riesgo de que se desinfle el auge de la inteligencia artificial captó la atención de Xi Jinping, en plena competencia tecnológica con Estados Unidos.", "fuente": {"n": "Bloomberg", "u": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us"}},
+    {"titulo": "El Vaticano repone las vestiduras robadas a dieciocho sacerdotes calabreses en Roma", "texto": "El Vaticano reemplazó las vestiduras litúrgicas que les habían robado en Roma a dieciocho sacerdotes de Calabria.", "fuente": {"n": "Euronews", "u": "https://www.euronews.com/video/2026/12/13/latest-news-bulletin-december-13th-2026-midday"}}
+  ],
+  "cierre": [
+    {"who": "A", "text": "Mi recomendación para esta noche, mientras esperan las estrellas fugaces: El reino de este mundo, de Alejo Carpentier, una novela breve sobre la revolución haitiana. En su prólogo Carpentier habla de lo real maravilloso americano, y ayuda a entender por qué la historia de Haití, de la que hablamos hoy, es tan única y tan trágica."},
+    {"who": "B", "text": "Eso es todo por esta tarde. Mañana temprano, nueva edición. Buenas noches."}
+  ]
+}
