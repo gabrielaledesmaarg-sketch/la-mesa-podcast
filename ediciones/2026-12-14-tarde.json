@@ -1,0 +1,374 @@
+{
+ "fecha": "2026-12-14",
+ "hora": "18:36",
+ "turno": "tarde",
+ "hosts": {
+  "A": "Martina",
+  "B": "Tomás"
+ },
+ "titular": "Putin culpa a las sanciones de desindustrializar Europa ante el Grupo de los Veinte, la Unión Europea acuerda su paquete veintidós contra Rusia y Eisenkot promete desarmar a Hamás en dieciocho meses",
+ "intro": [
+  {
+   "who": "A",
+   "text": "Buenas tardes. Es lunes catorce de diciembre y esto es La Mesa, edición de la tarde. Soy Martina."
+  },
+  {
+   "who": "B",
+   "text": "Y yo Tomás. Esta tarde: el discurso de Putin por video en la cumbre de Miami, el nuevo paquete de sanciones europeo, la promesa de Eisenkot sobre Hamás y el acuerdo con Vietnam bajo la sombra de una torre Trump. Además, Anthropic frente a su primer gran desbloqueo de acciones y Nvidia sin chips para China."
+  }
+ ],
+ "notas": [
+  {
+   "id": "g20-putin-discurso",
+   "cat": "América",
+   "region": "Estados Unidos",
+   "titulo": "Actualización: Putin habla por video ante el Grupo de los Veinte, culpa a las sanciones de desindustrializar Europa y el primer ministro británico lo enfrenta",
+   "resumen": "La cumbre del Grupo de los Veinte arrancó hoy en el club de golf de Trump en Doral, con la foto de familia en la escalinata. Vladímir Putin habló por video desde su residencia de Valdái y dijo que cortar lazos con Rusia y las sanciones sin fin se convirtieron en desindustrialización, deuda e inflación para Europa. También dijo que Rusia está lista para trabajar por un arreglo en Ucrania, reconoció el aporte de Trump y rechazó llamar invasión a la guerra. Antes de él, el primer ministro británico, Andy Burnham, condenó sin reservas la invasión y le pidió terminar la guerra ya. Xi Jinping, presente en persona, advirtió que el proteccionismo no protege industrias ni empleos.",
+   "importa": "Putin eligió hablarle a la economía europea en una cumbre organizada por Trump, el mismo día en que Europa respondió con más sanciones.",
+   "contexto": "La idea de que las sanciones dañan también a quien las impone es vieja. En mil ochocientos seis, Napoleón decretó en Berlín el Bloqueo Continental para asfixiar el comercio británico, pero los puertos del continente también sufrieron escasez y contrabando. Rusia lo abandonó en mil ochocientos diez, y esa ruptura fue una de las causas de la invasión francesa de mil ochocientos doce. La pregunta de fondo sigue siendo la misma: quién aguanta más el costo.",
+   "fuentes": [
+    {
+     "n": "Agencia TASS",
+     "u": "https://tass.com/politics/2234915"
+    },
+    {
+     "n": "Insider Paper con la agencia France Presse",
+     "u": "https://insiderpaper.com/putin-blasts-western-sanctions-against-russia-in-g20-video-speech/"
+    },
+    {
+     "n": "The Thursday Times",
+     "u": "https://thursdaytimes.com/2026/12/14/news/international/putin-tells-g20-video-russia-ready-work-ukraine-peace/"
+    },
+    {
+     "n": "Meduza",
+     "u": "https://meduza.io/en/feature/2026/12/14/trump-hosts-g20-leaders-at-his-miami-golf-resort-putin-to-address-the-summit-remotely-zelensky-wasn-t-invited"
+    },
+    {
+     "n": "ROIC",
+     "u": "https://www.roic.ai/news/putin-tells-g20-that-cutting-ties-with-russia-is-fueling-europes-social-ills-12-14-2026"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Fíjense en la escena: Zelenski no fue invitado, Sudáfrica tampoco, y Putin habla desde una pantalla. El Kremlin había dicho que el discurso sería sobre economía, pero terminó hablando de paz y de legitimidad del gobierno ucraniano. Elegir el tema es una forma de política."
+    },
+    {
+     "who": "B",
+     "text": "Separemos hechos de interpretación. Que Europa crece poco y que su industria sufre por la energía cara es cierto. Atribuirlo solo a las sanciones es la lectura de Putin: también pesan la competencia china, las tasas altas y la transición energética."
+    },
+    {
+     "who": "A",
+     "text": "Y Burnham eligió quedarse y responder en la sala en lugar de retirarse, algo que describió como un simple gesto. Además pidió usar los activos rusos congelados, unos trescientos mil millones de libras según la cobertura del sitio financiero ROIC."
+    },
+    {
+     "who": "B",
+     "text": "Lo que falta, y conviene marcarlo, es un texto común. Con la agenda reducida a economía y comercio, y sin clima, el desafío del martes es si sale una declaración final o solo fotos."
+    }
+   ]
+  },
+  {
+   "id": "ue-paquete-22-sanciones",
+   "cat": "Europa",
+   "region": "Unión Europea",
+   "titulo": "La Unión Europea acuerda su paquete veintidós de sanciones contra Rusia, pero la firma formal se demora hasta el jueves",
+   "resumen": "Los cancilleres europeos dieron hoy en Bruselas su acuerdo político al paquete número veintidós de sanciones contra Rusia, anunció la jefa de la diplomacia europea, Kaja Kallas. Apunta a las fuentes de financiamiento de la guerra, suma bancos y plataformas de criptomonedas y prohíbe la visa a quienes combatieron en el ejército ruso. La adopción formal pasará por una votación escrita con plazo hasta el diecisiete de diciembre, el día de la cumbre europea. Dinamarca se quejó porque se rebajaron las restricciones a las visas de turistas rusos, y Bulgaria logró sacar de la lista a empresas ligadas a su central nuclear de Kozloduy.",
+   "importa": "Una vez vigente, todas las sanciones contra Rusia se renovarán cada tres años y no cada seis meses, lo que le quita a cada gobierno una oportunidad periódica de bloquearlas.",
+   "contexto": "Las sanciones europeas contra Rusia empezaron en dos mil catorce, después de la anexión de Crimea y del derribo del vuelo de Malaysia Airlines sobre el este de Ucrania. En política exterior la Unión decide por unanimidad, así que cada renovación semestral se volvió una negociación en la que un solo país podía pedir concesiones a cambio de su voto. Pasar a tres años es un cambio de reglas tanto como de castigo.",
+   "fuentes": [
+    {
+     "n": "The Kyiv Independent",
+     "u": "https://kyivindependent.com/eu-ministers-endorse-22nd-package-of-russia-sanctions-but-denmark-disappointed-with-where-it-fell-short/"
+    },
+    {
+     "n": "The Sofia Globe",
+     "u": "https://sofiaglobe.com/2026/12/14/kallas-eu-foreign-ministers-reach-political-agreement-on-22nd-sanctions-package-on-russia/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "El cambio más importante no es un banco más en la lista, es el plazo. Con renovaciones cada seis meses, el veto era una moneda de cambio. A tres años, la presión se vuelve previsible, y eso también lo leen los mercados y las empresas."
+    },
+    {
+     "who": "A",
+     "text": "Y mientras Putin decía en Miami que las sanciones desindustrializan Europa, Bruselas contestaba con más sanciones. Es un diálogo de sordos con agenda propia: cada uno le habla a su público."
+    },
+    {
+     "who": "B",
+     "text": "Ojo con el relato de la unidad perfecta. Dinamarca admitió que será difícil explicarle a su gente lo que se rebajó, y Bulgaria negoció excepciones. Las sanciones son también una suma de intereses nacionales."
+    },
+    {
+     "who": "A",
+     "text": "Y hay un dato a seguir: un funcionario habló de un problema de traducción y otro de guardar el anuncio para la cumbre con Zelenski el jueves. Las dos explicaciones circulan y ninguna está confirmada."
+    }
+   ]
+  },
+  {
+   "id": "eisenkot-hamas-18-meses",
+   "cat": "Medio Oriente",
+   "region": "Israel y Gaza",
+   "titulo": "Eisenkot promete destruir o desarmar a Hamás en dieciocho meses mientras siguen los ataques en Gaza",
+   "resumen": "El nuevo primer ministro israelí, Gadi Eisenkot, renovó hoy ante su gabinete la promesa de que Hamás será destruido o desarmado en un año y medio, según la agencia France Presse. El domingo murieron siete personas en Gaza, entre ellas una nena de siete años, según la defensa civil del territorio; el ejército dijo que uno de los ataques apuntaba a un operativo militar. Ocho cancilleres de países musulmanes, entre ellos los de Egipto, Arabia Saudita, Qatar y Turquía, expresaron grave preocupación por las violaciones del alto el fuego. El canciller israelí, Yair Lapid, dijo que los chicos no deberían morir en las guerras de los adultos. Eisenkot se reunirá con Trump la semana próxima en Florida.",
+   "importa": "El cambio de gobierno en Israel busca recomponer la imagen del país en Occidente, pero en el terreno la estrategia militar en Gaza no muestra por ahora un giro claro.",
+   "contexto": "Eisenkot no es un recién llegado a la doctrina militar: en dos mil ocho, como jefe del Comando Norte, formuló lo que se conoce como doctrina Dahiya, por un barrio de Beirut bombardeado en dos mil seis. Planteaba responder con fuerza desproporcionada contra zonas desde donde se ataca a Israel, para disuadir. Organizaciones de derechos humanos la criticaron por chocar con el principio de proporcionalidad del derecho internacional humanitario. Por eso muchos miran sus promesas con atención doble.",
+   "fuentes": [
+    {
+     "n": "Malay Mail con la agencia France Presse",
+     "u": "https://www.malaymail.com/news/world/2026/12/14/israel-pm-eisenkot-pledges-to-destroy-or-disarm-hamas-within-18-months/247188"
+    },
+    {
+     "n": "The Times of Israel",
+     "u": "https://www.timesofisrael.com/liveblog-december-14-2026/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Hay una tensión en el mismo gobierno: el primer ministro promete un plazo militar y su canciller habla del dolor de los chicos muertos. Puede ser división de tareas, una voz para adentro y otra para afuera, o una diferencia real que todavía no conocemos."
+    },
+    {
+     "who": "B",
+     "text": "Dieciocho meses es un plazo político, no militar. Ningún ejército puede garantizar desarmar a una organización que se mezcla con la población. Lo verificable será si hay un mecanismo internacional de desarme, que es lo que discuten Estados Unidos y sus socios."
+    },
+    {
+     "who": "A",
+     "text": "Y la reunión con Trump en Florida será clave. Trump ya dijo que la postura de Eisenkot sobre Irán es parecida a la de Netanyahu, así que el reseteo diplomático quizás sea más de tono que de fondo."
+    },
+    {
+     "who": "B",
+     "text": "Un dato para no perder: las cifras de víctimas de Gaza vienen de la defensa civil local y el ejército da su propia versión de cada ataque. Ninguna de las dos se pudo verificar de forma independiente hoy."
+    }
+   ]
+  },
+  {
+   "id": "vietnam-acuerdo-torre-trump",
+   "cat": "Economía",
+   "region": "Estados Unidos y Vietnam",
+   "titulo": "Trump firmaría en Doral el acuerdo comercial con Vietnam, días después de que Hanói aprobara una torre Trump de novecientos diecinueve millones de dólares",
+   "resumen": "Trump tenía previsto firmar hoy en la cumbre un acuerdo comercial con el presidente vietnamita, To Lam. Según la agencia Reuters, Vietnam bajaría a cero los aranceles a todos los bienes industriales estadounidenses y eliminaría casi todos los aranceles agrícolas; el arancel estadounidense sobre Vietnam no se detalló. Una semana antes, autoridades de Hanói presentaron una torre Trump de unos novecientos diecinueve millones de dólares, y dos funcionarios vietnamitas le dijeron al New York Times que fue parte del esfuerzo por lograr un mejor trato. La Casa Blanca dice que la negociación no tiene nada que ver con la empresa de Trump. Hasta el cierre de esta edición no vimos confirmada la firma.",
+   "importa": "Vietnam es uno de los grandes ganadores de la mudanza de fábricas fuera de China, y el acuerdo fija las reglas para buena parte de la ropa, el calzado y la electrónica que se consume en Estados Unidos.",
+   "contexto": "Estados Unidos y Vietnam fueron enemigos en una guerra que terminó en mil novecientos setenta y cinco. Bill Clinton levantó el embargo comercial en mil novecientos noventa y cuatro y estableció relaciones diplomáticas al año siguiente. Sobre los negocios de un presidente, la Constitución estadounidense tiene la llamada cláusula de emolumentos, que prohíbe a los funcionarios recibir regalos o beneficios de gobiernos extranjeros sin permiso del Congreso. Su alcance exacto sigue en discusión entre juristas.",
+   "fuentes": [
+    {
+     "n": "CEO Economy con la agencia Reuters",
+     "u": "https://ceoeconomy.com/article/vietnam-to-zero-out-tariffs-on-us-industrial-goods-under-deal-set-for"
+    },
+    {
+     "n": "Moneywise",
+     "u": "https://moneywise.com/news/top-stories/trump-vietnam-trade-deal-doral-trump-tower-tariffs"
+    },
+    {
+     "n": "The Korea Times con la agencia Reuters",
+     "u": "https://www.koreatimes.co.kr/world/20261215/trump-sees-trade-war-and-peace-on-agenda-at-g20-summit-in-florida"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Un arancel es un impuesto a lo que entra. Si Vietnam baja a cero los suyos, las empresas estadounidenses venden más barato allá. Pero el número que falta es el otro: cuánto pagará lo vietnamita al entrar a Estados Unidos. Se habló de un techo de veinte por ciento, sin confirmación."
+    },
+    {
+     "who": "A",
+     "text": "La escena es casi de novela: una cumbre en el club de golf del presidente y un acuerdo firmado días después de una torre con su nombre. Que haya relación lo dicen fuentes anónimas al New York Times; la Casa Blanca lo niega. Hay que sostener las dos cosas."
+    },
+    {
+     "who": "B",
+     "text": "Para el consumidor, el efecto es concreto: zapatillas, ropa y muebles. Mientras no se conozca la tasa final, las empresas no pueden calcular precios, y la incertidumbre también es un costo."
+    }
+   ]
+  },
+  {
+   "id": "mercados-cierre-europa-wall-street",
+   "cat": "Economía",
+   "region": "Europa y Estados Unidos",
+   "titulo": "Europa cierra plana antes de una semana de subas de tasas, Stellantis cae seis por ciento en Milán y Wall Street espera a Oracle",
+   "resumen": "El índice europeo Stoxx seiscientos terminó casi sin cambios, con una baja de cero coma dieciséis por ciento, mientras la bolsa de Milán subió cero coma dieciocho. Stellantis cayó seis por ciento en Milán después de recortar producción en América del Norte y de que Barclays bajara su recomendación; Puma se hundió catorce y medio por ciento por una pérdida mayor a la prevista. Se espera que esta semana el Banco Central Europeo, el de Inglaterra y el de Japón suban sus tasas un cuarto de punto. En Wall Street, al mediodía el Dow Jones bajaba alrededor de medio punto porcentual y el Nasdaq apenas. Oracle presenta resultados al cierre, y el Brent rondaba los ochenta y cinco dólares, con una leve suba pese a las versiones cruzadas sobre minas en Ormuz.",
+   "importa": "Con tres bancos centrales subiendo tasas en la misma semana, el crédito se encarece en Europa, y el euro tocó su nivel más bajo desde marzo de dos mil veinticinco.",
+   "contexto": "Stellantis nació en dos mil veintiuno de la fusión de Fiat Chrysler con el grupo francés PSA, dueño de Peugeot y Citroën. Su raíz italiana es Fiat, la Fábrica Italiana de Automóviles de Turín, fundada en mil ochocientos noventa y nueve, que durante el siglo veinte fue casi un símbolo del milagro económico italiano. Por eso cada mala noticia de Stellantis se lee en Italia también como una noticia sobre su industria y su empleo.",
+   "fuentes": [
+    {
+     "n": "MLQ con datos de Yahoo Finanzas e Investing",
+     "u": "https://mlq.ai/news/european-stocks-edge-up-at-the-open-as-ecb-boe-and-boj-rate-week-begins/"
+    },
+    {
+     "n": "Yahoo Finanzas",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+    },
+    {
+     "n": "24/7 Wall St.",
+     "u": "https://247wallst.com/investing/2026/12/14/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-8/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Un concepto para la semana: si la Reserva Federal ya subió y Europa sube también, lo que mueve al euro es la diferencia entre tasas. Si los inversores creen que Estados Unidos pagará más por más tiempo, compran dólares, y el euro se debilita. Eso abarata exportaciones europeas pero encarece el petróleo, que se paga en dólares."
+    },
+    {
+     "who": "A",
+     "text": "Para Milán, el día lo marca Stellantis. Recortar producción en América del Norte habla de aranceles y de una demanda que no responde. Detrás de cada punto de caída hay plantas y familias, desde Turín hasta Detroit."
+    },
+    {
+     "who": "B",
+     "text": "Y miren a Oracle esta noche. Su acción cayó casi a la mitad en el año por las dudas sobre cuánto gasta en centros de datos para inteligencia artificial. Según Goldman Sachs, el índice estadounidense está diez por ciento debajo de su récord de octubre, mientras las empresas ajenas a la inteligencia artificial suben. Es un termómetro."
+    }
+   ]
+  },
+  {
+   "id": "anthropic-cobertura-desbloqueo",
+   "cat": "Inteligencia artificial",
+   "region": "Estados Unidos",
+   "titulo": "Actualización: los bancos que sacaron a bolsa a Anthropic empiezan a recomendarla, un día antes de que se liberen hasta trescientos tres millones de acciones",
+   "resumen": "Los bancos que colocaron la salida a bolsa de Anthropic, entre ellos Citi, Morgan Stanley, Barclays y Bank of America, empezaron hoy a publicar análisis con recomendaciones favorables, según Yahoo Finanzas. Esos mismos informes prevén que la empresa queme unos sesenta mil millones de dólares de caja el año próximo. Mañana vence el primer gran período de bloqueo: hasta trescientos tres millones de acciones de empleados e inversores podrán venderse, aunque nadie está obligado a hacerlo. La empresa salió a ochenta y tres dólares por acción en noviembre y el veintiuno de diciembre entra al índice Nasdaq cien.",
+   "importa": "El precio de Anthropic se volvió un termómetro del entusiasmo por la inteligencia artificial, y esta semana se mide si los primeros dueños quieren vender o quedarse.",
+   "contexto": "Cuando una empresa sale a bolsa, sus fundadores, empleados y primeros inversores suelen comprometerse a no vender durante un período, para que no inunden el mercado. Se llama período de bloqueo. Facebook es el ejemplo clásico: salió en mayo de dos mil doce a treinta y ocho dólares y, con los sucesivos vencimientos de esos bloqueos, a los pocos meses valía menos de la mitad. Después se recuperó con creces, lo que muestra que el corto plazo no define a una empresa.",
+   "fuentes": [
+    {
+     "n": "Yahoo Finanzas",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+    },
+    {
+     "n": "Crypto Briefing",
+     "u": "https://cryptobriefing.com/anthropic-303m-share-unlock-december-15/"
+    },
+    {
+     "n": "The Wealth Advisor",
+     "u": "https://www.thewealthadvisor.com/article/303-million-anthropic-shares-are-about-unlock-how-many-insiders-will-cash-out"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Hay que leer la letra chica: los bancos que cobran por colocar una acción son los primeros en recomendarla. No es ilegal, es la costumbre, pero conviene saberlo. Y prever una quema de sesenta mil millones dice que el negocio todavía necesita muchísimo capital para sostener su capacidad de cómputo."
+    },
+    {
+     "who": "A",
+     "text": "Y el bloqueo es escalonado: la empresa fijó muchas fechas de liberación hasta febrero, justamente para evitar una sola ola de ventas. Es ingeniería financiera para cuidar el precio."
+    },
+    {
+     "who": "B",
+     "text": "Para quien trabaja en marketing o crea contenido, la lectura práctica es esta, y es interpretación nuestra: si las empresas de inteligencia artificial queman tanta caja, los precios actuales de sus herramientas pueden estar subsidiados. Conviene no atar toda una operación a un solo proveedor ni a una tarifa que puede cambiar."
+    },
+    {
+     "who": "A",
+     "text": "Y un detalle a seguir: el veintiuno entra al Nasdaq cien, y JPMorgan estimó compras de los fondos que replican el índice por unos doce mil setecientos millones de dólares. Esa demanda automática puede compensar parte de las ventas."
+    }
+   ]
+  },
+  {
+   "id": "nvidia-china-chips-tregua",
+   "cat": "Inteligencia artificial",
+   "region": "Estados Unidos y China",
+   "titulo": "Nvidia dejó de enviar sus chips H doscientos a China, y la extensión de la tregua comercial que anunció Trump no los incluye",
+   "resumen": "Nvidia informó en su reporte trimestral, presentado el nueve de diciembre, que en noviembre dejó de enviar a China sus chips H doscientos para inteligencia artificial y que no pide licencia para su sucesor, según el sitio The Inference. Trump dijo que extenderá la tregua arancelaria con China, que vence el diez de enero, pero Pekín no lo confirmó y no hay un texto con fechas. Además, Nvidia está bajo la lupa por el desvío de chips hacia China, y el secretario de Comercio, Howard Lutnick, declarará el jueves ante el Senado. Hoy la acción de Nvidia bajaba más de uno por ciento y acumula una caída de alrededor de veintisiete por ciento en un mes.",
+   "importa": "Los chips son el cuello de botella de la inteligencia artificial, y quién puede comprarlos define en buena medida quién lidera esta tecnología.",
+   "contexto": "Controlar la tecnología que llega al rival no es nuevo. Durante la Guerra Fría, Estados Unidos y sus aliados crearon en mil novecientos cuarenta y nueve un comité coordinador, conocido por su sigla en inglés como CoCom, que vigilaba qué computadoras y máquinas podían venderse al bloque soviético. Funcionó hasta mil novecientos noventa y cuatro. La lección de entonces vale hoy: los controles frenan, pero también empujan al otro a fabricar lo suyo.",
+   "fuentes": [
+    {
+     "n": "The Inference",
+     "u": "https://theinference.org/article/trump-extends-the-china-tariff-truce-before-its-january-10-expiry-but-nvidia-s-chip-sales-stay-shut"
+    },
+    {
+     "n": "Yahoo Finanzas",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+    },
+    {
+     "n": "The Korea Times con la agencia Reuters",
+     "u": "https://www.koreatimes.co.kr/world/20261215/trump-sees-trade-war-and-peace-on-agenda-at-g20-summit-in-florida"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Según el mismo reporte, los ingresos de Nvidia en China por los chips de su familia Hopper fueron de dos mil cuatrocientos millones de dólares en el trimestre. Cortarlos pesa, pero Nvidia vende mucho más en otros mercados. Lo que preocupa a los inversores es la combinación: menos China, más escrutinio político y dudas sobre la demanda."
+    },
+    {
+     "who": "A",
+     "text": "Y del lado chino, cada restricción alimenta su programa de chips propios. La historia del CoCom lo muestra: la Unión Soviética copió y desarrolló lo que no podía comprar, con atraso, pero sin detenerse."
+    },
+    {
+     "who": "B",
+     "text": "Lo que falta confirmar es la tregua. Trump dijo que la extenderá, Pekín no lo dijo, y no hay papel firmado. La cena con Xi del martes es el lugar donde eso podría aclararse, aunque la Casa Blanca bajó las expectativas."
+    }
+   ]
+  },
+  {
+   "id": "argentina-tormentas-dolar-miami",
+   "cat": "Argentina",
+   "region": "Argentina",
+   "titulo": "Alerta naranja por tormentas en cuatro provincias del noreste y un dólar quieto mientras Milei busca respaldo en Miami",
+   "resumen": "El Servicio Meteorológico Nacional emitió alerta naranja por tormentas fuertes en Misiones, Formosa, el norte y este de Corrientes y el sur y este del Chaco, con lluvias de entre sesenta y ciento cincuenta milímetros y ráfagas que pueden superar los noventa kilómetros por hora. Hay alerta amarilla en partes de Santa Fe, Salta, Santiago del Estero y Río Negro. En los mercados, a media mañana el dólar en el Banco Nación se vendía a mil seiscientos cincuenta y cinco pesos y el blue a mil seiscientos ochenta, según El Cronista. Milei participa de la cumbre en Miami; la reunión a solas con Trump sigue sin confirmación, igual que el plan de recompra de deuda con respaldo de Washington.",
+   "importa": "Los vencimientos de deuda de dos mil veintisiete, unos veintitrés mil cuatrocientos millones de dólares, son el gran desafío financiero del Gobierno, y por eso cada gesto de Washington se sigue de cerca.",
+   "contexto": "Las tormentas fuertes del noreste en verano tienen una explicación de escala continental. Un corredor de vientos bajos, que los meteorólogos llaman corriente en chorro de bajo nivel sudamericana, corre al este de los Andes y trae humedad desde la Amazonia hacia la cuenca del Plata. Por eso se habla de ríos voladores: buena parte de la lluvia del Litoral nace en la selva. Cuidar la Amazonia es también cuidar la lluvia argentina.",
+   "fuentes": [
+    {
+     "n": "El Cronista",
+     "u": "https://www.cronista.com/informacion-gral/se-aproximan-tormentas-este-lunes-14-de-diciembre-hay-alerta-naranja-por-lluvias-de-hasta-150-mm-y-rafagas-de-90-kmh-en-cuatro-provincias-de-argentina/"
+    },
+    {
+     "n": "iProfesional",
+     "u": "https://www.iprofesional.com/politica/471586-milei-busca-el-apoyo-de-trump-antes-de-lanzar-plan-recompra-de-bonos"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Lo primero es lo práctico: quien tenga familia en Misiones, Formosa, Corrientes o Chaco, que siga los avisos oficiales. Ciento cincuenta milímetros en pocas horas es mucha agua para ciudades con desagües pensados para otra época."
+    },
+    {
+     "who": "B",
+     "text": "En lo económico, el día es tranquilo: el dólar casi no se movió. La gran pregunta está en Miami. Sobre la recompra, hay que ser claros: no hay anuncio oficial, ni monto, ni estructura. Las cifras que circulan, como cuatro mil millones de dólares, son especulación de operadores."
+    },
+    {
+     "who": "A",
+     "text": "Y hay un contraste para pensar: mientras se discute el respaldo financiero de Washington, el clima nos recuerda que la economía argentina sigue dependiendo mucho del agua, de las cosechas y del litoral."
+    }
+   ]
+  }
+ ],
+ "breves": [
+  {
+   "titulo": "Mañana empieza el gran canje de prisioneros entre Rusia y Ucrania",
+   "texto": "Está previsto para el quince y dieciséis de diciembre, con mil setecientos dos prisioneros de cada lado; Zelenski lo llamó el mayor de la guerra.",
+   "fuente": {
+    "n": "NewsLantern",
+    "u": "https://newslantern.com/news/28073/2026-12-14/zelenskyy-warns-against-rewarding-russia-as-trump-presses-ukraine-to"
+   }
+  },
+  {
+   "titulo": "El euro toca su nivel más bajo desde marzo de dos mil veinticinco",
+   "texto": "Cayó a alrededor de un dólar con siete centavos y medio, en la previa de las decisiones de los bancos centrales de esta semana.",
+   "fuente": {
+    "n": "MLQ",
+    "u": "https://mlq.ai/news/european-stocks-edge-up-at-the-open-as-ecb-boe-and-boj-rate-week-begins/"
+   }
+  },
+  {
+   "titulo": "Colombia: seis soldados muertos en una emboscada con drones en el Catatumbo",
+   "texto": "El ejército culpa a la guerrilla del Ejército de Liberación Nacional por el ataque del sábado en Ábrego; lo informó The Rio Times y no pudimos confirmarlo con una segunda fuente.",
+   "fuente": {
+    "n": "The Rio Times",
+    "u": "https://www.riotimesonline.com/latin-american-pulse-for-monday-december-14-2026/"
+   }
+  },
+  {
+   "titulo": "Semana clave para los chips: Micron presenta resultados el jueves",
+   "texto": "El fabricante de memorias publica sus números el mismo día en que el secretario de Comercio declara por el desvío de chips a China.",
+   "fuente": {
+    "n": "Yahoo Finanzas",
+    "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+   }
+  }
+ ],
+ "cierre": [
+  {
+   "who": "A",
+   "text": "Mi recomendación para esta noche: Guerra y paz, de León Tolstói, o al menos sus capítulos sobre mil ochocientos doce. Hablamos del Bloqueo Continental de Napoleón y de cómo una guerra económica terminó en invasión; Tolstói cuenta ese mismo año desde los salones de Moscú y el campo de batalla, y muestra que la historia la sufren las personas, no los mapas."
+  },
+  {
+   "who": "B",
+   "text": "Eso es todo por esta tarde. Mañana temprano, nueva edición. Buenas noches."
+  }
+ ]
+}
