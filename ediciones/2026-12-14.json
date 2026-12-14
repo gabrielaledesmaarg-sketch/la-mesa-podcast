@@ -1,0 +1,484 @@
+{
+  "fecha": "2026-12-14",
+  "hora": "07:04",
+  "turno": "mañana",
+  "hosts": {
+    "A": "Martina",
+    "B": "Tomás"
+  },
+  "titular": "Arranca en Doral el Grupo de los Veinte con Xi en Miami y Putin ausente, mientras Irán y Estados Unidos chocan por las minas de Ormuz y Trump amenaza con volver a la ofensiva",
+  "intro": [
+    {
+      "who": "A",
+      "text": "Buen día. Es lunes catorce de diciembre y esto es La Mesa. Soy Martina."
+    },
+    {
+      "who": "B",
+      "text": "Y yo Tomás. Hoy: empieza la cumbre del Grupo de los Veinte en Miami, con Milei y Meloni en la mesa; la guerra de versiones por las minas de Ormuz; una semana de bancos centrales que toca a Europa; y las dudas sobre los ingresos de OpenAI."
+    }
+  ],
+  "notas": [
+    {
+      "id": "g20-miami-arranca",
+      "cat": "América",
+      "region": "Estados Unidos",
+      "titulo": "Arranca hoy en Doral la cumbre del Grupo de los Veinte: treinta y cuatro delegaciones, Xi en Miami y Putin ausente en persona",
+      "resumen": "Trump inauguró de hecho la cumbre el domingo a la noche, al aterrizar en Miami un día antes del comienzo formal. Las reuniones son hoy y mañana en su club de golf de Doral, con treinta y cuatro delegaciones. Xi Jinping ya llegó y cenará con Trump el martes, aunque funcionarios estadounidenses dicen que no esperan anuncios. Rusia está representada por el canciller Serguéi Lavrov; Zelenski no fue invitado y Sudáfrica quedó excluida. Trump dijo que el foco será la paz, adelantó que Estados Unidos está cerca de un acuerdo comercial y lanzó una advertencia a Cuba.",
+      "importa": "Es la primera cumbre de los Veinte en Estados Unidos desde dos mil nueve y se hace en una propiedad privada del presidente anfitrión, en medio de la guerra con Irán y de la tregua comercial con China.",
+      "contexto": "El Grupo de los Veinte nació en mil novecientos noventa y nueve como un foro de ministros de finanzas, después de la crisis financiera asiática. Recién en dos mil ocho, tras la quiebra de Lehman Brothers, empezó a reunir a presidentes, en una primera cumbre en Washington. Sus miembros suman cerca del ochenta y cinco por ciento de la economía mundial. Al cierre de esta cumbre, la presidencia pasa al Reino Unido.",
+      "fuentes": [
+        {
+          "n": "CBS Miami",
+          "u": "https://www.cbsnews.com/miami/news/trump-opens-g20-summit-in-south-florida-as-world-leaders-arrive-in-miami/"
+        },
+        {
+          "n": "Focal News",
+          "u": "https://focalnews.org/miami-fl/politics/trump-kicks-off-g20-in-doral-with-peace-talk-trade-deal-tease-and-a-warning-to-cuba"
+        },
+        {
+          "n": "The Standard",
+          "u": "https://www.thestandard.com.hk/news/article/351309/Morning-Recap-December-14-2026"
+        },
+        {
+          "n": "Kyiv Independent",
+          "u": "https://kyivindependent.com/russias-lavrov-arrives-in-miami-ahead-of-g20-summit/"
+        },
+        {
+          "n": "The Star",
+          "u": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/13/asean-news-headlines-at-10pm-on-sunday-dec-13-2026"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Hay una paradoja. El Grupo de los Veinte nació para que las potencias conversaran sin bloques, y esta edición se define tanto por quién falta como por quién viene. Sin Ucrania, sin Sudáfrica y con Putin lejos, la foto de familia dice algo sobre el mundo que imagina el anfitrión."
+        },
+        {
+          "who": "B",
+          "text": "Pero en economía la cena que importa es la del martes. La tregua comercial con China sostiene precios y cadenas de suministro en medio mundo. Si se extiende, los mercados respiran. Ojo: la prensa asiática habla de un acuerdo con Vietnam, pero la Casa Blanca solo dijo que está cerca de un acuerdo, sin nombrar al socio."
+        },
+        {
+          "who": "A",
+          "text": "Sobre Putin, las versiones no coinciden. El Kremlin dijo a principios de mes que enviaba a Lavrov, y algunos medios ucranianos dicen que se conectaría por video. Eso todavía no está confirmado por el propio Kremlin para esta cumbre, así que conviene esperar."
+        },
+        {
+          "who": "B",
+          "text": "Y un dato político: en un foro empresarial previo, el vicepresidente Vance dijo que la era del globalismo terminó. Es una interpretación, no un hecho. El comercio mundial sigue enorme; lo que cambia son las reglas y quién las escribe."
+        }
+      ]
+    },
+    {
+      "id": "ormuz-minas-disputa",
+      "cat": "Medio Oriente",
+      "region": "Estrecho de Ormuz",
+      "titulo": "Actualización: la Guardia Revolucionaria dice que cinco petroleros chocaron con minas en un día; Estados Unidos lo niega y otro buque arde frente a Omán",
+      "resumen": "La marina de la Guardia Revolucionaria iraní afirmó en dos comunicados que cinco petroleros chocaron con minas el domingo en el estrecho de Ormuz, mientras navegaban por rutas que Irán no autoriza y escoltados por aviones estadounidenses. No dio los nombres de los barcos y nadie lo confirmó de forma independiente. El Comando Central de Estados Unidos respondió que ningún buque chocó con minas en los carriles internacionales reconocidos y que esas rutas siguen despejadas. En paralelo, la agencia marítima británica informó que un petrolero fue alcanzado por un proyectil desconocido a once millas náuticas de Limah, en Omán, esta madrugada, con un incendio a bordo y sin heridos. Kuwait dijo que sus defensas interceptaban drones.",
+      "importa": "Por Ormuz pasa una parte decisiva del petróleo del mundo, y la guerra de versiones mueve los seguros, los fletes y el precio del crudo.",
+      "contexto": "Ormuz es un paso estrecho entre Irán y la península de Musandam, de Omán, la única salida al océano del golfo Pérsico. No es la primera guerra de petroleros: entre mil novecientos ochenta y cuatro y mil novecientos ochenta y ocho, durante la guerra entre Irán e Irak, cientos de buques fueron atacados y Estados Unidos terminó escoltando petroleros kuwaitíes. En mil novecientos ochenta y ocho, una fragata estadounidense chocó con una mina iraní y Washington respondió atacando plataformas iraníes.",
+      "fuentes": [
+        {
+          "n": "gCaptain (Reuters)",
+          "u": "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/"
+        },
+        {
+          "n": "Anadolu",
+          "u": "https://www.aa.com.tr/en/middle-east/iran-says-5-vessels-hit-mines-in-hormuz-in-single-day-us-disputes-claim/4157551"
+        },
+        {
+          "n": "Gulf News, verificación",
+          "u": "https://gulfnews.com/world/mena/fact-check-iran-reports-five-tankers-hit-mines-in-hormuz-us-disputes-irgc-claim-1.500782480"
+        },
+        {
+          "n": "Gulf News",
+          "u": "https://gulfnews.com/world/gulf/middle-east-conflict-trump-threatens-fresh-iran-attacks-as-tanker-hit-off-oman-kuwait-intercepts-drones-1.500782639"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Hay que separar tres cosas. Lo de las minas es un reclamo iraní sin nombres de barcos ni confirmación. El desmentido estadounidense habla solo de los carriles reconocidos. Y lo de Omán sí viene de un aviso marítimo oficial, aunque no se sabe quién disparó."
+        },
+        {
+          "who": "B",
+          "text": "Fijate que las dos versiones pueden ser ciertas a la vez: Irán habla de rutas no autorizadas y Washington de los carriles internacionales. Para un armador, la diferencia importa poco. Si el riesgo sube, sube la prima del seguro de guerra, y eso termina en el precio de lo que consumimos."
+        },
+        {
+          "who": "A",
+          "text": "Ese paralelo con los años ochenta ayuda. Aquella guerra de petroleros tampoco cortó del todo el flujo de crudo, pero lo encareció y arrastró a otras potencias al conflicto. La geografía no cambió: cuando el golfo se cierra, el mundo lo siente."
+        },
+        {
+          "who": "B",
+          "text": "Un dato para medir: según el centro de información marítima que coordina la vigilancia en la zona, desde el uno de diciembre fueron alcanzados cuatro petroleros confirmados. Eso es mucho menos que lo que dice Irán, pero no es cero."
+        }
+      ]
+    },
+    {
+      "id": "trump-iran-ofensiva",
+      "cat": "Medio Oriente",
+      "region": "Estados Unidos e Irán",
+      "titulo": "Trump dice que Estados Unidos podría pasar a la ofensiva contra Irán y amenaza con vetar la ley de defensa si le pone límites",
+      "resumen": "Trump dijo a periodistas que Estados Unidos podría pasar a la ofensiva y terminar todo, y que vetaría la ley anual de defensa si incluye restricciones a las operaciones contra Irán. Los demócratas impulsan una enmienda para prohibir fondos para operaciones ofensivas sin autorización del Congreso. Según legisladores demócratas, veinticinco militares estadounidenses murieron y más de ochocientos setenta resultaron heridos en la guerra, que ya supera los nueve meses. Trump también dijo que está disconforme con los ataques hutíes contra Arabia Saudita, tras reunirse en Florida con el ministro de Defensa saudí.",
+      "importa": "La amenaza llega mientras el petróleo había bajado por la esperanza de una salida al conflicto, y reabre la pelea entre la Casa Blanca y el Congreso por quién decide una guerra.",
+      "contexto": "La Constitución de Estados Unidos le da al Congreso el poder de declarar la guerra, pero desde la Segunda Guerra Mundial no volvió a declarar formalmente una guerra. Después de Vietnam, en mil novecientos setenta y tres, el Congreso aprobó la Resolución de Poderes de Guerra, que obliga al presidente a pedir autorización si las operaciones superan los sesenta días. Casi todos los presidentes la consideraron un límite discutible, y el arma real del Congreso termina siendo el presupuesto.",
+      "fuentes": [
+        {
+          "n": "Gulf News",
+          "u": "https://gulfnews.com/world/gulf/middle-east-conflict-trump-threatens-fresh-iran-attacks-as-tanker-hit-off-oman-kuwait-intercepts-drones-1.500782639"
+        },
+        {
+          "n": "The Mirror vía AOL",
+          "u": "https://www.aol.co.uk/articles/donald-trump-floats-idea-restarting-020822000.html"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Las fuentes no coinciden en el motivo. Unas presentan la frase como una forma de terminar la guerra, otra la ata a que Irán no frene el enriquecimiento de uranio. Hasta tener la cita completa, mejor quedarse con lo seguro: la amenaza y el anuncio de veto."
+        },
+        {
+          "who": "B",
+          "text": "Lo interesante es la herramienta. El Congreso no puede dirigir una guerra, pero sí puede cortar la plata. Por eso la pelea se da dentro de la ley de defensa. Es la misma lógica que en mil novecientos setenta y tres, cuando el Congreso cortó los fondos para bombardear Camboya."
+        },
+        {
+          "who": "A",
+          "text": "Y hay un costado humano que no hay que perder. Las cifras de muertos y heridos vienen de legisladores opositores; el Pentágono no las detalló en lo que leímos. Son números a seguir, no a repetir sin cuidado."
+        },
+        {
+          "who": "B",
+          "text": "Para los mercados, cada declaración así es una señal. El viernes el Brent había cerrado a ochenta y cuatro dólares con setenta y siete, con una caída fuerte en la semana. Una ofensiva nueva podría revertir eso en horas."
+        }
+      ]
+    },
+    {
+      "id": "milei-g20-agenda",
+      "cat": "Argentina",
+      "region": "Argentina / Estados Unidos",
+      "titulo": "Milei abre hoy su paso por el Grupo de los Veinte hablando de crecimiento y desregulación, con cena en Mar-a-Lago y sin bilateral confirmada con Trump",
+      "resumen": "Milei llegó a Miami el domingo con el canciller Pablo Quirno y el ministro de Economía Luis Caputo. Tiene tres intervenciones: hoy en la sesión de crecimiento y desregulación, y mañana en las de energía e innovación. Esta noche Trump y Melania reciben a los líderes con una cena en Mar-a-Lago, a unos ciento treinta kilómetros de Doral. Según La Nación, no hay prevista una reunión bilateral formal con Trump, aunque el Gobierno da por inevitable algún encuentro, y Caputo podría verse con el secretario del Tesoro, Scott Bessent.",
+      "importa": "La foto con Trump es la prioridad política del viaje, y una charla con el Tesoro estadounidense importa para una Argentina que enfrenta vencimientos de deuda cercanos a veinte mil millones de dólares hasta dos mil veintisiete, según La Nación.",
+      "contexto": "Argentina es miembro fundador del Grupo de los Veinte desde mil novecientos noventa y nueve, y fue la primera sede sudamericana de una cumbre de líderes, en Buenos Aires en dos mil dieciocho; Brasil la siguió en Río en dos mil veinticuatro. Es el único miembro hispanohablante junto con México, y su lugar en el foro viene del peso que tenía su economía a fines de los años noventa.",
+      "fuentes": [
+        {
+          "n": "La Nación",
+          "u": "https://www.lanacion.com.ar/politica/la-foto-con-donald-trump-prioridad-para-el-presidente-javier-milei-en-su-paso-por-el-g20-nid13122026/"
+        },
+        {
+          "n": "MDZ",
+          "u": "https://www.mdzol.com/politica/2026/12/13/javier-milei-llego-a-estados-unidos-para-participar-de-la-cumbre-del-g20-y-reunirse-con-donald-trump-2001939.html"
+        },
+        {
+          "n": "Crónica",
+          "u": "https://www.diariocronica.com.ar/noticias/2026/12/13/183016-milei-viaja-a-miami-para-la-cumbre-del-g20-tres-exposiciones-clave-y-encuentro-con-trump-en-mar-a-lago"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "Según La Nación, Milei va a defender un desarrollo sin restricciones de la inteligencia artificial y a criticar aranceles y proteccionismo. Hay una tensión evidente: su principal aliado, Trump, es el gran defensor de los aranceles. Habrá que ver si lo dice igual delante del anfitrión."
+        },
+        {
+          "who": "A",
+          "text": "Y hay un gesto simbólico que cuenta La Nación: Trump decidió que Milei duerma dentro de Doral, un privilegio para pocos, mientras Lula, Sheinbaum o Macron se alojan en hoteles cercanos. En diplomacia, el lugar en la mesa y en el hotel también comunica."
+        },
+        {
+          "who": "B",
+          "text": "Los gestos no pagan deuda. Lo concreto sería un encuentro de Caputo con Bessent, que todavía es una posibilidad. Conviene distinguir lo confirmado, las tres exposiciones y la cena, de lo deseado por el Gobierno."
+        },
+        {
+          "who": "A",
+          "text": "Y un detalle: según La Nación, no está previsto que Milei hable de Malvinas en sus discursos, justo cuando el tema volvió a tensar la relación con el Reino Unido, que recibe la presidencia del foro al cierre de esta cumbre."
+        }
+      ]
+    },
+    {
+      "id": "bancos-centrales-semana",
+      "cat": "Economía",
+      "region": "Mundo",
+      "titulo": "Semana de bancos centrales: el Banco Central Europeo, el de Inglaterra y el de Japón deciden tasas después de la suba de la Reserva Federal",
+      "resumen": "Los mercados cerraron una semana dura: el índice estadounidense S y P quinientos cayó un tres coma dos por ciento y el petróleo Brent terminó el viernes en ochenta y cuatro dólares con setenta y siete, con una baja de siete y medio por ciento en la semana, por la esperanza de una salida a la guerra con Irán. La Reserva Federal subió su tasa un cuarto de punto el miércoles pasado. El jueves deciden el Banco Central Europeo y el Banco de Inglaterra, y el viernes el Banco de Japón. Según el calendario de analistas que citan los medios financieros, se espera que los tres suban tasas, aunque eso no está asegurado.",
+      "importa": "Una suba del Banco Central Europeo encarece hipotecas, créditos y deuda pública en toda la zona euro, también en Italia.",
+      "contexto": "Subir la tasa de interés es la herramienta clásica contra la inflación: encarece el crédito, enfría el consumo y frena los precios, con el costo de más desempleo. El antecedente más citado es el de Paul Volcker, que a fines de los setenta y comienzos de los ochenta llevó las tasas de Estados Unidos por encima del diecinueve por ciento para cortar la inflación que habían dejado los shocks petroleros. Cuando la inflación viene del petróleo, como ahora, el dilema es más duro: la tasa no produce más crudo.",
+      "fuentes": [
+        {
+          "n": "The Company Chronicle",
+          "u": "https://thecompanychronicle.com/story/weekend-brief-december-12-2026"
+        },
+        {
+          "n": "Gulf News",
+          "u": "https://gulfnews.com/world/gulf/middle-east-conflict-trump-threatens-fresh-iran-attacks-as-tanker-hit-off-oman-kuwait-intercepts-drones-1.500782639"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "Lo raro de esta semana es la sincronía. Tres grandes bancos centrales que podrían subir tasas casi al mismo tiempo, justo cuando el petróleo baja. Si el crudo sigue cayendo, algunos podrían esperar. Las expectativas de analistas no son decisiones."
+        },
+        {
+          "who": "A",
+          "text": "Desde Milán se ve claro: la tasa europea llega directo a las cuotas de las hipotecas variables y al costo de la deuda italiana. Italia tiene una de las deudas públicas más altas de Europa, así que cada décima cuenta."
+        },
+        {
+          "who": "B",
+          "text": "Y el bono a diez años de Estados Unidos bajó de cinco coma cero uno a cuatro coma ochenta y ocho por ciento en la semana. Eso sugiere que el mercado ya imagina menos inflación hacia adelante. Es una lectura, no una certeza."
+        },
+        {
+          "who": "A",
+          "text": "La historia enseña humildad. En los setenta, los bancos centrales tardaron en entender que el shock petrolero se volvía inflación permanente. Hoy el temor es el inverso: subir demasiado justo cuando el shock se disipa."
+        }
+      ]
+    },
+    {
+      "id": "meloni-miami-presupuesto-ue",
+      "cat": "Europa",
+      "region": "Italia / Unión Europea",
+      "titulo": "Meloni llega al Grupo de los Veinte con Europa sin presupuesto y con una condición: no pagar más para recibir menos",
+      "resumen": "Trump tiene previsto reunirse en Miami con los líderes de Italia y Francia, según la prensa local. Meloni llega después de decir en el Parlamento que la propuesta de presupuesto europeo de largo plazo es inaceptable para Italia. Su condición es recuperar los fondos de cohesión, que la última propuesta recorta por primera vez país por país. También rechaza financiar el presupuesto con el mercado de emisiones de carbono. La cumbre europea del diecisiete y dieciocho de diciembre se suspendió y la negociación pasó a enero; ItaliaOggi habla del veintisiete. En Roma, en tanto, Conte y Schlein discuten si la ayuda militar a Ucrania impide una alianza de centroizquierda.",
+      "importa": "El presupuesto europeo define cuánto dinero llega a las regiones italianas, sobre todo al sur, durante los próximos siete años.",
+      "contexto": "Los fondos de cohesión nacieron para achicar las diferencias entre regiones ricas y pobres de Europa, y crecieron mucho con el Acta Única de mil novecientos ochenta y seis y la entrada de España, Portugal y Grecia. Italia es al mismo tiempo contribuyente neta y gran receptora, por el Mezzogiorno. Esa doble condición explica su postura: aceptar pagar, pero no perder lo que vuelve.",
+      "fuentes": [
+        {
+          "n": "ItaliaOggi",
+          "u": "https://www.italiaoggi.it/economia-e-politica/attualita/bilancio-slitta-il-vertice-ue-meloni-detta-le-condizioni-per-il-si-dellitalia-ks1y9x9r"
+        },
+        {
+          "n": "Evropeiska Pravda",
+          "u": "https://www.eurointegration.com.ua/eng/news/2026/12/10/7251838/"
+        },
+        {
+          "n": "CBS Miami",
+          "u": "https://www.cbsnews.com/miami/news/trump-opens-g20-summit-in-south-florida-as-world-leaders-arrive-in-miami/"
+        },
+        {
+          "n": "Umbria Journal",
+          "u": "https://www.umbriajournaltv.it/conte-schlein-armi-condono-rassegna-stampa-14-dicembre-2026/"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Meloni juega en dos tableros. En Miami, como la líder europea más cercana a Trump. En Bruselas, como la que endurece la negociación. No es contradictorio: los dos papeles le sirven para mostrarse firme hacia adentro."
+        },
+        {
+          "who": "B",
+          "text": "En números la queja tiene lógica: si sube el aporte de Italia y bajan sus asignaciones, el saldo empeora dos veces. Pero todos los países dicen lo mismo de algún capítulo. La fecha exacta de la nueva cumbre todavía no la confirmó Bruselas; el veintisiete de enero lo informa un diario italiano."
+        },
+        {
+          "who": "A",
+          "text": "Sobre Ucrania, Meloni dijo estar dispuesta a garantizar recursos para dos mil veintisiete, pero le parece incomprensible meter esa ayuda en el presupuesto estructural hasta dos mil treinta y cuatro. Es una discusión técnica con fondo político: cuánto tiempo Europa se compromete con Kiev."
+        },
+        {
+          "who": "B",
+          "text": "Y la oposición tampoco está unida. La pelea entre Conte y Schlein sobre las armas muestra que Ucrania divide al centroizquierda italiano tanto como al Consejo Europeo."
+        }
+      ]
+    },
+    {
+      "id": "corea-condena-firme-ley-marcial",
+      "cat": "Asia",
+      "region": "Corea del Sur",
+      "titulo": "Corea del Sur deja firme la primera condena por la ley marcial de dos mil veinticuatro: nueve años para el exministro del Interior",
+      "resumen": "Lee Sang-min, exministro del Interior y Seguridad, es el primer acusado con una condena firme en los juicios por la insurrección del tres de diciembre de dos mil veinticuatro, informó la cadena SBS. Recibió nueve años de prisión. En mayo, la Corte de Apelaciones de Seúl le había aumentado la pena de siete a nueve años por haber transmitido la orden del entonces presidente Yoon Suk-yeol de cortar la luz y el agua a medios de prensa, y por mentir en el juicio político a Yoon. El presidente Lee Jae-myung, en tanto, está en Miami para el Grupo de los Veinte.",
+      "importa": "Es la primera vez que un tribunal deja cerrada una condena por el intento de ley marcial, y marca el camino para los demás juicios, incluido el del expresidente.",
+      "contexto": "Corea del Sur ya juzgó a sus golpistas. En mil novecientos noventa y seis, los expresidentes Chun Doo-hwan y Roh Tae-woo fueron condenados por el golpe de mil novecientos setenta y nueve y la represión de Gwangju de mil novecientos ochenta. Chun recibió pena de muerte, que se conmutó por prisión perpetua, y ambos fueron indultados a fines de mil novecientos noventa y siete. La novela Actos humanos, de Han Kang, premio Nobel de Literatura dos mil veinticuatro, cuenta Gwangju desde adentro.",
+      "fuentes": [
+        {
+          "n": "SBS News",
+          "u": "https://news.sbs.co.kr/english/article.do?news_id=N1008891789"
+        },
+        {
+          "n": "The Korea Herald",
+          "u": "https://www.koreaherald.com/article/10736432"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Lo notable de la ley marcial de dos mil veinticuatro fue que la sociedad la frenó en horas: diputados que saltaron rejas para votar y ciudadanos frente al Parlamento. Ahora la justicia cierra el círculo. Un país que vivió dictaduras convierte el recuerdo en instituciones."
+        },
+        {
+          "who": "B",
+          "text": "Un matiz: la fuente de la condena firme es una síntesis de noticias de SBS traducida automáticamente, que no detalla qué tribunal la dictó ni cuándo. El fondo coincide con lo que publicó la prensa coreana en mayo."
+        },
+        {
+          "who": "A",
+          "text": "Me interesa el delito concreto. Cortar la luz y el agua a diarios y canales es un ataque directo a la libertad de prensa. No es un detalle administrativo: sin información, una ley marcial se vuelve mucho más difícil de resistir."
+        },
+        {
+          "who": "B",
+          "text": "Y el antecedente de los indultos de mil novecientos noventa y siete deja una pregunta abierta: si las condenas de hoy se cumplirán o si, otra vez, la política buscará la reconciliación por la vía del perdón."
+        }
+      ]
+    },
+    {
+      "id": "brasil-semana-42-horas",
+      "cat": "América",
+      "region": "Brasil",
+      "titulo": "Brasil empieza el miércoles la semana de cinco días y cuarenta y dos horas, con un pedido del Gobierno todavía pendiente en el Supremo",
+      "resumen": "Desde el dieciséis de diciembre, una enmienda constitucional reduce la jornada semanal máxima en Brasil de cuarenta y cuatro a cuarenta y dos horas y termina con la escala de seis días de trabajo por uno de descanso. Un año después la jornada bajará a cuarenta horas. El juez del Supremo Flávio Dino rechazó el pedido de postergación de las cámaras empresarias, pero permitió durante un año turnos de hasta ocho horas y veinticuatro minutos en cinco días. Según The Rio Times, la Abogacía General de la Unión pidió revocar esa medida cautelar.",
+      "importa": "Es uno de los mayores cambios laborales en la mayor economía de América Latina, y alimenta el debate sobre la jornada en Argentina, Chile y Europa.",
+      "contexto": "El primer convenio de la Organización Internacional del Trabajo, en mil novecientos diecinueve, fijó la jornada de ocho horas diarias y cuarenta y ocho semanales. Brasil bajó a cuarenta y cuatro con la Constitución de mil novecientos ochenta y ocho. Chile aprobó en dos mil veintitrés una ley que lleva la semana a cuarenta horas de forma gradual hasta dos mil veintiocho, y Francia tiene treinta y cinco horas desde las leyes de comienzos de este siglo.",
+      "fuentes": [
+        {
+          "n": "Seu Dinheiro (Agência Brasil)",
+          "u": "https://www.seudinheiro.com/2026/economia/dino-mantem-prazo-inicial-da-5x2-mas-flexibiliza-regra-de-transicao-cbcb/"
+        },
+        {
+          "n": "brapi",
+          "u": "https://brapi.dev/news/dino-libera-folgas-fora-da-semana-e-do-mes-na-transicao-para-8d6f30fb"
+        },
+        {
+          "n": "The Rio Times",
+          "u": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-december-12-2026"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "El argumento empresario es el costo: dos horas menos por semana con el mismo salario equivale a encarecer la hora de trabajo. El argumento sindical es la productividad y la salud. La evidencia internacional es mixta, y depende mucho del sector."
+        },
+        {
+          "who": "A",
+          "text": "Lo que me parece interesante es que el cambio pasa por la Constitución, no por una ley común. En Brasil, desde mil novecientos ochenta y ocho, los derechos laborales tienen rango constitucional. Por eso la pelea termina en el Supremo."
+        },
+        {
+          "who": "B",
+          "text": "Y el detalle de la transición importa. Permitir turnos de ocho horas y veinticuatro minutos sin pagar extra es una forma de amortiguar el golpe para comercios y pequeños negocios. El pedido del Gobierno para revocar la cautelar lo informa un solo medio; falta confirmarlo."
+        },
+        {
+          "who": "A",
+          "text": "Pensemos en el oficio. Los trabajadores del comercio, que trabajaban seis días seguidos, ganan un segundo día libre. Es la vida cotidiana de millones de personas. Para pensar el trabajo y la dignidad, un clásico brasileño: Vidas secas, de Graciliano Ramos, de mil novecientos treinta y ocho."
+        }
+      ]
+    },
+    {
+      "id": "openai-ingresos-dudas",
+      "cat": "Inteligencia artificial",
+      "region": "Estados Unidos",
+      "titulo": "OpenAI defiende su negocio con empresas después del informe de que quedó casi veinte por ciento debajo de sus metas",
+      "resumen": "Según The Wall Street Journal, OpenAI cerró noviembre con ingresos anualizados de unos cincuenta mil millones de dólares, casi sin cambios en dos meses y cerca de un veinte por ciento debajo de su meta interna para el trimestre. El informe atribuye parte de la desaceleración a la recepción tibia de su modelo GPT seis punto dos. La empresa respondió que está en una etapa muy temprana del potencial económico de la tecnología, y destacó que la publicidad dentro de ChatGPT ya alcanza tres mil millones de dólares anualizados. Días después, su jefa de ingresos, Denise Dresser, dijo a Bloomberg que el negocio con empresas se está acelerando.",
+      "importa": "OpenAI es la empresa símbolo de la inteligencia artificial; si su crecimiento se frena, se revisan las valuaciones y las inversiones en centros de datos de todo el sector.",
+      "contexto": "Las tecnologías nuevas suelen pasar por una burbuja antes de asentarse. Con los ferrocarriles británicos en la década de mil ochocientos cuarenta y con internet en dos mil, las acciones se derrumbaron, pero las vías y los cables quedaron y cambiaron la economía. La economista Carlota Pérez lo describe en Revoluciones tecnológicas y capital financiero: primero la euforia financiera, después el despliegue real.",
+      "fuentes": [
+        {
+          "n": "City AM",
+          "u": "https://cityam.com/openai-falls-behind-internal-revenue-target"
+        },
+        {
+          "n": "Stock Analysis",
+          "u": "https://stockanalysis.com/news/openai-trails-q4-revenue-targets/"
+        },
+        {
+          "n": "Bloomberg",
+          "u": "https://www.bloomberg.com/newsletters/q-ai/latest"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "Cincuenta mil millones anualizados es muchísimo para una empresa tan joven. El problema no es el tamaño, es la promesa: OpenAI se financia con la expectativa de crecer mucho más rápido. Cuando el crecimiento se aplana, cuesta más conseguir capital, y City AM dice que dejó de lado la idea de salir a la bolsa este año."
+        },
+        {
+          "who": "A",
+          "text": "Para quien trabaja en marketing, el dato clave es la publicidad: tres mil millones anualizados dentro de las respuestas de ChatGPT. Eso significa un canal nuevo, donde las marcas no compiten por un clic sino por aparecer en la recomendación de un asistente. Conviene empezar a medir cómo nos nombra la inteligencia artificial."
+        },
+        {
+          "who": "B",
+          "text": "Y hay una competencia de fondo. City AM sostiene que OpenAI quedó detrás de Anthropic en herramientas de programación para empresas. Es una lectura del mercado, no un dato auditado, pero explica por qué la jefa de ingresos salió a hablar de aceleración."
+        },
+        {
+          "who": "A",
+          "text": "Ojo con la palabra anualizado: toma un mes y lo multiplica por doce. Sirve para ver la velocidad, no es lo que la empresa facturó en el año. Y ninguna de estas cifras viene de balances publicados, porque OpenAI no cotiza."
+        }
+      ]
+    },
+    {
+      "id": "turner-simeon-barclay",
+      "cat": "Cultura",
+      "region": "Reino Unido",
+      "titulo": "Simeon Barclay gana el premio Turner con The Ruin, una obra hablada sobre clase, raza e identidad en el norte industrial de Inglaterra",
+      "resumen": "El artista británico Simeon Barclay ganó el premio Turner dos mil veintiséis, dotado con veinticinco mil libras, por The Ruin, su primera obra en vivo, una pieza de palabra hablada y percusión convertida en instalación. La obra parte de su infancia en el Huddersfield de los años ochenta, como hijo de padres caribeños, con sonidos industriales y la autopista M sesenta y dos como hilo. El jurado destacó su reflexión sobre la clase y el lugar en el norte posindustrial. La muestra de los cuatro finalistas sigue abierta y gratuita en el Instituto de Arte Moderno de Middlesbrough hasta el veintinueve de marzo.",
+      "importa": "El Turner es el premio de arte contemporáneo más influyente del Reino Unido, y este año premia una obra sobre identidad y desindustrialización, temas que atraviesan a toda Europa.",
+      "contexto": "El premio lleva el nombre de William Turner, el pintor romántico de la luz y la máquina, autor de Lluvia, vapor y velocidad, un tren cruzando un puente en mil ochocientos cuarenta y cuatro. Se creó en mil novecientos ochenta y cuatro y suele generar polémica: en mil novecientos noventa y cinco lo ganó Damien Hirst, y en mil novecientos noventa y nueve la cama deshecha de Tracey Emin estuvo entre las finalistas. Barclay trabajó dieciséis años en la industria antes de estudiar arte.",
+      "fuentes": [
+        {
+          "n": "Tate",
+          "u": "https://www.tate.org.uk/press/press-releases/simeon-barclay-wins-turner-prize-2026"
+        },
+        {
+          "n": "Euronews",
+          "u": "https://www.euronews.com/2026/12/10/simeon-barclay-wins-turner-prize-2026-for-work-exploring-british-identity"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Me encanta la vuelta de tuerca: un premio que lleva el nombre del pintor que celebró la locomotora va a un artista que cuenta lo que quedó cuando las fábricas cerraron. Del vapor a la ruina, casi dos siglos de historia industrial británica en un solo arco."
+        },
+        {
+          "who": "B",
+          "text": "Y económicamente el tema es enorme. La desindustrialización del norte de Inglaterra desde los años ochenta explica buena parte del voto del Brexit. El arte llega a veces antes que los economistas a nombrar ese malestar."
+        },
+        {
+          "who": "A",
+          "text": "Hay un debate habitual con el Turner: si una obra hablada o una instalación sonora es arte visual. Es la misma pregunta que se hizo con Hirst o con Emin. Más que responderla, el premio la mantiene viva, y eso es parte de su función."
+        },
+        {
+          "who": "B",
+          "text": "Para profundizar, un clásico: The Uses of Literacy, de Richard Hoggart, de mil novecientos cincuenta y siete, sobre la cultura obrera del norte inglés. Y si alguien pasa por Middlesbrough, la muestra es gratis."
+        }
+      ]
+    }
+  ],
+  "breves": [
+    {
+      "titulo": "Anthropic entra al índice Nasdaq cien el veintiuno de diciembre",
+      "texto": "Según City AM, la empresa de inteligencia artificial, que salió a la bolsa el mes pasado, se suma al índice de las grandes tecnológicas. Su acción cotiza muy por encima del precio de salida.",
+      "fuente": {
+        "n": "City AM",
+        "u": "https://cityam.com/openai-falls-behind-internal-revenue-target"
+      }
+    },
+    {
+      "titulo": "Egipto libera a dos de los seis periodistas detenidos de Matsadaash",
+      "texto": "Un tribunal les dio libertad bajo fianza y les prohibió salir del país; el juicio de los seis, acusados de colaborar con un grupo terrorista, sigue el veintisiete de diciembre. Todos niegan los cargos.",
+      "fuente": {
+        "n": "Al Jazeera",
+        "u": "https://www.aljazeera.com/news/2026/12/13/egypt-releases-two-of-six-detained-matsadaash-journalists"
+      }
+    },
+    {
+      "titulo": "Filtran datos de un millón setecientos mil pasajeros del aeropuerto de Changi",
+      "texto": "Según medios del sudeste asiático, se filtraron datos personales de pasajeros del principal aeropuerto de Singapur. Es otro aviso sobre la seguridad de los datos de clientes.",
+      "fuente": {
+        "n": "The Star",
+        "u": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/13/asean-news-headlines-at-10pm-on-sunday-dec-13-2026"
+      }
+    },
+    {
+      "titulo": "Sismo de magnitud cinco coma ocho en Gansu, China",
+      "texto": "El temblor sacudió el condado de Huining esta madrugada, a diez kilómetros de profundidad. No hubo reportes inmediatos de víctimas.",
+      "fuente": {
+        "n": "The Standard",
+        "u": "https://www.thestandard.com.hk/news/article/351309/Morning-Recap-December-14-2026"
+      }
+    },
+    {
+      "titulo": "China recuerda la masacre de Nankín, ochenta y nueve años después",
+      "texto": "Hubo actos de memoria por la masacre cometida por el ejército japonés en diciembre de mil novecientos treinta y siete.",
+      "fuente": {
+        "n": "The Star",
+        "u": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/13/asean-news-headlines-at-10pm-on-sunday-dec-13-2026"
+      }
+    }
+  ],
+  "cierre": [
+    {
+      "who": "A",
+      "text": "Para hoy, una recomendación: buscá Lluvia, vapor y velocidad, de William Turner, que está en la National Gallery de Londres. Miren el tren saliendo de la niebla y piensen en la obra de Simeon Barclay: ahí empieza y termina una era."
+    },
+    {
+      "who": "B",
+      "text": "Eso es todo por esta mañana. A la tarde, nueva edición. Que tengan un buen comienzo de semana."
+    }
+  ]
+}
