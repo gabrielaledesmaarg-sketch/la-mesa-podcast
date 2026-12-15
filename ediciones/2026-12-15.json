@@ -1,0 +1,529 @@
+{
+  "fecha": "2026-12-15",
+  "hora": "07:10",
+  "turno": "mañana",
+  "hosts": {
+    "A": "Martina",
+    "B": "Tomás"
+  },
+  "titular": "Rusia y Ucrania preparan el mayor canje de prisioneros de la guerra mientras el Grupo de los Veinte cierra en Miami, Europa espera una suba de tasas y Brasil despide al cacique Raoni",
+  "intro": [
+    {
+      "who": "A",
+      "text": "Buen día. Es martes quince de diciembre de dos mil veintiséis y esto es La Mesa. Soy Martina."
+    },
+    {
+      "who": "B",
+      "text": "Y yo Tomás. Hoy: el canje de tres mil cuatrocientos prisioneros entre Rusia y Ucrania, el último día del Grupo de los Veinte en Miami, la suba de tasas que se viene en Europa, la muerte del cacique Raoni y la carrera de los agentes de inteligencia artificial."
+    }
+  ],
+  "notas": [
+    {
+      "id": "canje-prisioneros-rusia-ucrania",
+      "cat": "Europa",
+      "region": "Rusia y Ucrania",
+      "titulo": "Rusia y Ucrania preparan para hoy y mañana el mayor canje de prisioneros de la guerra, y Moscú confirma tres treguas por las fiestas",
+      "resumen": "Rusia y Ucrania tienen previsto intercambiar tres mil cuatrocientos cuatro prisioneros, mil setecientos dos por cada lado, entre hoy y mañana. Sería el canje más grande desde el comienzo de la invasión. Según Bielorrusia, la entrega se hará en su territorio. El Ministerio de Defensa ruso confirmó además tres treguas de cuarenta y ocho horas: del veinticuatro al veintiséis de diciembre, del treinta y uno al dos de enero y del seis al ocho de enero. Zelenski dijo que Ucrania las apoya. Al cierre de esta edición, el canje todavía no había empezado de forma confirmada.",
+      "importa": "Es el gesto humanitario más grande de la guerra y la primera vez que ambos lados aceptan pausas concretas en el calendario, aunque no hay ningún mecanismo público para vigilar que se cumplan.",
+      "contexto": "Los prisioneros de guerra están protegidos por la Tercera Convención de Ginebra, de mil novecientos cuarenta y nueve, que obliga a tratarlos con humanidad y a liberarlos al terminar las hostilidades. Los canjes en plena guerra son más raros y suelen ser señales políticas. En la Guerra Fría, el más famoso fue el del puente de Glienicke, en Berlín, en mil novecientos sesenta y dos: el piloto estadounidense Francis Gary Powers por el espía soviético Rudolf Abel. Y las treguas navideñas tienen su mito fundacional en la Navidad de mil novecientos catorce, cuando soldados británicos y alemanes salieron de sus trincheras en el frente occidental.",
+      "fuentes": [
+        {
+          "n": "Latin Times",
+          "u": "https://www.latintimes.com/russia-ukraine-holiday-truces-prisoner-exchange-602721"
+        },
+        {
+          "n": "Euronews",
+          "u": "https://www.euronews.com/2026/12/11/trump-says-putin-has-agreed-to-festive-truces-in-ukraine-and-a-prisoner-swap"
+        },
+        {
+          "n": "RBC Ucrania",
+          "u": "https://newsukraine.rbc.ua/news/putin-proposes-dates-for-largest-ever-ukraine-1797021858.html"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "La tregua de Navidad de mil novecientos catorce fue espontánea y los generales la prohibieron al año siguiente. Esta vez es al revés: la pactan los líderes por teléfono. Eso la hace más sólida en el papel, pero también más frágil, porque cualquier incidente puede volverse un arma de propaganda."
+        },
+        {
+          "who": "B",
+          "text": "Hay que separar dos cosas. El canje ya estaba acordado en principio desde las conversaciones de Abu Dabi, en noviembre. Lo nuevo son las treguas. Y ahí falta lo esencial: no se conoce quién verifica ni qué pasa si una parte las rompe."
+        },
+        {
+          "who": "A",
+          "text": "Para las familias, en cambio, el dato es enorme. El último canje, en octubre, fue de doscientas setenta personas por lado. Esto multiplica la cifra por seis."
+        },
+        {
+          "who": "B",
+          "text": "Y ojo con leerlo como antesala de la paz. Ayer, en el Grupo de los Veinte, Putin volvió a cuestionar la legitimidad del gobierno ucraniano. Un canje humanitario no resuelve la disputa de fondo."
+        }
+      ]
+    },
+    {
+      "id": "g20-miami-cierre",
+      "cat": "América",
+      "region": "Estados Unidos",
+      "titulo": "El Grupo de los Veinte cierra hoy en Miami: Trump busca vender petróleo a China, Xi pide comercio sin trabas y Milei pide desregular",
+      "resumen": "La cumbre del Grupo de los Veinte en el club de golf de Trump en Doral termina hoy, tras un primer día de tensiones. Trump dijo que busca un acuerdo para enviar crudo estadounidense a China para refinar, sin dar volúmenes ni condiciones. Xi Jinping, presente en persona, defendió un comercio sin trabas y criticó el proteccionismo. Putin habló por video y dijo que Rusia está lista para negociar, pero que Ucrania primero debe confirmar la legitimidad de su gobierno. Javier Milei les dijo a los líderes que la regulación es la raíz de la pobreza.",
+      "importa": "La tregua comercial entre Estados Unidos y China vence en alrededor de un mes, y la agencia AP anticipa que es poco probable un comunicado final de consenso.",
+      "contexto": "El Grupo de los Veinte nació en mil novecientos noventa y nueve como un foro de ministros de finanzas, después de la crisis asiática de mil novecientos noventa y siete. Uno de sus impulsores fue el entonces ministro de finanzas canadiense Paul Martin, que murió este fin de semana. Se volvió cumbre de presidentes en dos mil ocho, en Washington, tras la caída de Lehman Brothers. Cuando un foro no logra consenso, suele cerrar con una declaración de la presidencia en lugar de un comunicado firmado por todos: así terminó la reunión de cancilleres de Atlanta, en octubre.",
+      "fuentes": [
+        {
+          "n": "The Standard, Hong Kong",
+          "u": "https://www.thestandard.com.hk/world/article/351377/Trump-eyes-US-China-oil-refining-deal-as-Xi-urges-unfettered-trade-at-G20-summit"
+        },
+        {
+          "n": "The Standard, Hong Kong",
+          "u": "https://www.thestandard.com.hk/world/article/351381/Putin-says-Russia-is-ready-to-work-with-Ukraine-US-and-Europe-on-peace-settlement"
+        },
+        {
+          "n": "AP en KTAR",
+          "u": "https://ktar.com/national-news/global-leaders-head-to-miami-for-the-g20-as-questions-abound-about-relevance-of-big-global-forums"
+        },
+        {
+          "n": "Ámbito",
+          "u": "https://www.ambito.com/ante-los-lideres-del-g20-javier-milei-pidio-liberar-las-regulaciones-y-correr-al-estado-del-medio-n6355764"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "La propuesta petrolera es interesante como concepto. China es el mayor importador de crudo del mundo. Si compra petróleo estadounidense, achica el déficit comercial que Trump tanto critica. Pero sin cifras ni plazos es, por ahora, un anuncio y no un acuerdo."
+        },
+        {
+          "who": "A",
+          "text": "Hay una ironía histórica. El Grupo de los Veinte se inventó para que las potencias emergentes se sentaran a la mesa en las crisis. Hoy Ucrania no fue invitada, Sudáfrica tampoco, y Polonia sí. La lista de invitados ya es un mensaje político."
+        },
+        {
+          "who": "B",
+          "text": "Y Milei aprovechó la vidriera para su tema de siempre, la desregulación. Habló de más de veinte mil desregulaciones en tres años. Es un dato del propio gobierno argentino que conviene tomar como tal."
+        },
+        {
+          "who": "A",
+          "text": "Lo que hay que mirar hoy es el cierre: si hay comunicado conjunto o solo una declaración de la presidencia. Eso dirá si este foro todavía sirve para algo más que la foto."
+        }
+      ]
+    },
+    {
+      "id": "israel-comision-7-octubre",
+      "cat": "Medio Oriente",
+      "region": "Israel y Gaza",
+      "titulo": "El nuevo gobierno de Israel crea una comisión estatal independiente para investigar las fallas del siete de octubre, mientras siguen los ataques en Gaza",
+      "resumen": "El gobierno de Gadi Eisenkot votó por unanimidad crear una comisión estatal de investigación sobre las fallas que precedieron al ataque de Hamás del siete de octubre de dos mil veintitrés. Tendrá cinco miembros, designados por el presidente de la Corte Suprema, y deberá entregar su informe en dos años, con uno preliminar en el primer año. Netanyahu se había negado durante años a una comisión de este tipo. En Gaza, la defensa civil informó siete muertos por fuego israelí el sábado. Según la agencia France Presse, más de mil setecientos veinte palestinos murieron desde el alto el fuego de octubre de dos mil veinticinco.",
+      "importa": "Una comisión estatal puede señalar responsabilidades personales de dirigentes políticos y militares, incluido el ex primer ministro Netanyahu.",
+      "contexto": "Las comisiones estatales de investigación existen en Israel por una ley de mil novecientos sesenta y ocho. La más célebre, la comisión Agranat, analizó las fallas de la guerra de Yom Kipur de mil novecientos setenta y tres; poco después de su informe, en mil novecientos setenta y cuatro, renunció la primera ministra Golda Meir. En mil novecientos ochenta y tres, la comisión Kahan encontró a Ariel Sharon indirectamente responsable de la masacre de Sabra y Chatila, y Sharon dejó el Ministerio de Defensa.",
+      "fuentes": [
+        {
+          "n": "The Standard, Hong Kong",
+          "u": "https://www.thestandard.com.hk/world/article/351380/Israels-new-govt-launches-inquiry-into-oct-7-security-lapses"
+        },
+        {
+          "n": "Ynet News",
+          "u": "https://www.ynetnews.com/article/hksv00fsexe"
+        },
+        {
+          "n": "France Presse en Al-Monitor",
+          "u": "https://www.al-monitor.com/originals/2026/12/israeli-strikes-kill-four-gaza-emergency-workers"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Los precedentes muestran que estas comisiones tienen consecuencias reales. Agranat y Kahan cambiaron carreras políticas. Por eso Netanyahu prefería una comisión designada por el gobierno, y por eso esta es una decisión tan simbólica del primer gobierno de Eisenkot."
+        },
+        {
+          "who": "B",
+          "text": "Hay un detalle incómodo: Eisenkot fue jefe del Ejército entre dos mil quince y dos mil diecinueve, y el alcance de la investigación arranca en dos mil catorce. Él mismo podría ser llamado a declarar. Eso le da credibilidad al gesto, pero también lo expone."
+        },
+        {
+          "who": "A",
+          "text": "Mientras tanto, en Gaza la vida cotidiana no cambió. Siguen los ataques casi diarios y el ejército israelí dice que apunta a combatientes. Las cifras de muertos vienen de la defensa civil de Gaza y no pueden verificarse de forma independiente."
+        },
+        {
+          "who": "B",
+          "text": "Es la tensión de fondo: Israel mira hacia adentro y revisa su pasado, pero el alto el fuego sigue siendo parcial. Y Eisenkot prometió destruir o desarmar a Hamás en dieciocho meses."
+        }
+      ]
+    },
+    {
+      "id": "bce-suba-tasas-europa",
+      "cat": "Economía",
+      "region": "Unión Europea e Italia",
+      "titulo": "Europa entra en la semana de las subas de tasas: el Banco Central Europeo decidiría el jueves y las hipotecas variables italianas se encarecen",
+      "resumen": "Los mercados esperan que el Banco Central Europeo y el Banco de Inglaterra suban sus tasas un cuarto de punto el jueves, y que el Banco de Japón haga lo mismo el viernes. La Reserva Federal de Estados Unidos ya subió la semana pasada. La tasa de depósito europea está en dos coma cinco por ciento y pasaría a dos coma setenta y cinco. La inflación de la zona euro fue de tres coma siete por ciento en noviembre, empujada por la energía. Además, la cumbre de jefes de gobierno europeos prevista para esta semana se postergó a enero.",
+      "importa": "En Italia, una hipoteca variable de ciento cincuenta mil euros a veinticinco años pagaría unos veinte euros más por mes, según cálculos del portal Borsainside.",
+      "contexto": "Subir tasas es la herramienta clásica contra la inflación: el crédito se encarece, se gasta menos y los precios se moderan. El ejemplo extremo es el de Paul Volcker, que a partir de mil novecientos setenta y nueve llevó las tasas estadounidenses cerca del veinte por ciento para quebrar una inflación de dos dígitos, a costa de una recesión. Hoy el problema europeo es distinto: la inflación núcleo, sin energía ni alimentos, está en dos coma cuatro por ciento, y el salto viene sobre todo de la energía, que sube dieciocho por ciento.",
+      "fuentes": [
+        {
+          "n": "Euronews",
+          "u": "https://www.euronews.com/2026/12/14/european-stocks-edge-higher-as-oil-rebounds-from-four-month-lows"
+        },
+        {
+          "n": "Borsainside",
+          "u": "https://www.borsainside.com/news/bce-dicembre-2026-rialzo-tassi-mutui-risparmiatori/"
+        },
+        {
+          "n": "Al Jazeera",
+          "u": "https://aljazeera.com/news/2026/12/10/eu-delays-budget-talks-to-january-as-spain-unable-to-negotiate"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "Acá está el dilema. Si la inflación viene de la energía, subir tasas no baja el precio del gas. Lo que hace es evitar que ese salto se contagie a salarios y servicios. Es una apuesta preventiva, y tiene un costo en crecimiento."
+        },
+        {
+          "who": "A",
+          "text": "Para quien vive en Milán con una hipoteca variable, la discusión no es abstracta. Pero conviene decirlo con cuidado: los bancos no trasladan la suba de inmediato ni en la misma proporción, y parte ya está en el Euribor."
+        },
+        {
+          "who": "B",
+          "text": "Y del otro lado, el ahorrista. Los plazos fijos deberían rendir algo más, aunque los bancos tampoco están obligados a pasar toda la suba. En economía, casi siempre la suba llega antes a las deudas que a los ahorros."
+        },
+        {
+          "who": "A",
+          "text": "Lo político también pesa. La cumbre sobre el presupuesto europeo se cayó porque el presidente del gobierno español, en funciones, dijo que no puede negociar legalmente. Meloni ya había dicho que la propuesta es inaceptable para Italia."
+        }
+      ]
+    },
+    {
+      "id": "muere-cacique-raoni",
+      "cat": "Cultura",
+      "region": "Brasil",
+      "titulo": "Murió el cacique Raoni, el líder kayapó que llevó la defensa del Amazonas al mundo, a los noventa y cuatro años",
+      "resumen": "Raoni Metuktire, líder del pueblo kayapó, murió ayer a los noventa y cuatro años en un hospital de Peixoto de Azevedo, en Mato Grosso. Estaba internado desde el sábado por una infección pulmonar con shock séptico, y desde septiembre recibía cuidados paliativos por un cáncer. La muerte fue confirmada por su nieto y por la Articulación de los Pueblos Indígenas de Brasil. El presidente de la Corte Suprema, Edson Fachin, dijo que su vida estuvo entre las luchas más nobles de nuestro tiempo.",
+      "importa": "Raoni fue durante medio siglo el rostro más reconocible de los pueblos indígenas y de la defensa de la selva amazónica ante el mundo.",
+      "contexto": "En mil novecientos ochenta y nueve, Raoni recorrió diecisiete países junto al músico Sting y recaudó un millón y medio de dólares, que ayudaron a demarcar tierras indígenas en la región del Xingu. Esa región ya tenía un parque indígena desde mil novecientos sesenta y uno, creado por impulso de los hermanos Villas-Bôas. El documental Raoni, de mil novecientos setenta y siete, se proyectó en Cannes y fue nominado al Oscar. Su imagen, con el plato labial tradicional de los kayapó, se volvió un símbolo global.",
+      "fuentes": [
+        {
+          "n": "Band",
+          "u": "https://www.band.com.br/politica/cacique-raoni-importante-lideranca-indigena-e-ambiental-morre-aos-94-anos"
+        },
+        {
+          "n": "Metrópoles",
+          "u": "https://metropoles.com/brasil/ministros-do-stf-lamentam-morte-do-cacique-raoni-legado-permanece"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Raoni entendió antes que nadie el poder de la imagen. Se sentó con papas, presidentes y estrellas de rock, y convirtió una causa local en una conversación mundial. Lo hizo sin dejar de ser lo que era: un jefe de aldea en Mato Grosso."
+        },
+        {
+          "who": "B",
+          "text": "Hay una dimensión económica que a veces se olvida. Las tierras indígenas demarcadas funcionan, en los hechos, como barreras contra la deforestación. Defender esos territorios es también una política climática, con impacto en las lluvias de toda Sudamérica."
+        },
+        {
+          "who": "A",
+          "text": "Y su vida atraviesa la historia de Brasil: la dictadura, la Constitución de mil novecientos ochenta y ocho, el choque con Bolsonaro en dos mil veinte y la subida de la rampa del Planalto junto a Lula en dos mil veintitrés."
+        },
+        {
+          "who": "B",
+          "text": "Un dato a confirmar: algunos medios brasileños anuncian que Lula decretó luto oficial, pero todavía no lo vimos en una fuente directa. Lo que sí está confirmado es que, menos de un mes antes, Lula firmó la demarcación de una nueva tierra kayapó."
+        }
+      ]
+    },
+    {
+      "id": "agentes-gemini-skydive",
+      "cat": "Inteligencia artificial",
+      "region": "Estados Unidos",
+      "titulo": "Google y OpenAI aceleran la carrera de los agentes: un Gemini que trabaja solo en segundo plano y un ChatGPT que maneja la computadora por voz",
+      "resumen": "Google presentó ayer un agente proactivo de Gemini, con una pestaña propia en la aplicación. Puede vigilar el correo, organizar la agenda, avisar de facturas impagas, seguir precios, comprar con Google Pay y llamar a comercios, con permiso del usuario. Por ahora llega gratis a Estados Unidos, Canadá, Australia y Corea del Sur. El mismo día, OpenAI lanzó Skydive, una interfaz de voz para ChatGPT en Mac que ve la pantalla, hace clics y escribe en distintas aplicaciones. OpenAI dice que es más de diez veces más rápida que sus herramientas anteriores.",
+      "importa": "La inteligencia artificial pasa de responder preguntas a ejecutar tareas: comprar, reservar, escribir correos. Eso cambia quién decide frente a una marca.",
+      "contexto": "La idea de un asistente que trabaje por nosotros es vieja. En mil novecientos ochenta y siete, Apple presentó un video conceptual llamado Knowledge Navigator, con un asistente que hablaba, buscaba información y organizaba la agenda de un profesor. Tardó casi cuarenta años en volverse producto. La diferencia entre un chatbot y un agente es simple: el primero conversa, el segundo actúa en nombre del usuario.",
+      "fuentes": [
+        {
+          "n": "Crypto Briefing",
+          "u": "https://cryptobriefing.com/google-gemini-ai-agent-launch/"
+        },
+        {
+          "n": "CNBC",
+          "u": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html"
+        },
+        {
+          "n": "AI Daily Digest en DEV Community",
+          "u": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-15-2026-openai-makes-computers-voice-operable-meta-faces-a-uk-probe-5dg3"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "El negocio es claro. Quien controle al agente controla la puerta de entrada a las compras. Si Gemini elige dónde comprar y paga con Google Pay, Google cobra en cada paso. Es la misma lógica que hizo rico al buscador, pero un escalón más cerca de la caja."
+        },
+        {
+          "who": "A",
+          "text": "Y para el marketing es un cambio de época. Durante veinte años las marcas optimizaron para que las encontrara un humano en Google. Ahora tendrán que pensar cómo las elige un agente: datos claros, precios comparables, reseñas verificables. El agente no se emociona con un buen eslogan."
+        },
+        {
+          "who": "B",
+          "text": "Una aclaración necesaria: la cifra de diez veces más rápido es de OpenAI y no tiene verificación independiente. Y Skydive llega solo a algunos planes pagos y, en el plan Pro, todavía no a la Unión Europea, el Reino Unido ni Suiza."
+        },
+        {
+          "who": "A",
+          "text": "Eso explica algo que Gabriela verá desde Milán: Europa recibe estas funciones más tarde, por las reglas de protección de datos y competencia. Es una desventaja de tiempo, pero también una red de seguridad."
+        }
+      ]
+    },
+    {
+      "id": "meta-whatsapp-competencia",
+      "cat": "Inteligencia artificial",
+      "region": "Reino Unido y mundo",
+      "titulo": "Meta deja fuera de WhatsApp a los asistentes de inteligencia artificial rivales y el regulador británico evalúa obligarla a dar marcha atrás",
+      "resumen": "Desde ayer, Meta restringe el uso de asistentes de inteligencia artificial de terceros a través de la plataforma de WhatsApp para empresas, en Estados Unidos, India y la mayoría de los mercados. La Unión Europea, Brasil y Turquía conservan el acceso por ahora. La autoridad de competencia del Reino Unido abrió el nueve de diciembre una investigación por posible abuso de posición dominante y dijo que se inclina por imponer medidas provisorias. Meta lanzó en noviembre su propio agente, Muse, con acceso destacado dentro de WhatsApp.",
+      "importa": "WhatsApp es el canal de atención al cliente de millones de empresas, sobre todo en América Latina y Europa del Sur. Quién puede operar ahí es una decisión de enorme peso comercial.",
+      "contexto": "El caso recuerda a la batalla de Europa con Microsoft. En dos mil cuatro, la Comisión Europea multó a Microsoft con cuatrocientos noventa y siete millones de euros por usar el dominio de Windows para favorecer su reproductor multimedia. Años después, por un caso similar con su navegador, Microsoft tuvo que ofrecer a los usuarios europeos una pantalla para elegir otro. La idea de fondo es la misma: quien controla la plataforma no puede usarla para cerrarles la puerta a sus competidores.",
+      "fuentes": [
+        {
+          "n": "Autoridad de Competencia y Mercados del Reino Unido",
+          "u": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"
+        },
+        {
+          "n": "Euronews",
+          "u": "https://www.euronews.com/2026/12/09/uk-launches-investigation-into-metas-ai-dominance-on-whatsapp"
+        },
+        {
+          "n": "AI Daily Digest en DEV Community",
+          "u": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-15-2026-openai-makes-computers-voice-operable-meta-faces-a-uk-probe-5dg3"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "Desde lo económico, Meta hace lo que hacen todas las plataformas cuando lanzan un producto propio: favorecerlo. El problema es la escala. Si tenés miles de millones de usuarios en una aplicación de mensajería, cerrar el acceso a rivales puede definir el mercado antes de que exista."
+        },
+        {
+          "who": "A",
+          "text": "Para marketing y atención al cliente esto es muy concreto. Muchas marcas automatizaron su WhatsApp con asistentes de otras empresas. Si Meta los corta, tienen que migrar o pasarse a Muse. La lección es no depender de un solo canal que no controlás."
+        },
+        {
+          "who": "B",
+          "text": "Importante: el regulador británico todavía no decidió si Meta violó la ley. Solo dice que está inclinado a imponer medidas mientras investiga, y primero tiene que escuchar a la empresa."
+        },
+        {
+          "who": "A",
+          "text": "Y es interesante que Europa quede, por ahora, afuera del corte. Es un ejemplo de cómo la regulación europea, tan criticada por lenta, también protege a las empresas pequeñas que trabajan sobre estas plataformas."
+        }
+      ]
+    },
+    {
+      "id": "openai-pruebas-matematicas",
+      "cat": "Inteligencia artificial",
+      "region": "Estados Unidos",
+      "titulo": "OpenAI publica doce trabajos matemáticos hechos con inteligencia artificial, uno sobre una versión extendida de la hipótesis de Riemann, todavía sin verificación de la comunidad",
+      "resumen": "OpenAI publicó doce manuscritos matemáticos con sus pruebas formales en el lenguaje Lean. Ocho tratan sobre teoría de la trascendencia, tres sobre problemas diofánticos, y uno, de ciento cuarenta y cinco páginas, afirma probar la hipótesis de Riemann extendida para una familia de funciones llamadas zeta de Dedekind. La propia empresa aclara que los resultados no fueron verificados de forma independiente por la comunidad matemática. El matemático Michael Rubinstein, de la Universidad de Waterloo, informó que los mil ochenta y tres archivos de la prueba formal compilan sin errores.",
+      "importa": "Si se confirmara, sería un hito para la matemática y la primera vez que una inteligencia artificial resuelve uno de los grandes problemas abiertos de la disciplina.",
+      "contexto": "La hipótesis de Riemann fue formulada por Bernhard Riemann en mil ochocientos cincuenta y nueve y describe cómo se distribuyen los números primos. En el año dos mil, el Instituto Clay la incluyó entre sus siete problemas del milenio, con un premio de un millón de dólares. Hay un precedente que invita a la cautela: Andrew Wiles anunció la prueba del último teorema de Fermat en mil novecientos noventa y tres, se encontró un error, y la versión corregida se publicó recién en mil novecientos noventa y cinco. Para profundizar, La música de los números primos, de Marcus du Sautoy.",
+      "fuentes": [
+        {
+          "n": "OpenAI en GitHub",
+          "u": "https://github.com/openai/math/blob/main/history.md"
+        },
+        {
+          "n": "Michael Rubinstein, Universidad de Waterloo",
+          "u": "https://www.math.uwaterloo.ca/~mrubinst/openai_erh/"
+        },
+        {
+          "n": "AI Daily Digest en DEV Community",
+          "u": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-14-2026-openai-drops-12-math-proofs-anthropic-joins-the-nasdaq-100-and-4j0p"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Hay que entender qué significa que una prueba compile en Lean. Es un programa que verifica cada paso lógico. Eso es mucho más que una revisión humana apurada. Pero queda una pregunta clave: si el enunciado que se probó es exactamente el que los matemáticos consideran la hipótesis."
+        },
+        {
+          "who": "B",
+          "text": "Por eso la palabra justa hoy es cautela. Los resultados se publicaron el doce de diciembre y la comunidad recién empieza a leerlos. Un anuncio de una empresa no es lo mismo que un consenso científico, por más impresionante que suene."
+        },
+        {
+          "who": "A",
+          "text": "Igual, el cambio cultural ya ocurrió. La matemática era el último refugio del genio solitario, como Wiles encerrado siete años en su altillo. Ahora la pregunta es qué significa entender una prueba que escribió una máquina."
+        },
+        {
+          "who": "B",
+          "text": "Y hay un ángulo de negocio: OpenAI usa la matemática como vidriera del razonamiento de sus modelos. Si un sistema puede sostener una prueba de cien páginas, puede sostener un análisis legal o financiero. Ese es el mensaje para los clientes."
+        }
+      ]
+    },
+    {
+      "id": "wall-street-chips-boeing",
+      "cat": "Economía",
+      "region": "Mercados globales",
+      "titulo": "Wall Street cae más de uno por ciento por los chips de inteligencia artificial y Boeing toca su mínimo en veinte meses por el retraso del 777X",
+      "resumen": "Las bolsas de Nueva York cerraron el lunes en baja: el índice S&P quinientos cayó uno coma diecisiete por ciento, el Nasdaq uno coma diecinueve y el Dow Jones uno coma cero uno. Los fabricantes de chips y las empresas ligadas a la inteligencia artificial siguieron bajo presión tras la caída de la semana pasada. Boeing perdió más de cinco por ciento y tocó su nivel más bajo en veinte meses, después de que General Electric dijera que busca otra solución para un problema en el motor del avión 777X. El petróleo Brent rondaba los ochenta y cinco dólares, cerca de mínimos desde agosto.",
+      "importa": "El problema del motor pone en duda que el 777-9 pueda entrar en servicio en dos mil veintisiete, ya casi siete años después de lo planeado.",
+      "contexto": "Las correcciones en las acciones tecnológicas tienen un antecedente obligado: la burbuja de las punto com, que estalló en marzo de dos mil y llevó al Nasdaq a perder cerca de tres cuartos de su valor en dos años y medio. La comparación no implica que ahora pase lo mismo: muchas empresas de inteligencia artificial tienen ganancias reales. En aviación, los retrasos de un modelo nuevo cuestan caro porque las aerolíneas planifican su flota con años de anticipación.",
+      "fuentes": [
+        {
+          "n": "The Standard, Hong Kong",
+          "u": "https://www.thestandard.com.hk/news/article/351388/Morning-Recap-December-15-2026"
+        },
+        {
+          "n": "The Standard, Hong Kong",
+          "u": "https://www.thestandard.com.hk/finance/article/351378/Boeing-shares-slide-as-GE-engine-fix-raises-fresh-777X-delay-fears"
+        },
+        {
+          "n": "Euronews",
+          "u": "https://www.euronews.com/2026/12/14/european-stocks-edge-higher-as-oil-rebounds-from-four-month-lows"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "Dos caídas distintas. La de los chips es de expectativas: el mercado duda de que las inversiones gigantes en inteligencia artificial se paguen pronto. La de Boeing es concreta: un motor que no cumple los estándares. Una es psicología del mercado, la otra es ingeniería."
+        },
+        {
+          "who": "A",
+          "text": "Lo de Boeing tiene algo de saga. La empresa que fabricó el 747, el avión que democratizó los vuelos largos en los años setenta, hoy pelea con retrasos que se miden en años."
+        },
+        {
+          "who": "B",
+          "text": "Y para Europa hay una lectura indirecta: cada problema de Boeing es una oportunidad comercial para Airbus. Aunque Airbus también tiene sus propios cuellos de botella en motores y proveedores."
+        },
+        {
+          "who": "A",
+          "text": "Sobre los chips, prudencia con las palabras. Una caída de uno por ciento no es un derrumbe. Hablar de burbuja es una interpretación; los datos, por ahora, muestran una corrección."
+        }
+      ]
+    },
+    {
+      "id": "argentina-chile-faurie-danstar",
+      "cat": "Argentina",
+      "region": "Argentina y Chile",
+      "titulo": "Milei saca al embajador en Chile en plena tensión por una ruta marítima de Punta Arenas a Malvinas",
+      "resumen": "El gobierno argentino ordenó el regreso de Jorge Faurie, su embajador en Chile. Faurie confirmó que el canciller Pablo Quirno lo llamó el viernes y que no le dieron motivos; la versión oficial habla de una rotación de embajadas. La salida coincide con la polémica por el Danstar, un buque de carga que planea unir Punta Arenas con las Malvinas. Argentina sostiene que necesita autorización según un decreto de dos mil diez; el canciller chileno, Francisco Pérez Mackenna, responde que Chile tiene soberanía plena sobre el estrecho de Magallanes y que ningún barco necesita permiso.",
+      "importa": "Es la mayor fricción con el Chile de José Antonio Kast, un gobierno ideológicamente afín a Milei, y se cruza con la causa más sensible de la política exterior argentina.",
+      "contexto": "Los dos países apelan a tratados históricos. El de límites de mil ochocientos ochenta y uno declaró neutral el estrecho de Magallanes y garantizó la libre navegación. El Tratado de Paz y Amistad de mil novecientos ochenta y cuatro cerró el conflicto del Beagle, que en mil novecientos setenta y ocho casi lleva a una guerra y se resolvió gracias a la mediación del papa Juan Pablo Segundo. Además, el veintiocho de noviembre el Tribunal Internacional del Derecho del Mar rechazó, por dieciocho votos a tres, el pedido argentino de frenar el proyecto petrolero Sea Lion en las islas.",
+      "fuentes": [
+        {
+          "n": "Buenos Aires Times",
+          "u": "https://www.batimes.com.ar/news/amp/latin-america/argentinas-ambassador-to-chile-confirms-departure-amid-bilateral-tensions.phtml"
+        },
+        {
+          "n": "Latin Times",
+          "u": "https://latintimes.com/argentina-recalls-ambassador-chile-danstar-route-602661"
+        },
+        {
+          "n": "iProfesional",
+          "u": "https://www.iprofesional.com/politica/471908-gobierno-javier-milei-desplaza-al-embajador-argentino-en-chile-en-plena-tension-por-malvinas"
+        },
+        {
+          "n": "Forbes Argentina",
+          "u": "https://www.forbesargentina.com/today/el-tribunal-mar-rechazo-18-votos-3-pedido-argentino-sea-lion-sigue-su-cronograma-malvinas-n103512"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Es una paradoja geográfica. El tratado de mil ochocientos ochenta y uno, firmado para garantizar la libre navegación del estrecho, hoy es el argumento chileno para no pedir permiso. La historia escribe reglas que después se usan para causas que nadie imaginó."
+        },
+        {
+          "who": "B",
+          "text": "Hay que separar hechos de interpretaciones. Ambos gobiernos niegan que la salida de Faurie tenga que ver con el Danstar. Lo que sabemos es la coincidencia temporal y que el embajador había advertido públicamente a Chile. La relación causal no está probada."
+        },
+        {
+          "who": "A",
+          "text": "El trasfondo económico es el petróleo. Según el diario Perfil, Buenos Aires teme que la ruta abastezca al proyecto Sea Lion. Por eso un barco de carga se vuelve un tema de soberanía."
+        },
+        {
+          "who": "B",
+          "text": "Y hay una tensión política interesante: Milei y Kast son aliados ideológicos, pero los intereses nacionales no siempre coinciden con las afinidades. La primera salida del Danstar, prevista para el diecisiete, se corrió a fin de mes o a enero."
+        }
+      ]
+    },
+    {
+      "id": "argentina-inflacion-noviembre",
+      "cat": "Argentina",
+      "region": "Argentina",
+      "titulo": "Hoy a las cuatro de la tarde se conoce la inflación de noviembre: las consultoras esperan alrededor de uno coma ocho por ciento",
+      "resumen": "El Instituto Nacional de Estadística y Censos publica hoy a las dieciséis, hora argentina, el índice de precios de noviembre. El relevamiento de expectativas del Banco Central prevé uno coma ocho por ciento, por debajo del dos coma dos de octubre. Algunas consultoras proyectan uno coma siete tras el dato de la Ciudad de Buenos Aires. El lunes, el dólar mayorista cerró cerca de mil seiscientos veintinueve pesos y el riesgo país superó los novecientos setenta puntos básicos.",
+      "importa": "Una baja de la inflación sería una buena noticia para el gobierno en un momento en que la actividad económica muestra señales de debilidad y el riesgo país vuelve a subir.",
+      "contexto": "La inflación mensual engaña al oído: uno coma ocho por ciento por mes, sostenido un año, equivale a casi veinticuatro por ciento anual, porque los aumentos se acumulan sobre los anteriores. Es el interés compuesto, el mismo mecanismo que hace crecer una deuda. Argentina conoce bien el fenómeno: en mil novecientos ochenta y nueve sufrió una hiperinflación que superó el tres mil por ciento anual.",
+      "fuentes": [
+        {
+          "n": "Canal 26",
+          "u": "https://www.canal26.com/economia/2026/12/06/tras-el-22-de-octubre-el-indec-se-prepara-para-difundir-la-inflacion-de-noviembre-que-estiman-los-analistas/"
+        },
+        {
+          "n": "Ámbito",
+          "u": "https://www.ambito.com/finanzas/dolar-hoy-y-dolar-blue-hoy-minuto-minuto-cuanto-opera-este-lunes-14-diciembre-n6355507"
+        },
+        {
+          "n": "Ámbito",
+          "u": "https://www.ambito.com/finanzas/el-bcra-sumo-su-tercera-rueda-seguida-compra-dolares-aunque-las-reservas-subieron-desembolso-del-bid-n6355800"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "El número que mira el mercado es la inflación núcleo, sin precios regulados ni estacionales. Si el núcleo también baja, se confirma que la desaceleración es de fondo. Si baja solo por algún rubro puntual, el alivio es más frágil."
+        },
+        {
+          "who": "A",
+          "text": "Para quien vive afuera, como Gabriela, el contraste es fuerte. En Italia se discute si la inflación europea de tres coma siete anual es alta. En Argentina, ese número es apenas dos meses de inflación."
+        },
+        {
+          "who": "B",
+          "text": "Y el dato llega con un dólar mayorista cerca de su récord nominal y un Banco Central que en diciembre compró menos dólares que en noviembre. La inflación y el tipo de cambio siempre se miran juntos."
+        },
+        {
+          "who": "A",
+          "text": "Una aclaración: por ahora son proyecciones. Esta tarde sabremos el número oficial, y en la edición de la tarde lo vamos a comentar."
+        }
+      ]
+    }
+  ],
+  "breves": [
+    {
+      "titulo": "Murió Paul Martin, ex primer ministro de Canadá y padre del Grupo de los Veinte",
+      "texto": "Paul Martin, primer ministro entre dos mil tres y dos mil seis, murió a los ochenta y ocho años. Como ministro de finanzas eliminó el déficit federal y fue el primer presidente del Grupo de los Veinte; el primer ministro Mark Carney lo despidió como un líder generacional.",
+      "fuente": {
+        "n": "Oficina del Primer Ministro de Canadá",
+        "u": "https://www.pm.gc.ca/en/news/statements/2026/12/13/statement-prime-minister-carney-passing-right-honourable-paul-martin"
+      }
+    },
+    {
+      "titulo": "Ecuador declara la emergencia nacional por las lluvias de El Niño",
+      "texto": "Daniel Noboa decretó noventa días de emergencia y movilizó cerca de novecientos ochenta millones de dólares. Desde agosto, sesenta y tres muertes se vinculan con este El Niño, que la Organización Meteorológica Mundial considera el más fuerte desde mil novecientos cincuenta.",
+      "fuente": {
+        "n": "Taipei Times",
+        "u": "https://www.taipeitimes.com/News/world/archives/2026/12/15/2003869511"
+      }
+    },
+    {
+      "titulo": "Transnistria elige a un líder con ciudadanía moldava y Chisinau no lo reconoce",
+      "texto": "Vitalie Neagu ganó con setenta y dos coma ocho por ciento en la región separatista prorrusa de Moldavia. El gobierno moldavo dijo que no reconocerá el resultado.",
+      "fuente": {
+        "n": "Taipei Times",
+        "u": "https://www.taipeitimes.com/News/world/archives/2026/12/15/2003869511"
+      }
+    },
+    {
+      "titulo": "Corea del Sur lanza hoy un servicio gratuito de inteligencia artificial propia",
+      "texto": "El servicio, con modelos de Kakao y LG, se ofrece a través de las principales telefónicas para competir con los asistentes extranjeros. En su primer día se reportaron errores en algunas respuestas.",
+      "fuente": {
+        "n": "SBS News",
+        "u": "https://news.sbs.co.kr/english/article.do?news_id=N1008893703"
+      }
+    },
+    {
+      "titulo": "Anthropic entrará al índice Nasdaq cien el veintiuno de diciembre",
+      "texto": "La empresa de inteligencia artificial, que salió a bolsa el diecinueve de noviembre, ingresará al índice por una regla de entrada rápida. J. P. Morgan estima compras de unos doce mil setecientos millones de dólares por parte de fondos que replican el índice.",
+      "fuente": {
+        "n": "AI Daily Digest en DEV Community",
+        "u": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-14-2026-openai-drops-12-math-proofs-anthropic-joins-the-nasdaq-100-and-4j0p"
+      }
+    }
+  ],
+  "cierre": [
+    {
+      "who": "A",
+      "text": "La recomendación del día: busquen el documental Raoni, de mil novecientos setenta y siete, dirigido por Jean-Pierre Dutilleux y Luiz Carlos Saldanha. Es la mejor forma de despedir al cacique y de entender cómo empezó la defensa global del Amazonas."
+    },
+    {
+      "who": "B",
+      "text": "Eso es todo por esta mañana. A la tarde, nueva edición, con el dato de inflación argentino. Que tengan un muy buen martes."
+    }
+  ]
+}
