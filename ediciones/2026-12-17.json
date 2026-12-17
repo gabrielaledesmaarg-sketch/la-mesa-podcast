@@ -1,0 +1,468 @@
+{
+ "fecha": "2026-12-17",
+ "hora": "07:03",
+ "turno": "mañana",
+ "hosts": {
+  "A": "Martina",
+  "B": "Tomás"
+ },
+ "titular": "Irán convierte Ormuz en un paso vigilado y el petróleo se dispara, mueren cuatro cascos azules en el Golán, Europa sella su gran acuerdo con la India y elige a un español para el Banco Central, y la Argentina entra en recesión técnica",
+ "intro": [
+  {
+   "who": "A",
+   "text": "Buen día. Es jueves diecisiete de diciembre y esto es La Mesa. Soy Martina."
+  },
+  {
+   "who": "B",
+   "text": "Y yo Tomás. Hoy: Irán ataca nueve barcos en Ormuz y el petróleo sube fuerte, cuatro cascos azules mueren en el Golán, Europa y la India firman su gran acuerdo comercial, y la Argentina entra en recesión técnica."
+  }
+ ],
+ "notas": [
+  {
+   "id": "ormuz-nueve-barcos-iran",
+   "cat": "Medio Oriente",
+   "region": "Golfo Pérsico, estrecho de Ormuz",
+   "titulo": "Irán ataca al menos nueve barcos en cuatro días en Ormuz, anuncia que ahora controla quién pasa y el petróleo se dispara",
+   "resumen": "Según el Financial Times, citado por la prensa surcoreana, Irán atacó al menos nueve buques, entre ellos petroleros, en el estrecho de Ormuz y sus alrededores entre el trece y el dieciséis de diciembre. Solo el miércoles, dos petroleros fueron alcanzados por drones, uno dentro del estrecho y otro frente a Fujairah, en los Emiratos Árabes Unidos. La Guardia Revolucionaria habló de explosiones e incendios en cuatro petroleros y anunció una nueva etapa de vigilancia y control: advirtió que capitanes y armadores podrán ser investigados aunque ya hayan salido del estrecho. El petróleo Brent subió tres coma seis por ciento y cerró en ochenta y seis dólares, su mayor suba diaria desde principios de noviembre.",
+   "importa": "Por Ormuz pasa una parte decisiva del petróleo y el gas del mundo. Cada ataque se traslada a los combustibles, a la inflación y a las decisiones de los bancos centrales, como la que toma hoy el Banco Central Europeo.",
+   "contexto": "No es la primera guerra de petroleros en el Golfo. Entre mil novecientos ochenta y cuatro y mil novecientos ochenta y ocho, en plena guerra entre Irán e Irak, los dos países atacaron cientos de buques, y Estados Unidos terminó escoltando petroleros kuwaitíes que navegaban con bandera estadounidense. En su punto más angosto, el estrecho mide poco más de treinta kilómetros. Ahí está la clave del poder iraní: no necesita ganar una guerra naval, le alcanza con volver caro e inseguro el paso.",
+   "fuentes": [
+    {
+     "n": "Seoul Economic Daily",
+     "u": "https://en.sedaily.com/world/2026/12/17/iran-steps-up-hormuz-attacks-hitting-at-least-9-ships-in"
+    },
+    {
+     "n": "Eurasia Business News",
+     "u": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+    },
+    {
+     "n": "Gulf News",
+     "u": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Lo nuevo no es solo el ataque, es el lenguaje. Cuando la Guardia Revolucionaria habla de controlar quién pasa, reclama algo parecido a una soberanía sobre un paso internacional. El derecho del mar garantiza el tránsito por estrechos como este. Irán dice, en los hechos, que ese principio no rige mientras dure la guerra."
+    },
+    {
+     "who": "B",
+     "text": "Y el mercado lo leyó enseguida. Antes, el Brent se movía entre setenta y ochenta dólares; ahora pasó los ochenta y seis. Para Europa, que importa casi toda su energía, eso es inflación importada: suben el transporte, la calefacción y los fertilizantes, y el Banco Central no puede hacer nada contra la causa."
+    },
+    {
+     "who": "A",
+     "text": "Hay que separar hechos de interpretaciones. La cifra de nueve barcos viene del Financial Times; el número de petroleros incendiados lo da Irán, que tiene interés en mostrar fuerza. Algunos analistas creen que Irán volvió a atacar justo porque el tráfico se había recuperado. Es una hipótesis razonable, no un hecho comprobado."
+    },
+    {
+     "who": "B",
+     "text": "Un dato para seguir: según Reuters, los ataques ya se extendieron a aguas de Irak y al golfo de Adén. Si el riesgo se vuelve permanente, las aseguradoras suben las primas y eso encarece cada barril, haya o no ataques ese día. Es un impuesto invisible que termina pagando el consumidor."
+    }
+   ]
+  },
+  {
+   "id": "cascos-azules-hermon",
+   "cat": "Medio Oriente",
+   "region": "Siria, altos del Golán",
+   "titulo": "Un proyectil israelí mata a cuatro cascos azules nepalíes en el monte Hermón, en Siria",
+   "resumen": "Un obús de artillería israelí impactó el miércoles en un puesto de la fuerza de Naciones Unidas que vigila la separación entre Israel y Siria, en la zona del monte Hermón. Murieron cuatro cascos azules de Nepal y hubo entre doce y quince heridos, según distintas fuentes; los primeros reportes hablaban de dos muertos. El ejército israelí dijo que fue un impacto no intencional, expresó un profundo pesar y anunció una investigación. Nepal lo calificó como una grave violación del derecho internacional y el secretario general de Naciones Unidas, António Guterres, expresó su profunda tristeza.",
+   "importa": "Pone bajo la lupa la presencia militar israelí del lado sirio del Hermón, que se mantiene desde la caída de Bashar al Asad en diciembre de dos mil veinticuatro, y la seguridad de las misiones de paz.",
+   "contexto": "Esta misión nació en mil novecientos setenta y cuatro, después de la guerra de Yom Kipur, para vigilar el acuerdo de separación de fuerzas entre Israel y Siria en los altos del Golán. Israel había ocupado el Golán en la guerra de los Seis Días, en mil novecientos sesenta y siete. Nepal es uno de los países que más soldados aporta a las misiones de paz de Naciones Unidas. En la misión del Golán también hay tropas de Uruguay, la India y Fiyi.",
+   "fuentes": [
+    {
+     "n": "The Business Standard",
+     "u": "https://www.tbsnews.net/worldbiz/middle-east/four-nepalese-un-peacekeepers-killed-israeli-artillery-strike-syria-1635486"
+    },
+    {
+     "n": "Greater Kashmir",
+     "u": "https://www.greaterkashmir.com/world/four-nepalese-un-peacekeepers-killed-in-israeli-artillery-strike-in-syria-12916990"
+    },
+    {
+     "n": "The Jerusalem Post",
+     "u": "https://www.jpost.com/middle-east/article-918425"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Hay algo trágico en la geografía. En el salmo ciento treinta y tres, el rocío del Hermón es imagen de bendición. Hoy es una altura militar codiciada, que domina el sur de Siria y el norte de Israel. Los cascos azules están ahí para que nadie use esa montaña para la guerra, y terminaron siendo sus víctimas."
+    },
+    {
+     "who": "B",
+     "text": "En lo jurídico, el punto central es la responsabilidad. Que el disparo haya sido no intencional, como dice Israel, no elimina la obligación de investigar y, eventualmente, reparar. El personal de paz está protegido por el derecho internacional humanitario. La investigación israelí será el primer examen; Nepal y Naciones Unidas pueden pedir la suya."
+    },
+    {
+     "who": "A",
+     "text": "Conviene marcar lo que todavía no sabemos. Las cifras de heridos varían entre doce y quince, y una versión de la prensa israelí habla de un error durante un ejercicio. Eso no está confirmado oficialmente. En lo que coinciden todas las fuentes es en los cuatro muertos y en que Israel reconoció el impacto."
+    },
+    {
+     "who": "B",
+     "text": "Y hay un costo político. Las misiones de paz dependen de que países como Nepal, Uruguay o la India sigan mandando tropas. Si los gobiernos sienten que sus soldados quedan expuestos, la próxima vez lo pensarán dos veces. Y sin esos soldados, Naciones Unidas pierde uno de sus pocos instrumentos concretos."
+    }
+   ]
+  },
+  {
+   "id": "ue-india-acuerdo-firmado",
+   "cat": "Europa",
+   "region": "Unión Europea e India",
+   "titulo": "La Unión Europea y la India firman en Bruselas el mayor acuerdo comercial de su historia, con buenas noticias para el vino y el aceite italianos",
+   "resumen": "Ursula von der Leyen, António Costa y el primer ministro indio Narendra Modi firmaron el miércoles el tratado de libre comercio, tras casi veinte años de negociaciones. Los dos mercados suman casi dos mil millones de personas. La India eliminará o reducirá aranceles sobre el noventa y seis coma seis por ciento de las exportaciones europeas, y Bruselas calcula un ahorro de hasta cuatro mil millones de euros por año para sus empresas. Los aranceles indios a los autos bajan de hasta ciento diez por ciento a diez, con un cupo de doscientos cincuenta mil vehículos por año; los del vino pasan de ciento cincuenta por ciento a entre veinte y treinta, y el aceite de oliva queda libre de arancel. Lácteos, cereales, aves, arroz y azúcar quedan protegidos.",
+   "importa": "Para Italia abre un mercado enorme para el vino, el aceite, la maquinaria y los autos. Todavía falta el voto del Parlamento Europeo, previsto para el primer semestre de dos mil veintisiete.",
+   "contexto": "Las negociaciones empezaron en dos mil siete, se congelaron en dos mil trece y se retomaron en dos mil veintidós. El impulso final vino de afuera: los aranceles de Trump empujaron a los dos a buscar socios alternativos. La relación comercial entre Europa y la India es antiquísima: en el siglo primero, Plinio el Viejo se quejaba en su Historia Natural de que el comercio con la India, China y Arabia se llevaba cada año millones de sestercios de Roma a cambio de lujos.",
+   "fuentes": [
+    {
+     "n": "Eunews",
+     "u": "https://www.eunews.it/2026/12/16/ue-india-accordo-commerciale-costa-modi/"
+    },
+    {
+     "n": "Euronews",
+     "u": "https://www.euronews.com/2026/12/16/europe-tonight-eu-seals-landmark-india-trade-deal-as-zelenskyy-offers-to-step-down"
+    },
+    {
+     "n": "Euronews",
+     "u": "https://www.euronews.com/2026/12/16/eu-summit-leaders-to-meet-modi-after-free-trade-deal-signature"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Un arancel es un impuesto a lo que entra de afuera. Bajar el del vino de ciento cincuenta a veinte por ciento cambia todo: una botella que llegaba a Bombay a precio de lujo puede volverse accesible para la clase media india, que crece por decenas de millones. Ese es el verdadero premio, más que los números agregados."
+    },
+    {
+     "who": "A",
+     "text": "Y el comercio con la India siempre fue también un intercambio de ideas. El acuerdo incluye que la India se sume a Horizonte Europa, el gran programa europeo de investigación. A largo plazo eso puede pesar tanto como el vino: universidades, laboratorios e ingenieros trabajando juntos."
+    },
+    {
+     "who": "B",
+     "text": "Pero hay que ser cautos: un acuerdo firmado no es un acuerdo vigente. Falta el Parlamento Europeo y los procedimientos internos de cada lado. Además, la India consiguió protecciones frente al impuesto europeo al carbono en frontera, más quinientos millones de euros de ayuda. Algunos críticos en Europa dirán que se cedió en lo climático."
+    },
+    {
+     "who": "A",
+     "text": "Del lado indio también habrá resistencias: agricultores y pequeñas industrias temen la competencia europea. Por eso quedaron afuera los lácteos y los cereales, un tema políticamente muy sensible, ligado a millones de pequeños productores. El texto busca equilibrio; si lo logra, lo veremos en unos años, no mañana."
+    }
+   ]
+  },
+  {
+   "id": "hernandez-de-cos-bce",
+   "cat": "Economía",
+   "region": "Unión Europea",
+   "titulo": "Pablo Hernández de Cos será el primer español al frente del Banco Central Europeo, que hoy decide sus tasas",
+   "resumen": "Los líderes europeos, reunidos en Bruselas, nombraron el miércoles al español Pablo Hernández de Cos como próximo presidente del Banco Central Europeo. Hoy dirige el Banco de Pagos Internacionales, en Basilea. Asumirá en febrero, cuando Christine Lagarde deje el cargo antes de tiempo, con un mandato de ocho años no renovable. También fueron designados la francesa Laurence Boone y el alemán Markus Brunnermeier, que será economista jefe. Además, el Banco Central Europeo anuncia hoy su decisión de tasas, y los pronósticos que siguen los mercados anticipan una suba de un cuarto de punto, a dos coma noventa por ciento.",
+   "importa": "Las tasas europeas definen cuánto cuesta una hipoteca en Milán o un crédito para una pequeña empresa en Bolonia. Con el petróleo en alza por Ormuz, la inflación vuelve a ser el gran tema.",
+   "contexto": "El Banco Central Europeo empezó a funcionar en mil novecientos noventa y ocho, antes del lanzamiento del euro. Tuvo cuatro presidentes: el holandés Wim Duisenberg, el francés Jean-Claude Trichet, el italiano Mario Draghi y Christine Lagarde. Draghi quedó en la historia por una frase de dos mil doce, en plena crisis de la deuda: dijo que haría lo que fuera necesario para salvar el euro. Esas pocas palabras calmaron a los mercados más que muchos programas.",
+   "fuentes": [
+    {
+     "n": "Reuters vía Investing.com",
+     "u": "https://investing.com/news/economy-news/eu-leaders-appoint-de-cos-as-next-ecb-head-5091140"
+    },
+    {
+     "n": "Demócrata",
+     "u": "https://www.democrata.es/en/international/the-eu-confirms-hernandez-de-cos-as-the-next-president-of-the-ecb-from-february-2027/"
+    },
+    {
+     "n": "Forex Fundamentals",
+     "u": "https://forexfundamentals.com/economic-calendar/ecb/2026-12-17"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Una tasa de interés es el precio del dinero en el tiempo. Cuando el banco central la sube, encarece el crédito para enfriar la economía y frenar la inflación. El problema es que esta inflación viene del petróleo y de una guerra: subir tasas no abre Ormuz, pero puede evitar que los precios altos se contagien a salarios y contratos."
+    },
+    {
+     "who": "A",
+     "text": "El nombramiento tiene una lectura política. España gana peso en las instituciones europeas: Nadia Calviño ya preside el Banco Europeo de Inversiones. Y Hernández de Cos se impuso sobre el holandés Klaas Knot, asociado a la línea más estricta del norte. Reuters lo leyó como una señal de continuidad."
+    },
+    {
+     "who": "B",
+     "text": "Una aclaración importante: las fuentes no explican por qué Lagarde se va antes. Mejor esperar una explicación oficial que especular. Lo que sí sabemos es la agenda: hoy deciden el Banco Central Europeo y el Banco de Inglaterra, y después el Banco de Japón."
+    },
+    {
+     "who": "A",
+     "text": "Para Italia la pregunta es muy concreta. Con una deuda pública que supera el ciento treinta por ciento del producto, cada suba de tasas encarece lo que el Estado paga para financiarse. Por eso en Roma esta decisión se mira con tanta atención como el presupuesto que la Cámara quiere aprobar esta semana."
+    }
+   ]
+  },
+  {
+   "id": "argentina-recesion-tecnica",
+   "cat": "Argentina",
+   "region": "Argentina",
+   "titulo": "La economía argentina entra en recesión técnica: el producto cayó uno coma seis por ciento en el tercer trimestre",
+   "resumen": "El instituto oficial de estadísticas confirmó que el producto bruto cayó uno coma seis por ciento entre julio y septiembre respecto del trimestre anterior, y uno coma tres por ciento contra el mismo período de dos mil veinticinco. Es la segunda caída trimestral seguida. Lo más golpeado fue la inversión, que bajó once coma tres por ciento interanual; las compras de maquinaria y equipos cayeron dieciséis por ciento. La industria retrocedió tres coma siete por ciento, mientras que la pesca, la minería y los hoteles y restaurantes crecieron. En los primeros nueve meses del año, la economía todavía acumula una suba de uno por ciento.",
+   "importa": "Contrasta con la inflación de noviembre, la más baja del año: los precios se calman, pero la actividad se frena, en la antesala del año electoral.",
+   "contexto": "Recesión técnica es una regla práctica: dos trimestres seguidos de caída del producto. La popularizó en mil novecientos setenta y cuatro el estadístico estadounidense Julius Shiskin, aunque los economistas miran también el empleo, los ingresos y las ventas antes de hablar de una recesión plena. La inversión es la variable que anticipa el futuro: una economía que hoy deja de comprar máquinas, mañana produce menos.",
+   "fuentes": [
+    {
+     "n": "A24",
+     "u": "https://www.a24.com/economia/el-pbi-cayo-16-el-tercer-trimestre-2026-y-se-confirmo-la-recesion-tecnica-n1626572"
+    },
+    {
+     "n": "Elonce",
+     "u": "https://www.elonce.com/economia/la-economia-argentina-en-recesion-tecnica-el-pbi-cayo-1-6-en-el-tercer-trimestre-y-la-inversion-retrocedio-11-3.htm"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "El dato más preocupante no es el uno coma seis, es la inversión. Las compras de maquinaria de fabricación nacional cayeron casi veinticinco por ciento. Eso dice que las empresas no confían en la demanda futura, o que la competencia importada las desplaza. Es la otra cara de abrir la economía."
+    },
+    {
+     "who": "A",
+     "text": "Hay una tensión que Argentina ya conoce. El gobierno bajó la inflación y renovó el respaldo financiero de Estados Unidos, pero la economía real se enfría. En los años noventa, con la convertibilidad, pasó algo parecido: estabilidad de precios mientras buena parte de la industria sufría."
+    },
+    {
+     "who": "B",
+     "text": "Para ser justos con los datos: el consumo privado subió casi uno por ciento contra el trimestre anterior, y la minería y la pesca crecieron más de diez por ciento interanual. Es una economía de dos velocidades: sectores exportadores que crecen, industria y comercio que caen. El gobierno se mostró optimista sobre una salida rápida, sin dar precisiones."
+    },
+    {
+     "who": "A",
+     "text": "Y la lectura política vendrá sola: la oposición hablará de fracaso y el oficialismo de transición. Lo honesto es decir que la recesión técnica es un hecho, y que si es pasajera o no lo dirán los próximos trimestres, no los discursos."
+    }
+   ]
+  },
+  {
+   "id": "diputados-suspende-primarias",
+   "cat": "Argentina",
+   "region": "Argentina",
+   "titulo": "Diputados convierte en ley la suspensión de las primarias de dos mil veintisiete y la ficha limpia",
+   "resumen": "La Cámara de Diputados aprobó la reforma electoral del gobierno por ciento treinta y nueve votos contra ciento trece, y como el Senado ya la había votado en noviembre, ya es ley. El capítulo que suspende las primarias abiertas, simultáneas y obligatorias pasó con apenas cuatro votos más que la mayoría absoluta. La ley incluye la ficha limpia, que impide ser candidato a quien tenga una condena confirmada en segunda instancia por delitos dolosos. También reduce a la mitad los espacios de publicidad electoral en radio y televisión, deja el debate presidencial obligatorio solo para el balotaje y dispone que los parlamentarios del Mercosur los elija el Congreso.",
+   "importa": "Cambia las reglas de la elección presidencial de dos mil veintisiete: sin primarias, las coaliciones tendrán que definir sus candidatos por otros medios.",
+   "contexto": "Las primarias nacieron con una ley de dos mil nueve y se usaron por primera vez en dos mil once. La idea era ordenar la oferta electoral y abrir la elección de candidatos a toda la ciudadanía, no solo a los afiliados. Con el tiempo, muchos las criticaron por caras y porque funcionaban como una encuesta gigante. Los debates presidenciales obligatorios, en cambio, se establecieron por ley en dos mil dieciséis.",
+   "fuentes": [
+    {
+     "n": "Parlamentario",
+     "u": "https://www.parlamentario.com/2026/12/16/diputados-se-sanciono-la-reforma-electoral-con-la-suspension-de-las-paso-en-2027/"
+    },
+    {
+     "n": "A24",
+     "u": "https://www.a24.com/politica/diputados-convirtio-ley-la-reforma-electoral-que-suspende-las-paso-las-elecciones-2027-n1626576"
+    },
+    {
+     "n": "C5N",
+     "u": "https://c5n.com/politica/sesion-diputados-reforma-electoral-paso-ley-soberania-miercoles-16-diciembre-2026"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "La ficha limpia toca una pregunta antigua de la filosofía política: hasta dónde puede la ley limitar a quién elige el pueblo. La presunción de inocencia dice que nadie es culpable hasta la sentencia firme; la ficha limpia actúa antes, con la segunda instancia. Por eso parte de la oposición anticipa planteos de inconstitucionalidad."
+    },
+    {
+     "who": "B",
+     "text": "En lo económico, el argumento oficial es el ahorro: las primarias cuestan mucho y, en la práctica, decidían poco. El contraargumento es que la democracia tiene costos que vale la pena pagar. Es una discusión legítima. Lo que no se discute es que el resultado fue ajustado, con aliados que cambiaron su voto en el capítulo clave."
+    },
+    {
+     "who": "A",
+     "text": "Me llama la atención lo de los debates. Quitar el obligatorio de la primera vuelta elimina una instancia en la que todos los candidatos se exponen frente a todos. Los defensores dicen que el balotaje es el momento decisivo; los críticos, que se pierde transparencia. Las dos cosas pueden ser ciertas."
+    },
+    {
+     "who": "B",
+     "text": "Un detalle para seguir: la Cámara también tenía en agenda la llamada ley Malvinas, con sanciones a empresas que exploten recursos en las islas sin autorización argentina. No encontramos confirmación del resultado de esa votación, así que preferimos no darlo por hecho."
+    }
+   ]
+  },
+  {
+   "id": "google-multa-gemini-chicos",
+   "cat": "Inteligencia artificial",
+   "region": "Estados Unidos",
+   "titulo": "Google pagará una multa récord de mil millones de dólares por activar su inteligencia artificial en cuentas de chicos sin permiso de los padres",
+   "resumen": "La Comisión Federal de Comercio de Estados Unidos anunció un acuerdo por el que Google pagará mil millones de dólares, la mayor sanción de la historia por violar la ley de privacidad infantil en internet. Según la Comisión, Google activó por defecto su asistente Gemini para menores de trece años, también dentro del buscador, sin avisar bien a padres y escuelas ni pedir su consentimiento. Google deberá ofrecer a los chicos una versión del buscador sin funciones de inteligencia artificial, borrar los datos obtenidos sin permiso y dar a los padres un control para apagar Gemini. El acuerdo todavía debe aprobarlo un juez federal de California.",
+   "importa": "Es la primera gran sanción en Estados Unidos sobre cómo se despliega la inteligencia artificial generativa entre los chicos, y fija un precedente para toda la industria.",
+   "contexto": "La ley estadounidense de protección de la privacidad infantil en internet es de mil novecientos noventa y ocho: exige el consentimiento de los padres para recolectar datos de menores de trece años. El récord anterior era de cuatrocientos millones de dólares, pagado por TikTok en agosto. En dos mil diecinueve, Google y YouTube ya habían pagado ciento setenta millones por un caso de datos de chicos en videos infantiles.",
+   "fuentes": [
+    {
+     "n": "Comisión Federal de Comercio de Estados Unidos",
+     "u": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+    },
+    {
+     "n": "Variety vía Yahoo Finance",
+     "u": "https://finance.yahoo.com/technology/ai/articles/google-pay-record-1-billion-184614431.html"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Mil millones es mucho dinero, pero para Alphabet, la empresa madre de Google, es una fracción pequeña de lo que gana en un trimestre. La verdadera sanción está en las obligaciones: un buscador sin inteligencia artificial para chicos y controles para los padres. Eso cambia el producto, no solo la contabilidad."
+    },
+    {
+     "who": "A",
+     "text": "Detrás hay una pregunta que la educación se hace hace siglos: quién decide qué aprende un chico y con qué herramientas. Rousseau, en el Emilio, pensaba la educación como una protección frente a las influencias de afuera. Hoy esa influencia es un asistente que conversa. La Comisión lo resumió así: deciden los padres, no las empresas."
+    },
+    {
+     "who": "B",
+     "text": "Para el marketing esto es una alarma. La palabra clave es por defecto. Muchas marcas activan funciones o recolectan datos con casillas ya marcadas. Este caso muestra que, cuando hay menores, el consentimiento tiene que ser explícito y visible. Quien haga campañas para familias o escuelas debería revisar hoy mismo sus formularios y configuraciones."
+    },
+    {
+     "who": "A",
+     "text": "Separemos hechos y versiones. Los hechos son el acuerdo, el monto y las obligaciones. Que Google ignoró advertencias internas, o que en pruebas los chicos obtenían información inapropiada, son acusaciones de la Comisión. Google no admitió falta y dijo que seguirá dando controles a padres y escuelas, con Gemini apagado por defecto en las escuelas."
+    }
+   ]
+  },
+  {
+   "id": "anthropic-productividad-salarios",
+   "cat": "Inteligencia artificial",
+   "region": "Estados Unidos",
+   "titulo": "Un estudio de Anthropic concluye que la inteligencia artificial ya sube la productividad en Estados Unidos, pero no los salarios",
+   "resumen": "Anthropic, la empresa que desarrolla el asistente Claude, publicó su nuevo Índice Económico. Estima que la inteligencia artificial sumó entre tres décimas y un punto por año al crecimiento de la productividad del trabajo en Estados Unidos desde dos mil veinticinco. En las industrias más expuestas, como software, bancos y procesamiento de datos, cada trabajador produce más de veinte por ciento más por hora que a fines de dos mil veintidós, contra tres por ciento en el resto. Pero los salarios reales están estancados, y la parte del ingreso que va a los trabajadores tocó su mínimo desde mil novecientos cuarenta y siete. Dos de cada tres empresas consultadas dicen que contratan menos por la inteligencia artificial.",
+   "importa": "Es una de las primeras mediciones de que la inteligencia artificial aparece en las estadísticas económicas, y anticipa la gran discusión de dos mil veintisiete: quién se queda con las ganancias.",
+   "contexto": "En mil novecientos ochenta y siete, el economista Robert Solow, premio Nobel, escribió que la era de la computadora se veía en todas partes menos en las estadísticas de productividad. Es la famosa paradoja de Solow. Este estudio describe la paradoja al revés: la inteligencia artificial sí aparece en la productividad, pero no en los sueldos. Los propios autores aclaran que no pueden afirmar que la inteligencia artificial sea la causa del estancamiento salarial.",
+   "fuentes": [
+    {
+     "n": "Fortune",
+     "u": "https://fortune.com/2026/12/16/anthropic-economic-index-ai-productivity-solow-paradox-missing-raise/"
+    },
+    {
+     "n": "AI Weekly",
+     "u": "https://aiweekly.co/alerts/anthropic-finds-ai-added-03-1-points-to-us-productivity-not-pay"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "La productividad es cuánto se produce por hora de trabajo, y a largo plazo es lo que permite subir los salarios. Si la productividad sube y los salarios no, la diferencia va a las ganancias de las empresas. No es nuevo: pasó en otras olas tecnológicas, y suele corregirse con competencia, negociación o políticas públicas, no de forma automática."
+    },
+    {
+     "who": "A",
+     "text": "Hay que recordar quién firma el estudio: una empresa que vende inteligencia artificial. Eso no lo invalida, pero obliga a leerlo con atención. Los propios autores admiten que eligieron dos mil veinticinco como punto de partida después de mirar los datos, y que las subas son demasiado grandes para explicarlas solo por la inteligencia artificial. Esa honestidad suma credibilidad."
+    },
+    {
+     "who": "B",
+     "text": "Para el marketing y los creadores hay una lectura concreta: dos de cada tres empresas contratan menos, y los equipos chicos con buenas herramientas compiten con estructuras grandes. Para un consultor independiente o un creador es una oportunidad; para un junior que busca su primer trabajo, una dificultad real."
+    },
+    {
+     "who": "A",
+     "text": "Y un dato social que no conviene pasar por alto: la inscripción en carreras de computación en Estados Unidos cayó casi veinte por ciento desde su pico de dos mil veinticuatro. Las familias y los jóvenes ajustan sus expectativas antes de que lo hagan las estadísticas. Pasó en cada gran cambio tecnológico."
+    }
+   ]
+  },
+  {
+   "id": "wall-street-rebote-chips",
+   "cat": "Economía",
+   "region": "Estados Unidos y Europa",
+   "titulo": "Wall Street rebota con los chips tras un acuerdo de Apple y Micron, pero Europa vuelve a cerrar en rojo",
+   "resumen": "Después de varios días de caídas, el Nasdaq subió uno coma cinco por ciento, el S&P quinientos uno coma dos y el Dow Jones cuatro décimas. El impulso vino de los fabricantes de chips: Apple y Micron anunciaron un acuerdo de ocho mil quinientos millones de dólares para fabricar chips de memoria en Estados Unidos, y Micron subió casi ocho por ciento. En Europa, en cambio, el índice Stoxx seiscientos cayó casi nueve décimas, y Frankfurt y París perdieron más de uno por ciento. El rendimiento del bono del Tesoro estadounidense a diez años subió a casi cuatro coma nueve por ciento.",
+   "importa": "Un día de suba no cambia la tendencia: el martes, el Dow y el Nasdaq habían borrado todas sus ganancias del año, y Nvidia vale la mitad que en octubre.",
+   "contexto": "En los mercados existe una expresión cruel: el rebote del gato muerto. Quiere decir que hasta un gato muerto rebota si cae desde suficiente altura, es decir, una suba breve dentro de una caída más larga. Desde octubre, los inversores dudan de que la enorme inversión en inteligencia artificial vaya a pagarse. La discusión recuerda a la burbuja de las puntocom: entre dos mil y dos mil dos, el Nasdaq perdió casi el ochenta por ciento de su valor.",
+   "fuentes": [
+    {
+     "n": "Eurasia Business News",
+     "u": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+    },
+    {
+     "n": "AP vía BNN Bloomberg",
+     "u": "https://www.bnnbloomberg.ca/markets/2026/12/16/world-stocks-fall-after-losses-in-major-technology-stocks-deepen-on-wall-street/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "El bono a diez años es el termómetro. Cuando su rendimiento sube, el dinero se encarece para todos, y las tecnológicas, que valen por sus ganancias futuras, sufren más. Que haya llegado a casi cuatro coma nueve por ciento explica buena parte de los nervios, más allá de las dudas sobre la inteligencia artificial."
+    },
+    {
+     "who": "A",
+     "text": "El acuerdo de Apple y Micron también es política industrial: traer de vuelta la fabricación de chips. Es una vieja obsesión estadounidense. En los años ochenta, Washington temía perder la industria de semiconductores frente a Japón y terminó firmando un acuerdo con Tokio en mil novecientos ochenta y seis para frenar esa competencia."
+    },
+    {
+     "who": "B",
+     "text": "Un analista citado por la prensa financiera habló de rebote del gato muerto. Es una opinión, no un dato. Lo verificable es que el S&P quinientos viene de perder unos cuatro billones de dólares de valor en diciembre. Hoy, al cierre, Micron presenta resultados: ahí veremos si la demanda de memoria acompaña."
+    },
+    {
+     "who": "A",
+     "text": "Y Europa no acompañó el rebote. Pesan el petróleo, la decisión de tasas de hoy y la incertidumbre por Ucrania. Es un recordatorio de que los mercados no se mueven solo por números: también por relatos, y el relato europeo de esta semana es el de la energía cara."
+    }
+   ]
+  },
+  {
+   "id": "venezuela-presos-petroleo-maduro",
+   "cat": "América",
+   "region": "Venezuela",
+   "titulo": "Venezuela: quedan menos de cien presos políticos, según el Foro Penal, el gobierno firma un gran acuerdo petrolero con Repsol y Maduro vuelve hoy a un tribunal de Nueva York",
+   "resumen": "El Foro Penal, la principal organización venezolana de defensa de presos políticos, verificó doscientas veinticinco excarcelaciones desde el catorce de diciembre y estima que quedan menos de cien detenidos por razones políticas; espera que no quede ninguno antes de Navidad. La presidenta interina Delcy Rodríguez anunció un acuerdo con la española Repsol y dos empresas indias para el campo Petrocarabobo, en la Faja del Orinoco: un tercio para cada socio, una inversión de unos siete mil quinientos millones de dólares y una meta de doscientos diez mil barriles diarios. Hoy, Nicolás Maduro y Cilia Flores comparecen ante una jueza federal de Nueva York, que analiza su pedido de anular el caso por inmunidad soberana.",
+   "importa": "Liberaciones, apertura petrolera y el juicio a su ex presidente en Estados Unidos marcan el rumbo de la transición en el país con las mayores reservas probadas de petróleo del mundo.",
+   "contexto": "La Faja del Orinoco guarda enormes reservas de crudo extrapesado, difícil y caro de extraer, que necesita capital y tecnología extranjeros. Venezuela nacionalizó su petróleo el primero de enero de mil novecientos setenta y seis. En dos mil siete, Hugo Chávez obligó a las petroleras extranjeras de la Faja a ceder la mayoría al Estado, y algunas, como ExxonMobil, se fueron. La inmunidad soberana es el principio por el cual un Estado y sus jefes no pueden ser juzgados por tribunales de otro país.",
+   "fuentes": [
+    {
+     "n": "El Diario",
+     "u": "https://eldiario.com/2026/12/16/noticias-16-de-diciembre/"
+    },
+    {
+     "n": "El Diario",
+     "u": "https://eldiario.com/2026/12/16/acuerdo-petrolero-venezuela-3/"
+    },
+    {
+     "n": "Brasil de Fato",
+     "u": "https://www.brasildefato.com.br/2026/11/20/tribunal-dos-eua-marca-audiencia-do-presidente-nicolas-maduro-em-17-de-dezembro/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "El acuerdo petrolero es una señal para los inversores: un tercio para cada socio es un esquema muy distinto del que impuso Chávez, cuando el Estado exigía la mayoría. Ahora bien, las cifras de inversión y producción las anunció el gobierno; la producción real se medirá en años, no en conferencias de prensa."
+    },
+    {
+     "who": "A",
+     "text": "Sobre los presos, los números piden cuidado. El Foro Penal es la fuente más seria en la materia y habla de doscientos veinticinco liberados verificados. Pero excarcelado no siempre quiere decir libre: muchos siguen con procesos abiertos o restricciones. Y la Navidad tiene en América Latina una larga tradición de indultos, con mucha carga simbólica."
+    },
+    {
+     "who": "B",
+     "text": "El caso Maduro es un test jurídico fascinante. La defensa invoca la inmunidad de jefe de Estado y la fiscalía se opone. Hay un antecedente famoso: Manuel Noriega, el ex hombre fuerte de Panamá, fue juzgado en Estados Unidos y condenado en mil novecientos noventa y dos. El juicio a Maduro está previsto para junio de dos mil veintisiete."
+    },
+    {
+     "who": "A",
+     "text": "Y un dato europeo: los países de la Unión acordaron extender tres semanas las sanciones a Delcy Rodríguez mientras deciden qué hacer. Europa duda entre premiar la apertura o esperar más garantías democráticas. Es la vieja tensión entre realismo y principios, que atraviesa toda la historia de la diplomacia."
+    }
+   ]
+  }
+ ],
+ "breves": [
+  {
+   "titulo": "Brasil empieza a reducir la jornada laboral a cuarenta horas semanales",
+   "texto": "Entró en vigor la ley que reemplaza la semana de seis días de trabajo por una de cinco: primero con un tope de cuarenta y dos horas y, desde diciembre de dos mil veintisiete, de cuarenta, sin baja de sueldo. Alcanza a unos veintiséis millones de trabajadores.",
+   "fuente": {
+    "n": "Últimas Noticias",
+    "u": "https://ultimasnoticias.com.ve/actualidad/presidente-lula-celebro-el-inicio-de-la-reduccion-de-la-jornada-laboral-en-brasil/"
+   }
+  },
+  {
+   "titulo": "La Comisión Económica para América Latina recorta su pronóstico de crecimiento",
+   "texto": "El organismo de Naciones Unidas prevé que la región crezca uno coma nueve por ciento en dos mil veintiséis, una décima menos que en octubre, y dos coma cuatro por ciento en dos mil veintisiete.",
+   "fuente": {
+    "n": "El Diario",
+    "u": "https://eldiario.com/2026/12/16/cepal-reduce-prevision-crecimiento-latinoamerica-2026/"
+   }
+  },
+  {
+   "titulo": "Reino Unido propone una licencia de medios para financiar a la radiotelevisión pública",
+   "texto": "El gobierno británico plantea reemplazar desde dos mil veintiocho el canon de la televisión, de ciento ochenta libras, por una licencia de ciento cincuenta libras que pagarían todos los hogares, la usen o no.",
+   "fuente": {
+    "n": "Globe TV",
+    "u": "https://globetv.app/news/world-news-24-hours-december-17-2026"
+   }
+  },
+  {
+   "titulo": "China dice que Trump le prometió a Xi Jinping vender más chips",
+   "texto": "Según la cancillería china, durante su cena tras el Grupo de los Veinte, Trump le dijo a Xi que Estados Unidos exportará más chips a China. Es la versión de Pekín; el detalle no fue confirmado por Washington en las fuentes consultadas.",
+   "fuente": {
+    "n": "Eurasia Business News",
+    "u": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+   }
+  },
+  {
+   "titulo": "Al menos trescientos cuarenta y un periodistas presos en el mundo",
+   "texto": "El informe anual del Comité para la Protección de los Periodistas indica que más de la mitad están acusados de delitos contra la seguridad del Estado; China, Israel, Rusia y Azerbaiyán son los países con más periodistas encarcelados.",
+   "fuente": {
+    "n": "EFE vía Infobae",
+    "u": "https://www.infobae.com/america/agencias/2026/12/16/temas-del-dia-de-efe-internacional-del-miercoles-16-de-diciembre-de-2026-1200-gmt/"
+   }
+  }
+ ],
+ "cierre": [
+  {
+   "who": "A",
+   "text": "Para hoy, una recomendación ligada al acuerdo con la India: Pasaje a la India, la novela de E. M. Forster de mil novecientos veinticuatro, sobre los malentendidos entre británicos e indios en tiempos del imperio. David Lean la llevó al cine en mil novecientos ochenta y cuatro. Ideal para pensar qué significa, de verdad, encontrarse con otra cultura."
+  },
+  {
+   "who": "B",
+   "text": "Eso es todo por esta mañana. A la tarde, nueva edición. Que tengas un muy buen jueves."
+  }
+ ]
+}
