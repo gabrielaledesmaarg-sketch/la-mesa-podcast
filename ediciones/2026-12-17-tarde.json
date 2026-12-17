@@ -1,0 +1,468 @@
+{
+  "fecha": "2026-12-17",
+  "hora": "18:36",
+  "turno": "tarde",
+  "hosts": {
+    "A": "Martina",
+    "B": "Tomás"
+  },
+  "titular": "El Banco Central Europeo sube las tasas por tercera vez en el año mientras Irán dice que ahora manda en Ormuz, la Cámara de Representantes desafía a Trump con los archivos Epstein, Maduro pide inmunidad en Nueva York y Google presenta una inteligencia artificial que caza fallas de seguridad",
+  "intro": [
+    {
+      "who": "A",
+      "text": "Buenas tardes. Es jueves diecisiete de diciembre y esto es La Mesa, edición de la tarde. Soy Martina."
+    },
+    {
+      "who": "B",
+      "text": "Y yo Tomás. Esta tarde: el Banco Central Europeo sube las tasas y las bolsas festejan, Irán endurece su control sobre Ormuz, la Cámara de Representantes anula el veto de Trump sobre los archivos Epstein, Maduro reclama inmunidad ante una jueza de Nueva York y el Senado argentino debate el Presupuesto."
+    }
+  ],
+  "notas": [
+    {
+      "id": "bce-sube-tasas-tercera-vez",
+      "cat": "Economía",
+      "region": "Zona euro y Reino Unido",
+      "titulo": "Actualización: el Banco Central Europeo sube las tasas por tercera vez en el año y el Banco de Inglaterra, en cambio, frena",
+      "resumen": "Como anticipamos a la mañana, el Banco Central Europeo decidió hoy: subió un cuarto de punto y la tasa de depósito pasa del dos coma cincuenta al dos coma setenta y cinco por ciento. Es la tercera suba del año, después de junio y septiembre. La inflación de la zona euro fue de tres coma siete por ciento en noviembre, empujada por la energía, que subió casi dieciocho por ciento en un año. Las nuevas proyecciones del banco ven una inflación promedio de tres coma uno por ciento este año y el próximo, y un crecimiento de apenas uno coma uno por ciento en dos mil veintiséis. Christine Lagarde dijo que trabajan bajo una nube de incertidumbre y que no se comprometen con un camino fijo. En Londres, el Banco de Inglaterra sorprendió: mantuvo su tasa en cuatro por ciento, en una votación muy dividida de cinco contra cuatro. Las bolsas europeas cerraron en alza: Milán ganó más de dos por ciento y Fráncfort uno coma cuatro.",
+      "importa": "Las tasas más altas encarecen hipotecas, préstamos y deuda pública, también en Italia. Y muestran que el golpe energético de la guerra con Irán ya no se ve como algo pasajero.",
+      "contexto": "El Banco Central Europeo ya enfrentó un dilema parecido. En abril y julio de dos mil once, con Jean-Claude Trichet al frente, subió las tasas por miedo a que el petróleo caro contagiara al resto de los precios. Pocos meses después estalló la crisis de deuda en el sur de Europa, y en noviembre de ese año su sucesor, Mario Draghi, dio marcha atrás en su primera reunión. Desde entonces, los economistas discuten si conviene subir tasas frente a una inflación que viene de la oferta, es decir, de un barril que se encarece afuera, y no de un exceso de demanda adentro.",
+      "fuentes": [
+        {
+          "n": "Euronews vía Yahoo Finanzas",
+          "u": "https://ca.finance.yahoo.com/news/ecb-raises-interest-rates-third-133049825.html"
+        },
+        {
+          "n": "World Today Journal",
+          "u": "https://world-today-journal.com/ecb-raises-rate-to-2-75-to-curb-inflation-lagarde-signals-uncertainty/"
+        },
+        {
+          "n": "investingLive",
+          "u": "https://investinglive.com/news/european-stocks-rally-as-the-ecb-hikes-and-the-bank-of-england-holds/"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "La pregunta de fondo es si una tasa más alta puede bajar el precio del petróleo. No puede. Lo que hace es enfriar el crédito y el consumo para que el golpe energético no se transforme en una espiral de salarios y precios. Es un remedio para los efectos secundarios, no para la causa."
+        },
+        {
+          "who": "A",
+          "text": "Por eso el precedente de dos mil once pesa tanto en Fráncfort. Aquella suba se recuerda como un error que agravó la crisis del sur. Que hoy suban igual dice algo: con la inflación cerca del cuatro por ciento, el banco teme más perder credibilidad que frenar la economía."
+        },
+        {
+          "who": "B",
+          "text": "Lo interesante es el contraste con Londres. El Banco de Inglaterra, con el mismo shock, prefirió esperar, y por un solo voto. Ahí se ve que no hay una respuesta técnica única: hay juicio, y gente razonable que pesa distinto el riesgo de inflación y el riesgo de recesión."
+        },
+        {
+          "who": "A",
+          "text": "Y un dato para no exagerar: algunos analistas privados creen que esta podría ser la última suba del ciclo, otros no descartan otra en marzo. Es una lectura de mercado, no un anuncio del banco. Lo que sí es un hecho es que Lagarde se despide en febrero con tasas en alza."
+        }
+      ]
+    },
+    {
+      "id": "ormuz-iran-control-bloqueo",
+      "cat": "Medio Oriente",
+      "region": "Golfo Pérsico, estrecho de Ormuz",
+      "titulo": "Actualización: más petroleros alcanzados en Ormuz, Irán exige que los barcos coordinen con sus fuerzas y ordena romper el bloqueo estadounidense",
+      "resumen": "Hubo nuevos incidentes este jueves. Según el ejército iraní, un petrolero que había apagado sus sistemas de rastreo chocó contra una mina en el este del estrecho y se incendió; la Guardia Revolucionaria habló de otros dos alcanzados por minas durante un trasbordo de crudo. La agencia marítima británica, por su parte, informó de un petrolero golpeado por un proyectil no identificado. Un portavoz militar iraní dijo que todo buque debe coordinar su paso con las fuerzas de Irán. Mohsen Rezaei, del Consejo Supremo de Seguridad Nacional, afirmó que las fuerzas armadas recibieron la orden de romper el bloqueo que Estados Unidos mantiene sobre los puertos del sur de Irán, y la cancillería advirtió que cualquier país de la región que se sume será considerado cobeligerante. El crudo estadounidense subía cerca de cuatro por ciento a media jornada.",
+      "importa": "Si Irán pasa de atacar barcos a disputar abiertamente un bloqueo naval estadounidense, el riesgo de un choque directo entre las dos marinas sube, y con él el precio de la energía que hoy empujó al Banco Central Europeo.",
+      "contexto": "En derecho internacional, un bloqueo naval es un acto de guerra, y desde la Declaración de París de mil ochocientos cincuenta y seis se exige que sea efectivo, no solo anunciado. Por eso, en la crisis de los misiles de mil novecientos sesenta y dos, John Kennedy no habló de bloqueo a Cuba sino de cuarentena: la palabra elegida evitaba admitir formalmente un acto de guerra. Hoy el lenguaje vuelve a ser parte de la batalla: Irán habla de control y de gestión del estrecho, Estados Unidos de bloqueo, y cada término carga consecuencias legales.",
+      "fuentes": [
+        {
+          "n": "Anewz",
+          "u": "https://anewz.tv/region/middle-east/28261/iran-declares-new-chapter-in-strait-of-hormuz-control/news"
+        },
+        {
+          "n": "Il Sole 24 Ore",
+          "u": "https://en.ilsole24ore.com/art/war-latest-news-iran-oil-price-drop-108-per-cent-first-half-of-the-year-hormuz-oil-tanker-fire-collision-with-a-mine-AJwKC1oC"
+        },
+        {
+          "n": "Iran International",
+          "u": "https://www.iranintl.com/en/liveblog/202612126297"
+        },
+        {
+          "n": "The New Arab",
+          "u": "https://www.newarab.com/news/oil-prices-go-attacks-tankers-hormuz-grow"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Hay que separar versiones. Que los barcos chocaron con minas lo dice Irán, que además presenta al petrolero como infractor por apagar su rastreo. El proyectil no identificado lo reporta la agencia británica. Son relatos distintos del mismo mar, y todavía no hay una investigación independiente que los ordene."
+        },
+        {
+          "who": "B",
+          "text": "Para la economía, el detalle técnico importa menos que la señal. Si hace falta pedir permiso a Irán para pasar, las navieras recalculan rutas, seguros y plazos. Eso es un costo fijo nuevo en cada barril, y explica por qué el petróleo sube incluso los días sin grandes ataques."
+        },
+        {
+          "who": "A",
+          "text": "Y un dato curioso de la diplomacia paralela: el Financial Times reveló que uno de los intermediarios informales entre Washington y Teherán es un empresario acusado en un juicio civil de fraude, que él niega. Habla de lo improvisados que son, por ahora, los canales para negociar la reapertura del estrecho."
+        },
+        {
+          "who": "B",
+          "text": "Exacto, y eso juega en contra. Sin un canal confiable, cada incidente puede escalar. Lo que conviene mirar en los próximos días es si algún país del Golfo se suma al bloqueo, porque Irán ya avisó que lo trataría como parte de la guerra."
+        }
+      ]
+    },
+    {
+      "id": "epstein-veto-anulado-camara",
+      "cat": "Estados Unidos",
+      "region": "Washington",
+      "titulo": "La Cámara de Representantes anula el veto de Trump a la ley de los archivos Epstein por cuatrocientos quince votos contra cinco",
+      "resumen": "Trump vetó minutos antes de la medianoche del miércoles una ley que obliga al Departamento de Justicia a publicar los archivos que quedan del caso Jeffrey Epstein. Es la segunda ley sobre el tema: permitiría a fiscales estatales, víctimas y legisladores demandar para forzar su cumplimiento y limita las razones para retener documentos. Trump argumentó que es inconstitucional compartir documentos clasificados con funcionarios estatales y que el tema es noticia vieja. Menos de doce horas después, la Cámara de Representantes anuló el veto por cuatrocientos quince votos contra cinco, todos los votos en contra de republicanos. Ahora le toca al Senado, que había aprobado la ley sin oposición.",
+      "importa": "Si el Senado confirma, sería la primera vez en este segundo mandato que el Congreso anula un veto de Trump, una señal de que su control sobre su propio partido tiene límites.",
+      "contexto": "La Constitución de Estados Unidos, de mil setecientos ochenta y siete, le da al presidente el poder de vetar, pero permite al Congreso imponerse con dos tercios de los votos en cada cámara. Es uno de los famosos frenos y contrapesos que James Madison defendió en los ensayos de El Federalista. En la práctica es rarísimo: la última vez que el Congreso anuló un veto fue en enero de dos mil veintiuno, y también fue contra Trump, por una ley de presupuesto de defensa al final de su primer mandato.",
+      "fuentes": [
+        {
+          "n": "PBS NewsHour",
+          "u": "https://www.pbs.org/newshour/politics/house-votes-overwhelmingly-to-override-trumps-epstein-transparency-bill-veto-senate-comes-next"
+        },
+        {
+          "n": "Axios",
+          "u": "https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress"
+        },
+        {
+          "n": "CBS News",
+          "u": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Más allá del escándalo, esto es una lección de arquitectura institucional. Madison pensó el veto como un freno, y la anulación como el freno del freno. Que casi todo el Congreso, de los dos partidos, vote junto contra el presidente muestra que la transparencia sobre este caso se volvió un tema transversal."
+        },
+        {
+          "who": "B",
+          "text": "Conviene escuchar también el argumento de Trump, porque no es solo político. Dice que entregar documentos clasificados a fiscales estatales choca con la Constitución. Es una discusión jurídica real sobre quién controla los secretos del Estado, y podría terminar en los tribunales aunque la ley entre en vigor."
+        },
+        {
+          "who": "A",
+          "text": "Y hay que ser cuidadosos con lo que no sabemos: no está claro qué contienen los archivos que faltan ni cuántos son. La ley obliga a publicarlos, pero no garantiza revelaciones. Conviene no anticipar conclusiones sobre su contenido."
+        },
+        {
+          "who": "B",
+          "text": "El dato político para seguir es el Senado. Si confirma rápido, Trump pierde una pulseada en su propio partido a pocas semanas de que cambie el Congreso. Cinco votos en contra entre cuatrocientos veinte es casi unanimidad."
+        }
+      ]
+    },
+    {
+      "id": "maduro-inmunidad-nueva-york",
+      "cat": "América",
+      "region": "Nueva York, Venezuela",
+      "titulo": "Actualización: Maduro y Cilia Flores piden inmunidad ante una jueza de Nueva York; la decisión puede tardar",
+      "resumen": "Nicolás Maduro y su esposa, Cilia Flores, capturados por fuerzas estadounidenses en Caracas el tres de enero, comparecieron hoy ante la jueza federal Analisa Torres en Manhattan. Su defensa sostiene que Maduro era jefe de Estado en funciones al ser detenido y que eso le da inmunidad; dice que retirarle el reconocimiento no borra ese estatus. La fiscalía responde que Estados Unidos no lo reconoce como presidente desde dos mil diecinueve, que los jueces deben seguir el criterio del gobierno en esto y que el actual gobierno venezolano no reclamó inmunidad para él. Están acusados de narcoterrorismo, importación de cocaína, conspiración para torturar y delitos con armas. Al cierre de esta edición no había fallo y la jueza no dijo cuándo resolverá. Si rechaza la inmunidad, el juicio está previsto para el catorce de junio de dos mil veintisiete.",
+      "importa": "La decisión puede sentar un precedente sobre hasta dónde protege la inmunidad a un gobernante que otro país dejó de reconocer.",
+      "contexto": "Hay dos antecedentes clave. En mil novecientos noventa, un juez de Miami rechazó el pedido de inmunidad del panameño Manuel Noriega, capturado tras la invasión estadounidense, en parte porque nunca había sido presidente formal. Y en mil novecientos noventa y nueve, la Cámara de los Lores británica decidió que el chileno Augusto Pinochet no tenía inmunidad frente a acusaciones de tortura. A eso se suma una vieja regla de la justicia estadounidense, nacida en fallos de mil ochocientos ochenta y seis y mil novecientos cincuenta y dos: la forma en que un acusado llega ante el juez, incluso por la fuerza, en general no anula el juicio.",
+      "fuentes": [
+        {
+          "n": "Al Jazeera",
+          "u": "https://www.aljazeera.com/news/2026/12/17/where-does-maduros-trial-stand-and-is-he-immune-from-us-prosecution"
+        },
+        {
+          "n": "Reuters vía US News",
+          "u": "https://www.usnews.com/news/world/articles/2026-12-17/venezuelas-maduro-due-in-court-to-argue-for-immunity-from-us-charges"
+        },
+        {
+          "n": "The Eastern Herald",
+          "u": "https://easternherald.com/2026/12/17/maduro-immunity-hearing-judge-torres-manhattan/"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "El argumento de la defensa tiene una lógica: la inmunidad existe para que los Estados no se juzguen entre sí a través de sus líderes. Si cada país pudiera desconocer a un presidente y luego procesarlo, la regla se vuelve, como dijo su abogado, una quimera. Es un problema serio para el orden internacional."
+        },
+        {
+          "who": "A",
+          "text": "Pero el caso Pinochet cambió el clima. Desde entonces, muchos juristas sostienen que la tortura no puede ser un acto oficial protegido. Acá la tortura es uno de los cargos. Igual hay que recordar que Pinochet ya no era jefe de Estado y que el tribunal era británico, no estadounidense."
+        },
+        {
+          "who": "B",
+          "text": "El punto práctico es Caracas. El gobierno de Delcy Rodríguez no reclamó la inmunidad de Maduro, y eso pesa. La defensa dice que Washington trata a Rodríguez como jefa de Estado y no puede negarle ese estatus a Maduro. Es un argumento ingenioso; su fuerza legal está por verse."
+        },
+        {
+          "who": "A",
+          "text": "Lo que hay que evitar es dar el fallo por hecho. La jueza escuchó a las dos partes y no fijó fecha. Y cualquier decisión será apelada. Esto es un capítulo, no el final."
+        }
+      ]
+    },
+    {
+      "id": "senado-presupuesto-2027-argentina",
+      "cat": "Argentina",
+      "region": "Buenos Aires",
+      "titulo": "El Senado debate el Presupuesto dos mil veintisiete y el Súper RIGI, pero el Gobierno posterga hasta febrero el acuerdo comercial con Estados Unidos",
+      "resumen": "Mientras en Argentina avanza la mañana, el Senado sesiona desde las once para tratar el Presupuesto dos mil veintisiete, el llamado Súper RIGI y la Ley Hojarasca. El Presupuesto prevé una inflación de dieciocho por ciento, un crecimiento de cuatro por ciento y un dólar oficial de mil ochocientos cuarenta y siete pesos a fines del año próximo. Para las universidades, el texto fija unos nueve coma tres billones de pesos, una cifra intermedia acordada con los rectores. El Súper RIGI da treinta años de estabilidad a inversiones de más de mil millones de dólares. Como el Senado cambia los textos, Presupuesto y Súper RIGI vuelven a Diputados, que planea votarlos el martes veintidós. El Gobierno retiró del temario el acuerdo con Estados Unidos, de más de dos mil páginas, porque no tenía los votos de sus aliados, preocupados por las economías regionales. Hasta el cierre de esta edición no había votaciones.",
+      "importa": "Después de la recesión técnica que conocimos esta mañana, el Presupuesto es la hoja de ruta con la que el Gobierno promete volver a crecer, y la postergación del acuerdo con Estados Unidos muestra el límite de sus alianzas en el Congreso.",
+      "contexto": "El Presupuesto se llama la ley de leyes porque define cuánto gasta y recauda el Estado; la Constitución le da al Congreso, no al presidente, la facultad de fijarlo. Juan Bautista Alberdi, el gran inspirador de la Constitución de mil ochocientos cincuenta y tres, dedicó un libro entero al tema: Sistema económico y rentístico de la Confederación Argentina. Y un guiño literario: hojarasca, el nombre de la ley que deroga normas viejas, es también el título de la primera novela de Gabriel García Márquez, de mil novecientos cincuenta y cinco, donde aparece por primera vez Macondo.",
+      "fuentes": [
+        {
+          "n": "Bloomberg Línea",
+          "u": "https://www.bloomberglinea.com/latinoamerica/argentina/presupuesto-2027-en-el-senado-el-dolar-y-la-inflacion-que-preve-milei-y-que-cambia-para-las-universidades/"
+        },
+        {
+          "n": "MDZ",
+          "u": "https://www.mdzol.com/politica/2026/12/17/el-senado-debate-el-presupuesto-2027-y-el-super-rigi-pero-el-gobierno-tuvo-que-bajar-el-acuerdo-con-estados-unidos-2002779.html"
+        },
+        {
+          "n": "Infobae",
+          "u": "https://www.infobae.com/politica/2026/12/17/senado-en-vivo-ultimas-noticias-del-debate-por-el-presupuesto-2027-ley-hojarasca-y-super-rigi/"
+        },
+        {
+          "n": "Ámbito",
+          "u": "https://www.ambito.com/politica/el-senado-busca-sellar-el-presupuesto-2027-una-sesion-que-incluye-el-acuerdo-eeuu-y-el-super-rigi-n6356752"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "Un presupuesto es, ante todo, un conjunto de supuestos. Dieciocho por ciento de inflación es una meta ambiciosa: los analistas que consulta el Banco Central esperan más de veintitrés, y un dólar más alto. Cuando los supuestos son optimistas, la ejecución real del gasto termina decidiéndose en el camino."
+        },
+        {
+          "who": "A",
+          "text": "Lo político es el acuerdo con Estados Unidos. Los aliados pidieron sacar partes sensibles, como un tratado de patentes. Es un viejo dilema argentino: abrirse al comercio con una potencia promete inversiones, pero las provincias que producen para el mercado interno temen pagar el costo."
+        },
+        {
+          "who": "B",
+          "text": "Sobre el Súper RIGI, el concepto es simple: el Estado ofrece reglas fijas por treinta años a cambio de inversiones grandes. La ventaja es la previsibilidad; el riesgo es atarse las manos frente a gobiernos futuros. Es una apuesta a que la estabilidad atrae más capital que el que se resigna en impuestos."
+        },
+        {
+          "who": "A",
+          "text": "Y lo de las universidades muestra una negociación clásica: el Gobierno ofreció siete billones, Diputados votó once, y el Senado acordó nueve coma tres con los rectores. Hoy los números todavía no están votados; habrá que ver el resultado al final de la sesión."
+        }
+      ]
+    },
+    {
+      "id": "golan-onu-renueva-mision",
+      "cat": "Medio Oriente",
+      "region": "Altos del Golán, Siria",
+      "titulo": "Actualización: tras la muerte de cuatro cascos azules nepalíes, la ONU renueva por unanimidad la misión en el Golán y Nepal exige una investigación",
+      "resumen": "Un día después de que un proyectil israelí matara a cuatro soldados nepalíes de la misión de Naciones Unidas en el sur de Siria y dejara una docena de heridos, el Consejo de Seguridad renovó por unanimidad esa misión por seis meses, con una resolución impulsada juntos por Estados Unidos y Rusia. El embajador israelí ante la ONU, Danny Danon, dijo que Israel lamenta profundamente lo ocurrido, que el disparo alcanzó la base por error y que abrió una investigación. El gobierno de Nepal calificó el ataque de inaceptable y pidió a Israel y a la ONU una investigación a fondo. El representante sirio dijo que no fue un error aislado sino parte de una política.",
+      "importa": "La renovación muestra que, aun en plena tensión, Estados Unidos y Rusia coinciden en mantener a los observadores, y el reclamo de Nepal pone en primer plano a los países pobres que ponen los soldados de la paz.",
+      "contexto": "Nepal es desde hace años uno de los países que más soldados aportan a las misiones de paz de Naciones Unidas. Para un país pequeño, enviar tropas es una fuente de prestigio internacional y también de ingresos. En mil novecientos ochenta y ocho, las fuerzas de paz de la ONU recibieron el Premio Nobel de la Paz, en reconocimiento a esa tarea arriesgada de interponerse entre ejércitos ajenos.",
+      "fuentes": [
+        {
+          "n": "The National",
+          "u": "https://www.thenationalnews.com/news/mena/2026/12/17/un-vote-peacekeeping-israel-golan/"
+        },
+        {
+          "n": "Al Jazeera",
+          "u": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Hay algo muy simbólico en que los muertos sean nepalíes. Las misiones de paz descansan sobre soldados de países del sur global, que arriesgan la vida en conflictos que no son suyos. Cuando caen, la pregunta por la rendición de cuentas se vuelve una cuestión de justicia entre naciones."
+        },
+        {
+          "who": "B",
+          "text": "El dato llamativo es el voto. Estados Unidos y Rusia rara vez coinciden en el Consejo, y acá patrocinaron juntos la renovación. Para las dos potencias, la misión es útil: es un amortiguador barato en una frontera que nadie quiere ver estallar."
+        },
+        {
+          "who": "A",
+          "text": "Sobre las responsabilidades, hay versiones enfrentadas. Israel habla de un error y promete investigar; Siria sostiene que es una política deliberada. Ninguna de las dos afirmaciones está verificada todavía. Lo que importa es si la investigación será independiente o solo israelí."
+        },
+        {
+          "who": "B",
+          "text": "Y eso tiene consecuencias prácticas. Si los países que aportan tropas sienten que sus soldados no están protegidos ni hay castigo, empiezan a dudar en mandarlos. Sin soldados, las misiones de paz se vacían."
+        }
+      ]
+    },
+    {
+      "id": "google-gemini-titanium-ciberseguridad",
+      "cat": "Inteligencia artificial",
+      "region": "Estados Unidos, mundo",
+      "titulo": "Google presenta Gemini Titanium, una inteligencia artificial para encontrar fallas de seguridad que solo podrán usar socios aprobados",
+      "resumen": "Google presentó Gemini Titanium, un modelo de inteligencia artificial especializado en ciberseguridad: busca vulnerabilidades, propone parches y analiza programas maliciosos. Según la empresa, encontró ciento cuarenta fallas desconocidas en el código del navegador Chrome, y cinco equipos de investigadores externos reportaron más de cien vulnerabilidades nuevas en apenas cuarenta y ocho horas de prueba. No estará abierto al público: solo accederán operadores de infraestructura crítica, gobiernos aliados y empresas de seguridad autorizadas, a través de un programa con controles extra. Todas las cifras vienen de Google y sus socios; todavía no hay pruebas independientes.",
+      "importa": "Las mismas capacidades que sirven para defender sistemas sirven para atacarlos. Que las grandes empresas restrinjan estos modelos muestra que la ciberseguridad se volvió el primer terreno donde la inteligencia artificial cambia el equilibrio de poder.",
+      "contexto": "En mil novecientos ochenta y ocho, un estudiante llamado Robert Morris soltó un programa que se copiaba solo y paralizó miles de computadoras de la naciente internet. Aquel gusano de Morris llevó a crear el primer equipo de respuesta a emergencias informáticas, en la Universidad Carnegie Mellon. Desde entonces existe la llamada divulgación responsable: quien encuentra una falla avisa primero al fabricante y le da tiempo para arreglarla. Lo que cambia ahora es la escala: una máquina encuentra en dos días lo que antes llevaba años.",
+      "fuentes": [
+        {
+          "n": "The New Stack",
+          "u": "https://thenewstack.io/gemini-titanium-cybersecurity-model/"
+        },
+        {
+          "n": "Verdict vía Yahoo Finanzas",
+          "u": "https://finance.yahoo.com/news/google-launches-gemini-titanium-ai-102427874.html"
+        },
+        {
+          "n": "Business Today",
+          "u": "https://www.businesstoday.in/technology/news/story/googles-new-gemini-titanium-is-our-new-frontier-cybersecurity-model-says-sundar-pichai-573907-2026-12-17"
+        },
+        {
+          "n": "Trending Topics",
+          "u": "https://www.trendingtopics.eu/gemini-titanium-google-cyber-model/"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "En términos de negocio, esto abre un mercado nuevo: la seguridad como servicio de inteligencia artificial, con precio por uso. Google sigue el camino que abrió Anthropic en abril con su propio modelo restringido. El que domine este segmento le vende a bancos, gobiernos y energéticas, que son los clientes que más pagan."
+        },
+        {
+          "who": "A",
+          "text": "Pero hay una tensión vieja: quién decide quién merece acceso. Google elige socios y gobiernos aliados. Es una forma de control parecida a la de las armas sensibles. La pregunta democrática es quién audita esas decisiones, porque hoy las toma una empresa privada."
+        },
+        {
+          "who": "B",
+          "text": "Y la advertencia de los propios socios es elocuente. Una empresa que lo probó dijo, en esencia, que la mala noticia es que ahora todos tienen muchas más fallas para arreglar. Encontrar errores es más barato que corregirlos; el cuello de botella pasa a ser la gente que escribe los parches."
+        },
+        {
+          "who": "A",
+          "text": "Por eso conviene leer las cifras con cautela. Ciento cuarenta fallas y cien vulnerabilidades en dos días son números de la empresa, sin verificación externa. Son impresionantes, pero hasta que investigadores independientes los confirmen, son una promesa bien presentada."
+        }
+      ]
+    },
+    {
+      "id": "anthropic-conjeturas-biologia",
+      "cat": "Inteligencia artificial",
+      "region": "Estados Unidos",
+      "titulo": "Anthropic publica miles de posibles descubrimientos en biología hechos por sus agentes de inteligencia artificial y ofrece hasta cien millones de dólares para verificarlos",
+      "resumen": "Según la revista Fortune, el equipo de biología de Anthropic publicó un catálogo abierto llamado Conjeturas de Claude: decenas de miles de posibles hallazgos en biología molecular producidos en unos dos meses por equipos de agentes de inteligencia artificial. Los llaman conjeturas porque no están comprobados en laboratorio; la empresa admite que algunos pueden ser errores y otros ya conocidos. Ofrece hasta cien millones de dólares a laboratorios académicos y sin fines de lucro: ciento veinte mil dólares por proyecto más créditos para usar su sistema, sin reclamar propiedad intelectual. Dice tener evidencia preliminar a favor de cuatro, entre ellos una nueva familia de editores genéticos.",
+      "importa": "Si funciona, la inteligencia artificial deja de ser solo una herramienta de los científicos y pasa a proponerles hipótesis, lo que puede acelerar la investigación en salud.",
+      "contexto": "El filósofo austríaco Karl Popper sostuvo en Conjeturas y refutaciones, de mil novecientos sesenta y tres, que la ciencia avanza así: alguien propone una conjetura audaz y otros intentan refutarla con experimentos. Una hipótesis vale si puede ser puesta a prueba y, eventualmente, demostrada falsa. Lo novedoso es que ahora una máquina produce las conjeturas en masa y les deja a los humanos la parte más lenta y cara: el laboratorio.",
+      "fuentes": [
+        {
+          "n": "Fortune",
+          "u": "https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Me gusta que hayan elegido la palabra conjetura. Es Popper puro: no prometen verdades, ofrecen hipótesis para refutar. Pero también hay que decirlo: decenas de miles de hipótesis pueden ser una mina de oro o un ruido enorme. El valor real se verá cuando los laboratorios confirmen o descarten."
+        },
+        {
+          "who": "B",
+          "text": "Desde lo económico, la jugada es astuta. Cien millones es poco para Anthropic y mucho para laboratorios académicos. Al no pedir propiedad intelectual, se gana la confianza de los científicos y, a la vez, convierte sus resultados en la mejor publicidad posible para su producto."
+        },
+        {
+          "who": "A",
+          "text": "Y para quienes trabajan en marketing hay una lección de comunicación. Llamar conjeturas a lo que otros venderían como descubrimientos es una forma de construir credibilidad. En un mercado saturado de promesas sobre inteligencia artificial, la marca que admite sus límites puede diferenciarse."
+        },
+        {
+          "who": "B",
+          "text": "Una salvedad importante: por ahora, la única fuente es una nota de Fortune basada en el anuncio de la empresa y en científicos que la elogian. No encontramos voces críticas todavía. Es una noticia para seguir, no para celebrar."
+        }
+      ]
+    },
+    {
+      "id": "wall-street-chips-lutnick",
+      "cat": "Economía",
+      "region": "Estados Unidos",
+      "titulo": "Wall Street se dispara con los chips: Nvidia sube más de diez por ciento tras la audiencia del secretario de Comercio",
+      "resumen": "A media sesión, las bolsas de Nueva York subían con fuerza: el índice de las quinientas mayores empresas ganaba casi tres por ciento y el Nasdaq, de empresas tecnológicas, más de tres y medio. Nvidia trepaba más de diez por ciento. El impulso vino de Washington: en una audiencia en el Senado por el contrabando de chips a China, el secretario de Comercio, Howard Lutnick, dijo que no cree que Nvidia haya vendido directamente a la empresa investigada. El secretario del Tesoro, Scott Bessent, aclaró que no se venderán a China chips más avanzados que el modelo H doscientos de Nvidia. Las tasas de los bonos estadounidenses a diez años subían cerca del cinco por ciento.",
+      "importa": "Los chips de inteligencia artificial son hoy el corazón del mercado bursátil estadounidense, y su suerte depende cada vez más de decisiones políticas sobre China.",
+      "contexto": "Controlar la exportación de tecnología estratégica no es nuevo. Durante la Guerra Fría, Estados Unidos y sus aliados crearon en mil novecientos cuarenta y nueve un comité, conocido por su sigla en inglés, que restringía la venta de tecnología avanzada al bloque soviético. Funcionó hasta mil novecientos noventa y cuatro. La lógica era la misma que hoy: vender lo suficiente para hacer negocios, pero no tanto como para fortalecer al rival.",
+      "fuentes": [
+        {
+          "n": "investingLive",
+          "u": "https://investinglive.com/news/european-stocks-rally-as-the-ecb-hikes-and-the-bank-of-england-holds/"
+        },
+        {
+          "n": "Yahoo Finanzas",
+          "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "El mercado odia la incertidumbre más que las malas noticias. Lo que hizo el gobierno hoy fue trazar una línea: hasta acá se vende, desde acá no. Con una regla clara, los inversores pueden calcular, y eso explica buena parte de la suba."
+        },
+        {
+          "who": "A",
+          "text": "Lo paradójico es el contraste con Europa y el petróleo. Mientras Ormuz arde y los bancos centrales suben tasas, Wall Street festeja los chips. Habla de un mundo de dos velocidades: la economía de la energía, que sufre, y la de la inteligencia artificial, que sigue atrayendo capital."
+        },
+        {
+          "who": "B",
+          "text": "Hay que ser prudentes con una suba de un solo día, porque son cifras de media sesión y el cierre puede ser otro. Además, esta noche presenta resultados Micron, otra gran fabricante de memorias. Eso puede confirmar o enfriar el entusiasmo."
+        },
+        {
+          "who": "A",
+          "text": "Y queda abierta la investigación sobre el contrabando. Que el secretario crea que Nvidia no vendió directamente no cierra el caso: la pregunta es por dónde llegaron los chips a China. Es una declaración, no una conclusión."
+        }
+      ]
+    },
+    {
+      "id": "herramientas-piedra-china-146000",
+      "cat": "Ciencia y clima",
+      "region": "China",
+      "titulo": "Herramientas de piedra de hace ciento cuarenta y seis mil años en China cuestionan la idea de que Asia oriental estaba atrasada",
+      "resumen": "Un equipo liderado por Yuchao Zhao, del Field Museum de Chicago, y Zhangyang Li, de la Universidad de Shandong, fechó herramientas de piedra sofisticadas del sitio de Lingjing, en el centro de China, en unos ciento cuarenta y seis mil años, veinte mil más de lo que se creía. Para datarlas usaron cristales de calcita formados dentro de un hueso. Fueron hechas en plena edad de hielo por un grupo humano extinto que algunos investigadores llaman Homo juluensis. El estudio se publicó en la revista Journal of Human Evolution.",
+      "importa": "El hallazgo discute dos ideas instaladas: que la innovación llegaba solo en épocas templadas y que los humanos de Asia oriental iban técnicamente detrás de los de África y Europa.",
+      "contexto": "En los años cuarenta, el arqueólogo estadounidense Hallam Movius trazó una línea imaginaria en el mapa: al oeste, en África, Europa y parte de Asia, aparecían las hachas de mano talladas con técnica refinada; al este, en China y el sudeste asiático, herramientas más simples. La llamada línea de Movius alimentó durante décadas la idea de un este atrasado. Hallazgos como este la vienen erosionando.",
+      "fuentes": [
+        {
+          "n": "ScienceDaily",
+          "u": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Me encanta porque muestra cómo los mapas mentales de la ciencia también tienen historia. La línea de Movius no era solo arqueología: reflejaba una época en que Europa se pensaba como centro del progreso humano. Cada nuevo hallazgo en Asia corrige un poco ese sesgo."
+        },
+        {
+          "who": "B",
+          "text": "Y hay una idea casi económica: la escasez como motor de innovación. Los autores sugieren que los tiempos duros obligaron a adaptarse. Es el mismo argumento que se usa para explicar por qué algunas crisis aceleran cambios tecnológicos."
+        },
+        {
+          "who": "A",
+          "text": "Pero ojo, los propios autores aclaran que no prueban que el frío haya causado el avance; solo muestran que coincidieron. Correlación no es causalidad. Y el nombre Homo juluensis es una propuesta reciente que no todos los especialistas aceptan."
+        }
+      ]
+    }
+  ],
+  "breves": [
+    {
+      "titulo": "Meloni anuncia que la licencia parental pagada al ochenta por ciento llega a cuatro meses",
+      "texto": "En un mensaje a la conferencia de embajadores, la primera ministra italiana dijo que con la nueva ley de presupuesto los meses pagados al ochenta por ciento del sueldo pasan a cuatro, cinco para el segundo hijo y seis desde el tercero, para quienes terminen su licencia por maternidad o paternidad desde dos mil veintisiete. También reafirmó el apoyo a Ucrania.",
+      "fuente": {
+        "n": "Adnkronos",
+        "u": "https://www.adnkronos.com/politica/meloni-ucraina-congedo-parentale-stati-uniti-parole_5iKcVPDDypSzfdvDDrtPtd"
+      }
+    },
+    {
+      "titulo": "Microsoft y Amazon se suman al acuerdo voluntario de seguridad en inteligencia artificial de la Casa Blanca",
+      "texto": "Trump anunció que las dos empresas adhieren al acuerdo sobre superinteligencia que ya firmaron Anthropic, Google, Meta, Nvidia y OpenAI, entre otras. Pide supervisión interna, auditores independientes y comités en los directorios, pero no es legalmente obligatorio.",
+      "fuente": {
+        "n": "Interesting Engineering",
+        "u": "https://interestingengineering.com/ai-robotics/trump-superintelligence-safety-accord-microsoft-amazon"
+      }
+    },
+    {
+      "titulo": "Diputados da media sanción a la llamada Ley Malvinas",
+      "texto": "La Cámara de Diputados aprobó por ciento treinta y ocho votos contra ciento diez el proyecto de defensa de la soberanía nacional conocido como Ley Malvinas. Pasa al Senado, donde el debate probablemente quede para el año próximo.",
+      "fuente": {
+        "n": "La Nación",
+        "u": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-los-festejos-del-oficialismo-luego-de-sus-victorias-legislativas-nid17122026/"
+      }
+    },
+    {
+      "titulo": "La economía iraní se contrajo casi once por ciento en seis meses",
+      "texto": "Según el centro nacional de estadísticas de Irán, el producto cayó diez coma ocho por ciento en el semestre que terminó en septiembre, golpeado por la guerra y el bloqueo; sin contar el petróleo, la caída fue de cuatro por ciento.",
+      "fuente": {
+        "n": "Il Sole 24 Ore",
+        "u": "https://en.ilsole24ore.com/art/war-latest-news-iran-oil-price-drop-108-per-cent-first-half-of-the-year-hormuz-oil-tanker-fire-collision-with-a-mine-AJwKC1oC"
+      }
+    },
+    {
+      "titulo": "Un intermediario cuestionado entre Washington y Teherán",
+      "texto": "El Financial Times reveló que Gaurav Srivastava, un empresario que fue informante del FBI hasta que la agencia cortó la relación por problemas de confiabilidad, actúa como canal informal entre Estados Unidos e Irán. Él niega las acusaciones de fraude en su contra.",
+      "fuente": {
+        "n": "Al Jazeera",
+        "u": "https://www.aljazeera.com/news/2026/12/17/how-did-an-alleged-conman-become-a-go-between-in-us-iran-talks"
+      }
+    }
+  ],
+  "cierre": [
+    {
+      "who": "A",
+      "text": "Para esta noche, una recomendación ligada a la Ley Hojarasca: La hojarasca, la primera novela de Gabriel García Márquez, de mil novecientos cincuenta y cinco. Es breve, se lee en una noche, y ahí nace Macondo, el pueblo de Cien años de soledad. Es fascinante ver al autor buscando su voz antes de encontrarla."
+    },
+    {
+      "who": "B",
+      "text": "Eso es todo por esta tarde. Mañana temprano, nueva edición. Buenas noches."
+    }
+  ]
+}
