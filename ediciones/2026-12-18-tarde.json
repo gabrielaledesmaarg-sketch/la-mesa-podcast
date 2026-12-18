@@ -1,0 +1,431 @@
+{
+ "fecha": "2026-12-18",
+ "hora": "18:36",
+ "turno": "tarde",
+ "hosts": {
+  "A": "Martina",
+  "B": "Tomás"
+ },
+ "titular": "Irán le pide indemnizaciones a cinco países árabes mientras Catar sigue mediando, Ucrania vuelve a golpear el puente de Crimea, las Bolsas cierran la semana en alza y Milei habla de crecimiento en plena recesión técnica",
+ "intro": [
+  {
+   "who": "A",
+   "text": "Buenas tardes. Es viernes dieciocho de diciembre y esto es La Mesa, edición de la tarde. Soy Martina."
+  },
+  {
+   "who": "B",
+   "text": "Y yo Tomás. Esta tarde: Irán reclama indemnizaciones a sus vecinos árabes, Ucrania ataca otra vez el puente de Crimea, las Bolsas europeas cierran la semana en alza y Milei defiende en Miami un crecimiento que los datos no muestran. Además, la voz como nueva forma de usar la inteligencia artificial."
+  }
+ ],
+ "notas": [
+  {
+   "id": "iran-indemnizaciones-catar",
+   "cat": "Medio Oriente",
+   "region": "Irán y el Golfo",
+   "titulo": "Actualización: Irán exige indemnizaciones a cinco países árabes por la guerra, mientras Catar asegura que sigue mediando con Estados Unidos",
+   "resumen": "Después de la jornada récord de ataques a petroleros, hoy la novedad fue diplomática. El primer ministro y canciller de Catar, el jeque Mohammed bin Abdulrahman Al Thani, dijo que su país sigue mediando entre Estados Unidos e Irán y busca un acuerdo integral que proteja la navegación y el abastecimiento de energía. En paralelo, Irán reclama indemnizaciones a cinco países árabes que, según Teherán, participaron en los ataques de Estados Unidos e Israel. En una carta a Naciones Unidas de abril, Irán había nombrado a Baréin, Arabia Saudita, Catar, Emiratos Árabes Unidos y Jordania. Además, según la agencia EFE, Alemania reúne hoy a Francia, Italia y Reino Unido con Pakistán, Arabia Saudita, Egipto y Turquía para hablar de la seguridad de la navegación.",
+   "importa": "Mientras el estrecho de Ormuz siga en riesgo, el precio del petróleo y de la energía en Europa depende de estas negociaciones. Y el reclamo iraní puede convertirse en una carta más en la mesa.",
+   "contexto": "El reclamo de reparaciones de guerra tiene precedentes. Después de invadir Kuwait en mil novecientos noventa, Irak tuvo que pagar indemnizaciones a través de una comisión de Naciones Unidas, financiada con una parte de sus ventas de petróleo: fueron unos cincuenta y dos mil millones de dólares y el último pago se hizo en dos mil veintidós. El caso más famoso es el de Alemania tras la Primera Guerra Mundial. En mil novecientos diecinueve, el economista John Maynard Keynes advirtió en Las consecuencias económicas de la paz que reparaciones impagables podían envenenar la posguerra.",
+   "fuentes": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war"
+    },
+    {
+     "n": "EFE en Infobae",
+     "u": "https://www.infobae.com/america/agencias/2026/12/18/temas-del-dia-de-efe-internacional-del-viernes-18-de-diciembre-de-2026-1200-gmt/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Hay una ironía: Catar aparece a la vez como mediador y en la lista de países a los que Irán les reclama. Eso muestra lo enredada que está la región. Hay que separar el hecho, que Irán reclama, de su versión de quién participó en los ataques, que no está verificada de forma independiente."
+    },
+    {
+     "who": "B",
+     "text": "Los analistas que consultó Al Jazeera ven el reclamo jurídicamente débil y lo leen como una moneda de negociación. Pedir indemnizaciones sube el precio de cualquier acuerdo. El precedente de Irak funcionó porque el Consejo de Seguridad lo impuso y había petróleo para embargar. Acá no existe nada parecido."
+    },
+    {
+     "who": "A",
+     "text": "Y que Alemania convoque a europeos y a potencias regionales dice algo: Europa no quiere quedar afuera de una negociación que hoy se juega entre Washington, Teherán, Doha e Islamabad."
+    },
+    {
+     "who": "B",
+     "text": "Para el bolsillo europeo, lo que importa es Ormuz. Cualquier señal de diálogo baja la tensión en el petróleo; cualquier ataque nuevo la sube. Por eso los mercados miran tanto las declaraciones de Catar."
+    }
+   ]
+  },
+  {
+   "id": "ucrania-puente-crimea",
+   "cat": "Europa",
+   "region": "Ucrania, Rusia y Crimea",
+   "titulo": "Ucrania vuelve a atacar el puente de Crimea, símbolo de la anexión rusa, días después de que Putin defendiera la guerra",
+   "resumen": "El jefe de Crimea puesto por Moscú, Serguéi Aksiónov, dijo que el puente sobre el estrecho de Kerch fue atacado otra vez, que se cortó el tránsito y que todavía no se sabe la magnitud de los daños. Kiev no se atribuyó el ataque de inmediato. El Ministerio de Defensa ruso afirma haber derribado trescientos cuarenta y un drones ucranianos durante la noche, una cifra que no pudo verificarse. En noviembre, Ucrania ya había golpeado el puente tres veces en una semana. El ataque llega después de que Putin defendiera la invasión en la cumbre del Grupo de los Veinte en Miami y de dos canjes de prisioneros de mil dos soldados por lado, el quince y el diecisiete de diciembre.",
+   "importa": "El puente es la principal ruta de abastecimiento terrestre de Rusia hacia Crimea. Golpearlo mientras se negocian treguas para las fiestas muestra que la guerra y la diplomacia avanzan en paralelo.",
+   "contexto": "El puente, de unos diecinueve kilómetros, es el más largo de Europa: Rusia lo inauguró en dos mil dieciocho, cuatro años después de anexar Crimea, y ya había sido dañado en dos mil veintidós y en dos mil veintitrés. El estrecho de Kerch tiene una historia milenaria. Allí colonos griegos fundaron Panticapea, capital del antiguo Reino del Bósforo, y en esa ciudad murió en el año sesenta y tres antes de Cristo Mitrídates, el rey que desafió a Roma. Kerch es la Panticapea de hoy.",
+   "fuentes": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Los puentes son símbolos. Putin cruzó este manejando un camión en la inauguración, en dos mil dieciocho. Para Ucrania, golpearlo es decir que la anexión no es definitiva. Para Rusia, defenderlo es defender el relato de que Crimea ya es rusa."
+    },
+    {
+     "who": "B",
+     "text": "Ojo con los números: los trescientos cuarenta y un drones son la versión rusa, y el daño real no se conoce. Lo militar es concreto: si el puente queda cortado, Rusia depende más del transporte por mar y de los ferris, más lentos y más expuestos."
+    },
+    {
+     "who": "A",
+     "text": "Y el contexto diplomático es raro: canjes de prisioneros grandes, treguas cortas para las fiestas, Trump diciendo que cree que Putin quiere un acuerdo, y al mismo tiempo ataques a infraestructura clave. Nadie quiere llegar débil a la mesa."
+    },
+    {
+     "who": "B",
+     "text": "Es la lógica de negociar peleando. Cada parte intenta mejorar su posición antes de sentarse. Por eso no conviene leer una tregua de tres días como el principio de la paz, ni un ataque como el fin de la negociación."
+    }
+   ]
+  },
+  {
+   "id": "ue-ucrania-moldavia-capitulos",
+   "cat": "Europa",
+   "region": "Unión Europea",
+   "titulo": "La Unión Europea busca abrir antes de fin de año los últimos capítulos de negociación con Ucrania y Moldavia",
+   "resumen": "Según Eunews y New Union Post, los veintisiete acordaron abrir los dos bloques de negociación que faltaban con Ucrania y Moldavia, sobre agenda verde y sobre agricultura y cohesión. La conferencia con los dos países, presidida por Irlanda, que ejerce la presidencia rotativa, estaba prevista para hoy; al cierre de esta edición no encontramos todavía el anuncio oficial. Hungría y Eslovaquia eran los últimos en frenar; Hungría ahora tiene como primer ministro a Péter Magyar. El presidente del Consejo Europeo, António Costa, dijo que la Unión está en camino de abrir todos los bloques antes de fin de año. El dinero para Ucrania en dos mil veintisiete, en cambio, quedó para enero.",
+   "importa": "Si se confirma, Ucrania y Moldavia tendrán abiertas todas las áreas de negociación. Es un mensaje político a Moscú, aunque la entrada real a la Unión sigue lejos.",
+   "contexto": "Para entrar a la Unión, un país tiene que adaptar sus leyes a todo el derecho europeo, que se negocia en treinta y cinco capítulos agrupados, desde dos mil veinte, en seis bloques temáticos. Es un camino largo: España pidió entrar en mil novecientos setenta y siete y lo logró recién en mil novecientos ochenta y seis, junto con Portugal. Croacia, el último país en sumarse, en dos mil trece, negoció durante unos seis años.",
+   "fuentes": [
+    {
+     "n": "New Union Post",
+     "u": "https://newunionpost.eu/2026/12/17/eu-summit-ukraine-moldova-accession/"
+    },
+    {
+     "n": "Eunews",
+     "u": "https://www.eunews.it/en/2026/12/17/unconditional-support-for-kyiv-including-eu-accession-eu-leaders-stand-by-ukraine-but-make-no-mention-of-funding/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "El primer ministro polaco, Donald Tusk, lo resumió bien: entre abrir capítulos y entrar hay miles de pasos. La historia de España lo confirma. Abrir es un gesto político; cerrar exige reformas profundas en justicia, corrupción y economía."
+    },
+    {
+     "who": "B",
+     "text": "El nudo es la agricultura. Ucrania es una potencia agrícola y su entrada cambiaría el reparto de los subsidios europeos. Por eso Polonia, Francia y Bulgaria pusieron condiciones. Y es llamativo que las conclusiones apoyen a Kiev sin poner una cifra: el dinero quedó para enero."
+    },
+    {
+     "who": "A",
+     "text": "El cambio en Hungría es clave. Con Orbán, el veto era casi automático. Con Magyar, Budapest negoció y ató su sí a otros temas, como el próximo presupuesto europeo. Es política europea clásica: nadie regala un voto."
+    },
+    {
+     "who": "B",
+     "text": "Hasta tener el comunicado oficial, lo prudente es decir que estaba previsto, no que ya ocurrió. Si se confirma, el mensaje para Moscú sería que la guerra no frenó el acercamiento de Ucrania a Europa."
+    }
+   ]
+  },
+  {
+   "id": "bolsas-cierre-viernes",
+   "cat": "Economía",
+   "region": "Europa y Estados Unidos",
+   "titulo": "Las Bolsas europeas cierran la semana en alza, Fincantieri vuela con un contrato de la Marina de Estados Unidos y Wall Street sigue subiendo",
+   "resumen": "Milán subió uno coma cero ocho por ciento, Fráncfort uno coma quince y París casi uno por ciento. La estrella fue Fincantieri, que ganó más de cuatro por ciento tras ser elegida para liderar un programa de buques de desembarco medianos de la Marina estadounidense, con un primer contrato de unos mil doscientos millones de dólares por cuatro barcos. En cambio, la energética A2A cayó más de cuatro y medio por ciento, por una norma del presupuesto italiano sobre las represas hidroeléctricas. La diferencia de tasas entre Italia y Alemania bajó a noventa y un puntos. En Nueva York, a media sesión, los principales índices subían entre uno y medio y casi dos por ciento.",
+   "importa": "El riesgo de Italia baja y eso abarata la deuda del Estado. Y el contrato de Fincantieri muestra que la industria militar europea gana peso en plena era de rearme.",
+   "contexto": "El famoso spread es la diferencia entre lo que paga Italia y lo que paga Alemania por pedir prestado a diez años. En noviembre de dos mil once superó los quinientos puntos y fue parte de la crisis que llevó a la renuncia de Silvio Berlusconi. Fincantieri, heredera de los astilleros públicos italianos, compró en dos mil ocho astilleros en Wisconsin, y desde allí ya construye para Estados Unidos fragatas basadas en un diseño italiano.",
+   "fuentes": [
+    {
+     "n": "Teleborsa",
+     "u": "https://www.teleborsa.it/News/2026/12/18/positiva-la-giornata-per-la-borsa-di-milano-allineata-ai-mercati-europei-149.html"
+    },
+    {
+     "n": "Economia Notizie",
+     "u": "https://www.economianotizie.com/2026/12/borsa-milano-chiude-in-rialzo-ftse-mib.html"
+    },
+    {
+     "n": "Milano Finanza",
+     "u": "https://www.milanofinanza.it/news/borse-oggi-diretta-18-dicembre-2026-chiusura-apertura-europee-borsa-milano-ftse-mib-piazza-affari-202612180745216516"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Fue un cierre de semana con alivio, después de días dominados por el petróleo y las subas de tasas del Banco Central Europeo y del Banco de Japón. Pero ojo: el euro sigue cerca de su nivel más bajo en casi dos años frente al dólar. Europa importa energía, y eso la hace más vulnerable que Estados Unidos."
+    },
+    {
+     "who": "A",
+     "text": "Lo de Fincantieri tiene algo histórico. Durante siglos, los astilleros de Venecia, el Arsenal, fueron la gran fábrica de Europa. Hoy un astillero italiano construye barcos para la primera potencia naval del mundo. Es industria, pero también diplomacia."
+    },
+    {
+     "who": "B",
+     "text": "Lo de A2A muestra el otro lado: cuando el Estado cambia las reglas de las concesiones, las empresas reguladas lo pagan en Bolsa. Los analistas de Equita estiman un impacto chico en las ganancias. A veces el mercado reacciona más al susto que al número."
+    },
+    {
+     "who": "A",
+     "text": "Y en Stellantis sigue la debilidad: la empresa desmintió rumores de una ampliación de capital, pero la acción está cerca de mínimos históricos. Es una señal de lo que atraviesa la industria del auto europea."
+    }
+   ]
+  },
+  {
+   "id": "argentina-milei-miami-recesion",
+   "cat": "Argentina",
+   "region": "Argentina",
+   "titulo": "Actualización: Milei dice en Miami que la Argentina sigue creciendo, pese a la recesión técnica, y el riesgo país baja con la renovación del respaldo de Estados Unidos",
+   "resumen": "En un foro empresario en Miami, Milei afirmó que el país continúa creciendo en dos mil veintiséis y destacó la baja de la inflación y el equilibrio fiscal. Los datos oficiales difundidos el miércoles muestran otra cosa: el producto cayó en el segundo y en el tercer trimestre, lo que configura una recesión técnica. Según EFE y La Nación, Estados Unidos renovó hasta octubre de dos mil veintisiete la línea de respaldo de veinte mil millones de dólares, y el riesgo país bajó a unos ochocientos dieciséis puntos, el menor desde noviembre. Según Infobae, el Senado debatiría el martes veintidós el acuerdo comercial con Estados Unidos, que ayer parecía postergado hasta febrero. Esta tarde, hora argentina, se conocen el desempleo y la balanza comercial.",
+   "importa": "Hay una distancia entre el discurso oficial y los números de actividad. El respaldo de Washington calma a los mercados financieros, pero no resuelve por sí solo la caída de la producción y la inversión.",
+   "contexto": "El riesgo país es la tasa extra que se le exige a un país frente a los bonos del Tesoro estadounidense: ochocientos dieciséis puntos son ocho coma dieciséis puntos porcentuales más. Una línea de intercambio de monedas funciona como un seguro: el país puede pedir dólares si los necesita. Hay un precedente regional famoso: en mil novecientos noventa y cinco, durante la crisis del Tequila, el gobierno de Clinton le prestó a México unos veinte mil millones de dólares de un fondo de estabilización, y México lo devolvió antes de tiempo.",
+   "fuentes": [
+    {
+     "n": "EFE en Swissinfo",
+     "u": "https://www.swissinfo.ch/spa/milei-afirma-que-argentina-%22contin%C3%BAa-creciendo%22-en-2026-pese-a-entrar-en-recesi%C3%B3n-t%C3%A9cnica/92564108"
+    },
+    {
+     "n": "La Nación",
+     "u": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-defender-la-propiedad-es-terminar-con-la-inflacion-dijo-el-nid18122026/"
+    },
+    {
+     "n": "Infobae",
+     "u": "https://www.infobae.com/america/agencias/2026/12/18/agenda-informativa-multisoporte-america-para-el-viernes-18-de-diciembre-de-2026/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Las dos cosas pueden ser ciertas a la vez, y eso explica la confusión. Si el primer trimestre fue bueno, el acumulado del año puede dar positivo, alrededor de uno por ciento, aunque los últimos dos trimestres hayan caído. El problema es la tendencia: inversión e industria vienen en baja."
+    },
+    {
+     "who": "A",
+     "text": "Hay que separar lo medible de lo discursivo. Que la inflación bajó mucho es un hecho. Que el país crece por encima del promedio de los países desarrollados es una interpretación que depende del período que se mire."
+    },
+    {
+     "who": "B",
+     "text": "La renovación del respaldo estadounidense es una buena noticia para la deuda: baja el riesgo y abarata el crédito. Pero crea dependencia política de Washington. Y el acuerdo comercial tiene ganadores y perdedores dentro de la industria argentina."
+    },
+    {
+     "who": "A",
+     "text": "Sobre el posible paro de la Confederación General del Trabajo anunciado para el lunes, por ahora solo hay titulares; conviene esperar la confirmación del alcance antes de sacar conclusiones."
+    }
+   ]
+  },
+  {
+   "id": "congo-ebola-tregua",
+   "cat": "Ciencia y clima",
+   "region": "República Democrática del Congo",
+   "titulo": "Actualización: el jefe de la Organización Mundial de la Salud pide una tregua en el Congo para frenar el peor brote de ébola de su historia",
+   "resumen": "Tedros Adhanom Ghebreyesus, director de la Organización Mundial de la Salud, se reunió hoy con autoridades en Kinshasa, en su tercera visita desde que empezó el brote en mayo. Pidió una pausa en los combates en todas las zonas afectadas. Según cifras del Comité Internacional de Rescate, hay más de seis mil seiscientos muertos y más de trece mil trescientos infectados. Tedros dice que hubo más de ciento treinta ataques contra centros de salud desde mayo, y Médicos Sin Fronteras denunció dos incendios intencionales en su centro de tratamiento de Beni el miércoles.",
+   "importa": "Es una emergencia sanitaria de escala histórica, y muestra cómo la guerra multiplica las epidemias: cuando la gente teme ir a un hospital, el virus gana.",
+   "contexto": "El ébola fue identificado en mil novecientos setenta y seis cerca del río Ébola, en el entonces Zaire, hoy Congo. La peor epidemia conocida fue la de África occidental entre dos mil catorce y dos mil dieciséis, con más de once mil muertos. Este brote es de la variante Bundibugyo, identificada en Uganda en dos mil siete; la vacuna aprobada contra el ébola fue desarrollada para otra variante, la Zaire, lo que complica la respuesta.",
+   "fuentes": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola"
+    },
+    {
+     "n": "Anadolu",
+     "u": "https://aa.com.tr/en/world/who-chief-calls-for-ebola-truce-in-dr-congo-amid-security-challenges/4161815"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "La idea de una tregua sanitaria no es nueva. En los años ochenta y noventa hubo los llamados días de tranquilidad para vacunar niños en guerras como la de El Salvador. La salud pública, a veces, consigue lo que la diplomacia no."
+    },
+    {
+     "who": "B",
+     "text": "Hay también una dimensión económica: los brotes golpean el comercio, la minería y la movilidad de una región clave para minerales como el cobalto, que usan las baterías de todo el mundo. Y la ayuda internacional para salud viene en baja."
+    },
+    {
+     "who": "A",
+     "text": "El dato más duro es el de la desconfianza: una encuesta del Comité Internacional de Rescate en Beni encontró que casi la mitad de los hogares postergó o evitó atenderse. Sin confianza, ninguna vacuna alcanza."
+    },
+    {
+     "who": "B",
+     "text": "Las cifras vienen de organismos humanitarios y de la Organización Mundial de la Salud, y en zonas de guerra suelen subestimar. Lo prudente es tomarlas como un piso, no como un número cerrado."
+    }
+   ]
+  },
+  {
+   "id": "ia-voz-interfaz",
+   "cat": "Inteligencia artificial",
+   "region": "Estados Unidos",
+   "titulo": "Hablarle a la máquina: Anthropic lanza el dictado por voz en todas las aplicaciones y Meta ofrece voces en tiempo real para agentes",
+   "resumen": "Anthropic presentó en versión de prueba Quick Write, que permite dictar en casi cualquier aplicación o sitio en Windows, Mac y Linux con un atajo de teclado; está disponible para usuarios gratuitos y pagos, todavía no para empresas. Su modo de voz ahora puede ejecutar tareas mientras la persona sigue hablando y pasó de quince a cincuenta idiomas. La empresa dice que no guarda el audio ni lo usa para entrenar, salvo revisiones de seguridad. En paralelo, Meta lanzó Muse Realtime Voice, una capa de voz para agentes con más de doscientas voces en once idiomas, a dos centavos de dólar por minuto más el costo de razonamiento.",
+   "importa": "La voz se está volviendo la puerta de entrada a la inteligencia artificial. Cambia cómo escribimos, cómo buscamos y cómo las marcas atienden a sus clientes.",
+   "contexto": "No es la primera vez que una herramienta cambia la escritura. Nietzsche, cuando empezó a usar una máquina de escribir en mil ochocientos ochenta y dos, escribió que nuestras herramientas de escritura también trabajan en nuestros pensamientos. Henry James, desde fines de los años noventa del siglo diecinueve, dictó sus novelas a una secretaria, y muchos críticos notaron que su prosa se volvió más larga y oral.",
+   "fuentes": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
+    },
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
+    },
+    {
+     "n": "Meta",
+     "u": "https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice"
+    },
+    {
+     "n": "The Neuron",
+     "u": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Lo de Henry James es una buena advertencia: cuando dictamos, escribimos distinto. Más largo, más conversado, a veces más vivo y a veces más desordenado. Va a ser interesante ver qué pasa con el correo y los textos de trabajo cuando millones dicten."
+    },
+    {
+     "who": "B",
+     "text": "En lo económico, es una carrera por la interfaz. Quien controla el teclado, o ahora el micrófono, controla el acceso del usuario a todo lo demás. Por eso OpenAI, Anthropic, Meta y Google compiten en voz. Y dos centavos por minuto hace que un agente de voz sea más barato que un centro de llamadas."
+    },
+    {
+     "who": "A",
+     "text": "Para el marketing y los creadores de contenido cambia bastante. Las consultas habladas son más largas y naturales que las escritas, así que el contenido tiene que responder preguntas completas. Y las marcas van a tener que definir una identidad de voz, literalmente: cómo suena su agente."
+    },
+    {
+     "who": "B",
+     "text": "Una cautela: la promesa de no guardar audio es una política de la empresa, no algo verificable desde afuera. Para quien maneja datos de clientes, conviene leer las condiciones antes de dictar información sensible."
+    }
+   ]
+  },
+  {
+   "id": "ia-mistral-cinco",
+   "cat": "Inteligencia artificial",
+   "region": "Francia y Europa",
+   "titulo": "La francesa Mistral lanza dos modelos abiertos para disputarle a China el terreno de la inteligencia artificial de código abierto",
+   "resumen": "Mistral presentó Mistral cinco Flash y Mistral cinco Nano, dos modelos de pesos abiertos, es decir, que cualquiera puede descargar y usar en sus propias computadoras. Flash tiene unos cuatrocientos veinte mil millones de parámetros, aunque usa solo una fracción en cada consulta; Nano es mucho más chico y puede correr en un solo chip de Nvidia. Ambos fueron entrenados desde cero junto con Nvidia. La empresa también anunció unos doscientos veintinueve millones de euros de financiamiento en deuda para centros de datos en Francia. Las comparaciones de rendimiento con modelos chinos son de la propia empresa.",
+   "importa": "Hoy los modelos abiertos más usados del mundo son chinos. Que una empresa europea compita ahí tiene que ver con tecnología, pero también con soberanía.",
+   "contexto": "Mistral nació en París en dos mil veintitrés, fundada por investigadores que venían de Google DeepMind y de Meta. Su apuesta recuerda a Airbus, creado en mil novecientos setenta por Francia y Alemania, a los que luego se sumaron otros países, para que Europa no dependiera solo de los aviones estadounidenses. La idea era la misma: en industrias estratégicas, no alcanza con comprar; hay que poder fabricar.",
+   "fuentes": [
+    {
+     "n": "Mistral",
+     "u": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+     "n": "Kill The AI",
+     "u": "https://killtheai.com/news/top-10-ai-news-today-december-18-2026/"
+    },
+    {
+     "n": "The Neuron",
+     "u": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "El modelo abierto es una estrategia económica: se regala el producto base y se gana con servicios, versiones empresariales y nube. Para un banco o un hospital europeo, poder correr el modelo en sus propios servidores, sin mandar datos afuera, vale mucho."
+    },
+    {
+     "who": "A",
+     "text": "La palabra clave es soberanía, y tiene historia: Europa ya discutió algo parecido con el satélite Galileo frente al sistema de navegación satelital estadounidense. Pero la paradoja es que Mistral se apoya en Nvidia, una empresa estadounidense. La independencia total no existe."
+    },
+    {
+     "who": "B",
+     "text": "Para los creadores y las agencias, un modelo chico que corre en una sola computadora abarata mucho automatizar textos, traducciones o clasificación de comentarios. Y permite trabajar con datos de clientes sin subirlos a la nube de otro."
+    },
+    {
+     "who": "A",
+     "text": "Igual, prudencia: las comparaciones de rendimiento las publica la propia empresa. Hasta que haya pruebas independientes, es una promesa con números, no un hecho."
+    }
+   ]
+  },
+  {
+   "id": "bayona-mas-alla-sociedad",
+   "cat": "Cultura",
+   "region": "Uruguay y España",
+   "titulo": "Bayona estrena en Netflix Más allá de la sociedad, la serie documental sobre lo que vivieron los sobrevivientes de los Andes al volver a casa",
+   "resumen": "Hoy se estrena en todo el mundo Más allá de la sociedad, una serie documental de tres episodios creada por Juan Antonio Bayona y Carlos Torres, que la dirige. Retoma la historia donde termina la película La sociedad de la nieve: el regreso de los sobrevivientes y el encuentro con las familias de quienes no volvieron. Incluye testimonios de sobrevivientes y familiares, y de los escritores Piers Paul Read, autor de Viven, y Pablo Vierci, autor de La sociedad de la nieve. Tuvo su estreno mundial en la sección oficial del festival de San Sebastián.",
+   "importa": "Es una de las historias más contadas de América del Sur, y esta vez el foco está en algo menos visto: cómo se vive después de sobrevivir.",
+   "contexto": "El trece de octubre de mil novecientos setenta y dos, un avión de la Fuerza Aérea Uruguaya que llevaba al equipo de rugby Old Christians a Chile cayó en la cordillera. Dieciséis personas sobrevivieron setenta y dos días, hasta que Nando Parrado y Roberto Canessa caminaron unos diez días por la montaña y encontraron a un arriero chileno, Sergio Catalán. En mil novecientos setenta y cuatro, Piers Paul Read publicó Viven, y la película de Bayona de dos mil veintitrés, basada en el libro de Vierci, fue nominada al Oscar.",
+   "fuentes": [
+    {
+     "n": "Netflix",
+     "u": "https://about.netflix.com/es_es/news/beyond-society-the-documentary-series-created-by-j-a-bayona-and-carlos-torres-arrives-on-netflix-on-december-18"
+    },
+    {
+     "n": "Otros Cines",
+     "u": "https://otroscines.com/post/critica-de-mas-alla-de-la-sociedad-serie-documental-de-j-a-bayona-y-carlos-torres-netflix"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Lo interesante es que la película cambió el punto de vista: Viven, de mil novecientos noventa y tres, era la historia de los héroes que salieron; La sociedad de la nieve le dio voz a los que murieron, a través del narrador. Esta serie completa el círculo con las familias."
+    },
+    {
+     "who": "B",
+     "text": "También es un caso de negocio cultural: una historia uruguaya, contada por un director español, financiada por una plataforma estadounidense y vista en todo el mundo. El idioma español dejó de ser un límite para el gran público."
+    },
+    {
+     "who": "A",
+     "text": "Y hay una pregunta ética que atraviesa todo: cuánto se puede contar del dolor ajeno. Durante años los sobrevivientes fueron juzgados por lo que tuvieron que hacer para vivir. Que hoy hablen ellos y las familias, con sus propias palabras, cambia el sentido."
+    },
+    {
+     "who": "B",
+     "text": "Para quien trabaja en comunicación, es una lección de narrativa: no repetir la historia, sino cambiar desde dónde se cuenta. Esa es la diferencia entre una secuela y una obra nueva."
+    }
+   ]
+  }
+ ],
+ "breves": [
+  {
+   "titulo": "Ya son cuarenta y dos los muertos en una mina de carbón en la India",
+   "texto": "Seis cuerpos más fueron recuperados en la mina Chinakuri, en Bengala Occidental, tras la explosión del domingo. Podría ser el peor desastre minero del país desde mil novecientos noventa y cinco.",
+   "fuente": {
+    "n": "Al Jazeera",
+    "u": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42"
+   }
+  },
+  {
+   "titulo": "Violencia en una marcha a favor de Netanyahu en Jerusalén",
+   "texto": "La policía detuvo a once personas y dos periodistas de la televisión pública fueron agredidos. El primer ministro, Gadi Eisenkot, calificó la violencia de racista.",
+   "fuente": {
+    "n": "Al Jazeera",
+    "u": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent"
+   }
+  },
+  {
+   "titulo": "Cuba revisa sus planes de defensa ante posibles ataques aéreos",
+   "texto": "Un alto mando militar cubano dijo ante el Parlamento que aumentaron los vuelos de reconocimiento de Estados Unidos y que el país hizo más de mil setecientos ejercicios de defensa. Washington no confirmó despliegues nuevos.",
+   "fuente": {
+    "n": "Al Jazeera",
+    "u": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts"
+   }
+  },
+  {
+   "titulo": "Un ataque con herramientas de inteligencia artificial vulnera un sistema del Departamento de Justicia de Estados Unidos",
+   "texto": "Intrusos accedieron a un sistema de alertas de emergencia para empleados federales, vinculado a una plataforma de ataque automatizada con inteligencia artificial. El Departamento dice que lo desconectó sin interrupciones importantes.",
+   "fuente": {
+    "n": "BleepingComputer",
+    "u": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+   }
+  },
+  {
+   "titulo": "Anthropic negociaría un préstamo de diecisiete mil millones de dólares para comprar chips",
+   "texto": "Según Semafor, la empresa busca financiamiento de bancos de Wall Street para comprar chips de Nvidia. No hay confirmación oficial.",
+   "fuente": {
+    "n": "Semafor",
+    "u": "https://www.semafor.com/article/12/17/2026/anthropics-17b-chip-deal-takes-shape"
+   }
+  }
+ ],
+ "cierre": [
+  {
+   "who": "A",
+   "text": "Para esta noche de viernes, una recomendación que conecta con la nota de Bayona: si no la vieron, La sociedad de la nieve, de dos mil veintitrés. Y después, el primer episodio de Más allá de la sociedad. Juntas muestran cómo una misma historia cambia según quién la cuenta, y qué significa sobrevivir."
+  },
+  {
+   "who": "B",
+   "text": "Eso es todo por esta tarde. Mañana temprano, nueva edición. Buenas noches."
+  }
+ ]
+}
