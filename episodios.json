@@ -1,5 +1,15 @@
 [
  {
+  "id": "2026-12-18-tarde",
+  "titulo": "Viernes 18 de diciembre · tarde",
+  "descripcion": "Irán le pide indemnizaciones a cinco países árabes mientras Catar sigue mediando, Ucrania vuelve a golpear el puente de Crimea, las Bolsas cierran la semana en alza y Milei habla de crecimiento en plena recesión técnica · Actualización: Irán exige indemnizaciones a cinco países árabes por la guerra, mientras Catar asegura que sigue mediando con Estados Unidos · Ucrania vuelve a atacar el puente de Crimea, símbolo de la anexión rusa, días después de que Putin defendiera la guerra · La Unión Europea busca abrir antes de fin de año los últimos capítulos de negociación con Ucrania y Moldavia · Las Bolsas europeas cierran la semana en alza, Fincantieri vuela con un contrato de la Marina de Estados Unidos y Wall Street sigue subiendo · Actualización: Milei dice en Miami que la Argentina sigue creciendo, pese a la recesión técnica, y el riesgo país baja con la renovación del respaldo de Estados Unidos · Actualización: el jefe de la Organización Mundial de la Salud pide una tregua en el Congo para frenar el peor brote de ébola de su historia · Hablarle a la máquina: Anthropic lanza el dictado por voz en todas las aplicaciones y Meta ofrece voces en tiempo real para agentes · La francesa Mistral lanza dos modelos abiertos para disputarle a China el terreno de la inteligencia artificial de código abierto · Bayona estrena en Netflix Más allá de la sociedad, la serie documental sobre lo que vivieron los sobrevivientes de los Andes al volver a casa",
+  "url": "https://gabrielaledesmaarg-sketch.github.io/la-mesa-podcast/audio/la-mesa-2026-12-18-tarde.mp3",
+  "bytes": 10981920,
+  "segundos": 1372,
+  "pubDate": "Fri, 18 Dec 2026 18:36:00 +0100",
+  "orden": "2026-12-18 18:36"
+ },
+ {
   "id": "2026-12-18",
   "titulo": "Viernes 18 de diciembre · mañana",
   "descripcion": "Irán ataca un récord de ocho petroleros en un día y el crudo roza los noventa dólares, Europa multa a TikTok por diseño adictivo, el Senado argentino aprueba el Presupuesto, el Congreso de Estados Unidos le gana a Trump con los archivos Epstein y Burnham quiere terminar con la Cámara de los Lores · Irán ataca al menos ocho petroleros en un solo día, un récord desde el inicio de la guerra, y el petróleo sube cerca de cuatro por ciento · La Unión Europea multa a TikTok con mil novecientos diez millones de euros por su diseño adictivo, la mayor sanción de su ley digital · El Senado aprueba el Presupuesto dos mil veintisiete con cambios, que vuelve a Diputados, junto con el Súper RIGI y la Ley Hojarasca · El Congreso de Estados Unidos anula el veto de Trump y la segunda ley de los archivos Epstein se convierte en ley · El primer ministro británico, Andy Burnham, propone abolir la Cámara de los Lores y el Palacio de Buckingham hace una rara advertencia · El Banco de Japón sube su tasa a uno coma cinco por ciento, la más alta en treinta y un años · Italia retoca su ley de presupuesto: más alivio fiscal para jóvenes, una exit tax para grandes patrimonios y pelea con las regiones por las represas · Zelensky dice que Rusia quiere seguir la guerra y pide no postergar las negociaciones hasta abril, mientras se discuten treguas para las fiestas · Adobe deja apagar la inteligencia artificial generativa en Photoshop y Lightroom, mientras Meta lanza modelos que hacen videos de treinta segundos con sonido · Replit compra Cline, un asistente de programación con inteligencia artificial de código abierto con más de quince millones de descargas · Países africanos podrán comprar combustible de la refinería de Dangote en sus propias monedas, sin pasar por el dólar",
@@ -188,15 +198,5 @@
   "segundos": 1488,
   "pubDate": "Wed, 09 Dec 2026 06:58:00 +0100",
   "orden": "2026-12-09 06:58"
- },
- {
-  "id": "2026-12-08-tarde",
-  "titulo": "Martes 8 de diciembre · tarde",
-  "descripcion": "La extrema derecha alemana gana por primera vez el gobierno de un estado, Washington aprieta a Irán con nuevas sanciones, Microsoft pide una ley para frenar la inteligencia artificial peligrosa y Milei habla de recomprar deuda · Alemania: Alternativa para Alemania gana por primera vez el gobierno de un estado y Merz habla de un punto de inflexión · Actualización Irán: Washington sanciona una red que vendía petróleo iraní y promete que Teherán no venderá ni una gota más · Microsoft pide al Congreso una ley que permita al gobierno frenar el lanzamiento de modelos de inteligencia artificial peligrosos · Actualización mercados: Wall Street abre en alza antes de la Reserva Federal, Nvidia corta su racha negativa y el euro sigue débil · Milei abre la puerta a recomprar deuda si los bonos caen a precios que considera ridículos, a días de cumplir tres años de gobierno · Google lanza un nuevo modelo de imágenes que edita objeto por objeto y separa las fotos en capas · Naciones Unidas abre en Abu Dabi su conferencia del agua: dos mil cien millones de personas no tienen agua potable segura · Ébola en el Congo: matan a dos hombres que llevaban insumos y el brote ya supera los doce mil casos",
-  "url": "https://gabrielaledesmaarg-sketch.github.io/la-mesa-podcast/audio/la-mesa-2026-12-08-tarde.mp3",
-  "bytes": 10182155,
-  "segundos": 1272,
-  "pubDate": "Tue, 08 Dec 2026 18:35:00 +0100",
-  "orden": "2026-12-08 18:35"
  }
 ]
