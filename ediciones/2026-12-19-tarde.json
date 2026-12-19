@@ -1,0 +1,218 @@
+{
+  "fecha": "2026-12-19",
+  "hora": "18:35",
+  "turno": "tarde",
+  "hosts": {"A": "Martina", "B": "Tomás"},
+  "titular": "Drones contra barcos frente a Rumania, la ONU camino a su primer jefe interino en sesenta y cinco años, Trump pone precio a sus tropas en Corea y Anthropic frena a su propia inteligencia artificial",
+  "intro": [
+    {"who": "A", "text": "Buenas tardes. Es sábado diecinueve de diciembre y esto es La Mesa, edición de la tarde. Soy Martina."},
+    {"who": "B", "text": "Y yo Tomás. Esta tarde: drones contra barcos mercantes en aguas de Rumania, una ONU que se queda sin secretario general, Trump que le pone condiciones a Corea del Sur, y una empresa de inteligencia artificial que decide frenar a su propio modelo. Con los mercados cerrados por el fin de semana, también miramos el desempleo en la Argentina."}
+  ],
+  "notas": [
+    {
+      "id": "drones-barcos-rumania",
+      "cat": "Europa",
+      "region": "Rumania, mar Negro y Ucrania",
+      "titulo": "Drones atacan tres barcos mercantes frente a la costa de Rumania, país de la Alianza Atlántica, y un capitán sigue desaparecido",
+      "resumen": "El viernes por la tarde, drones alcanzaron tres buques mercantes cerca de Sulina, el puerto rumano en la desembocadura del Danubio. El más dañado fue un petrolero con bandera de Panamá, que se incendió a unos trece kilómetros de la costa: trece tripulantes fueron rescatados, pero el capitán está desaparecido. Los otros dos eran un carguero con bandera de Togo, cuyo estado no estaba claro, y un portacontenedores con bandera de Chipre, sin heridos. Varios medios informan que Bucarest responsabilizó a Rusia, aunque en un primer momento las autoridades no precisaron el origen de los drones. Esa misma noche, Rusia atacó la región ucraniana de Cherkasy con misiles balísticos y drones: un muerto y siete heridos.",
+      "importa": "Los ataques ocurren a pocos kilómetros de un país de la Alianza Atlántica y vuelven a plantear hasta dónde llega la protección colectiva cuando la guerra de Ucrania se derrama sobre sus vecinos. Además, el Danubio es una de las salidas del comercio ucraniano: el petrolero iba hacia el puerto de Izmail.",
+      "contexto": "Sulina tiene una historia singular. Después de la guerra de Crimea, el Tratado de París de mil ochocientos cincuenta y seis creó la Comisión Europea del Danubio, uno de los primeros organismos internacionales de la historia, para mantener navegable la desembocadura del río. Esa comisión rectificó y dragó el brazo de Sulina, que se convirtió en la puerta del Danubio al mar Negro. Hoy, ciento setenta años después, el mismo canal vuelve a estar en el centro de una disputa entre potencias.",
+      "fuentes": [
+        {"n": "Al Jazeera", "u": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing"},
+        {"n": "Free Malaysia Today", "u": "https://www.freemalaysiatoday.com/category/world/2026/12/19/romania-accuses-russia-over-black-sea-drone-attacks-on-ships"},
+        {"n": "Euronews", "u": "https://www.euronews.com/2026/12/19/one-killed-and-seven-injured-after-russia-hits-central-ukraine-with-ballistic-missiles-and"}
+      ],
+      "debate": [
+        {"who": "A", "text": "Me impresiona la repetición histórica. El Danubio se internacionalizó justamente después de una guerra entre Rusia y potencias europeas por el mar Negro, y ahora vuelve a ser escenario. Y un dato para separar: el capitán desaparecido es un hecho; quién lanzó los drones, por ahora, es una acusación de Bucarest, no algo verificado de forma independiente."},
+        {"who": "B", "text": "Conviene explicar dos artículos del tratado de la Alianza. El cuatro permite a un país pedir consultas cuando se siente amenazado. El cinco es la defensa colectiva: un ataque contra uno es un ataque contra todos. Pero atacar barcos extranjeros cerca de la costa no es lo mismo que atacar territorio rumano, y esa zona gris es justamente la que se aprovecha."},
+        {"who": "A", "text": "Y no es el primer episodio. En los últimos meses, frente a Rumania, un dron hundió un carguero y en noviembre otros tres barcos fueron alcanzados. La acumulación importa: cada ataque aislado parece menor, pero juntos cambian la sensación de seguridad en toda la región."},
+        {"who": "B", "text": "Hay también un costo económico concreto. Cada incidente encarece los seguros de riesgo de guerra para los barcos, y eso vuelve más caro el comercio por el Danubio, una ruta clave para Ucrania. Es una forma silenciosa de presión: la guerra también se libra en las primas de las aseguradoras."}
+      ]
+    },
+    {
+      "id": "ormuz-yemen-actualizacion",
+      "cat": "Medio Oriente",
+      "region": "Yemen, Arabia Saudita, Irán y estrecho de Ormuz",
+      "titulo": "Actualización: bombardeos saudíes cerca de Saná, el tráfico por Ormuz sigue ochenta por ciento abajo e Irán dice que dos petroleros chocaron con minas",
+      "resumen": "Según la agencia de noticias de los hutíes, aviones saudíes atacaron este sábado una ruta y una estación de servicio al norte de Saná: siete muertos y veinte heridos, en una cifra preliminar. Es la respuesta a los ataques hutíes contra instalaciones energéticas saudíes que contamos a la mañana. El centro británico que vigila el tráfico marítimo informó que por el estrecho de Ormuz pasan un ochenta por ciento menos de barcos que antes de la guerra, y por Bab el Mandeb, un veintitrés por ciento menos. La Guardia Revolucionaria iraní afirmó que dos petroleros chocaron con minas en rutas no autorizadas, pero una revisión de unos doscientos incidentes citada por Gulf News no encontró ningún caso de mina. Además, Estados Unidos anunció nuevas sanciones contra el comercio petrolero y petroquímico de Irán.",
+      "importa": "Por Ormuz pasaba alrededor de una quinta parte del petróleo que consume el mundo. Mientras siga casi cerrado, la presión sobre los precios de la energía, también en Europa, no desaparece.",
+      "contexto": "El nombre Bab el Mandeb suele traducirse del árabe como la puerta de las lágrimas o del lamento, por lo peligroso de su navegación. Ormuz y Bab el Mandeb son lo que los estrategas llaman cuellos de botella marítimos: pasos estrechos por donde circula una parte enorme del comercio mundial. En los años ochenta, durante la guerra entre Irán e Irak, la llamada guerra de los petroleros llevó a Estados Unidos a escoltar buques en el golfo Pérsico.",
+      "fuentes": [
+        {"n": "Gulf News", "u": "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"},
+        {"n": "Middle East Eye", "u": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-saudi-strikes-kill-seven-sanaa"},
+        {"n": "Iran International", "u": "https://www.iranintl.com/en/liveblog/202612126297"}
+      ],
+      "debate": [
+        {"who": "B", "text": "Los cuellos de botella son el mejor ejemplo de cómo la geografía se vuelve economía. Si un estrecho de pocas decenas de kilómetros se cierra, los barcos rodean, tardan más y pagan más seguro, y ese costo termina en el surtidor. Por eso, con sanciones nuevas y tráfico mínimo, el petróleo sigue siendo el termómetro de esta guerra."},
+        {"who": "A", "text": "Separemos hechos de versiones. Las muertes cerca de Saná las informa la agencia de los hutíes; las minas, la Guardia Revolucionaria. Ninguna de las dos cosas está confirmada de forma independiente. En una guerra, cada bando cuenta la historia que le conviene, y la de las minas le sirve a Irán para decir que hay rutas prohibidas."},
+        {"who": "B", "text": "Hay un movimiento diplomático que no conviene perder. El viernes, en Berlín, ocho cancilleres, entre ellos los de Italia, Arabia Saudita, Turquía y Pakistán, pidieron navegación libre en Ormuz y Bab el Mandeb. El canciller alemán dijo que buscarán canales con Irán. Es poco, pero es una mesa nueva, y la próxima reunión sería en Egipto."},
+        {"who": "A", "text": "La guerra de los petroleros de los ochenta recién se apagó con el alto el fuego entre Irán e Irak, en mil novecientos ochenta y ocho. Las guerras por el mar suelen durar más de lo que se piensa, porque cada parte cree que el otro se va a cansar primero."}
+      ]
+    },
+    {
+      "id": "onu-secretario-interino",
+      "cat": "Mundo",
+      "region": "Naciones Unidas",
+      "titulo": "La ONU se encamina a tener un secretario general interino por primera vez en sesenta y cinco años",
+      "resumen": "El Consejo de Seguridad no logró ponerse de acuerdo sobre quién reemplazará a António Guterres, cuyo mandato termina a fin de mes. En la última votación de sondeo, la undécima, ningún candidato reunió los nueve votos necesarios sin el veto de un miembro permanente. Según la prensa británica, el Reino Unido objeta a la candidata de Emiratos Árabes Unidos, Lana Nusseibeh, y Estados Unidos y Rusia, a la costarricense Rebeca Grynspan. Según diplomáticos citados por la agencia Associated Press, el Consejo acordó que una alta funcionaria asuma de forma interina: sería Catherine Pollard, de Guyana. El lunes el Consejo se reúne para formalizarlo, y la decisión final es de la Asamblea General.",
+      "importa": "Un interino no suele nombrar funcionarios ni lanzar iniciativas diplomáticas nuevas: la ONU entraría en pausa en plena guerra en Medio Oriente y en Ucrania.",
+      "contexto": "La Carta de las Naciones Unidas, en su artículo noventa y siete, dice que el secretario general es nombrado por la Asamblea General a recomendación del Consejo de Seguridad, donde los cinco miembros permanentes tienen veto. El antecedente que se cita es de mil novecientos sesenta y uno: el sueco Dag Hammarskjöld murió en un accidente aéreo en la actual Zambia, en plena crisis del Congo, y el birmano U Thant asumió como secretario general interino. Hammarskjöld dejó un diario íntimo, publicado después de su muerte con el título Marcas en el camino.",
+      "fuentes": [
+        {"n": "The Irish Times", "u": "https://www.irishtimes.com/world/us/2026/12/17/un-may-appoint-first-caretaker-secretary-general-in-65-years-as-security-council-remains-deadlocked/"},
+        {"n": "The New Arab", "u": "https://www.newarab.com/news/caretaker-lead-un-amid-deadlock-over-new-secretary-general"}
+      ],
+      "debate": [
+        {"who": "A", "text": "La figura de Hammarskjöld es fascinante. Fue el secretario general que más creyó en una ONU activa: en la crisis de Suez, en mil novecientos cincuenta y seis, puso en marcha junto al canadiense Lester Pearson las primeras fuerzas de paz modernas. Su libro, Marcas en el camino, es una reflexión muy honda sobre el poder y el deber."},
+        {"who": "B", "text": "El mecanismo explica el bloqueo. Para ser elegido hacen falta nueve votos de quince y ningún veto. Es como una elección donde cinco jugadores pueden decir que no a cualquiera. Cuando las potencias están enfrentadas, el candidato posible es el que nadie rechaza, y a veces ni ese aparece."},
+        {"who": "A", "text": "Hubo una campaña fuerte para que, por primera vez, una mujer condujera la organización, y para que esta vez le tocara a América Latina. Que, según la prensa, Washington y Moscú coincidan en vetar a una candidata latinoamericana dice mucho de este momento, aunque los vetos en estas votaciones no son públicos."},
+        {"who": "B", "text": "Ojo con la interpretación: un interino también puede ser una salida práctica, que da tiempo para negociar. El problema es la señal. Una organización que no logra elegir a su jefe difícilmente pueda mediar con autoridad en guerras ajenas."}
+      ]
+    },
+    {
+      "id": "trump-corea-tropas",
+      "cat": "Asia",
+      "region": "Corea del Sur y Estados Unidos",
+      "titulo": "Trump amenaza con retirar las tropas de Corea del Sur si no se resuelve la disputa comercial, y dice que podría reunirse con Kim Jong Un el año que viene",
+      "resumen": "En Mar-a-Lago, junto al presidente surcoreano Lee Jae Myung, Trump dijo el viernes que, si no hay acuerdo, Estados Unidos tendrá que irse. Mencionó un déficit comercial de noventa mil millones de dólares y cuarenta y cinco mil soldados; las cifras oficiales hablan de unos veintiocho mil quinientos soldados, y el censo estadounidense registra un déficit en bienes de casi ochenta y dos mil millones en los primeros diez meses del año. Seúl ofreció más inversión en semiconductores y más compras de petróleo y gas, pero no hubo acuerdo. Lee prometió llevar el gasto en defensa al tres coma cinco por ciento del producto bruto. Trump también dejó abierta una reunión con el líder norcoreano en dos mil veintisiete, sin fecha.",
+      "importa": "La presencia militar estadounidense, pilar de la seguridad en Asia desde hace setenta años, vuelve a usarse como moneda de cambio comercial. Europa mira con atención, porque recibe el mismo tipo de presión.",
+      "contexto": "Las tropas estadounidenses están en Corea del Sur desde la guerra de Corea, que terminó en mil novecientos cincuenta y tres con un armisticio, no con un tratado de paz: técnicamente, las dos Coreas siguen en guerra. Ese mismo año, Washington y Seúl firmaron su tratado de defensa mutua. No es la primera vez que un presidente estadounidense amenaza con irse: Jimmy Carter prometió en mil novecientos setenta y siete retirar las tropas de tierra, y terminó abandonando el plan.",
+      "fuentes": [
+        {"n": "Euronews", "u": "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs"}
+      ],
+      "debate": [
+        {"who": "B", "text": "Trump mezcla dos mesas que normalmente van separadas: comercio y seguridad. En negociación se llama vincular temas: usar la ventaja en un área para ganar en otra. Y hay una paradoja: según Seúl, buena parte del déficit creció por los chips que exporta a Estados Unidos, que alimentan su propio auge de la inteligencia artificial."},
+        {"who": "A", "text": "Hay un costado cultural. Cuando Lee dice que Corea se va a defender sola, toca una fibra de orgullo nacional: es un país que pasó de la pobreza de posguerra a potencia industrial en una generación. Para entender esa historia, recomiendo la película Oda a mi padre, que recorre décadas de Corea a través de una familia."},
+        {"who": "B", "text": "Separemos amenaza de decisión. No hay ninguna orden de retiro, y un alto funcionario surcoreano dijo que las palabras apuntaban al comercio, no a la política de seguridad. Lo concreto es que no hubo acuerdo, ni sobre comercio ni sobre el costo de las tropas, y que las conversaciones siguen."},
+        {"who": "A", "text": "Y sobre Kim: Trump se reunió tres veces con él en su primer mandato, sin lograr la desnuclearización. Una cuarta cumbre puede ser diplomacia real o escenografía. Habrá que ver qué hay sobre la mesa antes de entusiasmarse."}
+      ]
+    },
+    {
+      "id": "armas-israel-eisenkot",
+      "cat": "Medio Oriente",
+      "region": "Estados Unidos e Israel",
+      "titulo": "Washington avanza ventas de armas a Israel por unos seis mil millones de dólares sin pasar por el Congreso, a días de la primera reunión entre Trump y Eisenkot",
+      "resumen": "El Departamento de Estado notificó al Congreso trece ventas de armas a cuatro países por siete mil setecientos cincuenta millones de dólares. Para Israel, según la agencia France Presse, hay un paquete de dos mil ochocientos millones con cuarenta mil bombas pesadas y veinte mil cabezas antibúnker, otro de tres mil doscientos millones con Boeing para municiones guiadas, y misiles interceptores sin valor publicado. La senadora demócrata Jeanne Shaheen dijo que se esquivó la aprobación del Congreso y que entregar tantas bombas ofensivas es prematuro. El martes veintidós, Trump recibe en Mar-a-Lago al nuevo primer ministro israelí, Gadi Eisenkot. Según Gulf News, unos treinta y nueve palestinos murieron en Gaza desde que asumió el nuevo gobierno.",
+      "importa": "Es la primera señal concreta de cómo será la relación entre Trump y el gobierno que reemplazó a Netanyahu, y llega mientras la tregua en Gaza sigue siendo frágil.",
+      "contexto": "Desde la Ley de Control de Exportación de Armas, de mil novecientos setenta y seis, el Congreso estadounidense debe ser notificado de las grandes ventas de armas y puede intentar bloquearlas. La ley prevé una excepción por emergencia que ya usaron otros gobiernos: Mike Pompeo en dos mil diecinueve, para vender armas a Arabia Saudita y Emiratos, y Antony Blinken en dos mil veintitrés, para enviar munición de tanques a Israel. En este caso, las notas publicadas no explican qué mecanismo legal se usó.",
+      "fuentes": [
+        {"n": "Euronews", "u": "https://www.euronews.com/2026/12/19/trump-administration-advances-nearly-7-billion-in-arms-sales-to-israel"},
+        {"n": "Gulf News", "u": "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"}
+      ],
+      "debate": [
+        {"who": "B", "text": "Un detalle técnico: el Congreso no aprueba cada venta, la revisa. Puede votar una resolución para frenarla, pero necesita mayorías amplias que casi nunca reúne. Por eso, cuando se habla de saltear al Congreso, lo que se esquiva es el período de revisión y la presión política, no una votación formal."},
+        {"who": "A", "text": "Hay dos lecturas posibles. Una dice que las caras cambian más rápido que las políticas de fondo: el nuevo gobierno llegó con un perfil más moderado y aun así siguen las bombas y las colonias. La otra, que Eisenkot necesita mostrarse firme ante una derecha que esta noche se manifiesta contra él en Tel Aviv."},
+        {"who": "B", "text": "Las cifras no coinciden entre medios: algunos hablan de seis mil millones para Israel y otros de casi siete mil. La diferencia probablemente esté en los misiles interceptores, cuyo valor no se publicó. Conviene tomar los números como aproximados hasta ver los documentos oficiales."},
+        {"who": "A", "text": "El martes se juegan Irán, la tregua en Gaza y el plan de veinte puntos de Trump. Para entender cuánto pesa la memoria en este conflicto, recomiendo Vals con Bashir, de Ari Folman: una película animada sobre la guerra del Líbano de mil novecientos ochenta y dos y sobre lo que un soldado elige olvidar."}
+      ]
+    },
+    {
+      "id": "lampedusa-naufragio",
+      "cat": "Europa",
+      "region": "Italia",
+      "titulo": "Ya son diecinueve los muertos, nueve de ellos chicos, en el naufragio de un bote de migrantes contra las rocas de Lampedusa",
+      "resumen": "Un bote neumático que había salido el miércoles de Zuwara, en Libia, chocó contra las rocas de la costa sudeste de Lampedusa, en la zona de Cala Maluk. Este sábado, la guardia costera recuperó cuatro cuerpos más: el total llegó a diecinueve, entre ellos nueve chicos. Sobrevivieron treinta y dos personas, cuatro de ellas internadas. Según Euronews, a bordo iban cuarenta y nueve personas y hay tres desaparecidos, aunque esa cifra podría revisarse. Eran de Etiopía, Ghana, Nigeria, Sudán y Somalia. Meloni expresó sus condolencias y pidió actuar contra los traficantes; la Cruz Roja italiana habló de un costo intolerable.",
+      "importa": "Llega en un año en que la inmigración irregular hacia Europa bajó, pero las travesías por mar se volvieron más mortales: llega menos gente y, en proporción, muere más en el intento.",
+      "contexto": "Lampedusa está más cerca de África que de Sicilia: a unos ciento trece kilómetros de Túnez y a más de doscientos de la costa siciliana. El tres de octubre de dos mil trece, un naufragio frente a la isla dejó trescientos sesenta y ocho muertos y llevó a Italia a lanzar la operación de rescate Mare Nostrum, que duró un año. Desde entonces, la isla es símbolo de la frontera sur de Europa.",
+      "fuentes": [
+        {"n": "Gulf News", "u": "https://gulfnews.com/world/europe/death-toll-in-migrant-shipwreck-off-italy-rises-to-19-including-9-children-1.500789795"},
+        {"n": "Euronews", "u": "https://www.euronews.com/2026/12/19/death-toll-rises-to-19-after-migrant-boat-hits-rocks-off-italys-lampedusa-island"}
+      ],
+      "debate": [
+        {"who": "A", "text": "Lampedusa también es un nombre de la literatura italiana. Giuseppe Tomasi, el autor de El gatopardo, era príncipe de Lampedusa: su familia llevaba el título de la isla. Es curioso que la novela de la frase que todo cambie para que nada cambie lleve un nombre que hoy asociamos con una tragedia que se repite."},
+        {"who": "B", "text": "Hay un debate de política pública con evidencia mixta. Un argumento sostiene que más rescates incentivan más salidas; varios estudios no encontraron ese efecto y sí más muertes cuando los rescates bajan. Lo que sí se observa es que las rutas cambian según los controles: si se cierra un punto de partida, crece otro."},
+        {"who": "A", "text": "Con las cifras de hoy hay que ser cuidadosos: el número de personas a bordo todavía puede cambiar y no está claro cuántos siguen desaparecidos. Lo confirmado es que casi la mitad de los muertos eran chicos."},
+        {"who": "B", "text": "Y las dos miradas políticas en Italia: el ministro del Interior elogió el sistema de rescate, mientras organizaciones como Sea Watch critican la política migratoria del gobierno. Las dos lecturas van a estar en la discusión de las próximas semanas."}
+      ]
+    },
+    {
+      "id": "desempleo-argentina",
+      "cat": "Argentina",
+      "region": "Argentina",
+      "titulo": "El desempleo sube al ocho coma tres por ciento, el más alto desde dos mil veintiuno, y Milei prepara una cadena nacional para el martes",
+      "resumen": "Según el Instituto Nacional de Estadística y Censos, la desocupación llegó al ocho coma tres por ciento en el tercer trimestre, contra siete coma nueve en el segundo. Proyectado a todo el país, son alrededor de un millón ochocientos cuarenta mil desocupados, unos cuatrocientos diecisiete mil más que hace un año. Los ocupados cayeron en unos ciento treinta y ocho mil en un trimestre, y entre las mujeres jóvenes el desempleo llegó al diecisiete coma cinco por ciento. El dato se conoció el viernes y se suma a la recesión técnica confirmada esta semana. Milei anunció una cadena nacional de unos veinte minutos para el martes a las ocho y media de la noche, el mismo día en que Diputados buscaría aprobar el Presupuesto.",
+      "importa": "El empleo es donde la estabilización se siente en la vida diaria: la inflación baja, pero hay más gente buscando trabajo sin encontrarlo.",
+      "contexto": "La desocupación se mide con la Encuesta Permanente de Hogares, en treinta y una ciudades. Desocupado no es quien no trabaja, sino quien no trabaja y busca empleo de forma activa. El récord moderno fue en mayo de dos mil dos, tras la caída de la convertibilidad: veintiuno coma cinco por ciento.",
+      "fuentes": [
+        {"n": "Perfil", "u": "https://www.perfil.com/economia/la-desocupacion-subio-al-en-el-tercer-trimestre-de-2026-segun-el-indec-aZbyi8K2hOJ2"},
+        {"n": "Análisis Digital", "u": "https://www.analisisdigital.com.ar/economia/2026/12/18/la-desocupacion-aumento-al-83-en-el-tercer-trimestre-y-alcanzo-el-nivel-mas-alto-desde-2021"},
+        {"n": "El Destape", "u": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-sabado-19-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261219094113"}
+      ],
+      "debate": [
+        {"who": "B", "text": "Un matiz técnico: la tasa puede subir porque se pierde empleo o porque más gente sale a buscar trabajo. Un economista de la Fundación Libertad y Progreso dijo que esta vez pasaron las dos cosas. Y como los ocupados cayeron en más de cien mil en un trimestre, no es solo un efecto estadístico."},
+        {"who": "A", "text": "El dato de las mujeres jóvenes es el más fuerte: casi una de cada cinco busca trabajo y no lo encuentra. Detrás hay una generación que posterga su independencia. La literatura argentina retrató muchas veces esa angustia; pienso en Roberto Arlt, en cuyas novelas el trabajo, o su falta, marca el destino de los personajes."},
+        {"who": "B", "text": "Para ser justos con el gobierno: también hay inflación en baja y un respaldo financiero de Estados Unidos, y su apuesta es una recuperación en el cuarto trimestre. Algunos analistas la esperan; otros advierten que el empleo privado registrado viene cayendo hace muchos meses seguidos."},
+        {"who": "A", "text": "Por eso la cadena nacional del martes es interesante. Si habla de empleo, o si elige otros temas, va a decir mucho de la agenda del gobierno para el verano."}
+      ]
+    },
+    {
+      "id": "anthropic-frena-investigacion",
+      "cat": "Inteligencia artificial",
+      "region": "Estados Unidos",
+      "titulo": "Anthropic decide frenar a su propia inteligencia artificial: su próximo modelo Opus no ayudará a investigar cómo se entrenan los modelos de lenguaje",
+      "resumen": "En un comunicado publicado el viernes, Anthropic anunció que su próximo modelo Opus bloqueará la investigación sobre el preentrenamiento de grandes modelos de lenguaje: datos, arquitecturas, optimizadores y escalado. Cuando se bloquee una tarea, sus aplicaciones pasarán automáticamente a un modelo anterior, y el bloqueo será visible para el usuario. Además, la empresa demorará al menos seis semanas su próximo gran entrenamiento y prueba esperar catorce días antes de usar sus nuevos modelos en su propia investigación. El aprendizaje automático fuera de los modelos de lenguaje, como finanzas o sistemas de recomendación, no se toca. La propia empresa reconoce que la medida será impopular y que ya frustró a algunos clientes.",
+      "importa": "Es raro que una empresa limite a propósito lo que puede hacer su producto estrella. Abre el debate sobre si la industria puede regularse sola cuando la inteligencia artificial empieza a acelerar su propia investigación.",
+      "contexto": "Hay un antecedente famoso de autolimitación científica. En mil novecientos setenta y cinco, en la conferencia de Asilomar, en California, los biólogos que trabajaban con las primeras técnicas de ingeniería genética acordaron reglas de seguridad y limitaron ciertos experimentos antes de que existiera una ley. La idea de fondo de Anthropic es parecida: si una inteligencia artificial puede ayudar a crear a la siguiente, el ritmo del progreso podría volverse difícil de controlar.",
+      "fuentes": [
+        {"n": "Anthropic", "u": "https://www.anthropic.com/news/expanding-safeguards-ai-research"},
+        {"n": "Ground Truth", "u": "https://groundtruth.day/news/anthropic-expands-model-safeguards-for-ai-research.html"}
+      ],
+      "debate": [
+        {"who": "A", "text": "Asilomar es un buen espejo porque muestra las dos caras. Sirvió para ganar confianza pública, pero también se le criticó que dejara las decisiones en manos de los propios científicos. Acá pasa algo parecido: una empresa decide sola qué investigación es demasiado riesgosa."},
+        {"who": "B", "text": "En términos de negocio es una apuesta arriesgada. Sus competidores no tienen el mismo freno, y los clientes que hacen ese tipo de investigación pueden irse a otro proveedor. La empresa misma dice que los laboratorios estadounidenses rara vez están más de seis a doce meses adelante de los mejores modelos chinos. Por eso pide leyes con períodos de espera para todos."},
+        {"who": "A", "text": "Un dato para marcar: la empresa admite que en junio aplicó una medida que debilitó respuestas sin avisar a los usuarios, y dice que fue un error. Ahora promete bloqueos visibles. Esa autocrítica es un hecho; si los nuevos bloqueos funcionan bien o frenan trabajo legítimo, está por verse."},
+        {"who": "B", "text": "Para la mayoría de los usuarios, incluido quien trabaja en marketing, no cambia casi nada: el bloqueo apunta a una investigación muy específica. Lo que sí cambia es el clima. Si esta lógica se extiende al resto de la industria, el ritmo de lanzamientos podría desacelerarse, y eso también es información para planificar."}
+      ]
+    },
+    {
+      "id": "video-en-vivo-modelos-baratos",
+      "cat": "Inteligencia artificial",
+      "region": "Estados Unidos",
+      "titulo": "Hablarle a la inteligencia artificial mostrándole la cámara, y modelos cada vez más baratos: OpenAI lanza video en vivo y Google presenta Gemini Helium",
+      "resumen": "OpenAI lanzó GPT-Live uno punto dos, su primer modelo que escucha, habla y mira video al mismo tiempo: los usuarios pagos de ChatGPT pueden mostrarle lo que ven con la cámara o compartir la pantalla mientras conversan, y los gratuitos reciben una versión más liviana, sin video. El mismo día, Google lanzó Gemini Helium, un modelo rápido pensado para tareas cotidianas y agentes, que reemplaza a Gemini Hydrogen al mismo precio: un dólar y medio por millón de unidades de texto de entrada y siete dólares y medio por millón de salida. Según la evaluadora independiente Artificial Analysis, en su máximo nivel iguala en inteligencia a los mejores modelos por mucho menos costo por tarea, aunque en una de sus pruebas inventa respuestas con más frecuencia que su antecesor.",
+      "importa": "La competencia ya no es solo quién tiene el modelo más inteligente, sino quién lo ofrece más barato y más natural. Eso acelera la llegada de asistentes de voz a la atención al cliente y al marketing.",
+      "contexto": "En mil ochocientos sesenta y cinco, el economista inglés William Stanley Jevons observó, en su libro La cuestión del carbón, que las máquinas de vapor más eficientes no reducían el consumo de carbón sino que lo aumentaban, porque abarataban su uso. Es la llamada paradoja de Jevons, y hoy se cita mucho en inteligencia artificial: cuanto más barato es cada uso, más usos aparecen.",
+      "fuentes": [
+        {"n": "Android Authority", "u": "https://www.androidauthority.com/chatgpt-gpt-live-1-2-full-duplex-video-3748446/"},
+        {"n": "TestingCatalog", "u": "https://www.testingcatalog.com/openai-launches-gpt-live-1-2-with-full-duplex-video/"},
+        {"n": "The Decoder", "u": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/"},
+        {"n": "Android Authority", "u": "https://www.androidauthority.com/google-introduces-gemini-helium-3748410/"}
+      ],
+      "debate": [
+        {"who": "B", "text": "La paradoja de Jevons explica la estrategia de Google: bajar el costo por tarea para que las empresas usen inteligencia artificial en todo, no solo en lo importante. Para los modelos de negocio, el precio por millón de unidades de texto ya pesa tanto como los resultados en las pruebas."},
+        {"who": "A", "text": "Lo de OpenAI cambia la forma de interactuar: ya no se escribe ni se habla a ciegas, se muestra. Una de las pruebas más interesantes es con Be My Eyes, la aplicación para personas ciegas o con baja visión. Si funciona bien, puede ser una herramienta de accesibilidad enorme: el viejo sueño de una máquina que mira con nosotros."},
+        {"who": "B", "text": "Para marketing y creadores de contenido, un dato concreto: según OpenAI, HubSpot probó el modelo y resolvió setenta y nueve de ochenta pedidos hablados sobre su sistema de gestión de clientes. Es una cifra de la empresa, no independiente, pero anticipa asistentes de voz que operan herramientas de marketing y demostraciones de producto en vivo con la cámara."},
+        {"who": "A", "text": "Y una advertencia: el modelo barato de Google inventa más en ciertas pruebas, y OpenAI admite que el suyo puede no captar movimientos rápidos o leer mal textos chicos. Más barato y más fluido no siempre significa más confiable. En una marca, un error dicho con voz segura puede costar caro."}
+      ]
+    },
+    {
+      "id": "tormenta-diane-el-nino",
+      "cat": "Ciencia y clima",
+      "region": "Europa occidental y América del Sur",
+      "titulo": "La tormenta Diane golpea la costa atlántica de Europa con olas de hasta doce metros, mientras El Niño deja muertos en Perú",
+      "resumen": "La agencia meteorológica española emitió un aviso especial por la tormenta Diane, un sistema de baja presión inusualmente potente: se esperan olas de ocho a doce metros en las costas atlánticas y cantábricas, con alertas rojas en zonas de la península ibérica. Las regiones más expuestas son Galicia, la costa atlántica de Francia e Irlanda; el Reino Unido y Alemania se salvarían de lo peor. Del otro lado del Atlántico, las lluvias asociadas a El Niño provocaron un deslave en la región peruana de Huancavelica que dejó veintiún muertos y trece desaparecidos, y en Paraguay decenas de miles de personas tuvieron que dejar sus casas.",
+      "importa": "Más allá de las causas de cada evento, muestran cuánto depende la seguridad de la gente de los sistemas de alerta temprana, a ambos lados del océano.",
+      "contexto": "El nombre El Niño viene de los pescadores peruanos del siglo diecinueve, que llamaban así a una corriente cálida que aparecía cerca de Navidad, en referencia al niño Jesús. Hoy se sabe que es parte de un ciclo del océano Pacífico que cambia las lluvias en medio mundo. En Europa, desde hace algunos años los servicios meteorológicos de varios países les ponen nombre a las tormentas, como Diane, para que el público preste más atención a las alertas.",
+      "fuentes": [
+        {"n": "Euronews", "u": "https://www.euronews.com/2026/12/19/storm-diane-batters-western-europe-as-spain-braces-for-12-metre-waves"},
+        {"n": "The Rio Times", "u": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-december-19-2026/"},
+        {"n": "The Early Bulletin", "u": "https://earlybulletin.com/"}
+      ],
+      "debate": [
+        {"who": "A", "text": "Me encanta que un fenómeno global lleve un nombre nacido de la cultura popular y religiosa de unos pescadores. Y es oportuno: estamos a días de Navidad. La ciencia muchas veces empezó escuchando a quienes vivían del mar."},
+        {"who": "B", "text": "En economía, El Niño se sigue muy de cerca: afecta cosechas, la pesca de anchoveta en Perú, la energía hidroeléctrica y los precios de los alimentos. Un año de El Niño fuerte puede restarle crecimiento a varios países de la región."},
+        {"who": "A", "text": "Para separar hechos de interpretaciones: una tormenta fuerte o un El Niño intenso no prueban por sí solos el cambio climático. Lo que estudian los científicos es si estos eventos se vuelven más frecuentes o más intensos, y eso se analiza con series largas, no con un fin de semana."},
+        {"who": "B", "text": "Lo práctico para quien vive en Europa: si hay viajes previstos a Galicia, Portugal o la costa atlántica francesa, conviene revisar alertas y vuelos este fin de semana."}
+      ]
+    }
+  ],
+  "breves": [
+    {"titulo": "Filipinas destituye a su vicepresidenta", "texto": "El Senado condenó el jueves a Sara Duterte por enriquecimiento inexplicable, con quince votos contra cuatro: queda destituida e inhabilitada para cargos públicos. Ahora el presidente Marcos debe proponer un reemplazo.", "fuente": {"n": "Philippine Daily Inquirer", "u": "https://newsinfo.inquirer.net/2359712/sara-duterte-convicted-ousted-barred-from-govt-posts"}},
+    {"titulo": "Lupa sobre las contrataciones masivas en inteligencia artificial", "texto": "Los reguladores de la competencia de Estados Unidos dijeron que los acuerdos en que una gran empresa licencia la tecnología de una empresa emergente y contrata a su equipo clave deberán notificarse como fusiones cuando superen unos ciento treinta y cuatro millones de dólares.", "fuente": {"n": "PPC Land", "u": "https://ppc.land/hire-the-team-license-the-tech-ftc-and-doj-want-a-merger-filing/"}},
+    {"titulo": "Un banquero al frente de la economía de Brasil", "texto": "Luiz Carlos Trabuco dejó la presidencia del consejo de Bradesco para asumir como ministro de Hacienda de Lula desde enero.", "fuente": {"n": "The Rio Times", "u": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-december-19-2026/"}},
+    {"titulo": "Cuatro futuros para la Unión Europea", "texto": "Un informe de prospectiva del Parlamento Europeo imagina la Unión en dos mil cuarenta, desde un bloque de treinta y seis miembros con Ucrania y el Reino Unido hasta uno más débil y fragmentado. Es un ejercicio de escenarios, no una predicción.", "fuente": {"n": "Euronews", "u": "https://www.euronews.com/2026/12/19/the-eu-as-we-know-it-gone-by-2040-a-plausible-scenario-says-parliament-report"}}
+  ],
+  "cierre": [
+    {"who": "A", "text": "Para esta noche, una recomendación que conecta con Lampedusa: Fuocoammare, el documental de Gianfranco Rosi que ganó el Oso de Oro en Berlín en dos mil dieciséis. Alterna la vida cotidiana de un chico de la isla con el trabajo de un médico que atiende a los que llegan por mar, y ayuda a mirar esa frontera más allá de los titulares."},
+    {"who": "B", "text": "Eso es todo por esta tarde. Mañana temprano, nueva edición. Buenas noches."}
+  ]
+}
