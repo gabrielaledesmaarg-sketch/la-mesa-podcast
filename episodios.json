@@ -1,5 +1,15 @@
 [
  {
+  "id": "2026-12-19-tarde",
+  "titulo": "Sábado 19 de diciembre · tarde",
+  "descripcion": "Drones contra barcos frente a Rumania, la ONU camino a su primer jefe interino en sesenta y cinco años, Trump pone precio a sus tropas en Corea y Anthropic frena a su propia inteligencia artificial · Drones atacan tres barcos mercantes frente a la costa de Rumania, país de la Alianza Atlántica, y un capitán sigue desaparecido · Actualización: bombardeos saudíes cerca de Saná, el tráfico por Ormuz sigue ochenta por ciento abajo e Irán dice que dos petroleros chocaron con minas · La ONU se encamina a tener un secretario general interino por primera vez en sesenta y cinco años · Trump amenaza con retirar las tropas de Corea del Sur si no se resuelve la disputa comercial, y dice que podría reunirse con Kim Jong Un el año que viene · Washington avanza ventas de armas a Israel por unos seis mil millones de dólares sin pasar por el Congreso, a días de la primera reunión entre Trump y Eisenkot · Ya son diecinueve los muertos, nueve de ellos chicos, en el naufragio de un bote de migrantes contra las rocas de Lampedusa · El desempleo sube al ocho coma tres por ciento, el más alto desde dos mil veintiuno, y Milei prepara una cadena nacional para el martes · Anthropic decide frenar a su propia inteligencia artificial: su próximo modelo Opus no ayudará a investigar cómo se entrenan los modelos de lenguaje · Hablarle a la inteligencia artificial mostrándole la cámara, y modelos cada vez más baratos: OpenAI lanza video en vivo y Google presenta Gemini Helium · La tormenta Diane golpea la costa atlántica de Europa con olas de hasta doce metros, mientras El Niño deja muertos en Perú",
+  "url": "https://gabrielaledesmaarg-sketch.github.io/la-mesa-podcast/audio/la-mesa-2026-12-19-tarde.mp3",
+  "bytes": 12956150,
+  "segundos": 1619,
+  "pubDate": "Sat, 19 Dec 2026 18:35:00 +0100",
+  "orden": "2026-12-19 18:35"
+ },
+ {
   "id": "2026-12-19",
   "titulo": "Sábado 19 de diciembre · mañana",
   "descripcion": "Los hutíes llevan la guerra a la red eléctrica saudí mientras Irán dice que no hay negociación seria, Ucrania se acerca a abrir todos sus capítulos con la Unión Europea, Italia entra en la recta final del presupuesto y la inteligencia artificial empieza a cobrar comisiones por comprar · Los hutíes dicen haber atacado refinerías y centrales eléctricas en Arabia Saudita; Riad confirma solo un golpe a una estación eléctrica en Jazán · Actualización: Hungría levanta su veto y Ucrania y Moldavia quedan a un paso de abrir todos sus capítulos de negociación con la Unión Europea · Italia entra en la recta final del presupuesto: hoy termina la comisión, el lunes el gobierno pide la confianza y el martes vota la Cámara · Italia completa su plan de recuperación pospandemia y cobrará la última cuota, mientras Bruselas congela parte del pago final a España · El gobierno de Eisenkot aprueba más de tres mil viviendas en colonias de Cisjordania, la primera gran expansión desde que asumió · La fiebre de los chips de memoria: Micron factura un récord por la inteligencia artificial, pero sus acciones caen, y Huawei quiere duplicar sus envíos · El Presupuesto dos mil veintisiete vuelve a Diputados para la sanción final, con más fondos para las universidades y el acuerdo con Estados Unidos postergado hasta febrero · Los agentes de inteligencia artificial empiezan a comprar por nosotros: Stripe prueba comisiones para ellos y Google lleva el pago directo a los anuncios de YouTube · La empresa de Mira Murati abre al público una inteligencia artificial que conversa en tiempo real, escucha, mira video y decide cuándo interrumpir · Un estudio estima que cerca de un millón ochocientas mil personas estuvieron expuestas a químicos eternos ligados a las bases estadounidenses en Okinawa",
@@ -188,15 +198,5 @@
   "segundos": 1440,
   "pubDate": "Thu, 10 Dec 2026 07:00:00 +0100",
   "orden": "2026-12-10 07:00"
- },
- {
-  "id": "2026-12-09-tarde",
-  "titulo": "Miércoles 9 de diciembre · tarde",
-  "descripcion": "Irak se ofrece como puente para terminar la guerra con Irán, el mundo espera la suba de tasas de la Reserva Federal, Europa se arma contra la dependencia de China y Microsoft pide leyes de seguridad para la inteligencia artificial · Actualización: Irak propone una ronda de cancilleres de la región para mediar entre Irán y Estados Unidos · Actualización: Canadá ya subió sus tasas y Wall Street espera la decisión de la Reserva Federal · Rusia bombardea una acería en Zaporiyia y la región de Kiev, mientras Estados Unidos busca un gran canje de prisioneros antes de Navidad · Actualización: la Unión Europea presentó DiversifyEU, su caja de herramientas para no depender de un solo proveedor · Microsoft advierte que vivimos con tiempo prestado y pide pruebas de seguridad obligatorias para la inteligencia artificial más avanzada · Pakistán y Afganistán se cruzan ataques después del atentado contra una gran mina de cobre y oro · Milei promulga esta tarde la nueva carta orgánica del Banco Central, que le prohíbe financiar al Tesoro · Google lanza Nano Banana 3, su modelo de imágenes que edita por capas, y Canva presenta su propio agente de diseño · Un estudiante usa inteligencia artificial para encontrar un posible planeta enano más allá de Neptuno · La Biblioteca del Congreso suma veinticinco películas a su registro de cine para preservar, desde mil novecientos seis hasta Los Vengadores",
-  "url": "https://gabrielaledesmaarg-sketch.github.io/la-mesa-podcast/audio/la-mesa-2026-12-09-tarde.mp3",
-  "bytes": 13069208,
-  "segundos": 1633,
-  "pubDate": "Wed, 09 Dec 2026 18:35:00 +0100",
-  "orden": "2026-12-09 18:35"
  }
 ]
