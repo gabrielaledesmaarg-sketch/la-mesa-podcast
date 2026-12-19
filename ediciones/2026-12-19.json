@@ -1,0 +1,444 @@
+{
+  "fecha": "2026-12-19",
+  "hora": "07:20",
+  "turno": "mañana",
+  "hosts": {
+    "A": "Martina",
+    "B": "Tomás"
+  },
+  "titular": "Los hutíes llevan la guerra a la red eléctrica saudí mientras Irán dice que no hay negociación seria, Ucrania se acerca a abrir todos sus capítulos con la Unión Europea, Italia entra en la recta final del presupuesto y la inteligencia artificial empieza a cobrar comisiones por comprar",
+  "intro": [
+    {
+      "who": "A",
+      "text": "Buen día. Es sábado diecinueve de diciembre y esto es La Mesa. Soy Martina."
+    },
+    {
+      "who": "B",
+      "text": "Y yo Tomás. Hoy: los hutíes atacan instalaciones de energía en Arabia Saudita, Ucrania y Moldavia a un paso de abrir todos sus capítulos con Europa, el calendario final del presupuesto italiano, la fiebre de los chips de memoria y cómo los agentes de inteligencia artificial empiezan a comprar por nosotros."
+    }
+  ],
+  "notas": [
+    {
+      "id": "hutis-arabia-saudita-energia",
+      "cat": "Medio Oriente",
+      "region": "Arabia Saudita, Yemen e Irán",
+      "titulo": "Los hutíes dicen haber atacado refinerías y centrales eléctricas en Arabia Saudita; Riad confirma solo un golpe a una estación eléctrica en Jazán",
+      "resumen": "El vocero militar de los hutíes, Yahya Saree, aseguró el viernes que atacaron una refinería y una central eléctrica en Riad, otra refinería y otra central en Jazán, y una planta de gas en el este del país. La coalición que encabeza Arabia Saudita confirmó solo el ataque a una estación de distribución eléctrica en Jazán, el segundo en esa zona en tres días. El Ministerio de Energía saudí dijo que el impacto fue muy limitado y que hubo un pequeño incendio ya controlado. Riad no informó daños en refinerías ni en la planta de gas. En paralelo, el canciller iraní, Abbas Araghchi, dijo que hay mensajes con Estados Unidos pero no una negociación seria, mientras el primer ministro de Catar insiste en que su mediación sigue en marcha.",
+      "importa": "La guerra con Irán se extiende a la infraestructura energética del mayor exportador de petróleo del mundo, justo cuando el estrecho de Ormuz ya está bajo presión. Cada ataque, aunque tenga poco daño, mantiene alto el precio del riesgo.",
+      "contexto": "Los hutíes, cuyo nombre oficial es Ansar Allah, controlan la capital de Yemen, Saná, desde dos mil catorce. En marzo de dos mil quince Arabia Saudita armó una coalición para combatirlos y la guerra se volvió una de las peores crisis humanitarias del mundo. En septiembre de dos mil diecinueve, un ataque reivindicado por los hutíes contra las plantas de Abqaiq y Khurais llegó a frenar por unos días cerca de la mitad de la producción saudí. Desde entonces se sabe que la red energética del Golfo es tan valiosa como vulnerable.",
+      "fuentes": [
+        {
+          "n": "OilPrice",
+          "u": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html"
+        },
+        {
+          "n": "Arab News",
+          "u": "https://www.arabnews.com/saudi-arabia/houthis-attack-second-power-facility-in-space-of-3-days-in-saudi-arabias-jazan-region-3017017"
+        },
+        {
+          "n": "The National",
+          "u": "https://www.thenationalnews.com/news/mena/2026/12/18/qatari-pm-says-mediation-efforts-between-us-and-iran-continuing/"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Hay que separar con cuidado lo que se dice de lo que se confirma. Los hutíes hablan de refinerías y daños importantes. Arabia Saudita reconoce una estación eléctrica y un incendio pequeño. Las dos partes tienen motivos para exagerar o minimizar, así que lo prudente es quedarse con lo confirmado."
+        },
+        {
+          "who": "B",
+          "text": "Para los mercados, lo que pesa es la señal más que el daño. El petróleo se movió poco el viernes, lo que sugiere que los inversores ya descuentan estos golpes. Pero si una refinería grande queda fuera de servicio, el precio puede saltar en horas. Es una prima de riesgo que nunca termina de bajar."
+        },
+        {
+          "who": "A",
+          "text": "Y en la diplomacia, Irán endurece el tono: Araghchi dice que no hay negociación seria y que puede subir sus condiciones si el bloqueo estadounidense aprieta más. Catar, que también fue atacado en esta guerra, sigue de mediador. Es la paradoja de los pequeños Estados del Golfo: víctimas y puente al mismo tiempo."
+        },
+        {
+          "who": "B",
+          "text": "Un detalle económico: cada ataque encarece el seguro de los barcos y de las plantas. Eso no sale en los titulares, pero termina en el precio de la nafta y del gas en Europa. Por eso conviene mirar el costo de los seguros marítimos tanto como el precio del barril."
+        }
+      ]
+    },
+    {
+      "id": "ucrania-moldavia-capitulos-ue",
+      "cat": "Europa",
+      "region": "Unión Europea, Ucrania y Moldavia",
+      "titulo": "Actualización: Hungría levanta su veto y Ucrania y Moldavia quedan a un paso de abrir todos sus capítulos de negociación con la Unión Europea",
+      "resumen": "El primer ministro húngaro, Péter Magyar, retiró su veto en la cumbre europea del miércoles, después de un acuerdo con Kiev sobre los derechos de la minoría húngara en Ucrania. Los líderes pidieron abrir antes de fin de año los dos bloques de negociación que faltan: agenda verde y agricultura. El de agricultura generaba reservas en varios países, que se calmaron con medidas de transición y salvaguardas contra una avalancha de importaciones. La apertura formal se espera en los próximos días; las fuentes difieren sobre la fecha exacta. En cambio, la decisión sobre cuánto dinero recibirá Ucrania en dos mil veintisiete, que pide hasta noventa mil millones de euros, se postergó a fines de enero.",
+      "importa": "Ucrania tendría abiertos todos los frentes de su camino hacia la Unión Europea, algo impensable hace un año. Pero el dinero para sostenerse en dos mil veintisiete sigue sin definirse.",
+      "contexto": "Desde dos mil veinte, la Unión Europea agrupa los capítulos de negociación en seis grandes bloques, y cada paso exige la unanimidad de los veintisiete. Ucrania es candidata desde junio de dos mil veintidós, pocos meses después de la invasión rusa. La agricultura es el tema más delicado: Ucrania tiene algunas de las tierras negras más fértiles del mundo, el famoso chernozem, y la política agrícola común se lleva una parte enorme del presupuesto europeo. El antecedente de una gran ampliación es dos mil cuatro, cuando entraron diez países de una sola vez.",
+      "fuentes": [
+        {
+          "n": "Euronews",
+          "u": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters"
+        },
+        {
+          "n": "Euronews",
+          "u": "https://www.euronews.com/2026/12/18/diplomatic-make-ups-and-political-break-ups-2026-thats-a-wrap"
+        },
+        {
+          "n": "European Pravda",
+          "u": "https://www.eurointegration.com.ua/eng/news/2026/12/14/7252105/"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "Abrir capítulos no es cerrarlos. Polonia o Croacia tardaron años desde la apertura hasta la entrada. Y el bloque agrícola es donde chocan intereses muy concretos: los productores de granos de Polonia, Francia o Hungría temen competir con un gigante agrícola. Las salvaguardas son la forma de comprar tiempo."
+        },
+        {
+          "who": "A",
+          "text": "Lo interesante es cómo se destrabó: con un acuerdo sobre minorías. Es una vieja historia europea. Las fronteras de Europa central se movieron tantas veces en el siglo veinte que hay húngaros en Ucrania, Rumania y Eslovaquia. Los derechos lingüísticos siguen siendo moneda de negociación."
+        },
+        {
+          "who": "B",
+          "text": "El problema urgente es otro: el dinero. Ucrania pide hasta noventa mil millones de euros para dos mil veintisiete y la decisión pasó a enero. Sin financiamiento previsible, el Estado ucraniano tiene que planificar con incertidumbre en plena guerra. La adhesión es el horizonte; el presupuesto es la supervivencia."
+        },
+        {
+          "who": "A",
+          "text": "Y hay un dato político: Moldavia avanza atada a Ucrania. Para un país pequeño, con la región separatista de Transnistria en su territorio, ir de la mano de Kiev es a la vez una ventaja y un riesgo. Si Ucrania se frena, Moldavia también."
+        }
+      ]
+    },
+    {
+      "id": "manovra-2027-calendario",
+      "cat": "Europa",
+      "region": "Italia",
+      "titulo": "Italia entra en la recta final del presupuesto: hoy termina la comisión, el lunes el gobierno pide la confianza y el martes vota la Cámara",
+      "resumen": "La comisión de Presupuesto de la Cámara de Diputados debe terminar su trabajo esta mañana. El domingo empieza el debate en el recinto, el lunes a la noche se vota la cuestión de confianza y el martes llega la votación final. Después pasa al Senado, que lo aprobaría sin cambios entre el veintisiete y el veintinueve de diciembre. Entre los últimos agregados figuran un descuento fiscal del treinta por ciento ligado a la primera contratación por tiempo indeterminado de menores de treinta años y diez mil soldados para el operativo Calles Seguras en dos mil veintisiete. La oposición se queja de que el Parlamento casi no puede discutir el texto.",
+      "importa": "Si el presupuesto no se aprueba y publica antes del treinta y uno de diciembre, Italia entra en ejercicio provisorio, con gastos limitados. El calendario apretado concentra el debate en el gobierno y reduce el margen del Parlamento.",
+      "contexto": "La Constitución italiana, en su artículo ochenta y uno, establece que el Parlamento aprueba cada año el presupuesto, y que el ejercicio provisorio no puede durar más de cuatro meses. Italia tiene un bicameralismo perfecto: las dos cámaras deben aprobar exactamente el mismo texto. Por eso, en la práctica, una cámara hace los cambios y la otra solo ratifica. La cuestión de confianza, que corta las enmiendas y ata el voto a la supervivencia del gobierno, se volvió una herramienta habitual para cerrar presupuestos a tiempo.",
+      "fuentes": [
+        {
+          "n": "Sky TG24",
+          "u": "https://tg24.sky.it/politica/2026/12/17/manovra-2027-legge-bilancio-calendario"
+        },
+        {
+          "n": "Velvet Mag",
+          "u": "https://www.velvetmag.it/2026/12/17/legge-bilancio-2027-calendario-camera/"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "El incentivo para contratar jóvenes por tiempo indeterminado apunta a un problema real: Italia tiene mucho empleo precario entre los menores de treinta. Pero la evidencia de este tipo de descuentos es mixta. A veces generan empleo nuevo y a veces solo premian contrataciones que igual se iban a hacer."
+        },
+        {
+          "who": "A",
+          "text": "La crítica de la oposición tiene historia. Cada diciembre se repite la escena: el texto llega tarde, se blinda con la confianza y la segunda cámara casi no lo toca. Gobiernos de distinto signo lo hicieron. Es un síntoma de que el bicameralismo perfecto, pensado como garantía, hoy funciona más bien como trámite."
+        },
+        {
+          "who": "B",
+          "text": "Para el bolsillo, lo que importa está en el detalle: alivios fiscales, licencias parentales, la tasa a los grandes patrimonios que se van del país. Muchas de esas medidas recién se aplicarán con decretos durante el año. Conviene esperar el texto final antes de sacar cuentas."
+        }
+      ]
+    },
+    {
+      "id": "fondos-recuperacion-italia-espana",
+      "cat": "Economía",
+      "region": "Unión Europea, Italia y España",
+      "titulo": "Italia completa su plan de recuperación pospandemia y cobrará la última cuota, mientras Bruselas congela parte del pago final a España",
+      "resumen": "La Comisión Europea aprobó la última cuota del plan de recuperación italiano, de veintiocho mil cuatrocientos millones de euros, con lo que Italia recibe el cien por ciento de sus ciento noventa y cuatro mil cuatrocientos millones. El gobierno espera cobrarla antes de fin de año. En cambio, a España la Comisión le retuvo mil quinientos cincuenta y cinco millones de su pago final por siete compromisos incumplidos. Entre ellos, una ley de lobbies que el Congreso rechazó en septiembre. Madrid tiene dos meses para presentar pruebas.",
+      "importa": "Italia fue el mayor beneficiario del fondo europeo y llega al final con todas las metas cumplidas según Bruselas. El contraste con España muestra que el dinero estaba atado a reformas concretas, no solo a obras.",
+      "contexto": "El fondo Próxima Generación Unión Europea se acordó en julio de dos mil veinte, en plena pandemia. Por primera vez, la Unión Europea emitió deuda común a gran escala para repartir subsidios y préstamos. Algunos lo llamaron el momento Hamilton de Europa, por Alexander Hamilton, que en mil setecientos noventa hizo que el gobierno federal de Estados Unidos asumiera las deudas de los estados. La pregunta abierta es si fue una excepción o el comienzo de un presupuesto europeo más federal.",
+      "fuentes": [
+        {
+          "n": "Brussels Times",
+          "u": "https://www.brusselstimes.com/2430098/italy-completes-e194b-post-pandemic-recovery-plan-achieving-all-eu-targets"
+        },
+        {
+          "n": "Il Sole 24 Ore",
+          "u": "https://en.ilsole24ore.com/art/green-light-given-following-a-positive-assessment-of-the-final-instalment-of-the-italian-nrrp-AJs463WC"
+        },
+        {
+          "n": "Brussels Signal",
+          "u": "https://brusselssignal.eu/2026/12/brussels-freezes-part-of-spains-final-recovery-payment-over-unmet-reform-pledges/"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "Cumplir metas en el papel no es lo mismo que cambiar la economía. Italia muestra juicios civiles mucho más cortos que en dos mil diecinueve y pagos públicos más rápidos. Son datos importantes. Pero el gran examen viene ahora: ver si el crecimiento sigue cuando se corta el dinero europeo."
+        },
+        {
+          "who": "A",
+          "text": "Hay una ironía histórica. Italia arrastró durante décadas la fama de no saber gastar los fondos europeos. Que termine el plan más grande con todas las metas aprobadas cambia ese relato, aunque las cifras exactas de objetivos varían según la fuente. Habrá que mirar la evaluación independiente, no solo la oficial."
+        },
+        {
+          "who": "B",
+          "text": "Lo de España enseña cómo funciona el mecanismo: si una reforma prometida no pasa por el Parlamento, Bruselas descuenta dinero. Es una forma de condicionalidad que antes se asociaba al Fondo Monetario. Aplicada entre socios europeos, genera tensiones políticas, pero también disciplina."
+        }
+      ]
+    },
+    {
+      "id": "cisjordania-colonias-eisenkot",
+      "cat": "Medio Oriente",
+      "region": "Israel y Cisjordania",
+      "titulo": "El gobierno de Eisenkot aprueba más de tres mil viviendas en colonias de Cisjordania, la primera gran expansión desde que asumió",
+      "resumen": "El órgano de planificación del Ministerio de Defensa israelí dio la aprobación final a novecientas treinta y ocho viviendas y avanzó otras dos mil noventa en una etapa previa: en total, tres mil veintiocho. Incluyen ampliaciones en Efrat, Har Gilo y Talmón, con un nuevo barrio cerca de Ramala. El ministro de Defensa, Avigdor Lieberman, dijo que el gobierno está comprometido con fortalecer los asentamientos. La organización israelí Paz Ahora advirtió que, sin intervención política, la expansión sigue en piloto automático. Es la primera decisión de este tipo desde que el nuevo gobierno juró el diez de diciembre.",
+      "importa": "El gobierno de Eisenkot había suavizado el tono con Europa y los vecinos árabes. Esta decisión muestra que, en los hechos, la política de colonias sigue su curso.",
+      "contexto": "Israel ocupa Cisjordania desde la guerra de los Seis Días, en mil novecientos sesenta y siete. Los acuerdos de Oslo, de mediados de los noventa, la dividieron en zonas con distinto grado de control palestino, y la mayoría de las colonias está en la llamada zona C. La mayor parte de la comunidad internacional considera ilegales los asentamientos según la Cuarta Convención de Ginebra, algo que Israel discute. En julio de dos mil veinticuatro, la Corte Internacional de Justicia opinó que la ocupación es contraria al derecho internacional.",
+      "fuentes": [
+        {
+          "n": "The Times of Israel",
+          "u": "https://www.timesofisrael.com/israel-greenlights-new-settlement-construction-for-first-time-under-eisenkot-government/"
+        },
+        {
+          "n": "Legit",
+          "u": "https://www.legit.ng/world/1747144-israel-approves-3028-settler-homes-legalises-west-bank-outposts/"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Hay un desfase entre discurso y práctica. El canciller Lapid habló de la tragedia humana en Gaza y hubo gestos hacia Jordania y Europa. Pero el mismo gobierno dice que no aceptará un Estado palestino y ahora aprueba viviendas. Para los palestinos, lo que cuenta es el mapa, no el tono."
+        },
+        {
+          "who": "B",
+          "text": "También hay una explicación institucional: el sistema de planificación se volvió casi automático con los cambios del gobierno anterior, que hizo que el órgano se reuniera mucho más seguido. Desarmar esa maquinaria tiene costo político dentro de una coalición amplia. No intervenir también es una decisión."
+        },
+        {
+          "who": "A",
+          "text": "Las fuentes difieren en algunos detalles: un medio habla de tres puestos de avanzada legalizados y otro de colonias nuevas creadas por el gobierno anterior. Lo confirmado es la cifra total. Y Europa, que buscaba un nuevo comienzo con este gobierno, tendrá que decidir si reacciona o mira para otro lado."
+        }
+      ]
+    },
+    {
+      "id": "chips-memoria-micron-huawei",
+      "cat": "Tecnología",
+      "region": "Estados Unidos y China",
+      "titulo": "La fiebre de los chips de memoria: Micron factura un récord por la inteligencia artificial, pero sus acciones caen, y Huawei quiere duplicar sus envíos",
+      "resumen": "Micron, el mayor fabricante estadounidense de memorias, informó ingresos trimestrales récord de sesenta y tres mil seiscientos millones de dólares, por encima de lo que había anticipado, y prevé unos sesenta y ocho mil millones para el próximo trimestre. Aun así, sus acciones y las de otras fabricantes de memoria cayeron el viernes antes de la apertura, porque la sorpresa fue la más chica en siete trimestres. En China, según Reuters, Huawei les dijo a sus proveedores que quiere enviar más de dos millones de chips de inteligencia artificial en dos mil veintisiete, el doble que este año. Huawei todavía no puede reemplazar los chips más avanzados de Nvidia.",
+      "importa": "La memoria es el cuello de botella de los centros de datos de inteligencia artificial. Lo que pasa con Micron y Huawei dice mucho sobre cuánto dura el auge y quién gana la carrera tecnológica entre Estados Unidos y China.",
+      "contexto": "En la fiebre del oro de California, en mil ochocientos cuarenta y ocho, uno de los que más ganó fue Samuel Brannan, que vendía picos y palas a los buscadores. En la inteligencia artificial, los fabricantes de chips cumplen ese papel. La memoria de alto ancho de banda apila chips uno encima del otro, pegados al procesador, para que los datos viajen más rápido. Y el negocio de las memorias es históricamente cíclico: años de escasez y precios altos suelen terminar en exceso de oferta.",
+      "fuentes": [
+        {
+          "n": "Stock Titan",
+          "u": "https://stocktitan.net/articles/stock-market-today-live-december-18-2026"
+        },
+        {
+          "n": "Vectorwire",
+          "u": "https://vectorwire.ai/article/huawei-technologies-aims-to-double-ai-chip-shipments-past-2m-in-2027-people-fami-597b6d"
+        },
+        {
+          "n": "The Rio Times",
+          "u": "https://www.riotimesonline.com/oil-markets-latam-friday-december-18-2026/"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "Es una lección de mercado: no alcanza con ganar mucho, hay que ganar más de lo esperado. Las acciones ya tenían incorporado un récord. Cuando la sorpresa se achica, los inversores leen que el ciclo puede estar cerca del techo. En las memorias, ese miedo tiene fundamento histórico."
+        },
+        {
+          "who": "A",
+          "text": "Lo de Huawei hay que tomarlo con cuidado: es una meta comunicada a proveedores, no un pronóstico de entregas, y viene de fuentes anónimas. Pero muestra que las restricciones de Estados Unidos empujaron a China a fabricar en casa. Es la vieja paradoja de los embargos: a veces aceleran lo que querían frenar."
+        },
+        {
+          "who": "B",
+          "text": "Hay otro dato interesante: grandes empresas chinas buscan reducir compromisos de compra de memoria por las restricciones a la exportación. Si la demanda china se enfría y la estadounidense se modera, los precios podrían bajar en dos mil veintisiete. Para los consumidores, buena noticia; para los fabricantes, señal de alerta."
+        }
+      ]
+    },
+    {
+      "id": "presupuesto-2027-diputados",
+      "cat": "Argentina",
+      "region": "Argentina",
+      "titulo": "El Presupuesto dos mil veintisiete vuelve a Diputados para la sanción final, con más fondos para las universidades y el acuerdo con Estados Unidos postergado hasta febrero",
+      "resumen": "Tras la aprobación con cambios en el Senado, el Presupuesto dos mil veintisiete y el llamado Súper RIGI vuelven a Diputados, que buscaría darles sanción definitiva el martes veintidós. El texto prevé un crecimiento de cuatro por ciento, una inflación promedio de veintiún por ciento, un dólar cercano a mil ochocientos veintisiete pesos y un superávit fiscal de cero coma veinticinco por ciento del producto. El acuerdo del Senado fijó para las universidades nueve coma tres billones de pesos, más beneficios indirectos. El tratado comercial con Estados Unidos pasó a las sesiones extraordinarias de febrero porque el Gobierno no tiene los votos. Todo esto ocurre con la economía en recesión técnica.",
+      "importa": "Sería el segundo presupuesto aprobado bajo Milei y le da al Gobierno reglas claras para el año electoral. La fecha del martes es una previsión, no una sesión confirmada.",
+      "contexto": "La Constitución argentina le da al Congreso la facultad de fijar cada año el presupuesto, en su artículo setenta y cinco. Cuando la cámara revisora modifica un proyecto, vuelve a la de origen, que puede aceptar los cambios o insistir con su texto original, según el artículo ochenta y uno. En dos mil veinticuatro y dos mil veinticinco el país funcionó con presupuestos prorrogados, y recién en diciembre pasado se aprobó el primero de esta gestión. El presupuesto es, en el fondo, el plan económico del gobierno puesto en números.",
+      "fuentes": [
+        {
+          "n": "Agencia NOVA",
+          "u": "https://www.agencianova.com/economia-y-empresas/2026/12/17/176766/video-milei-consiguio-los-votos-y-mando-la-factura-a-diputados-el-presupuesto-2027-entra-en-la-recta-final/"
+        },
+        {
+          "n": "El Destape",
+          "u": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-viernes-18-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261218072338"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "El supuesto de cuatro por ciento de crecimiento choca con la recesión técnica que confirmó el instituto de estadística, con una caída de uno coma seis por ciento en el tercer trimestre. Un presupuesto optimista no es raro, pero si el crecimiento no llega, la recaudación tampoco, y el superávit se vuelve más difícil de sostener."
+        },
+        {
+          "who": "A",
+          "text": "La pelea por las universidades es casi una tradición argentina, desde la Reforma de mil novecientos dieciocho en Córdoba. La cifra final quedó entre lo que proponía el Ejecutivo y lo que había votado Diputados. Es una solución de compromiso: nadie queda conforme, pero el sistema universitario gana previsibilidad."
+        },
+        {
+          "who": "B",
+          "text": "Lo del acuerdo con Estados Unidos es una señal política: el Gobierno prefirió postergar antes que perder una votación. En comercio exterior, el detalle importa mucho, desde aranceles hasta propiedad intelectual. Que se discuta con más tiempo en febrero puede ser, paradójicamente, una buena noticia."
+        }
+      ]
+    },
+    {
+      "id": "agentes-compras-comisiones",
+      "cat": "Inteligencia artificial",
+      "region": "Estados Unidos, Brasil y mundo",
+      "titulo": "Los agentes de inteligencia artificial empiezan a comprar por nosotros: Stripe prueba comisiones para ellos y Google lleva el pago directo a los anuncios de YouTube",
+      "resumen": "Según The Information, Stripe está probando un sistema de comisiones por referido para que los agentes de compra con inteligencia artificial cobren cuando concretan una venta; es una prueba, no un lanzamiento. Google amplió su protocolo de comercio para que los anuncios de YouTube permitan comprar directamente con Google Pay, sin salir del video. En Brasil, Nubank lanzó un servicio para conectar las cuentas de sus clientes con ChatGPT y otros asistentes, que pueden consultar saldos y preparar pagos, aunque cada pago debe aprobarse en la aplicación del banco.",
+      "importa": "El recorrido clásico de una compra, ver un anuncio, buscar, comparar y pagar, se está comprimiendo dentro de un asistente. Quien controle ese momento controla una parte enorme del comercio digital.",
+      "contexto": "El marketing de afiliados no es nuevo: Amazon lanzó su programa de asociados en mil novecientos noventa y seis, pagando comisiones a sitios que le mandaban compradores. La diferencia ahora es que quien recomienda y compra puede ser una máquina que actúa en nombre de una persona. Eso abre preguntas viejas con ropa nueva: a quién le es leal el intermediario, al cliente o a quien le paga la comisión.",
+      "fuentes": [
+        {
+          "n": "The Information",
+          "u": "https://www.theinformation.com/articles/stripe-tests-way-shopping-agents-earn-commissions"
+        },
+        {
+          "n": "Search Engine Journal",
+          "u": "https://www.searchenginejournal.com/google-expands-ucp-checkout-youtube-ads-ecommerce-platforms/601252/"
+        },
+        {
+          "n": "The Paypers",
+          "u": "https://thepaypers.com/payments/news/nubank-launches-nubank-for-ai-to-connect-accounts-with-ai-agents"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "Para el negocio, la clave es quién se queda con el margen. Si un agente elige el producto, las marcas van a competir por convencer al agente, no solo a la persona. Las comisiones de Stripe serían el equivalente a pagarle al vendedor de la tienda, pero ese vendedor ahora es un programa."
+        },
+        {
+          "who": "A",
+          "text": "Y ahí está el dilema ético. Un agente que cobra comisión puede recomendar lo que más le paga y no lo que más te conviene. Es el mismo conflicto de interés que tenían los asesores financieros o los guías turísticos que te llevaban a ciertas tiendas. Hará falta transparencia sobre quién paga a quién."
+        },
+        {
+          "who": "B",
+          "text": "Para el marketing y los creadores de contenido, esto cambia el juego. Si el pago ocurre dentro del anuncio o dentro del asistente, se mide distinto: menos clics, más conversiones directas. Las marcas van a necesitar fichas de producto claras y datos estructurados, porque el primer lector de su contenido será una máquina."
+        },
+        {
+          "who": "A",
+          "text": "Lo de Nubank es una buena señal de prudencia: el asistente consulta y prepara, pero la persona aprueba cada pago. Ese equilibrio entre comodidad y control va a definir cuánta confianza le damos a estos sistemas. Y conviene recordar que lo de Stripe todavía es una prueba reportada por un medio."
+        }
+      ]
+    },
+    {
+      "id": "thinking-machines-inkling",
+      "cat": "Inteligencia artificial",
+      "region": "Estados Unidos",
+      "titulo": "La empresa de Mira Murati abre al público una inteligencia artificial que conversa en tiempo real, escucha, mira video y decide cuándo interrumpir",
+      "resumen": "Thinking Machines Lab, la empresa fundada por la ex directora técnica de OpenAI Mira Murati, abrió una vista previa gratuita de Inkling Interaction para usuarios en Estados Unidos. El modelo escucha, habla, mira video y puede compartir pantalla, y decide según el contexto si interrumpe, sigue escuchando o deriva tareas a otros agentes en segundo plano. Hay límites: sesiones de hasta seis minutos y quince por día. Los programadores todavía no pueden usarlo en sus productos y deben anotarse en una lista de espera. Según la empresa, supera levemente a Gemini en una prueba de conversación por voz, aunque tarda algo más en empezar a hablar.",
+      "importa": "La carrera de la inteligencia artificial se mueve del texto a la conversación natural. Quien logre que hablar con una máquina se sienta como hablar con una persona tendrá ventaja en asistentes, atención al cliente y educación.",
+      "contexto": "En mil novecientos cincuenta, Alan Turing propuso en su artículo sobre máquinas e inteligencia un juego de imitación: si no podemos distinguir a una máquina de una persona en una conversación, ¿no deberíamos decir que piensa? Los estudios comparativos de lenguas muestran que los humanos nos turnamos para hablar con pausas muy cortas, de alrededor de dos décimas de segundo. Lograr ese ritmo es uno de los desafíos más difíciles para una máquina.",
+      "fuentes": [
+        {
+          "n": "Creati",
+          "u": "https://creati.ai/ai-news/2026-12-18/thinking-machines-opens-limited-preview-of-its-real-time-ai-model/"
+        },
+        {
+          "n": "Vectorwire",
+          "u": "https://vectorwire.ai/article/thinking-machines-lab-opens-free-us-playground-for-real-time-inkling-interaction-610fff"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Lo más interesante no es la velocidad sino la idea de saber cuándo interrumpir. En una conversación humana, interrumpir bien es un arte: depende de la cultura, de la confianza, del tema. Que una máquina tenga que aprender eso dice mucho de lo sofisticada que es nuestra forma de hablar."
+        },
+        {
+          "who": "B",
+          "text": "Desde el negocio, es una apuesta arriesgada. Thinking Machines levantó mucho dinero, según la prensa por debajo de lo que buscaba, y compite con Google, OpenAI y Meta, que tienen millones de usuarios. Su diferencial tiene que ser la calidad de la interacción, porque en distribución pierde."
+        },
+        {
+          "who": "A",
+          "text": "Y los números de rendimiento son de la propia empresa, con una sola fuente independiente que los replica. Una ventaja de pocas décimas en una prueba no dice mucho de la experiencia real. Lo honesto es esperar a que la usen miles de personas antes de declarar un ganador."
+        }
+      ]
+    },
+    {
+      "id": "okinawa-quimicos-eternos",
+      "cat": "Ciencia y clima",
+      "region": "Japón y Estados Unidos",
+      "titulo": "Un estudio estima que cerca de un millón ochocientas mil personas estuvieron expuestas a químicos eternos ligados a las bases estadounidenses en Okinawa",
+      "resumen": "Un estudio de la Universidad Brown, publicado según The New York Times, estima que alrededor de un millón ochocientas mil personas fueron afectadas por sustancias perfluoradas, los llamados químicos eternos, vinculadas a las bases militares de Estados Unidos en Okinawa. El trabajo abarca de mil novecientos setenta y seis a dos mil veintiuno. Cuenta más de un millón de residentes y unos setecientos veinticinco mil militares, familiares y empleados estadounidenses. Es una estimación de exposición, no un recuento de enfermos.",
+      "importa": "Reabre una herida política en Japón sobre el peso de las bases estadounidenses en Okinawa, y suma evidencia sobre la contaminación por espumas contra incendios en instalaciones militares de todo el mundo.",
+      "contexto": "Estas sustancias se llaman eternas porque el enlace entre carbono y flúor es de los más fuertes de la química orgánica, y por eso casi no se degradan. Se popularizaron desde mediados del siglo veinte en sartenes antiadherentes, ropa impermeable y espumas contra incendios. Okinawa estuvo bajo administración estadounidense hasta mil novecientos setenta y dos, y todavía concentra cerca del setenta por ciento de la superficie de uso exclusivo de las bases de Estados Unidos en Japón.",
+      "fuentes": [
+        {
+          "n": "The New York Times",
+          "u": "https://www.nytimes.com/2026/12/17/climate/okinawa-pfas-forever-chemicals-us-military.html"
+        },
+        {
+          "n": "Just Security",
+          "u": "https://www.justsecurity.org/179779/early-edition-december-18-2026/"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Okinawa tiene una memoria muy particular dentro de Japón. Fue escenario de una de las batallas más sangrientas de la Segunda Guerra Mundial, en mil novecientos cuarenta y cinco, y luego quedó bajo control estadounidense veintisiete años. Por eso cada noticia sobre las bases se lee allí como una cuestión de soberanía y dignidad."
+        },
+        {
+          "who": "B",
+          "text": "Hay que leer bien la cifra. Exposición no significa enfermedad: es una estimación de cuánta gente pudo estar en contacto con agua o suelo contaminados. Además, la conocemos por un solo medio. Lo importante es que abre un debate sobre quién paga la limpieza, un costo que puede ser enorme."
+        },
+        {
+          "who": "A",
+          "text": "Y no es un problema solo japonés. Bases militares, aeropuertos y fábricas de muchos países usaron estas espumas durante décadas. Europa discute restringir toda la familia de sustancias. Para profundizar, vale el libro Primavera silenciosa, de Rachel Carson, que en mil novecientos sesenta y dos abrió el debate sobre los químicos que no vemos."
+        }
+      ]
+    }
+  ],
+  "breves": [
+    {
+      "titulo": "Bélgica va hacia elecciones anticipadas",
+      "texto": "El rey Felipe aceptó la renuncia del primer ministro Bart De Wever, después de que su coalición de cinco partidos no lograra acordar el presupuesto de dos mil veintisiete. Las fechas que se mencionan para votar son el veinte de febrero o el catorce de marzo.",
+      "fuente": {
+        "n": "Better Europe",
+        "u": "https://www.bettereurope.eu/2026/12/eu-friday-18-december/"
+      }
+    },
+    {
+      "titulo": "Londres condena a dos hombres por espiar para Irán",
+      "texto": "Un tribunal británico condenó a nueve y cuatro años de prisión a dos hombres por espiar, en nombre de Irán, a periodistas de un canal en idioma persa.",
+      "fuente": {
+        "n": "Associated Press",
+        "u": "https://apnews.com/article/britain-iran-spying-tehran-sepahvand-manesh-journalists-50ed14bae827a5213a9731840204b694"
+      }
+    },
+    {
+      "titulo": "Los aranceles a los autos canadienses podrían postergarse",
+      "texto": "El embajador estadounidense en Canadá, Pete Hoekstra, dijo que la suba al cincuenta por ciento prevista para el uno de enero podría demorarse si avanzan las negociaciones comerciales.",
+      "fuente": {
+        "n": "Associated Press",
+        "u": "https://apnews.com/article/canada-us-trade-carney-trump-tariffs-autos-ambassador-hoekstra-57c004fc44ca5a58f0564d2affa5fac6"
+      }
+    },
+    {
+      "titulo": "Figuras de la inteligencia artificial contra la ley TRACE",
+      "texto": "Jeff Dean, Yann LeCun, Andrew Ng y otros referentes firmaron una carta abierta contra un proyecto de ley estadounidense que obligaría a entregar datos personales para descargar ciertos modelos de inteligencia artificial extranjeros.",
+      "fuente": {
+        "n": "The Rundown AI",
+        "u": "https://www.therundown.ai/articles/claude-digs-up-biology-s-hidden-secrets"
+      }
+    },
+    {
+      "titulo": "Se demora el parlante de OpenAI diseñado por Jony Ive",
+      "texto": "Según The Information, el dispositivo se retrasaría por lo menos hasta marzo o abril de dos mil veintisiete, después de que una demanda de Apple asustara a un proveedor clave.",
+      "fuente": {
+        "n": "The Rundown AI",
+        "u": "https://www.therundown.ai/articles/claude-digs-up-biology-s-hidden-secrets"
+      }
+    },
+    {
+      "titulo": "Chile condena a siete ex bomberos por los incendios de Valparaíso",
+      "texto": "La Justicia chilena condenó a prisión a siete ex bomberos por los incendios forestales de dos mil veinticuatro en la región de Valparaíso, que dejaron ciento treinta y ocho muertos, según The Rio Times.",
+      "fuente": {
+        "n": "The Rio Times",
+        "u": "https://www.riotimesonline.com/chile-jails-seven-ex-firefighters-valparaiso-fires-2024/"
+      }
+    }
+  ],
+  "cierre": [
+    {
+      "who": "A",
+      "text": "Para este sábado, una recomendación que conecta con la inteligencia artificial que conversa: la película Her, de Spike Jonze, de dos mil trece. Cuenta la relación entre un hombre y un asistente de voz, y hoy se ve menos como ciencia ficción y más como una pregunta muy actual sobre la compañía y la confianza."
+    },
+    {
+      "who": "B",
+      "text": "Eso es todo por esta mañana. A la tarde, nueva edición. Buen sábado y que disfrutes el fin de semana."
+    }
+  ]
+}
