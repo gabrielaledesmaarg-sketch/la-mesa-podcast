@@ -1,0 +1,505 @@
+{
+ "fecha": "2026-12-20",
+ "hora": "07:03",
+ "turno": "mañana",
+ "hosts": {
+  "A": "Martina",
+  "B": "Tomás"
+ },
+ "titular": "Irán dice que hay minas en Ormuz pero las pruebas apuntan a drones, Japón aprueba su mayor rearme desde la posguerra, Ucrania asfixia el puente terrestre a Crimea e Italia lleva su presupuesto al recinto",
+ "intro": [
+  {
+   "who": "A",
+   "text": "Buen día. Es domingo veinte de diciembre y esto es La Mesa. Soy Martina."
+  },
+  {
+   "who": "B",
+   "text": "Y yo Tomás. Hoy: la guerra de los petroleros en Ormuz y la duda sobre las minas, el gran rearme de Japón, el presupuesto italiano que llega a la Cámara, y Meta, que quiere usar lo que le contamos a su inteligencia artificial para vendernos publicidad."
+  }
+ ],
+ "notas": [
+  {
+   "id": "ormuz-minas-sanciones",
+   "cat": "Medio Oriente",
+   "region": "Estrecho de Ormuz, Irán, Arabia Saudita y Yemen",
+   "titulo": "La Guardia Revolucionaria dice que dos petroleros más chocaron con minas en Ormuz, pero un análisis de doscientos ataques no encuentra ninguna mina",
+   "resumen": "La marina de la Guardia Revolucionaria iraní aseguró el sábado que dos petroleros explotaron y quedaron en llamas tras tocar minas en rutas que Irán considera no autorizadas. No dio nombres de los barcos ni datos de las tripulaciones, y el comando militar estadounidense ya había rechazado afirmaciones parecidas. La agencia France Presse revisó los informes de unos doscientos ataques a barcos desde que empezó la guerra y en ninguno aparece un buque que haya tocado una mina; los expertos hablan de drones y misiles. El tráfico por el estrecho sigue cerca de ochenta por ciento por debajo de antes de la guerra. Washington sancionó a doce empresas de siete países, cuatro personas y un barco gasero ligados a Irán, y en paralelo sacó de su lista a seis empresas y nueve petroleros. En el frente saudí, Riad dice haber derribado un dron y un misil de crucero que iban hacia la capital, y los hutíes denuncian siete muertos por bombardeos saudíes al norte de Saná.",
+   "importa": "Si los navieros creen que hay minas, dejan de usar incluso las rutas protegidas por Estados Unidos. Por eso la palabra mina es, también, un arma de propaganda.",
+   "contexto": "Esto ya pasó. Entre mil novecientos ochenta y cuatro y mil novecientos ochenta y ocho, durante la guerra entre Irán e Irak, hubo una guerra de los petroleros en el Golfo. En mil novecientos ochenta y siete Estados Unidos puso su bandera a petroleros kuwaitíes para escoltarlos. En abril de mil novecientos ochenta y ocho la fragata estadounidense Samuel B. Roberts tocó una mina iraní, y la represalia fue la operación Mantis Religiosa, uno de los mayores combates navales de Estados Unidos desde la Segunda Guerra Mundial.",
+   "fuentes": [
+    {
+     "n": "Gulf News",
+     "u": "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"
+    },
+    {
+     "n": "Iran International",
+     "u": "https://www.iranintl.com/en/liveblog/202612126297"
+    },
+    {
+     "n": "Gulf News",
+     "u": "https://gulfnews.com/uae/middle-east-war-7-things-uae-residents-need-to-know-today-december-19-1.500789327"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Hay que separar lo que se sabe de lo que se dice. Que hubo explosiones lo afirma la Guardia Revolucionaria. Que fueron minas no lo confirmó nadie más, y el análisis de France Presse apunta a otra cosa. Mientras no haya nombres de barcos, conviene tratarlo como una afirmación de parte."
+    },
+    {
+     "who": "B",
+     "text": "Y en economía la percepción manda. Una aseguradora no necesita ver la mina: le alcanza con la duda para subir la prima. Ojo, igual, con un dato curioso: Washington sanciona por un lado y saca petroleros de la lista por el otro. Eso suele ser una señal de que hay canales abiertos, aunque nadie lo diga en voz alta."
+    },
+    {
+     "who": "A",
+     "text": "En el frente saudí pasa algo parecido. Los hutíes anuncian grandes golpes y Riad confirma muchos menos. Y del otro lado, las siete muertes cerca de Saná las informan los medios hutíes, sin confirmación saudí. Cada bando cuenta su guerra."
+    },
+    {
+     "who": "B",
+     "text": "Lo que sí se puede medir es el tráfico: ochenta por ciento menos de barcos. Aun así el precio del crudo no se disparó, porque otras rutas y otros productores compensan. Es una crisis de seguridad más que de escasez, por ahora."
+    }
+   ]
+  },
+  {
+   "id": "ucrania-puente-crimea",
+   "cat": "Europa",
+   "region": "Ucrania, Crimea, Rusia y mar Negro",
+   "titulo": "Ucrania dice haber cortado casi noventa por ciento del tráfico por el puente terrestre hacia Crimea, mientras Rusia sigue golpeando barcos y ciudades",
+   "resumen": "El jefe de las fuerzas ucranianas de drones, Robert Brovdi, afirmó que los ataques de mediano alcance redujeron en ochenta y nueve por ciento el tráfico militar y de carga por el corredor terrestre que une Rusia con la Crimea ocupada. El puente de Kerch fue atacado otra vez en la noche del diecisiete al dieciocho de diciembre. Según la agencia Reuters, citada por el Instituto para el Estudio de la Guerra, las refinerías rusas trabajan a la mitad de su capacidad. Rusia lanzó en una sola noche tres misiles balísticos y ciento cincuenta y cinco drones. El canciller ucraniano, Andrii Sybiha, dijo que el ataque a tres barcos frente a Rumania demuestra que Moscú no quiere terminar la guerra, y la inteligencia militar de Estonia estima unas diez mil bajas rusas por semana, aunque no ve un ataque inminente contra la Alianza Atlántica.",
+   "importa": "La guerra se libra cada vez más contra la logística y la energía: puentes, refinerías y barcos. Y el mar Negro, a las puertas de la Unión Europea, se volvió un frente activo.",
+   "contexto": "El puente de Crimea, de unos diecinueve kilómetros, es el más largo de Europa. Rusia lo inauguró en dos mil dieciocho, cuatro años después de anexar la península, y Putin lo cruzó al volante de un camión. Ya fue dañado en octubre de dos mil veintidós y en julio de dos mil veintitrés. Crimea fue codiciada por siglos justamente por su posición: allí se libró, entre mil ochocientos cincuenta y tres y mil ochocientos cincuenta y seis, la guerra de Crimea, que Tolstói contó como joven oficial en sus Relatos de Sebastopol.",
+   "fuentes": [
+    {
+     "n": "Mezha, con el informe del Instituto para el Estudio de la Guerra",
+     "u": "https://mezha.net/eng/news/mezha-98322bf6f170e37bbf5a6806_russian_offensive_campaign/"
+    },
+    {
+     "n": "Ukrinform",
+     "u": "https://www.ukrinform.net/rubric-ato/4197007-sybiha-attacks-on-ships-off-romania-shows-russia-has-no-intention-of-ending-war.html"
+    },
+    {
+     "n": "Ukrinform",
+     "u": "https://www.ukrinform.net/rubric-ato/4197028-estonian-intelligence-sees-no-imminent-russian-threat-to-nato.html"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "El ochenta y nueve por ciento es una cifra de un comandante ucraniano. Es parte interesada y no hay verificación independiente. Lo más sólido es lo de las refinerías, que viene de fuentes de la industria vía Reuters, y la Agencia Internacional de Energía registra una caída de casi nueve por ciento en la producción rusa de petróleo entre octubre y noviembre."
+    },
+    {
+     "who": "A",
+     "text": "Lo interesante es el cambio de estrategia. Ucrania no puede ganar batallas de tanques, entonces apunta a las arterias: el puente, los trenes, el combustible. Es la vieja idea de que las guerras se ganan con logística, que los historiadores repiten desde Napoleón en Rusia."
+    },
+    {
+     "who": "B",
+     "text": "Y Rusia responde con lo mismo: ocho ataques en una semana contra instalaciones de la petrolera estatal ucraniana. Es una guerra de desgaste económico de los dos lados. La pregunta es quién aguanta más el invierno."
+    },
+    {
+     "who": "A",
+     "text": "Sobre las negociaciones, no hay novedades concretas. Lo que sí hay son declaraciones de ambos lados de que esto va para largo. Hay que leerlas también como mensajes a los aliados, no solo como pronósticos."
+    }
+   ]
+  },
+  {
+   "id": "japon-rearme-seguridad",
+   "cat": "Asia",
+   "region": "Japón, China y Pacífico",
+   "titulo": "Japón aprueba su mayor rearme desde la posguerra: un plan de defensa una vez y media más grande y una decisión sobre submarinos nucleares para dos mil veintisiete",
+   "resumen": "El gobierno de la primera ministra Sanae Takaichi aprobó el viernes la revisión de sus tres documentos de seguridad, la primera desde dos mil veintidós. El plan de defensa para los años fiscales dos mil veintisiete a dos mil treinta y uno prevé unos sesenta y seis billones de yenes, cerca de cuatrocientos once mil millones de dólares, frente a cuarenta y tres billones del plan actual. Sumando gastos de seguridad relacionados, llega a unos noventa billones, y en dos mil treinta y uno equivaldría a cerca del tres por ciento del producto bruto. Japón estudiará si adopta submarinos de propulsión nuclear y decidirá durante el año fiscal dos mil veintisiete. Mantiene sus tres principios no nucleares, sin la excepción de emergencia que se había evaluado, y sigue llamando a China el mayor desafío estratégico de su historia. Pekín acusa a Tokio de neomilitarismo.",
+   "importa": "Una de las mayores economías del mundo abandona definitivamente su perfil militar bajo. Eso cambia el equilibrio en el Pacífico y la relación con China y con Estados Unidos.",
+   "contexto": "El artículo nueve de la Constitución japonesa de mil novecientos cuarenta y siete, escrita bajo la ocupación estadounidense, renuncia a la guerra. En mil novecientos sesenta y siete el primer ministro Eisaku Sato formuló los tres principios no nucleares: no poseer, no fabricar y no permitir el ingreso de armas atómicas, y en mil novecientos setenta y cuatro recibió el Nobel de la Paz. Desde mil novecientos setenta y seis Japón se impuso un techo informal de gasto militar del uno por ciento del producto. Para entender esa posguerra, un libro clave es Embracing Defeat, del historiador John Dower, premio Pulitzer.",
+   "fuentes": [
+    {
+     "n": "The Defense Post",
+     "u": "https://thedefensepost.com/2026/12/18/japan-new-defense-strategy/"
+    },
+    {
+     "n": "Seoul Economic Daily",
+     "u": "https://en.sedaily.com/world/2026/12/18/japan-approves-security-papers-eyes-nuclear-subs-and-3"
+    },
+    {
+     "n": "The Defense Post",
+     "u": "https://thedefensepost.com/2026/12/16/china-japan-neo-militarism/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Es un cambio de época. Durante décadas el pacifismo fue parte de la identidad japonesa, una respuesta a Hiroshima y Nagasaki. Que se mantengan los principios no nucleares es significativo: el gobierno los evaluó y no se animó a tocarlos. La memoria pesa."
+    },
+    {
+     "who": "B",
+     "text": "Pero los números hablan solos. Pasar de cuarenta y tres a sesenta y seis billones de yenes es un salto enorme para un país con una deuda pública altísima. Alguien lo va a pagar: con impuestos, con más deuda o recortando otras cosas. Y eso en Japón se discute poco."
+    },
+    {
+     "who": "A",
+     "text": "Sobre los submarinos nucleares hay que ser precisos: no se decidió comprarlos, se decidió estudiarlo y concluir en dos mil veintisiete. La propulsión nuclear no es lo mismo que un arma nuclear, aunque para China la frontera sea más difusa."
+    },
+    {
+     "who": "B",
+     "text": "Y hay un dato de contexto: Washington pide a sus aliados llegar al cinco por ciento. Japón va al tres. Es más que nunca, pero menos de lo que pide Trump. Esa diferencia va a ser tema de negociación."
+    }
+   ]
+  },
+  {
+   "id": "italia-presupuesto-recinto",
+   "cat": "Europa",
+   "region": "Italia",
+   "titulo": "El presupuesto italiano llega hoy al recinto de la Cámara: jubilación anticipada a los sesenta y cuatro, regularización de viejas construcciones ilegales y pelea por las hidroeléctricas",
+   "resumen": "La comisión de Presupuesto de la Cámara de Diputados terminó de madrugada la votación de las enmiendas y el texto llega hoy al recinto. El gobierno pedirá un voto de confianza el martes y después el proyecto pasa al Senado, donde se espera la aprobación final para el treinta de diciembre. Entre las medidas: la llamada Cuota sesenta y cuatro, que permite jubilarse a los sesenta y cuatro años con treinta y nueve de aportes los hombres y treinta y ocho las mujeres, en forma experimental por un año. También abre un plazo hasta fines de dos mil veintisiete para resolver unos cuatro millones de pedidos pendientes de los perdones a construcciones ilegales de mil novecientos ochenta y cinco, mil novecientos noventa y cuatro y dos mil tres. Una enmienda para reabrir el perdón de dos mil tres se retiró tras protestas de la oposición, y Meloni prometió que no habrá perdón para abusos nuevos. La Liga y las regiones del norte rechazan la reforma de las concesiones hidroeléctricas.",
+   "importa": "Es el último presupuesto antes de las elecciones de dos mil veintisiete y muestra las tensiones dentro de la coalición. Además toca directamente jubilaciones, impuestos y vivienda de millones de italianos.",
+   "contexto": "En Italia el perdón a las construcciones ilegales se llama condono edilizio y tiene historia: el primero fue en mil novecientos ochenta y cinco, con el gobierno de Bettino Craxi, y los siguientes en mil novecientos noventa y cuatro y dos mil tres, con gobiernos de Silvio Berlusconi. Los críticos dicen que cada perdón alienta nuevos abusos, porque la gente espera el próximo. Si el presupuesto no se aprueba antes del treinta y uno de diciembre, la Constitución prevé el ejercicio provisorio, un régimen de gasto limitado que todos los gobiernos tratan de evitar.",
+   "fuentes": [
+    {
+     "n": "Adnkronos",
+     "u": "https://www.adnkronos.com/economia/manovra-novita-testo-quota-64-condono-rottamazioni_5wddVvIqqDqD9E5t9TJLj9"
+    },
+    {
+     "n": "Quotidiano Nazionale",
+     "u": "https://www.quotidiano.net/politica/condono-e-idroelettrico-in-manovra-fa3cb76b"
+    },
+    {
+     "n": "Corriere della Sera, en la revista de prensa de Agenzia Opinione",
+     "u": "https://www.agenziagiornalisticaopinione.it/rassegnastampa/corriere-della-sera-rassegna-stampa-in-edicola-oggi-20-12-2026-manovra-tutte-le-misure-fisco-pensioni-imprese-cosa-cambia-via-libera-in-commissione-alla-camera-oggi-il-testo/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "La Cuota sesenta y cuatro suena generosa, pero tiene letra chica: el gobierno espera solo unas cuarenta mil personas, porque el recorte en el monto de la jubilación es grande. Cuesta unos dos mil trescientos millones de euros en tres años. Es más una bandera política de la Liga que una reforma de fondo."
+    },
+    {
+     "who": "A",
+     "text": "Lo del perdón es más delicado. El gobierno dice que no es un perdón nuevo sino ordenar expedientes viejos, algunos de hace cuarenta años. La oposición lo llama una burla. Las dos cosas pueden ser ciertas: hay un problema administrativo real y también un mensaje cultural sobre la legalidad."
+    },
+    {
+     "who": "B",
+     "text": "Hay un detalle interesante para los bancos: se descartó subirles el impuesto a las ganancias, pero se les limitan deducciones y su aporte total sube a casi seis mil millones. Es una forma de cobrar más sin que suene a impuesto nuevo."
+    },
+    {
+     "who": "A",
+     "text": "Y la pelea por las hidroeléctricas enfrenta a Roma con Lombardía y otras regiones del norte, que amenazan con ir a la Corte Constitucional. El agua de los Alpes es poder, y eso en Italia viene de muy lejos."
+    }
+   ]
+  },
+  {
+   "id": "berlin-ocho-cancilleres-navegacion",
+   "cat": "Europa",
+   "region": "Alemania, Italia, Golfo y mar Rojo",
+   "titulo": "Ocho cancilleres, entre ellos el italiano, piden en Berlín libertad de navegación en Ormuz y el mar Rojo; Irán califica la reunión de provocadora",
+   "resumen": "Los ministros de Relaciones Exteriores de Alemania, Francia, Reino Unido, Italia, Egipto, Pakistán, Arabia Saudita y Turquía se reunieron el viernes en Berlín. Pidieron el fin de los ataques a barcos y la navegación segura por los estrechos de Ormuz y de Bab el Mandeb. El canciller alemán, Johann Wadephul, dijo que buscarán canales diplomáticos con Irán y ya había advertido que no hay solución militar. El canciller iraní, Abbas Araghchi, calificó el encuentro de provocador. El grupo se había reunido por primera vez en octubre en Estambul y volverá a hacerlo en Egipto a comienzos de dos mil veintisiete.",
+   "importa": "Es un intento de mediación que no pasa por Washington ni por Moscú, y que junta a europeos con potencias de Medio Oriente y del sur de Asia. Italia está sentada en esa mesa.",
+   "contexto": "La libertad de los mares tiene un padre intelectual: el jurista holandés Hugo Grocio, que en mil seiscientos nueve publicó El mar libre, para defender que ningún Estado puede adueñarse de los océanos. Hoy esa idea está en la Convención de las Naciones Unidas sobre el Derecho del Mar, de mil novecientos ochenta y dos, que garantiza el paso por los estrechos internacionales. Un detalle: Irán firmó esa convención pero nunca la ratificó, y Estados Unidos tampoco la ratificó.",
+   "fuentes": [
+    {
+     "n": "Gulf News",
+     "u": "https://gulfnews.com/uae/middle-east-war-7-things-uae-residents-need-to-know-today-december-19-1.500789327"
+    },
+    {
+     "n": "AND Magazine",
+     "u": "https://andmagazine.substack.com/p/morning-brief-19-december-2026"
+    },
+    {
+     "n": "Hürriyet Daily News",
+     "u": "https://hurriyetdailynews.com/turkiye-seven-other-countries-to-hold-iran-talks-in-berlin-230268"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Me parece notable la composición: tres europeos más Italia, y cuatro países musulmanes con peso propio. Es una mesa que Irán no puede despachar como un club occidental, aunque lo intente. Y la próxima cita es en Egipto, un mediador histórico en la región."
+    },
+    {
+     "who": "B",
+     "text": "Pero seamos realistas: una declaración no abre un estrecho. Este grupo no tiene barcos en la zona ni capacidad de presión económica sobre Teherán comparable a la de Estados Unidos o China. Su valor es otro: dejar un canal abierto para cuando las partes quieran negociar."
+    },
+    {
+     "who": "A",
+     "text": "Y para Italia es coherente con su tradición: un país que vive del Mediterráneo y del comercio por Suez necesita que el mar Rojo funcione. Lo que pasa en Bab el Mandeb se nota en los puertos de Génova y Trieste."
+    }
+   ]
+  },
+  {
+   "id": "mercados-japon-tasas-petroleo",
+   "cat": "Economía",
+   "region": "Mercados globales",
+   "titulo": "Wall Street cierra la semana con tres subas seguidas, Japón sube su tasa al nivel más alto en treinta y un años y el petróleo ronda los noventa dólares",
+   "resumen": "El índice S&P quinientos subió el viernes uno coma cuatro por ciento hasta unos siete mil trescientos puntos, su tercera suba consecutiva, y el Nasdaq ganó uno coma nueve por ciento. En la semana, el S&P acumuló una mejora de alrededor de tres por ciento y el índice del miedo cayó con fuerza. El Banco de Japón subió su tasa de interés del uno coma veinticinco al uno coma cinco por ciento, el nivel más alto en treinta y un años. El Brent, el petróleo de referencia en Europa, rondó los noventa dólares el barril, con cifras de cierre que difieren según la fuente. El secretario del Tesoro estadounidense, Scott Bessent, dijo que no hay petróleo iraní navegando por primera vez en más de un siglo.",
+   "importa": "Los mercados apuestan a que la crisis del Golfo no se convierta en una crisis de oferta. Y la suba japonesa importa en todo el mundo, porque el yen barato financió durante años inversiones en otros países.",
+   "contexto": "Japón vivió desde los años noventa sus décadas perdidas: deflación, crecimiento bajo y tasas en cero o incluso negativas entre dos mil dieciséis y dos mil veinticuatro. Eso alimentó el llamado carry trade: inversores que se endeudan en yenes casi gratis y colocan ese dinero donde rinde más, por ejemplo en bonos estadounidenses o en mercados emergentes. Cuando Japón sube tasas, ese negocio se encarece y puede haber ventas en otras plazas, como pasó en agosto de dos mil veinticuatro.",
+   "fuentes": [
+    {
+     "n": "The Rio Times",
+     "u": "https://www.riotimesonline.com/global-economy-briefing-december-19-2026/"
+    },
+    {
+     "n": "AND Magazine",
+     "u": "https://andmagazine.substack.com/p/morning-brief-19-december-2026"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Lo del petróleo es contraintuitivo. Con Ormuz a un ochenta por ciento menos de tráfico, uno esperaría precios por las nubes. Pero según el banco JPMorgan las exportaciones del Golfo ya superan los niveles previos a la guerra, por oleoductos y rutas alternativas. El mercado mira barriles, no titulares."
+    },
+    {
+     "who": "A",
+     "text": "Igual conviene ser cautos con las cifras: dos fuentes dan cierres distintos para el Brent. Por eso decimos alrededor de noventa. Y la frase de Bessent sobre el petróleo iraní es una afirmación política del gobierno estadounidense; es difícil de verificar desde afuera."
+    },
+    {
+     "who": "B",
+     "text": "Sobre Japón: la suba estaba prevista, por eso no hubo sobresaltos. Pero es un cambio histórico. Para quien tiene ahorros en dólares o invierte en emergentes, incluida la Argentina, conviene seguir el yen, porque puede mover capitales de un día para otro."
+    }
+   ]
+  },
+  {
+   "id": "argentina-cierre-anio-milei",
+   "cat": "Argentina",
+   "region": "Argentina",
+   "titulo": "Milei cierra el año con victorias en el Congreso y la inflación más baja de su gestión, pero con la desocupación en alza y la economía en recesión técnica",
+   "resumen": "Diputados convirtió en ley la reforma electoral que suspende las primarias abiertas para dos mil veintisiete, y dio media sanción a la ley de Defensa de la Soberanía y a la de biocombustibles. El Presupuesto dos mil veintisiete vuelve a Diputados tras los cambios del Senado. La inflación de noviembre fue de uno coma cinco por ciento, la más baja de la gestión, y los precios mayoristas quedaron prácticamente en cero. Las reservas superan los cincuenta y un mil millones de dólares, el riesgo país ronda los ochocientos puntos y el Tesoro estadounidense renovó un intercambio de monedas por veinte mil millones. Pero la desocupación subió a ocho coma tres por ciento y, según la agencia EFE, el producto cayó uno coma seis por ciento en el tercer trimestre tras otra caída en el segundo. Milei hablará en cadena nacional el martes a las veinte y treinta.",
+   "importa": "El gobierno llega a fin de año con más poder político y estabilidad de precios, pero con un costo social visible en el empleo y la actividad. Ese contraste va a marcar el año electoral.",
+   "contexto": "Las primarias abiertas, simultáneas y obligatorias se crearon en dos mil nueve, con la ley veintiséis mil quinientos setenta y uno, durante el gobierno de Cristina Fernández de Kirchner, y se usaron por primera vez en dos mil once. Su idea era que los ciudadanos, y no las cúpulas, eligieran candidatos. Recesión técnica, por su parte, es un concepto de manual: dos trimestres seguidos de caída del producto. No mide la profundidad de la crisis, solo su persistencia.",
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "u": "https://www.infobae.com/politica/2026/12/19/milei-cierra-el-ano-con-un-escenario-favorable-y-quiere-sumar-electorado-pero-aun-debe-resolver-un-factor-clave/"
+    },
+    {
+     "n": "MDZ",
+     "u": "https://www.mdzol.com/politica/2026/12/19/la-foto-que-celebra-milei-triunfos-en-el-congreso-y-una-realidad-con-varios-frentes-abiertos-2003312.html"
+    },
+    {
+     "n": "El Destape",
+     "u": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-sabado-19-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261219094113"
+    },
+    {
+     "n": "EFE, vía Yahoo Noticias",
+     "u": "https://es-us.noticias.yahoo.com/latinoam%C3%A9rica-despide-2026-argentina-chile-140803145.html"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Es una economía con dos caras. Por un lado, inflación de uno coma cinco y precios mayoristas en cero, algo impensado hace dos años. Por otro, recesión y más desempleo. Bajar la inflación enfriando la actividad tiene un costo, y la pregunta es cuándo empieza la recuperación."
+    },
+    {
+     "who": "A",
+     "text": "En lo político, el dato es que este gobierno es el primero en suspender dos veces seguidas las primarias. Sus defensores dicen que son caras y poco útiles. Sus críticos, que se pierde una herramienta de participación. Es un debate legítimo, no una cuestión técnica."
+    },
+    {
+     "who": "B",
+     "text": "Un matiz sobre el riesgo país: las fuentes dan cifras algo distintas, entre ochocientos y novecientos según el día. Lo importante es la tendencia, que es a la baja. Y el intercambio con el Tesoro estadounidense es un respaldo fuerte, pero también una dependencia."
+    },
+    {
+     "who": "A",
+     "text": "Habrá que escuchar la cadena nacional del martes. Y al día siguiente Milei da una entrevista al periodista Pedro Rosemblat, de un espacio opositor. Eso, en un año de mucha tensión con la prensa, también es noticia."
+    }
+   ]
+  },
+  {
+   "id": "gaza-eisenkot-tregua",
+   "cat": "Medio Oriente",
+   "region": "Israel, Gaza y Líbano",
+   "titulo": "Eisenkot dice que las tropas israelíes se quedarán en Gaza mucho tiempo y Hamas lo acusa de ignorar la tregua; Netanyahu, ahora opositor, llama a protestar",
+   "resumen": "El nuevo primer ministro israelí, Gadi Eisenkot, dijo que las fuerzas israelíes permanecerán en Gaza durante mucho tiempo, aunque aseguró que sigue comprometido con el plan de veinte puntos de Trump. Un dirigente de Hamas lo acusó de despreciar el alto el fuego. Un bombardeo israelí mató el sábado a un hombre, su esposa y su hija en el campo de Al Maghazi, según un hospital cercano; el ejército dijo haber atacado a un militante de Hamas. Según el Ministerio de Salud de Gaza, controlado por Hamas, unos treinta y nueve palestinos murieron desde que asumió el nuevo gobierno. Benjamín Netanyahu convocó a una protesta en Tel Aviv contra Eisenkot, que se reunirá con Trump en Washington la semana próxima.",
+   "importa": "La tregua sigue siendo frágil y el cambio de gobierno en Israel no cambió, por ahora, la situación en el terreno. La reunión con Trump puede definir el futuro del plan de paz.",
+   "contexto": "Gadi Eisenkot fue jefe del Estado Mayor israelí entre dos mil quince y dos mil diecinueve. Se le atribuye la llamada doctrina Dahiya, nombrada por un barrio de Beirut bombardeado en dos mil seis, que propone usar fuerza desproporcionada contra la infraestructura que sostiene a un enemigo. Por eso sus palabras sobre Gaza se leen con atención. Que Netanyahu, el primer ministro que más tiempo gobernó Israel, encabece hoy protestas desde la oposición muestra cuánto cambió la política israelí este año.",
+   "fuentes": [
+    {
+     "n": "Gulf News",
+     "u": "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"
+    },
+    {
+     "n": "The New Arab",
+     "u": "https://www.newarab.com/news/israeli-gaza-strikes-kill-4-houthis-target-saudi-power-stations"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Muchos esperaban que el cambio de gobierno trajera un giro en Gaza. Por ahora Eisenkot combina dos mensajes: compromiso con el plan de Trump y permanencia militar. No son necesariamente contradictorios, pero para los palestinos suenan a ocupación sin fecha de fin."
+    },
+    {
+     "who": "B",
+     "text": "Hay que aclarar las fuentes de las cifras: las muertes las informa el Ministerio de Salud de Gaza, que depende de Hamas, y el ejército israelí da su propia versión de cada ataque. Ninguna de las dos se puede verificar de forma independiente en tiempo real."
+    },
+    {
+     "who": "A",
+     "text": "La reunión con Trump es la clave. Washington acaba de avanzar ventas de armas a Israel sin pasar por el Congreso, y eso le da a Estados Unidos influencia. La pregunta es si la usará para presionar por la segunda fase de la tregua."
+    }
+   ]
+  },
+  {
+   "id": "meta-muse-publicidad-glimmer",
+   "cat": "Inteligencia artificial",
+   "region": "Estados Unidos y global",
+   "titulo": "Meta quiere usar lo que le contamos a su inteligencia artificial para afinar los anuncios de Facebook e Instagram, y libera un modelo abierto que corre en una sola placa de video",
+   "resumen": "Meta presentó una función llamada Intereses para su asistente Muse, que comparte resúmenes de los gustos y preferencias de compra de cada usuario con Facebook e Instagram. Según Axios, quedan excluidas las categorías sensibles, la función viene activada solo para usuarios nuevos de Muse que ya tienen perfil en Meta, los usuarios existentes deben aceptarla, y no habrá publicidad personalizada con estos datos antes del treinta y uno de marzo. Otros medios la describen como activada por defecto en general, así que ese detalle no está del todo claro. En paralelo, Meta lanzó Muse Glimmer uno coma cinco, un modelo abierto de treinta mil millones de parámetros, con licencia libre, que según la empresa puede funcionar en una computadora con una sola placa de video potente.",
+   "importa": "Es la primera vez que una gran plataforma conecta de forma explícita las conversaciones con un asistente de inteligencia artificial con su negocio publicitario. Cambia lo que significa hablar con una máquina.",
+   "contexto": "La académica estadounidense Shoshana Zuboff llamó capitalismo de la vigilancia a este modelo: servicios gratuitos que se pagan con datos sobre nuestro comportamiento, convertidos en predicciones que se venden a anunciantes. Su libro La era del capitalismo de la vigilancia, de dos mil diecinueve, es una buena lectura para este tema. En Europa, el Reglamento General de Protección de Datos exige una base legal clara para usar datos personales, por eso las fechas y condiciones pueden ser distintas en la Unión Europea.",
+   "fuentes": [
+    {
+     "n": "Axios",
+     "u": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy"
+    },
+    {
+     "n": "RIO Rundown",
+     "u": "https://riorundown.substack.com/p/ai-news-dec-19-2026-open-models-and"
+    },
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "El negocio es evidente. Una búsqueda dice qué querés hoy; una conversación con un asistente revela qué te preocupa, qué planeás, qué te falta. Para un anunciante eso vale oro. Meta tiene el mayor negocio publicitario social del mundo y ahora le suma la materia prima más rica que existe: la intención."
+    },
+    {
+     "who": "A",
+     "text": "Y ahí aparece la pregunta ética. Le hablamos a un asistente con una intimidad que no tenemos con un buscador. Que esas charlas terminen moldeando anuncios cambia el pacto. Hay que leer la letra chica: qué se comparte, quién decide y cómo se desactiva."
+    },
+    {
+     "who": "B",
+     "text": "Para el marketing y los creadores es un cambio grande. Las audiencias se van a segmentar por intenciones expresadas en conversaciones, no solo por clics o seguidores. El contenido que responde preguntas reales va a valer más. Y las marcas tendrán que ser muy cuidadosas: la confianza del usuario será el activo más frágil."
+    },
+    {
+     "who": "A",
+     "text": "Lo del modelo abierto es la otra cara: cualquiera puede descargarlo y usarlo en su propia máquina, sin mandar datos a nadie. Los resultados de rendimiento, eso sí, los informa la propia Meta y todavía no hay pruebas independientes."
+    }
+   ]
+  },
+  {
+   "id": "chips-apagado-remoto-china",
+   "cat": "Inteligencia artificial",
+   "region": "Estados Unidos, China y Taiwán",
+   "titulo": "Estados Unidos prepara una norma para que los chips de inteligencia artificial se puedan apagar a distancia si llegan a China, y suma cuarenta y siete empresas a su lista negra",
+   "resumen": "El secretario de Comercio, Howard Lutnick, dijo ante el Senado que su departamento redacta una norma que obligaría a los fabricantes a incluir un programa capaz de desactivar los chips que terminen en China. Todavía no fue publicada. Según Tom's Hardware, Lutnick dijo que los chips de Nvidia contrabandeados probablemente pasaron por equipos de Dell y Supermicro antes de llegar a China, y no directamente desde Nvidia. Comercio agregó cuarenta y siete empresas extranjeras a su lista de entidades restringidas, entre ellas una filial en Indonesia de Megaspeed, acusada de ayudar al contrabando; la empresa niega haber hecho algo indebido. Taiwán también investiga contrabando de chips.",
+   "importa": "Los chips son el petróleo de la inteligencia artificial. Quien controla su circulación controla, en buena medida, quién puede entrenar los modelos más potentes.",
+   "contexto": "Controlar la tecnología del rival no es nuevo. Entre mil novecientos cuarenta y nueve y mil novecientos noventa y cuatro, Occidente coordinó un embargo tecnológico contra el bloque soviético a través de un comité conocido como CoCom. Su escándalo más famoso fue el caso Toshiba Kongsberg, en mil novecientos ochenta y siete: empresas de Japón y Noruega habían vendido a la Unión Soviética máquinas para fabricar hélices de submarino más silenciosas. Un buen libro sobre la versión actual de esa pelea es La guerra de los chips, de Chris Miller.",
+   "fuentes": [
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia"
+    },
+    {
+     "n": "Tom's Hardware",
+     "u": "https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed"
+    },
+    {
+     "n": "AND Magazine",
+     "u": "https://andmagazine.substack.com/p/morning-brief-19-december-2026"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Desde lo económico, un chip que se puede apagar a distancia es un producto distinto. ¿Lo comprarían clientes de otros países sabiendo que Washington tiene un interruptor? Puede empujar a muchos a buscar alternativas, como los chips chinos. A veces el control acelera justo lo que quiere frenar."
+    },
+    {
+     "who": "A",
+     "text": "Y hay una cuestión de soberanía. Un país que compra tecnología con un interruptor ajeno depende de una decisión política que no controla. Es la vieja discusión sobre quién manda en las infraestructuras críticas, ahora en versión digital."
+    },
+    {
+     "who": "B",
+     "text": "Hay que subrayar que es un borrador anunciado, no una norma vigente, y que los detalles técnicos no se conocen. Lo concreto hoy es la lista negra ampliada. Para las empresas, también las de marketing que usan servicios en la nube, esto puede traducirse en costos más altos de cómputo en algunos mercados."
+    }
+   ]
+  },
+  {
+   "id": "america-latina-crecimiento-brasil",
+   "cat": "América",
+   "region": "América Latina",
+   "titulo": "América Latina despide el año con poco crecimiento: la comisión económica de Naciones Unidas baja su previsión, Chile entra en números negativos y Lula elige a un banquero como ministro de Hacienda",
+   "resumen": "La Comisión Económica para América Latina y el Caribe redujo su previsión de crecimiento regional para dos mil veintiséis a uno coma nueve por ciento. Según la agencia EFE, el banco central de Chile proyecta una caída de medio punto del producto, con la minería en baja y un desempleo cercano al diez por ciento, mientras Brasil crecería menos de dos por ciento con una tasa de interés de trece coma setenta y cinco. En Brasil, Luiz Carlos Trabuco renunció a la presidencia del directorio del banco Bradesco para ser ministro de Hacienda de Lula desde enero. En Chile, un tribunal de Valparaíso condenó a siete hombres a penas de veinte a treinta y ocho años por los incendios de febrero de dos mil veinticuatro, que dejaron ciento treinta y ocho muertos.",
+   "importa": "La región entra en un año electoral en varios países con economías estancadas y tasas altas. Eso aumenta la presión social y la tentación de soluciones rápidas.",
+   "contexto": "La Comisión Económica para América Latina nació en mil novecientos cuarenta y ocho en Santiago de Chile. Su figura más influyente fue el economista argentino Raúl Prebisch, que formuló la teoría del centro y la periferia: los países que exportan materias primas pierden frente a los que exportan manufacturas. Esa idea inspiró décadas de industrialización en la región y todavía hoy alimenta debates sobre litio, cobre y soja.",
+   "fuentes": [
+    {
+     "n": "EFE, vía Yahoo Noticias",
+     "u": "https://es-us.noticias.yahoo.com/latinoam%C3%A9rica-despide-2026-argentina-chile-140803145.html"
+    },
+    {
+     "n": "The Rio Times",
+     "u": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-december-19-2026/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Lo de Trabuco es una señal a los mercados: Lula pone a un banquero de perfil moderado en Hacienda para un año electoral. Con la tasa a trece coma setenta y cinco por ciento, Brasil necesita convencer de que va a cuidar las cuentas públicas. Es el viejo equilibrio entre lo social y la confianza financiera."
+    },
+    {
+     "who": "A",
+     "text": "Chile es el caso más llamativo: un país que fue modelo de crecimiento ahora en recesión, con desempleo alto y la minería en baja. Y la condena por los incendios de Valparaíso, que fueron intencionales, cierra en parte una herida enorme para una ciudad cuyo casco histórico es patrimonio de la humanidad."
+    },
+    {
+     "who": "B",
+     "text": "Prebisch estaría leyendo estos números con interés: cuando caen los precios de lo que exportamos, sufre toda la región. La diferencia es que hoy el litio y el cobre son claves para la transición energética, y eso abre una oportunidad si se gestiona bien."
+    }
+   ]
+  }
+ ],
+ "breves": [
+  {
+   "titulo": "Naciones Unidas mantiene parte de su misión en el Líbano durante una retirada gradual",
+   "texto": "El Consejo de Seguridad permitió que los cascos azules sigan con algunas tareas durante un repliegue que termina a fines de dos mil veintisiete, con plazo hasta el treinta y uno de marzo para definir el apoyo futuro. Hezbolá criticó la decisión.",
+   "fuente": {
+    "n": "Gulf News",
+    "u": "https://gulfnews.com/uae/middle-east-war-7-things-uae-residents-need-to-know-today-december-19-1.500789327"
+   }
+  },
+  {
+   "titulo": "Renuncia en público un investigador clave de Google DeepMind",
+   "texto": "Neel Nanda, que lideraba el equipo de interpretabilidad de DeepMind, dejó la empresa con una advertencia sobre la velocidad del desarrollo de la inteligencia artificial, según la prensa india. Es la segunda renuncia pública de este tipo en Google.",
+   "fuente": {
+    "n": "The Economic Times",
+    "u": "https://economictimes.indiatimes.com/news/international/business/second-google-engineer-neel-nanda-resigns-publicly-amid-ai-concerns/articleshow/136867084.cms"
+   }
+  },
+  {
+   "titulo": "Cien millones de dólares para probar hipótesis de biología propuestas por una inteligencia artificial",
+   "texto": "Anthropic ofrece becas por cien millones de dólares para que investigadores comprueben cientos de conjeturas biológicas generadas por su modelo Claude. Por ahora son hipótesis sin revisión de pares.",
+   "fuente": {
+    "n": "The Hindu",
+    "u": "https://www.thehindu.com/sci-tech/technology/anthropic-offers-100-million-in-grants-to-help-prove-hundreds-of-biology-conjectures/article71834299.ece"
+   }
+  },
+  {
+   "titulo": "Explosión en el centro de Bogotá, a pocas cuadras de la casa de gobierno",
+   "texto": "Dos hombres en moto arrojaron un explosivo entre transeúntes el jueves por la noche: una persona murió y cuatro resultaron heridas. La policía lo calificó como un ataque terrorista; no hay detenidos informados.",
+   "fuente": {
+    "n": "The Rio Times",
+    "u": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-december-19-2026/"
+   }
+  },
+  {
+   "titulo": "Un deslave deja al menos veintiún muertos en Perú",
+   "texto": "El alud del dieciséis de diciembre en la sierra de Huancavelica dejó además trece desaparecidos, y el gobierno declaró sesenta días de emergencia en la zona.",
+   "fuente": {
+    "n": "The Rio Times",
+    "u": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-december-19-2026/"
+   }
+  },
+  {
+   "titulo": "Banksy reivindica un nuevo mural en Gales",
+   "texto": "El artista británico se atribuyó una obra navideña titulada La fiesta de la oficina, pintada en una pared galesa.",
+   "fuente": {
+    "n": "Euronews",
+    "u": "https://www.euronews.com/2026/12/17/british-artist-banksy-claims-new-welsh-mural-titled-the-office-party"
+   }
+  }
+ ],
+ "cierre": [
+  {
+   "who": "A",
+   "text": "Para este domingo, una película que conecta con la nota de Japón: Godzilla, la original de Ishirō Honda, de mil novecientos cincuenta y cuatro. Se hizo meses después de que un pesquero japonés, el Dragón Afortunado número cinco, quedara contaminado por una prueba nuclear estadounidense en el Pacífico. El monstruo es, en el fondo, el trauma atómico de un país. Ayuda a entender por qué el rearme de hoy se discute con tanto cuidado."
+  },
+  {
+   "who": "B",
+   "text": "Eso es todo por esta mañana. A la tarde, nueva edición. Buen domingo."
+  }
+ ]
+}
