@@ -1,0 +1,497 @@
+{
+ "fecha": "2026-12-21",
+ "hora": "07:04",
+ "turno": "mañana",
+ "hosts": {
+  "A": "Martina",
+  "B": "Tomás"
+ },
+ "titular": "El Líbano se tensa con un muerto en las protestas de Hezbolá, Naciones Unidas busca hoy un jefe interino, Italia vota la confianza al presupuesto y Argentina amanece con paro de cuatro horas",
+ "intro": [
+  {
+   "who": "A",
+   "text": "Buen día. Es lunes veintiuno de diciembre y esto es La Mesa. Soy Martina."
+  },
+  {
+   "who": "B",
+   "text": "Y yo Tomás. Hoy: el Líbano y el desafío del primer ministro a Hezbolá, Naciones Unidas, que intenta nombrar un jefe interino, el voto de confianza al presupuesto italiano, el paro de la central obrera en Argentina y una inteligencia artificial que dice haber resuelto parte de un problema matemático del milenio."
+  }
+ ],
+ "notas": [
+  {
+   "id": "libano-protestas-hezbola",
+   "cat": "Medio Oriente",
+   "region": "Líbano",
+   "titulo": "Un muerto en las protestas de Hezbolá en Beirut, y el primer ministro desafía al grupo a llevar a referéndum la prohibición de sus armas",
+   "resumen": "Miles de seguidores de Hezbolá se concentraron el domingo cerca de la sede del gobierno, en el centro de Beirut. Al menos una persona murió y varias resultaron heridas en un tiroteo, según el Ministerio de Salud libanés citado por Reuters, y el ejército dijo haber detenido a un sospechoso. A la noche, el primer ministro Nawaf Salam habló por televisión y desafió a Hezbolá a pedir un referéndum sobre la prohibición, vigente desde el dos de marzo, de sus actividades militares y de seguridad. Salam dijo que más de ciento cincuenta soldados y policías fueron heridos por manifestantes durante estas semanas de protesta, una cifra suya que no fue verificada de forma independiente. El líder de Hezbolá, Naim Qassem, prometió protestas sin límite y pidió expulsar al embajador de Estados Unidos.",
+   "importa": "Es la prueba más dura en décadas para el Estado libanés frente a la milicia más poderosa del país. Si la calle se desborda, el Líbano puede volver a quedar atrapado en la guerra regional con Irán.",
+   "contexto": "La guerra civil libanesa duró de mil novecientos setenta y cinco a mil novecientos noventa y terminó con el Acuerdo de Taif, firmado en Arabia Saudita en mil novecientos ochenta y nueve. Ese acuerdo ordenó desarmar a las milicias, pero Hezbolá conservó sus armas con el argumento de resistir la ocupación israelí del sur. El sistema político reparte el poder entre comunidades religiosas: el presidente es cristiano maronita, el primer ministro musulmán sunita y el presidente del Parlamento musulmán chiita. Para profundizar, el libro La gran guerra por la civilización, del periodista británico Robert Fisk, que vivió décadas en Beirut.",
+   "fuentes": [
+    {
+     "n": "Iran International",
+     "u": "https://www.iranintl.com/en/202612212278"
+    },
+    {
+     "n": "The Times of Israel",
+     "u": "https://www.timesofisrael.com/liveblog_entry/un-security-council-meets-in-last-ditch-effort-to-break-deadlock-over-un-chief/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "El gesto de Salam es audaz: le dice a Hezbolá que si tiene apoyo popular, lo demuestre en las urnas y no en la calle. Es devolver el conflicto a la política. Pero un referéndum en un país dividido por comunidades religiosas también puede profundizar esa división."
+    },
+    {
+     "who": "B",
+     "text": "Hay que separar hechos de versiones. Lo confirmado es un muerto y un detenido. Las ciento cincuenta personas heridas son el número del gobierno, y no sabemos todavía quién disparó ni por qué. En contextos así, cada bando construye su relato muy rápido."
+    },
+    {
+     "who": "A",
+     "text": "Y Hezbolá llega más débil que hace unos años, después de la guerra con Israel y con Irán bajo bloqueo. Eso explica en parte por qué el Estado se anima a enfrentarlo ahora."
+    },
+    {
+     "who": "B",
+     "text": "Sumo lo económico: el Líbano sigue saliendo de un colapso financiero que borró los ahorros de la clase media. Un Estado sin plata tiene poco para ofrecer a los que hoy siguen a una milicia. Desarmar también es dar alternativas."
+    }
+   ]
+  },
+  {
+   "id": "ormuz-ataques-buques",
+   "cat": "Medio Oriente",
+   "region": "Estrecho de Ormuz",
+   "titulo": "Más barcos alcanzados en Ormuz mientras Irán busca rutas nuevas para vender su petróleo pese al bloqueo de Estados Unidos",
+   "resumen": "Dos buques comerciales fueron alcanzados por proyectiles de origen desconocido en el estrecho de Ormuz el domingo por la noche, según Iran International. La agencia marítima británica había reportado otros dos petroleros alcanzados cerca de Khasab, en Omán, durante el fin de semana, sin heridos. Nadie se atribuyó los ataques. Mientras tanto, Irán intenta abrir rutas alternativas para exportar su petróleo, frenado por el bloqueo naval de Estados Unidos.",
+   "importa": "Por ese estrecho pasa una parte enorme del petróleo y el gas del mundo. Cada ataque encarece los seguros y los fletes, y eso termina en el precio de la energía en Europa.",
+   "contexto": "No es la primera guerra de petroleros en el Golfo. Entre mil novecientos ochenta y cuatro y mil novecientos ochenta y ocho, durante la guerra entre Irán e Irak, los dos países atacaron cientos de buques. En mil novecientos ochenta y siete Estados Unidos puso su bandera a petroleros de Kuwait para escoltarlos con su marina, una operación llamada Earnest Will. Aquella vez el tráfico nunca se cortó del todo, pero los seguros se dispararon.",
+   "fuentes": [
+    {
+     "n": "Iran International",
+     "u": "https://www.iranintl.com/en/202612212278"
+    },
+    {
+     "n": "Ship and Bunker",
+     "u": "https://shipandbunker.com/news/emea/359898-tankers-attacked-over-the-weekend-in-gulf-of-oman-and-strait-of-hormuz"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Un concepto clave es la prima por riesgo de guerra: un recargo que cobran las aseguradoras a cada barco que entra en zona de conflicto. No hace falta hundir un petrolero para encarecer el petróleo. Alcanza con que asegurarlo cueste mucho más."
+    },
+    {
+     "who": "A",
+     "text": "Hay que marcar lo que no sabemos. Los ataques del domingo los informa un medio opositor iraní con sede en Londres, y nadie dijo quién disparó. Ayer mismo vimos que Irán habló de minas y un análisis independiente no encontró ninguna. Prudencia con las autorías."
+    },
+    {
+     "who": "B",
+     "text": "Lo de las rutas nuevas es lógico: un país bloqueado busca oleoductos, terceros países o barcos que apagan su localizador. Es lo que hizo Rusia con su llamada flota en la sombra después de las sanciones de dos mil veintidós."
+    },
+    {
+     "who": "A",
+     "text": "Y la geografía manda: Ormuz tiene apenas unos cuarenta kilómetros en su punto más angosto. Desde los persas hasta los portugueses, que tomaron la isla de Ormuz en el siglo dieciséis, quien controla ese paso tiene una llave del comercio."
+    }
+   ]
+  },
+  {
+   "id": "onu-jefe-interino",
+   "cat": "Justicia internacional",
+   "region": "Naciones Unidas",
+   "titulo": "El Consejo de Seguridad intenta hoy nombrar un secretario general interino, a diez días de que termine el mandato de Guterres",
+   "resumen": "El Consejo de Seguridad se reúne este lunes para elegir a alguien que dirija Naciones Unidas por no más de dos meses, después de fracasar otra vez el viernes. Tras once votaciones de sondeo, las cinco potencias con veto no se pusieron de acuerdo sobre el sucesor de António Guterres, cuyo mandato termina el treinta y uno de diciembre. La costarricense Rebeca Grynspan es la única que superó los nueve votos necesarios, pero enfrenta vetos de Estados Unidos y Rusia. Según MercoPress, la favorita para el interinato es la guyanesa Catherine Pollard, aunque eso no está confirmado por otras fuentes.",
+   "importa": "Unas Naciones Unidas sin jefe pleno llega en medio de guerras en Medio Oriente y Ucrania. El bloqueo muestra lo dividido que está el Consejo.",
+   "contexto": "Según el artículo noventa y siete de la Carta de las Naciones Unidas, el secretario general lo nombra la Asamblea General a recomendación del Consejo de Seguridad, donde las cinco potencias permanentes tienen veto. La última vez que Naciones Unidas tuvo un jefe interino fue en mil novecientos sesenta y uno, cuando Dag Hammarskjöld murió en un accidente aéreo en África y el birmano U Thant asumió como secretario general en funciones. Hammarskjöld decía que Naciones Unidas no fue creada para llevarnos al paraíso sino para salvarnos del infierno.",
+   "fuentes": [
+    {
+     "n": "MercoPress",
+     "u": "https://en.mercopress.com/2026/12/21/un-security-council-fails-again-to-pick-interim-leader-tries-again-monday"
+    },
+    {
+     "n": "Buenos Aires Times",
+     "u": "https://batimes.com.ar/news/amp/world/united-nations-faces-prospect-of-interim-secretary-general-with-deadlock.phtml"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Es simbólico que la candidata con más votos sea latinoamericana y que la bloqueen dos potencias opuestas entre sí. Muchos esperaban que este fuera el turno de la primera mujer y de América Latina. El veto convierte la elección en un juego de suma cero."
+    },
+    {
+     "who": "B",
+     "text": "En términos prácticos, un interino no paraliza a Naciones Unidas: la burocracia sigue, las agencias siguen. Pero pierde peso político para mediar en guerras. Y en enero cambian cinco miembros no permanentes del Consejo, lo que puede mover los números."
+    },
+    {
+     "who": "A",
+     "text": "Vale aclarar que lo de Pollard viene de una sola fuente. Lo verificado es el bloqueo y la reunión de hoy. Lo demás, hay que esperarlo."
+    },
+    {
+     "who": "B",
+     "text": "Y hay una paradoja: el sistema de veto se diseñó en mil novecientos cuarenta y cinco para que las grandes potencias no abandonaran la organización, como pasó con la Sociedad de las Naciones. Lo que la protege es también lo que la traba."
+    }
+   ]
+  },
+  {
+   "id": "italia-confianza-presupuesto",
+   "cat": "Europa",
+   "region": "Italia",
+   "titulo": "Italia vota hoy la confianza al presupuesto: perdón para cuatro millones de trámites de construcción, más impuesto a las compras de acciones y cambios en la jubilación",
+   "resumen": "La Cámara de Diputados vota esta tarde, desde las diecisiete y diez, la cuestión de confianza que el gobierno de Giorgia Meloni puso sobre el presupuesto dos mil veintisiete. La votación final sería el martes a la noche, o el miércoles, y el Senado lo tratará del veintiocho al treinta de diciembre sin poder cambiarlo. Milano Finanza detalla que el texto da hasta fines de dos mil veintisiete para cerrar unos cuatro millones doscientos mil pedidos pendientes de los perdones de construcción de mil novecientos ochenta y cinco, mil novecientos noventa y cuatro y dos mil tres, con una recaudación estimada de más de ocho mil seiscientos millones de euros. También sube el impuesto a la compra de acciones y se aplica la Cuota sesenta y cuatro, una jubilación anticipada experimental.",
+   "importa": "Es el presupuesto que va a definir impuestos, jubilaciones y servicios en Italia el año que viene. Si no se aprueba antes del treinta y uno, el país entraría en un presupuesto provisorio, algo que no pasa desde mil novecientos ochenta y ocho.",
+   "contexto": "La cuestión de confianza es un mecanismo de los sistemas parlamentarios: el gobierno ata su supervivencia a una votación, y así evita miles de enmiendas. Si pierde, cae. Italia la usa casi siempre con el presupuesto. Los perdones de construcción, los famosos condoni, tienen historia: el primero fue en mil novecientos ochenta y cinco con el gobierno de Bettino Craxi, y los siguientes en mil novecientos noventa y cuatro y dos mil tres, con Silvio Berlusconi.",
+   "fuentes": [
+    {
+     "n": "Sky TG24",
+     "u": "https://tg24.sky.it/politica/2026/12/20/manovra-2027-camera-deputati-ultime-notizie"
+    },
+    {
+     "n": "Milano Finanza",
+     "u": "https://milanofinanza.it/news/manovra-2027-la-guida-completa-al-testo-blindato-dal-condono-all-exit-tax-202612201337113017"
+    },
+    {
+     "n": "RIFday",
+     "u": "https://www.rifday.it/2026/12/20/manovra-2027-il-testo-gia-in-aula-alla-camera-martedi-22-in-serata-il-voto-finale-con-fiducia"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Hay un cambio que pasó casi inadvertido: el impuesto a las ganancias de capital para quienes dejan Italia ahora se cobra solo a residentes de muchos años y con más de dos millones de euros en activos. Antes el umbral era mucho más bajo. Es un guiño a los grandes patrimonios."
+    },
+    {
+     "who": "A",
+     "text": "Lo de los perdones divide. El gobierno dice que es ordenar expedientes que llevan décadas en los municipios. Los críticos dicen que premia a quien construyó sin permiso. Las dos cosas son ciertas a la vez, y por eso el tema vuelve cada tanto."
+    },
+    {
+     "who": "B",
+     "text": "También hay un ajuste para los jubilados: la actualización por inflación será menor cuanto más alta sea la jubilación. Afecta a unos tres millones y medio de personas y ahorra unos mil cuatrocientos millones por año. Es redistribuir dentro del sistema, no sumar plata."
+    },
+    {
+     "who": "A",
+     "text": "Y un dato de cultura política: usar la confianza en cada presupuesto es costumbre de gobiernos de todos los colores. El Parlamento discute en comisión, pero el voto final queda casi blindado."
+    }
+   ]
+  },
+  {
+   "id": "argentina-paro-cgt",
+   "cat": "Argentina",
+   "region": "Argentina",
+   "titulo": "Argentina amanece con un paro de cuatro horas de la central obrera y otro de veinticuatro horas de los estatales, antes de una semana con presupuesto y cadena nacional",
+   "resumen": "La Confederación General del Trabajo convocó a asambleas con cese de actividades hoy de diez a catorce en todos los lugares de trabajo, sin movilización en la calle. Reclama por la pérdida de empleos, el cierre de empresas, la caída del poder de compra y las paritarias trabadas. El gremio de los estatales hace además un paro nacional de veinticuatro horas. El impacto en colectivos, trenes, subte y vuelos depende de lo que confirme cada gremio, y la salud mantiene guardias. El martes, Diputados busca la sanción final del Presupuesto dos mil veintisiete y de un nuevo régimen de incentivos para grandes inversiones, y a las veinte y treinta Milei habla en cadena nacional.",
+   "importa": "Es la primera medida de la central obrera desde la huelga general de febrero contra la reforma laboral, con la economía en recesión técnica y la desocupación en alza.",
+   "contexto": "La Confederación General del Trabajo nació en mil novecientos treinta y fue columna del peronismo desde los años cuarenta. Su historia está marcada por huelgas generales: el sindicalista Saúl Ubaldini le hizo trece a Raúl Alfonsín en los años ochenta. Un paro de cuatro horas con asambleas es una medida más acotada: busca mostrar fuerza sin el costo político de paralizar el país un día entero.",
+   "fuentes": [
+    {
+     "n": "C5N",
+     "u": "https://c5n.com/sociedad/que-servicios-estaran-afectados-el-paro-la-cgt-el-21-diciembre-n256030"
+    },
+    {
+     "n": "Buenos Aires Times",
+     "u": "https://batimes.com.ar/news/argentina/cgt-union-confederation-calls-four-hour-strike-challenging-milei.phtml"
+    },
+    {
+     "n": "MercoPress",
+     "u": "https://en.mercopress.com/2026/12/21/milei-to-make-year-end-national-address-possible-announcement-expected"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Los datos son mixtos. La inflación mayorista de noviembre dio cero, una buena noticia para el gobierno. Pero la actividad cayó dos trimestres seguidos, que es la definición técnica de recesión, y el desempleo sube. La central obrera pone el foco en lo segundo; el gobierno, en lo primero."
+    },
+    {
+     "who": "A",
+     "text": "Dentro del sindicalismo también hay debate: los estatales calificaron el paro de cuatro horas como insuficiente. La central dice que el formato deja que otros sectores se expresen. Es una pelea de estrategia, no solo con el gobierno."
+    },
+    {
+     "who": "B",
+     "text": "El martes es el día clave. Si Diputados aprueba el presupuesto, Milei llega a la cadena nacional con una victoria legislativa. Sobre qué anunciará no hay nada confirmado: hay versiones de un anuncio oficial, pero el contenido se guarda en reserva."
+    },
+    {
+     "who": "A",
+     "text": "Un detalle: la reforma laboral que motivó la huelga de febrero restringe el derecho a huelga. Este paro mide cuánto poder de convocatoria le queda a la central obrera en ese nuevo marco."
+    }
+   ]
+  },
+  {
+   "id": "senado-chips-exportacion",
+   "cat": "Inteligencia artificial",
+   "region": "Estados Unidos",
+   "titulo": "El Senado de Estados Unidos aprueba por unanimidad nuevos controles a la exportación de chips de inteligencia artificial, tras el escándalo de procesadores de Nvidia desviados a China",
+   "resumen": "El Senado aprobó en la madrugada del domingo, sin votos en contra, un paquete de controles a la exportación de chips de inteligencia artificial y de equipos para fabricarlos. Ahora pasa a la Cámara de Representantes, que podría votarlo esta misma semana, y después al presidente Trump. Lo impulsan el republicano Tom Cotton y la demócrata Elizabeth Warren. Las medidas estaban metidas dentro de la ley anual de defensa, que no logró aprobarse. El trasfondo es una investigación sobre chips de Nvidia que habrían llegado a China a través de intermediarios del sudeste asiático.",
+   "importa": "Los chips son el petróleo de la inteligencia artificial. Quién puede comprarlos define qué países y empresas pueden entrenar los modelos más potentes.",
+   "contexto": "Controlar la tecnología que se le vende a un rival no es nuevo. Durante la Guerra Fría, Occidente creó en mil novecientos cuarenta y nueve un comité de coordinación que decidía qué productos no podían venderse al bloque soviético, desde computadoras hasta máquinas herramienta. Funcionó a medias: la Unión Soviética copiaba, contrabandeaba o desarrollaba por su cuenta. Para profundizar, el libro La guerra de los chips, del historiador Chris Miller.",
+   "fuentes": [
+    {
+     "n": "MercoPress",
+     "u": "https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal"
+    },
+    {
+     "n": "The Next Web",
+     "u": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "En lo económico, esto pega en Nvidia y en las nubes que alquilan chips: van a tener que verificar más quién es el cliente final. Eso suma costos y burocracia. Y China ya tiene un incentivo enorme para fabricar sus propios chips, que es justamente lo que el control intenta frenar."
+    },
+    {
+     "who": "A",
+     "text": "Llama la atención la unanimidad en un Congreso tan dividido. Cuando un tema se percibe como seguridad nacional frente a China, republicanos y demócratas votan juntos. Es una de las pocas zonas de consenso que quedan en Washington."
+    },
+    {
+     "who": "B",
+     "text": "Hay que separar lo probado de lo investigado: el desvío de chips a China está bajo investigación, no hay condena. Y falta la Cámara de Representantes y la firma del presidente, así que todavía no es ley."
+    },
+    {
+     "who": "A",
+     "text": "La historia de aquel comité enseña algo: los controles ganan tiempo, no garantizan ventaja para siempre. La pregunta de fondo es cuánto tiempo compra esta ley y a qué costo para las propias empresas estadounidenses."
+    }
+   ]
+  },
+  {
+   "id": "israel-protestas-netanyahu",
+   "cat": "Medio Oriente",
+   "region": "Israel",
+   "titulo": "Una marcha convocada por Netanyahu, ahora en la oposición, termina en disturbios en Tel Aviv, y el primer ministro Eisenkot dice que no cederá ante la violencia",
+   "resumen": "El exprimer ministro Benjamín Netanyahu llamó a derribar el gobierno de Gadi Eisenkot y miles de personas marcharon el sábado en Tel Aviv. La protesta terminó en disturbios: hubo decenas de heridos, entre ellos policías, y detenidos, aunque las cifras varían según la fuente. Eisenkot condenó lo que llamó disturbios de la derecha y su ministro de Policía acusó a Netanyahu de alentar la violencia. Cientos de empresas firmaron cartas contra la violencia y el racismo.",
+   "importa": "Israel cambió de gobierno hace apenas diez días, en plena guerra regional. Una oposición que llama a la calle puede condicionar las decisiones sobre Gaza, el Líbano e Irán.",
+   "contexto": "Israel tiene una memoria dolorosa de la violencia política. En mil novecientos noventa y cinco el primer ministro Isaac Rabin fue asesinado por un extremista judío al terminar un acto por la paz en Tel Aviv, en un clima de protestas muy duras contra los acuerdos de Oslo. Desde entonces, cada escalada en la calle se mira con esa sombra. La plaza donde ocurrió hoy se llama Plaza Rabin.",
+   "fuentes": [
+    {
+     "n": "The Standard",
+     "u": "https://www.thestandard.com.hk/world/article/351910/Netanyahu-calls-for-toppling-of-Eisenkots-govt-as-Tel-Aviv-protests-again-turn-violent"
+    },
+    {
+     "n": "The Times of Israel",
+     "u": "https://www.timesofisrael.com/liveblog_entry/un-security-council-meets-in-last-ditch-effort-to-break-deadlock-over-un-chief/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Es un giro de roles notable: el hombre que gobernó Israel más tiempo que nadie ahora encabeza la protesta callejera. Las democracias se ponen a prueba no solo en cómo se gana el poder, sino en cómo se lo pierde."
+    },
+    {
+     "who": "B",
+     "text": "Cuidado con las cifras: un medio israelí habla de decenas de heridos y cuarenta y cinco detenidos, otro título del mismo medio dice veintinueve policías heridos y más de veinte detenidos. Lo seguro es que hubo violencia y detenidos. El número exacto, todavía no."
+    },
+    {
+     "who": "A",
+     "text": "También hay que distinguir: protestar contra un gobierno es legítimo; lo que se discute es la violencia. Los seguidores de Netanyahu dicen que es la respuesta a un gobierno que consideran débil frente a Hamas."
+    },
+    {
+     "who": "B",
+     "text": "Y el mundo empresario tomando posición es una señal económica: la inestabilidad política espanta inversiones, sobre todo en tecnología, que es el motor de la economía israelí."
+    }
+   ]
+  },
+  {
+   "id": "chile-argentina-danstar",
+   "cat": "América",
+   "region": "Argentina y Chile",
+   "titulo": "Un barco chileno con destino a Malvinas enfría la relación entre Milei y Kast y hace caer una cumbre energética",
+   "resumen": "Chile suspendió una cumbre de integración energética prevista para el dieciocho de diciembre, que buscaba sacar gas y petróleo de Vaca Muerta por puertos chilenos, después de que Argentina se negara a asistir. El motivo es el Danstar, un buque de carga que retomaría la ruta entre Punta Arenas y Malvinas, cortada desde dos mil once. Argentina exige que los barcos que van a las islas por sus aguas pidan autorización; Chile responde que la navegación privada no compromete su soberanía. La salida del barco se postergó a fines de diciembre o principios de enero.",
+   "importa": "Milei y Kast son aliados ideológicos, y aun así la soberanía y la geografía pesan más. Además está en juego una salida al Pacífico para la energía argentina.",
+   "contexto": "Argentina y Chile estuvieron al borde de la guerra en mil novecientos setenta y ocho por tres islas del canal de Beagle. La mediación del papa Juan Pablo Segundo la evitó, y en mil novecientos ochenta y cuatro se firmó el Tratado de Paz y Amistad, aprobado en Argentina por una consulta popular. Todavía queda un tramo sin demarcar en los Campos de Hielo Patagónico Sur, pendiente desde el acuerdo de mil novecientos noventa y ocho. Chile apoya formalmente el reclamo argentino por Malvinas, pero sus empresas comercian con las islas.",
+   "fuentes": [
+    {
+     "n": "MercoPress",
+     "u": "https://en.mercopress.com/2026/12/21/falklands-ship-row-derails-chile-argentina-energy-summit"
+    },
+    {
+     "n": "Perfil",
+     "u": "https://perfil.com/internacional/el-buque-chileno-a-malvinas-refloto-un-decreto-kirchnerista-que-tensiona-la-relacion-milei-kast-adFyQ8L5yxog"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "La historia del Beagle es una lección: dos gobiernos militares, nacionalistas y parecidos entre sí, casi se van a la guerra. La afinidad ideológica no borra los conflictos de frontera. Hoy pasa algo similar entre dos presidentes de derecha."
+    },
+    {
+     "who": "B",
+     "text": "El costo económico es concreto: Vaca Muerta necesita salidas para exportar, y los puertos chilenos acortan el camino a Asia. Una pelea diplomática puede retrasar inversiones de miles de millones en gasoductos y oleoductos."
+    },
+    {
+     "who": "A",
+     "text": "Hay un capítulo extra: Perfil recuerda un decreto de dos mil veintiuno que habla de control conjunto del estrecho de Magallanes, algo que Chile considera suyo por los tratados. La Argentina dijo que era un error, pero el decreto sigue vigente."
+    },
+    {
+     "who": "B",
+     "text": "Y algo a marcar: Argentina sospecha que Chile mezcla el caso del barco con la frontera de los hielos, pero eso es una interpretación, no un hecho confirmado. Los gestos para recomponer ya empezaron, como el cambio de embajador en Santiago."
+    }
+   ]
+  },
+  {
+   "id": "ia-matematica-conjetura",
+   "cat": "Inteligencia artificial",
+   "region": "Mundo",
+   "titulo": "OpenAI dice que un modelo suyo demostró parte de uno de los siete problemas del milenio, y Google anuncia avances en seis problemas abiertos; los matemáticos todavía no lo revisaron",
+   "resumen": "OpenAI afirma que un modelo interno produjo una demostración de una forma parcial de la conjetura de Birch y Swinnerton-Dyer, uno de los siete problemas del milenio. Publicó la prueba escrita y una versión verificada en Lean, un programa que chequea demostraciones paso a paso, pero todavía no pasó la revisión de otros matemáticos. En paralelo, Google dice que su sistema Cogentic logró avances en seis problemas abiertos de distintas áreas. Ninguno de los dos anuncios fue validado por la comunidad matemática.",
+   "importa": "Si se confirma, sería la primera vez que una máquina aporta de forma central a uno de los problemas más difíciles de la matemática. Y cambiaría cómo se hace investigación científica.",
+   "contexto": "La conjetura nació en los años sesenta en la Universidad de Cambridge: Bryan Birch y Peter Swinnerton-Dyer la formularon a partir de cálculos hechos en una de las primeras computadoras, la EDSAC. En el año dos mil, el Instituto Clay ofreció un millón de dólares por cada uno de siete problemas del milenio. Solo uno se resolvió: la conjetura de Poincaré, demostrada por el ruso Grigori Perelman, que rechazó el premio. Para profundizar, El enigma de Fermat, de Simon Singh, cuenta cómo se verifica una gran demostración.",
+   "fuentes": [
+    {
+     "n": "Scientific American",
+     "u": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/"
+    },
+    {
+     "n": "Unite.AI",
+     "u": "https://www.unite.ai/openai-releases-model-generated-proof-of-bsd-rank-conjecture/"
+    },
+    {
+     "n": "AI Weekly",
+     "u": "https://aiweekly.co/alerts/googles-cogentic-claims-new-math-proofs-across-six-fields"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "La historia aconseja prudencia. En mil novecientos noventa y tres Andrew Wiles anunció la prueba del último teorema de Fermat y los revisores encontraron un error. Tardó más de un año en corregirlo. Una demostración no existe hasta que la comunidad la revisa."
+    },
+    {
+     "who": "B",
+     "text": "Lo nuevo es que la prueba viene chequeada por Lean, que es como un auditor automático. Eso reduce el riesgo de errores lógicos. Pero queda una pregunta: si lo que se formalizó es exactamente lo que se dice que se demostró. Y no es la conjetura completa."
+    },
+    {
+     "who": "A",
+     "text": "También es una carrera de prestigio entre empresas. Cada anuncio de este tipo vale como publicidad ante inversores. No digo que sea falso, digo que hay incentivos para anunciar rápido."
+    },
+    {
+     "who": "B",
+     "text": "Para el negocio, el mensaje es otro: si estos sistemas pueden razonar en matemática pura, pueden razonar en ingeniería, finanzas o química. Por eso las empresas compiten en esto, aunque el premio del millón sea lo de menos."
+    }
+   ]
+  },
+  {
+   "id": "ia-empleo-miedo",
+   "cat": "Inteligencia artificial",
+   "region": "Mundo",
+   "titulo": "El jefe de inteligencia artificial de Microsoft pide más impuestos ante un desplazamiento masivo de empleos, y una encuesta muestra que la mayoría de los estadounidenses teme una crisis",
+   "resumen": "Mustafa Suleyman, jefe de inteligencia artificial de Microsoft, dijo que esta tecnología provocará un desplazamiento masivo de trabajadores y que subir impuestos y redistribuir es la única respuesta viable, según el diario indio Mint. Una encuesta del Washington Post indica que la mayoría de los estadounidenses teme que la inteligencia artificial cause una crisis grave en el próximo año y quiere más regulación. Además, la empresa de seguridad Pindrop contó más de dos millones seiscientas mil llamadas hechas por bots a centros de atención de empresas en Estados Unidos desde julio.",
+   "importa": "Cuando un directivo de una de las empresas que más invierte en esta tecnología pide más impuestos, el debate sobre quién paga la transición deja de ser marginal.",
+   "contexto": "El miedo a que las máquinas reemplacen trabajo tiene siglos. Entre mil ochocientos once y mil ochocientos dieciséis, los luditas ingleses rompían telares mecánicos. En mil novecientos treinta, el economista John Maynard Keynes habló de desempleo tecnológico, pero predijo que a largo plazo la productividad nos daría más tiempo libre. Para profundizar, el libro The Technology Trap, del economista Carl Benedikt Frey.",
+   "fuentes": [
+    {
+     "n": "Mint",
+     "u": "https://www.livemint.com/technology/higher-taxes-redistribution-only-viable-answer-to-ai-job-displacement-microsoft-ai-ceo-mustafa-suleyman-11797737380213.html"
+    },
+    {
+     "n": "The Washington Post",
+     "u": "https://www.washingtonpost.com/technology/2026/12/20/most-americans-fear-ai-will-cause-major-crisis-want-regulation/"
+    },
+    {
+     "n": "AI Weekly",
+     "u": "https://aiweekly.co/alerts/pindrop-26m-ai-bot-calls-hit-us-call-centres-since-july"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "La economía dice que la tecnología suele crear más empleos de los que destruye, pero no para las mismas personas ni en el mismo lugar. El problema es la transición. Si la ganancia de productividad queda en pocas empresas, el Estado necesita recaudar para reentrenar y sostener a los desplazados."
+    },
+    {
+     "who": "A",
+     "text": "Hay que leer con espíritu crítico: Suleyman habla desde una empresa que vende esta tecnología. Pedir impuestos en abstracto no cuesta mucho. La pregunta es qué impuesto, a quién y cuánto."
+    },
+    {
+     "who": "B",
+     "text": "Para el marketing y los creadores de contenido, el dato de la encuesta es central: si el público desconfía, las marcas que usan inteligencia artificial tienen que ser transparentes. Decir cuándo responde un bot, qué contenido fue generado y quién revisa. La confianza se vuelve una ventaja competitiva."
+    },
+    {
+     "who": "A",
+     "text": "Y las llamadas de bots muestran el otro lado: los agentes ya hablan con empresas en nombre de clientes. Las marcas van a atender a máquinas, no solo a personas. Eso cambia cómo se diseña la atención y hasta el tono de la comunicación."
+    }
+   ]
+  },
+  {
+   "id": "starship-vuelo-16",
+   "cat": "Ciencia y clima",
+   "region": "Estados Unidos",
+   "titulo": "SpaceX suspende a último momento el intento de atrapar entero su cohete Starship por una fuga en el sistema de combustible",
+   "resumen": "SpaceX canceló el domingo el lanzamiento del vuelo dieciséis de Starship por una fuga en el sistema de combustible, según el sitio especializado Spaceflight Now y la cadena estadounidense de noticias económicas. La misión iba a intentar algo nunca hecho: atrapar con los brazos de la torre de lanzamiento, en Texas, tanto la primera etapa como la nave, después de unas catorce vueltas a la Tierra. En el vuelo anterior, en noviembre, la nave fue atrapada por primera vez pero la primera etapa explotó sobre el golfo de México. La nueva fecha no fue confirmada.",
+   "importa": "Recuperar un cohete entero y reutilizarlo es la clave para abaratar el acceso al espacio y para los planes de volver a la Luna.",
+   "contexto": "Durante medio siglo los cohetes fueron descartables: el Saturno cinco que llevó a los astronautas del Apolo a la Luna se perdía en cada vuelo. El transbordador espacial, que voló entre mil novecientos ochenta y uno y dos mil once, reutilizaba la nave, pero repararla era tan caro que no abarató los viajes. Starship intenta lo que los ingenieros llaman reutilización rápida, como un avión que aterriza, carga combustible y vuelve a despegar.",
+   "fuentes": [
+    {
+     "n": "Spaceflight Now",
+     "u": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
+    },
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Una suspensión no es un fracaso: es el sistema de seguridad haciendo su trabajo. Lo económico está en la reutilización: si el cohete se usa muchas veces, el costo por kilo puesto en órbita cae de forma drástica. Eso abre negocios nuevos, desde satélites hasta estaciones privadas."
+    },
+    {
+     "who": "A",
+     "text": "Hay algo de épica antigua en esto: las primeras navegaciones oceánicas también se medían en intentos fallidos. El progreso técnico casi nunca es lineal, y la cultura espacial de SpaceX asume abiertamente probar, romper y corregir."
+    },
+    {
+     "who": "B",
+     "text": "Lo verificado es la cancelación por la fuga. La nueva fecha no está confirmada, y el gran desafío técnico sigue siendo la primera etapa, que en el vuelo anterior no volvió a la torre."
+    },
+    {
+     "who": "A",
+     "text": "Y no es solo una empresa: la NASA depende de Starship para su plan de volver a pisar la Luna. Cada demora tiene consecuencias en una carrera espacial que hoy también corre China."
+    }
+   ]
+  }
+ ],
+ "breves": [
+  {
+   "titulo": "Ucrania dice que frenó por completo el tránsito en el puente de Crimea",
+   "texto": "Kiev afirmó que nuevos ataques ucranianos paralizaron el domingo todo el transporte por el puente que une Rusia con Crimea. Rusia no confirmó el alcance de los daños.",
+   "fuente": {
+    "n": "The Standard",
+    "u": "https://www.thestandard.com.hk/world/article/351921/New-Ukrainian-strikes-fully-halt-transport-across-Crimean-Bridge-Kyiv-says"
+   }
+  },
+  {
+   "titulo": "Anthropic entra hoy al índice Nasdaq cien",
+   "texto": "La empresa de inteligencia artificial, que salió a la bolsa en noviembre, se suma hoy al índice por una regla de ingreso rápido. Un informe de JPMorgan estimó que los fondos que replican el índice deberán comprar unos doce mil setecientos millones de dólares en acciones.",
+   "fuente": {
+    "n": "AI Weekly",
+    "u": "https://aiweekly.co/alerts/anthropic-joins-nasdaq-100-dec-21-127b-passive-bid-seen"
+   }
+  },
+  {
+   "titulo": "París cobrará un impuesto por pasajero para pagar un tren al aeropuerto",
+   "texto": "Francia aplicará un cargo de un euro con siete centavos a cada pasajero que salga o llegue al principal aeropuerto internacional de París, para financiar un tren exprés a la ciudad.",
+   "fuente": {
+    "n": "The Standard",
+    "u": "https://www.thestandard.com.hk/world/article/351909/Paris-airport-imposes-passenger-tax-to-help-pay-for-express-train"
+   }
+  },
+  {
+   "titulo": "China denuncia código malicioso en sitios de ciento setenta y ocho organizaciones",
+   "texto": "El Ministerio de Seguridad del Estado chino dijo que atacantes inyectaron código malicioso en sitios oficiales de ciento setenta y ocho organizaciones, entre ellas el banco HSBC, IKEA y la BBC. No identificó a los autores.",
+   "fuente": {
+    "n": "The Standard",
+    "u": "https://www.thestandard.com.hk/china/article/351907/China-warns-of-malicious-code-on-178-global-sites-including-HSBC-IKEA"
+   }
+  },
+  {
+   "titulo": "Estados Unidos ataca otra lancha en el Caribe y mueren cuatro personas",
+   "texto": "Washington dijo que la embarcación llevaba drogas. Es el segundo ataque de este tipo en menos de cuarenta y ocho horas dentro de su campaña contra el narcotráfico latinoamericano.",
+   "fuente": {
+    "n": "MercoPress",
+    "u": "https://en.mercopress.com/2026/12/21/us-strike-on-alleged-drug-boat-in-caribbean-kills-four"
+   }
+  }
+ ],
+ "cierre": [
+  {
+   "who": "A",
+   "text": "Para hoy, una cita con el cielo: esta noche, a las veintiuna y cincuenta hora de Italia, llega el solsticio de invierno, el día más corto del año en nuestro hemisferio. En Newgrange, Irlanda, hay una tumba construida hace más de cinco mil años, antes que las pirámides, alineada para que el primer sol del solsticio ilumine su cámara interior. Mientras SpaceX intenta atrapar cohetes, vale recordar que mirar el cielo con precisión es una de las cosas más antiguas que hacemos."
+  },
+  {
+   "who": "B",
+   "text": "Eso es todo por esta mañana. A la tarde, nueva edición. Buen lunes y buena semana."
+  }
+ ]
+}
