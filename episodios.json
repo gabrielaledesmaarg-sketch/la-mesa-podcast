@@ -1,5 +1,15 @@
 [
  {
+  "id": "2026-12-21",
+  "titulo": "Lunes 21 de diciembre · mañana",
+  "descripcion": "El Líbano se tensa con un muerto en las protestas de Hezbolá, Naciones Unidas busca hoy un jefe interino, Italia vota la confianza al presupuesto y Argentina amanece con paro de cuatro horas · Un muerto en las protestas de Hezbolá en Beirut, y el primer ministro desafía al grupo a llevar a referéndum la prohibición de sus armas · Más barcos alcanzados en Ormuz mientras Irán busca rutas nuevas para vender su petróleo pese al bloqueo de Estados Unidos · El Consejo de Seguridad intenta hoy nombrar un secretario general interino, a diez días de que termine el mandato de Guterres · Italia vota hoy la confianza al presupuesto: perdón para cuatro millones de trámites de construcción, más impuesto a las compras de acciones y cambios en la jubilación · Argentina amanece con un paro de cuatro horas de la central obrera y otro de veinticuatro horas de los estatales, antes de una semana con presupuesto y cadena nacional · El Senado de Estados Unidos aprueba por unanimidad nuevos controles a la exportación de chips de inteligencia artificial, tras el escándalo de procesadores de Nvidia desviados a China · Una marcha convocada por Netanyahu, ahora en la oposición, termina en disturbios en Tel Aviv, y el primer ministro Eisenkot dice que no cederá ante la violencia · Un barco chileno con destino a Malvinas enfría la relación entre Milei y Kast y hace caer una cumbre energética · OpenAI dice que un modelo suyo demostró parte de uno de los siete problemas del milenio, y Google anuncia avances en seis problemas abiertos; los matemáticos todavía no lo revisaron · El jefe de inteligencia artificial de Microsoft pide más impuestos ante un desplazamiento masivo de empleos, y una encuesta muestra que la mayoría de los estadounidenses teme una crisis · SpaceX suspende a último momento el intento de atrapar entero su cohete Starship por una fuga en el sistema de combustible",
+  "url": "https://gabrielaledesmaarg-sketch.github.io/la-mesa-podcast/audio/la-mesa-2026-12-21.mp3",
+  "bytes": 12760963,
+  "segundos": 1595,
+  "pubDate": "Mon, 21 Dec 2026 07:04:00 +0100",
+  "orden": "2026-12-21 07:04"
+ },
+ {
   "id": "2026-12-20-tarde",
   "titulo": "Domingo 20 de diciembre · tarde",
   "descripcion": "Irán cierra sus oficinas públicas para ahorrar energía, Crimea vuelve a quedarse sin trenes y Argentina entra en una semana de paro, presupuesto y cadena nacional · Actualización sobre Irán: el gobierno cierra todas sus oficinas el martes para ahorrar energía, asume un nuevo ministro de Petróleo y una explosión cerca de Teherán abre sospechas · Actualización sobre Ucrania: Rusia suspende otra vez los trenes por el puente de Crimea tras un nuevo ataque, mientras se acercan las treguas de Navidad · Se recalienta la guerra entre Arabia Saudita y los hutíes: los rebeldes denuncian diez muertos en Saná y un dron golpea una planta de gas en Yeda · Argentina entra en una semana de alto voltaje: paro de cuatro horas el lunes, presupuesto en Diputados y cadena nacional de Milei el martes, y veredicto por la muerte de Maradona · Un estudio interno de OpenAI muestra que sus propios investigadores no saben bien qué decisiones toman los agentes de inteligencia artificial que usan · Con los mercados cerrados por el domingo, la semana financiera arranca mañana con Anthropic entrando al índice Nasdaq cien, un mes después de salir a la bolsa · Australia investiga un ataque informático contra su Ministerio del Interior, días después de que hackers paralizaran las ventas en línea de su mayor supermercado · SpaceX intenta esta noche algo nunca hecho: recuperar entero un cohete orbital, atrapando con la torre tanto la primera etapa como la nave · La Bombonera despide esta noche a Carlos Tevez con Messi, Buffon, Batistuta y una fiesta de cumbia y folclore",
@@ -188,15 +198,5 @@
   "segundos": 1182,
   "pubDate": "Fri, 11 Dec 2026 18:36:00 +0100",
   "orden": "2026-12-11 18:36"
- },
- {
-  "id": "2026-12-11",
-  "titulo": "Viernes 11 de diciembre · mañana",
-  "descripcion": "Eisenkot jura como primer ministro de Israel, Putin exige todo el Donbás antes de negociar, la caída de las bolsas llega a Asia y Time elige a Dario Amodei como persona del año · Gadi Eisenkot jura como primer ministro de Israel y termina la era Netanyahu · Putin dice que la guerra solo termina cuando Rusia tome todo el Donbás · La caída de Wall Street por las dudas sobre la inteligencia artificial llega a Asia · La revista Time elige a Dario Amodei, jefe de Anthropic, como persona del año · La política española frena las negociaciones del presupuesto europeo hasta enero · Google lanza su agente Gemini para empresas y los minis, asistentes que trabajan como compañeros de equipo · La Cámara de Representantes vota por cuarta vez para obligar a Trump a terminar la guerra con Irán · Francia pone en marcha seis nuevos reactores nucleares y anuncia ocho más · El Gobierno y las universidades acercan posiciones por el presupuesto dos mil veintisiete · La Organización Mundial de la Salud pide una tregua de seis meses en el Congo para frenar el ébola · El Niño golpea a Sudamérica: emergencia en Paraguay y decenas de muertos en Ecuador",
-  "url": "https://gabrielaledesmaarg-sketch.github.io/la-mesa-podcast/audio/la-mesa-2026-12-11.mp3",
-  "bytes": 13101182,
-  "segundos": 1637,
-  "pubDate": "Fri, 11 Dec 2026 07:00:00 +0100",
-  "orden": "2026-12-11 07:00"
  }
 ]
