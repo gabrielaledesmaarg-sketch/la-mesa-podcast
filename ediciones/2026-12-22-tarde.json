@@ -1,0 +1,164 @@
+{
+  "fecha": "2026-12-22",
+  "hora": "18:45",
+  "turno": "tarde",
+  "hosts": {"A": "Martina", "B": "Tomás"},
+  "titular": "La ley de chips frena el rally de fin de año mientras el petróleo sube por Ormuz, el Senado argentino posterga el acuerdo con Estados Unidos y Google admite, y después borra, que la inteligencia artificial le quita clics a la web",
+  "intro": [
+    {"who": "A", "text": "Buenas tardes. Es martes veintidós de diciembre y esto es La Mesa, edición de la tarde. Soy Martina."},
+    {"who": "B", "text": "Y yo Tomás. Esta tarde: los mercados reaccionan a la ley de chips y al petróleo, el Golfo suma ataques a petroleros, en Argentina se cae la sesión del Senado por el acuerdo con Estados Unidos, y un texto de Google que preocupa a todo el que vive del tráfico web."}
+  ],
+  "notas": [
+    {
+      "id": "mercados-chips-petroleo",
+      "cat": "Economía",
+      "region": "Europa y Estados Unidos",
+      "titulo": "Actualización: la ley de chips y el petróleo cortan el rally de fin de año en las bolsas",
+      "resumen": "Las bolsas europeas subieron alrededor de medio punto, empujadas por los bancos, pero las fabricantes de equipos para chips cayeron con fuerza: la holandesa ASML perdió más de tres por ciento y la francesa Soitec más de siete. En Wall Street, el índice tecnológico Nasdaq arrancó con caídas cercanas al uno y medio por ciento, y Nvidia bajaba alrededor de cinco. El barril de Brent superó los noventa y tres dólares, su nivel más alto en dos semanas, por los ataques a barcos en el Golfo. La Comisión Europea criticó la ley estadounidense y dijo que buscará un terreno común antes de que entre en vigor; China amenazó con represalias. La ley todavía necesita la firma del presidente Trump.",
+      "importa": "La ley obliga a los aliados, incluida Holanda, a limitar la venta de máquinas para fabricar chips a China: por primera vez, una disputa entre Washington y Pekín golpea de lleno a una de las empresas más valiosas de Europa.",
+      "contexto": "El petróleo caro siempre fue un problema para los bancos centrales. En octubre de mil novecientos setenta y tres, el embargo de los países árabes productores multiplicó por cuatro el precio del crudo en pocos meses y abrió una década de estanflación: precios altos y economía estancada a la vez. Por eso hoy los mercados miran el bono del Tesoro estadounidense a diez años, que ronda el cinco por ciento: es el termómetro de cuánto cuesta el dinero en el mundo.",
+      "fuentes": [
+        {"n": "Bloomberg vía Swissinfo", "u": "https://swissinfo.ch/eng/chip-selloff,-oil-gains-halt-year-end-stock-rally:-markets-wrap/92581178"},
+        {"n": "Reuters vía Devdiscourse", "u": "https://www.devdiscourse.com/article/international/4024567-global-markets-european-shares-up-us-stocks-set-to-fall-on-us-chip-curbs"},
+        {"n": "Investing.com", "u": "https://investing.com/news/stock-market-news/european-chip-stocks-slide-after-us-house-passes-sweeping-exportcontrol-bill-5099703"}
+      ],
+      "debate": [
+        {"who": "B", "text": "Fijate la paradoja: la ley se votó en Estados Unidos, pero el golpe más directo lo recibe una empresa holandesa. ASML vende las máquinas sin las cuales no se fabrican chips avanzados. Si no puede venderle a China, pierde un cliente enorme. Y Bruselas siente que Washington le dicta su política comercial."},
+        {"who": "A", "text": "Es un viejo dilema europeo: aliarse con Estados Unidos en seguridad, pero querer autonomía en comercio. La propia Comisión habla de soberanía en sus decisiones de exportación. Hay que separar hechos de interpretaciones: lo concreto es la caída de las acciones; lo que hará Europa todavía es una incógnita."},
+        {"who": "B", "text": "Y el petróleo complica el cuadro. Si el crudo sube, la inflación tarda más en bajar y las tasas siguen altas. Mañana se conoce el índice de precios que más mira la Reserva Federal. Los mercados ya descuentan más subas de tasas en Estados Unidos, algo impensado hace un año."},
+        {"who": "A", "text": "Un detalle: los números que damos son de media sesión, no de cierre. En días así, las cifras pueden cambiar bastante antes de que suene la campana."}
+      ]
+    },
+    {
+      "id": "golfo-petroleros-minas",
+      "cat": "Medio Oriente",
+      "region": "Golfo Pérsico, Irak, Estados Unidos",
+      "titulo": "Actualización: Irán dice que más petroleros chocaron con minas en Ormuz, crece la tensión con Irak y Trump recibe esta noche al primer ministro israelí",
+      "resumen": "La Guardia Revolucionaria iraní aseguró que desde el amanecer cuatro petroleros sufrieron explosiones e incendios en el estrecho de Ormuz, dos de ellos por minas; no hay confirmación independiente de esa cifra. La agencia marítima británica sí informó que un buque de gas licuado fue alcanzado por un proyectil frente a Emiratos Árabes Unidos. En Irak, un ataque con dron en la ruta entre Kerbala y Basora mató a tres iraníes y un iraquí; el primer ministro iraquí lo condenó como un ataque a la soberanía y Teherán culpa a Estados Unidos, que no lo reivindicó. Esta noche, Trump recibe en Mar-a-Lago al primer ministro israelí Gadi Eisenkot, con Irán como tema central.",
+      "importa": "Cada ataque en Ormuz se traduce en petróleo más caro en todo el mundo, y el episodio en Irak amenaza con arrastrar a otro país más a una guerra que ya lleva diez meses.",
+      "contexto": "El derecho del mar distingue entre aguas territoriales y estrechos internacionales. La Convención de las Naciones Unidas sobre el Derecho del Mar, de mil novecientos ochenta y dos, garantiza en esos estrechos el llamado paso en tránsito: los barcos pueden cruzar sin pedir permiso. Irán firmó esa convención pero nunca la ratificó, y por eso sostiene que puede decidir qué rutas son autorizadas. Esa diferencia jurídica está detrás de cada barco que hoy se juega el cruce.",
+      "fuentes": [
+        {"n": "Oilprice.com", "u": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html"},
+        {"n": "The New Arab", "u": "https://www.newarab.com/news/iran-hits-kuwaiti-air-base-iranians-killed-iraq-strike"},
+        {"n": "Gulf News", "u": "https://gulfnews.com/uae/middle-east-war-iran-claims-strike-on-us-base-in-kuwait-saudi-port-attack-kills-one-1.500792090"},
+        {"n": "Anadolu", "u": "https://www.aa.com.tr/en/world/morning-briefing-dec-22-2026/4166714"}
+      ],
+      "debate": [
+        {"who": "A", "text": "Conviene marcar lo verificado. Que hubo barcos alcanzados lo confirman agencias marítimas. Que fueron cuatro petroleros y por minas lo dice solo la Guardia Revolucionaria, y el Comando Central estadounidense suele desmentir esas cifras. Irán usa estos anuncios también como advertencia: quien no siga sus rutas, se arriesga."},
+        {"who": "B", "text": "Para el mercado, la advertencia funciona aunque no sea cierta. Las aseguradoras suben las primas, algunos armadores evitan la zona y el flete se encarece. Eso llega al precio de la nafta en Europa y en América Latina. Una mina no necesita hundir un barco para hacer daño económico."},
+        {"who": "A", "text": "Lo de Irak es delicado. Bagdad intenta mantenerse entre Washington y Teherán desde hace veinte años. Si su territorio se vuelve campo de batalla, ese equilibrio se rompe. Y Teherán promete venganza."},
+        {"who": "B", "text": "Habrá que ver qué sale de la reunión de Mar-a-Lago. El nuevo gobierno israelí asumió hace apenas diez días, y Netanyahu dice que Eisenkot canceló un ataque a Irán que él había preparado. Eisenkot lo niega. Es una versión sin confirmar."}
+      ]
+    },
+    {
+      "id": "argentina-senado-sin-quorum",
+      "cat": "Argentina",
+      "region": "Argentina",
+      "titulo": "Actualización: se cayó la sesión del Senado y el acuerdo comercial con Estados Unidos queda para el año que viene; Diputados debate el presupuesto y Milei habla a las veinte y treinta",
+      "resumen": "El oficialismo no consiguió los treinta y siete senadores necesarios para abrir la sesión sobre el acuerdo comercial con Estados Unidos, y el peronista José Mayans la dio por levantada. Faltaron radicales, senadores de provincias aliadas y del bloque Convicción Federal. Patricia Bullrich atribuyó la postergación al poco debate que tuvo el convenio y a tormentas que impidieron viajar a algunos senadores; no hay fecha nueva, y se habla de febrero o marzo. La vicepresidenta Victoria Villarruel dijo que el tratado no fue analizado en profundidad. Mientras tanto, Diputados sesiona desde las catorce para aprobar el Presupuesto dos mil veintisiete y el Súper RIGI con los cambios del Senado, y Milei hablará por cadena nacional a las veinte y treinta.",
+      "importa": "Es el primer traspié parlamentario del acuerdo, la pieza central de la alianza con Washington, y muestra que el Gobierno todavía depende de aliados que le marcan los tiempos.",
+      "contexto": "La Constitución argentina, en su artículo sesenta y cuatro, exige que cada cámara tenga la mayoría absoluta de sus miembros presentes para poder sesionar: en el Senado, treinta y siete de setenta y dos. Por eso no bajar al recinto es una forma de votar en contra sin levantar la mano. El acuerdo, además, gira en torno a una idea antigua del comercio: la cláusula de nación más favorecida, que el Acuerdo General sobre Aranceles y Comercio consagró en mil novecientos cuarenta y siete y que obliga a dar a un socio el mejor trato que se le da a cualquier otro.",
+      "fuentes": [
+        {"n": "Los Andes", "u": "https://www.losandes.com.ar/politica/se-cayo-la-sesion-el-senado-el-acuerdo-comercial-estados-unidos-debera-esperar-al-2027-n6018798"},
+        {"n": "El Argentino", "u": "https://elargentino.com.ar/politica/22/12/2026/se-cayo-la-sesion-del-senado-por-el-acuerdo-con-ee-uu-las-razones-de-bullrich/"},
+        {"n": "Canal 26", "u": "https://www.canal26.com/politica/2026/12/22/el-gobierno-no-consiguio-quorum-y-postergo-el-tratamiento-del-acuerdo-comercial-con-estados-unidos-en-el-senado-para-2027/"},
+        {"n": "Infobae", "u": "https://www.infobae.com/politica/2026/12/22/con-el-gobierno-expectante-la-camara-de-diputados-se-prepara-para-aprobar-el-presupuesto-2027-y-el-super-rigi/"}
+      ],
+      "debate": [
+        {"who": "B", "text": "Lo que está en juego es concreto: Estados Unidos daría trato preferencial a más de mil seiscientos tipos de productos argentinos, y Argentina bajaría aranceles en unos doscientos. El Gobierno tenía apuro porque el cupo de carne vence con el año. Los críticos dicen que el texto tiene muchas más obligaciones para Argentina que para Estados Unidos."},
+        {"who": "A", "text": "Ese conteo de obligaciones lo hizo la Unión Cívica Radical y no está verificado de forma independiente. Lo que sí es un hecho es la señal política: hasta la vicepresidenta pidió más debate. En la tradición parlamentaria, un tratado que se aprueba a las apuradas suele volver como problema."},
+        {"who": "B", "text": "El contraste del día es interesante: el mismo Congreso que frena el acuerdo está por aprobar el presupuesto y el régimen de incentivos para inversiones de más de mil millones de dólares. Es decir, apoyo a la agenda económica, pero desconfianza con el capítulo externo."},
+        {"who": "A", "text": "Y todo esto en un año que el propio Milei calificó como muy duro. Esta noche veremos si en la cadena nacional menciona el traspié o elige hablar solo de logros."}
+      ]
+    },
+    {
+      "id": "serbia-explosion-sabotaje",
+      "cat": "Europa",
+      "region": "Serbia",
+      "titulo": "Serbia: la Unión Europea, preocupada por la sospecha de que Rusia esté detrás de la explosión en una fábrica de explosivos",
+      "resumen": "El doce de diciembre, una explosión destruyó parte de la fábrica estatal Prva Iskra, en Barič, a unos treinta kilómetros de Belgrado: murieron al menos dieciséis personas y hubo más de mil setecientos heridos. Según el New York Times, la inteligencia estadounidense cree que fue un sabotaje del servicio de inteligencia militar ruso. La Comisión Europea se dijo profundamente preocupada, y un equipo de Eurojust, la agencia judicial europea, llegó a Serbia para ayudar en la investigación. Rusia rechaza las acusaciones y pide participar de cualquier pesquisa internacional. La causa oficial todavía no se conoce.",
+      "importa": "Si se confirma, sería uno de los sabotajes más letales en suelo europeo atribuidos a Rusia, y en un país que históricamente fue su aliado en los Balcanes.",
+      "contexto": "Hay un precedente muy estudiado: en dos mil catorce explotaron dos depósitos de municiones en Vrbětice, en la República Checa. Siete años después, en dos mil veintiuno, Praga acusó a una unidad de la inteligencia militar rusa y expulsó a diplomáticos rusos. Es lo que los analistas llaman guerra híbrida: ataques difíciles de atribuir, por debajo del umbral de una guerra abierta. Serbia, además, vive su propio cambio: el partido de Aleksandar Vučić perdió en octubre las elecciones anticipadas frente a un movimiento nacido de las protestas estudiantiles.",
+      "fuentes": [
+        {"n": "Euronews", "u": "https://www.euronews.com/2026/12/21/eurojust-team-to-assist-serbia-with-probe-into-munitions-plant-blast-that-killed-16"},
+        {"n": "TheJournal (AFP)", "u": "https://www.thejournal.ie/serbia-explosives-factory-blast-2-7265692-Dec2026/"}
+      ],
+      "debate": [
+        {"who": "A", "text": "La pregunta es por qué Serbia. Según el mismo reportaje, fábricas serbias enviaban discretamente armas a intermediarios europeos que terminaban en Ucrania. Si es así, el sabotaje tendría una lógica militar. Pero insisto: es una evaluación de inteligencia filtrada a la prensa, no una conclusión judicial."},
+        {"who": "B", "text": "Las cifras también varían: algunas fuentes hablan de veinte muertos y otras de dieciséis. En términos económicos, Europa está descubriendo que su industria de defensa es un blanco. Proteger fábricas cuesta, y ese costo se suma al rearme que la Unión ya está financiando."},
+        {"who": "A", "text": "Y hay una dimensión cultural. Serbia y Rusia comparten la tradición ortodoxa y una amistad que muchos serbios recuerdan por mil novecientos noventa y nueve, cuando Moscú se opuso a los bombardeos sobre Belgrado. Una acusación así sacude esa memoria."},
+        {"who": "B", "text": "Por eso el nuevo gobierno serbio actúa con cautela: dice que no descarta ninguna causa. Bruselas, mientras tanto, prometió sesenta millones de euros en ayuda."}
+      ]
+    },
+    {
+      "id": "chile-los-bronces-mapocho",
+      "cat": "América",
+      "region": "Chile",
+      "titulo": "Chile: el gobierno dice que el derrame de la mina Los Bronces en el río Mapocho todavía no está controlado",
+      "resumen": "Desde fines de noviembre, la mina de cobre Los Bronces, de la multinacional Anglo American, tuvo al menos tres derrames de solución ácida con metales en un afluente del río Mapocho, que atraviesa Santiago. El ministro de Minería, Daniel Mas, dijo hoy que la emergencia sigue sin controlarse y que la empresa dio excusas en lugar de soluciones. La Superintendencia del Medio Ambiente acusó a la compañía de dar información incorrecta y presentó una tercera denuncia ante la Fiscalía; la mina está paralizada por diez días. El director ejecutivo de Anglo American llegó hoy a Chile y pidió disculpas. Las autoridades descartan racionar el agua por ahora.",
+      "importa": "Es una de las peores crisis ambientales recientes de Chile, afecta plantas de agua potable de la capital y pone a prueba la relación entre el Estado y las mineras en el mayor productor de cobre del mundo.",
+      "contexto": "Chile produce cerca de una cuarta parte del cobre mundial, y la minería convive allí con ciudades y ríos. Los residuos de esa actividad, los relaves, se acumulan en tranques que son un riesgo permanente. El caso más trágico de la región fue el colapso de la represa de Brumadinho, en Brasil, en enero de dos mil diecinueve: murieron unas doscientas setenta personas y la minera Vale terminó pagando miles de millones en compensaciones.",
+      "fuentes": [
+        {"n": "El Mostrador", "u": "https://elmostrador.cl/noticias/pais/2026/12/22/sma-desmiente-a-anglo-american-por-derrames-en-los-bronces-y-presenta-tercera-denuncia-a-fiscalia"},
+        {"n": "EFE vía Swissinfo", "u": "https://www.swissinfo.ch/spa/ministra-chilena-acusa-%22actuar-negligente%22-de-anglo-american-por-derrame-en-r%C3%ADo-mapocho/92575428"},
+        {"n": "La Tercera", "u": "https://www.latercera.com/nacional/noticia/mas-califica-de-gravisima-crisis-por-derrame-en-los-bronces-salimos-preocupados-porque-vemos-poco-avance/"}
+      ],
+      "debate": [
+        {"who": "B", "text": "El cobre es la columna vertebral de la economía chilena, y ahora además es un metal estratégico para la transición energética: cables, autos eléctricos, centros de datos. Por eso el dilema es fuerte. El Estado necesita la inversión minera, pero no puede aceptar que una empresa le dé datos falsos sobre un derrame."},
+        {"who": "A", "text": "El Mapocho tiene un peso simbólico enorme. Es el río de la fundación de Santiago, el que canta la poesía chilena, el que cruza la ciudad de cordillera a mar. Que el agua de medio millón de personas dependa de cómo una empresa maneja su ácido es una imagen muy potente."},
+        {"who": "B", "text": "Las multas posibles rondan los catorce millones de dólares, poco para una empresa de ese tamaño. Lo que realmente pesa es la amenaza de revocar el permiso ambiental. Esa es la carta fuerte del Estado."},
+        {"who": "A", "text": "Hay que esperar las investigaciones de la Fiscalía para hablar de responsabilidades penales. Lo verificado por ahora es la contaminación y el choque de versiones entre empresa y reguladores."}
+      ]
+    },
+    {
+      "id": "google-clics-ia-borrado",
+      "cat": "Inteligencia artificial",
+      "region": "Global",
+      "titulo": "Un texto de Google admitió que la inteligencia artificial hace que mucha menos gente entre a los sitios web, y la empresa lo borró",
+      "resumen": "Un artículo del blog de Google Cloud, escrito por dos empleados del área de redes, afirmaba que con las respuestas de inteligencia artificial mucha menos gente hace clic para ver la fuente, y que el viejo contrato entre buscadores y sitios web se está rompiendo. El sitio especializado Search Engine Roundtable lo detectó el domingo y horas después el texto desapareció. Google explicó que estaba planteado de forma demasiado amplia, que no reflejaba la postura de su buscador y pidió disculpas por un error editorial. Hasta ahora, la empresa venía sosteniendo que los clics se mantenían estables.",
+      "importa": "Lo que editores, marcas y creadores sospechaban desde hace dos años apareció, aunque fuera por error, en un texto de la propia Google: el tráfico que llega desde el buscador ya no es lo que era.",
+      "contexto": "La web abierta funcionó durante un cuarto de siglo con un pacto tácito: los buscadores leen y ordenan los sitios, y a cambio les mandan visitantes. Hasta las reglas para los robots que recorren internet nacieron como un acuerdo voluntario, el archivo robots punto txt, propuesto en mil novecientos noventa y cuatro por el ingeniero holandés Martijn Koster. Cuando el buscador pasa a responder directamente, ese intercambio se desequilibra.",
+      "fuentes": [
+        {"n": "Search Engine Roundtable", "u": "https://seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html"},
+        {"n": "Artificially Intimidating", "u": "https://artificiallyintimidating.com/p/ai-brief-december-22-2026"}
+      ],
+      "debate": [
+        {"who": "B", "text": "En negocios, esto es un cambio de modelo. Si un medio o una marca vivía del tráfico orgánico de Google, ese canal se achica. El valor se traslada a quien da la respuesta final. Y Google queda en una posición incómoda: necesita el contenido de los sitios, pero cada vez les devuelve menos visitas."},
+        {"who": "A", "text": "Ojo con sobreinterpretar: Google dice que el texto lo escribió un equipo técnico, no el de búsqueda, y que fue un error de enfoque. Pero es revelador que un equipo interno lo diera por sentado. A veces la verdad de una institución aparece en sus documentos menos vigilados."},
+        {"who": "B", "text": "Para el marketing y los creadores, la lección es práctica: no depender de un solo canal. Construir listas de correo propias, comunidad, marca reconocible. Y pensar el contenido para ser citado por los asistentes de inteligencia artificial, no solo para posicionar en Google."},
+        {"who": "A", "text": "Es casi una vuelta a los orígenes: antes de los buscadores, la gente llegaba a un sitio porque confiaba en él. La marca vuelve a ser la puerta de entrada."}
+      ]
+    },
+    {
+      "id": "nvidia-hugging-face-ue",
+      "cat": "Inteligencia artificial",
+      "region": "Unión Europea",
+      "titulo": "La Comisión Europea revisará la compra de Hugging Face por Nvidia, de casi trece mil millones de dólares",
+      "resumen": "La Comisión Europea anunció que analizará la adquisición de Hugging Face, la gran plataforma donde se comparten modelos abiertos de inteligencia artificial, por parte de Nvidia. La operación, acordada en septiembre, vale unos doce mil novecientos millones de dólares. No alcanzaba los umbrales europeos, pero la propia Nvidia pidió una única revisión en Bruselas, porque Alemania, Irlanda e Italia podían examinarla por separado. En Estados Unidos, el Departamento de Justicia ya pregunta si Nvidia ganaría control sobre un punto clave de distribución de modelos. Nvidia promete mantener la plataforma abierta y compatible con otros fabricantes de chips.",
+      "importa": "Hugging Face es una especie de biblioteca pública de la inteligencia artificial abierta; que quede en manos del principal fabricante de chips despierta dudas sobre su neutralidad.",
+      "contexto": "Hugging Face fue fundada en dos mil dieciséis por tres emprendedores franceses y empezó como una aplicación de chat antes de convertirse en el gran repositorio de modelos abiertos. El reglamento europeo de concentraciones permite que las empresas pidan una ventanilla única en Bruselas cuando una operación podría ser revisada en al menos tres países miembros. Así se evitan decisiones contradictorias, pero también se concentra el poder de veto en la Comisión.",
+      "fuentes": [
+        {"n": "StockAnalysis", "u": "https://stockanalysis.com/news/eu-to-review-nvidia-hugging-face-deal/"},
+        {"n": "HeyGoTrade", "u": "https://www.heygotrade.com/en/news/nvidia-nvda-hugging-face-deal-eu-merger-review/"}
+      ],
+      "debate": [
+        {"who": "B", "text": "Nvidia domina los chips para entrenar modelos. Si además controla el lugar donde los desarrolladores descargan los modelos, puede integrar todo: hardware, software y distribución. Los economistas llaman a eso integración vertical. No es ilegal en sí misma, pero los reguladores temen que se use para cerrar el paso a competidores."},
+        {"who": "A", "text": "Lo simbólico importa: Hugging Face nació con una cultura de código abierto, casi de bien común. Su director, Clément Delangue, asegura que la neutralidad no cambia. Pero las promesas de una empresa compradora no siempre sobreviven a la integración."},
+        {"who": "B", "text": "Es llamativo que Nvidia haya pedido la revisión europea. Prefiere un solo examen, aunque sea exigente, antes que tres procesos nacionales. Y hoy no es un buen día para la empresa: sus acciones caen alrededor de cinco por ciento por la ley de chips."},
+        {"who": "A", "text": "La primera fase de la revisión dura unas cinco semanas hábiles desde la notificación formal. Recién ahí sabremos si Bruselas ve un problema serio."}
+      ]
+    }
+  ],
+  "breves": [
+    {"titulo": "Italia: la Cámara vota esta noche el presupuesto", "texto": "Tras la confianza obtenida el lunes, la Cámara de Diputados vota alrededor de las veinte y treinta la ley de presupuesto, que incluye la vuelta de la jubilación anticipada con sesenta y cuatro años y la reapertura del perdón de obras irregulares. Después pasa al Senado.", "fuente": {"n": "Sky TG24", "u": "https://tg24.sky.it/politica/2026/12/22/legge-di-bilancio-voto-camera-oggi-diretta"}},
+    {"titulo": "SpaceX intenta atrapar su nave esta noche", "texto": "Después de recuperar el propulsor el lunes, SpaceX intenta alrededor de las veinte y cuarenta y cinco, hora de Italia, atrapar con la torre la nave del vuelo dieciséis; sería el primer cohete orbital recuperado entero. Todavía no hay resultado.", "fuente": {"n": "SpacePolicyOnline", "u": "https://spacepolicyonline.com/events/starship-flight-16-catch-dec-21-2026-starbase-tx-time-tba/"}},
+    {"titulo": "Venezuela: más de mil quinientos presos políticos liberados este año", "texto": "La organización Foro Penal contabiliza mil quinientos sesenta y dos excarcelaciones en dos mil veintiséis, doscientas treinta y dos de ellas por el indulto anunciado la semana pasada, aunque todavía quedarían noventa y cuatro presos políticos.", "fuente": {"n": "Cooperativa (EFE)", "u": "https://www.cooperativa.cl/noticias/mundo/venezuela/foro-penal-contabiliza-en-venezuela-mas-de-1-500-presos-politicos/2026-12-21/171115.html"}},
+    {"titulo": "Gaza: bebés muertos por el frío", "texto": "El Ministerio de Salud de Gaza informa que al menos cinco bebés murieron de hipotermia este invierno, dos desde el domingo, mientras siguen las restricciones al ingreso de carpas y ayuda invernal.", "fuente": {"n": "Democracy Now", "u": "https://www.democracynow.org/2026/12/22/headlines"}},
+    {"titulo": "Kushner pone condiciones a Europa", "texto": "El enviado estadounidense Jared Kushner dijo a Politico que Europa debe acordar con Rusia un nuevo orden de seguridad antes de que Estados Unidos dé garantías a Ucrania.", "fuente": {"n": "Just Security", "u": "https://www.justsecurity.org/180354/early-edition-december-22-2026/"}},
+    {"titulo": "Egipto: hallazgo ligado a un hijo de Ramsés Segundo", "texto": "Arqueólogos egipcios hallaron en Saqqara un pozo funerario de unos tres mil doscientos años vinculado al príncipe Khaemwaset, a quien muchos consideran el primer egiptólogo de la historia por restaurar monumentos que ya eran antiguos en su época.", "fuente": {"n": "Anadolu", "u": "https://www.aa.com.tr/en/world/morning-briefing-dec-22-2026/4166714"}}
+  ],
+  "cierre": [
+    {"who": "A", "text": "Para esta noche, y pensando en Serbia, les propongo Un puente sobre el Drina, de Ivo Andrić, premio Nobel de mil novecientos sesenta y uno. A través de cuatro siglos de vida en torno a un puente otomano en Višegrad, cuenta cómo los Balcanes quedaron siempre entre imperios. Ayuda a entender por qué la región sigue tironeada entre Oriente y Occidente."},
+    {"who": "B", "text": "Eso es todo por esta tarde. Mañana temprano, nueva edición. Buenas noches."}
+  ]
+}
