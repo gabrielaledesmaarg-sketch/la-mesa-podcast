@@ -1,5 +1,15 @@
 [
  {
+  "id": "2026-12-22-tarde",
+  "titulo": "Martes 22 de diciembre · tarde",
+  "descripcion": "La ley de chips frena el rally de fin de año mientras el petróleo sube por Ormuz, el Senado argentino posterga el acuerdo con Estados Unidos y Google admite, y después borra, que la inteligencia artificial le quita clics a la web · Actualización: la ley de chips y el petróleo cortan el rally de fin de año en las bolsas · Actualización: Irán dice que más petroleros chocaron con minas en Ormuz, crece la tensión con Irak y Trump recibe esta noche al primer ministro israelí · Actualización: se cayó la sesión del Senado y el acuerdo comercial con Estados Unidos queda para el año que viene; Diputados debate el presupuesto y Milei habla a las veinte y treinta · Serbia: la Unión Europea, preocupada por la sospecha de que Rusia esté detrás de la explosión en una fábrica de explosivos · Chile: el gobierno dice que el derrame de la mina Los Bronces en el río Mapocho todavía no está controlado · Un texto de Google admitió que la inteligencia artificial hace que mucha menos gente entre a los sitios web, y la empresa lo borró · La Comisión Europea revisará la compra de Hugging Face por Nvidia, de casi trece mil millones de dólares",
+  "url": "https://gabrielaledesmaarg-sketch.github.io/la-mesa-podcast/audio/la-mesa-2026-12-22-tarde.mp3",
+  "bytes": 9121375,
+  "segundos": 1140,
+  "pubDate": "Tue, 22 Dec 2026 18:45:00 +0100",
+  "orden": "2026-12-22 18:45"
+ },
+ {
   "id": "2026-12-22",
   "titulo": "Martes 22 de diciembre · mañana",
   "descripcion": "Estados Unidos aprueba endurecer la venta de chips a China y golpea a las tecnológicas de Corea, el Golfo suma ataques, Anthropic y OpenAI lanzan modelos y Argentina vive un día clave en el Congreso · El Congreso de Estados Unidos aprueba por unanimidad endurecer la venta de chips de inteligencia artificial a China, y caen las tecnológicas de Corea del Sur · La guerra del Golfo no afloja: más barcos alcanzados en Ormuz y frente a Omán, y la Guardia Revolucionaria iraní dice que atacó una base en Kuwait · Italia: la Cámara vota esta noche el presupuesto y el Senado le daría el sí definitivo el treinta de diciembre · Día clave en Argentina: Diputados vota el presupuesto y el Súper RIGI, el Senado trata el acuerdo comercial con Estados Unidos y a la noche habla Milei · Anthropic lanza Claude Opus cinco punto seis y Sonnet cinco punto seis, en medio de la polémica por bloquear su uso en investigación para entrenar otros modelos · La nueva ley agrícola de Estados Unidos trata como nombres comunes al parmesano, el gorgonzola o el nero d'avola, e Italia pide una respuesta europea · Actualización: el juez Tarek Bitar publica la acusación por la explosión del puerto de Beirut y hay ex altos mandos detenidos · OpenAI presenta GPT-Ada y un modelo de ciberseguridad, pero solo para clientes elegidos, y cierra el año con cincuenta y un modelos lanzados · SpaceX atrapa por primera vez su nuevo propulsor gigante y hoy intenta recuperar también la nave: sería el primer cohete orbital recuperado entero",
@@ -188,15 +198,5 @@
   "segundos": 1586,
   "pubDate": "Sun, 13 Dec 2026 07:07:00 +0100",
   "orden": "2026-12-13 07:07"
- },
- {
-  "id": "2026-12-12-tarde",
-  "titulo": "Sábado 12 de diciembre · tarde",
-  "descripcion": "Una explosión en una fábrica de explosivos cerca de Belgrado deja muertos y más de mil heridos, Ucrania y Rusia fijan fecha para el mayor canje de prisioneros de la guerra, y OpenAI responde con un modelo que ve y escucha · Una cadena de explosiones en una fábrica de explosivos cerca de Belgrado deja muertos y más de mil heridos · Actualización: Rusia y Ucrania preparan para el martes el mayor canje de prisioneros de la guerra · OpenAI lanza su nuevo modelo insignia, que entiende audio y video directamente y puede trabajar más de un día en un problema · Según The Telegraph, el Reino Unido prepara represalias, incluso embargar bienes argentinos, si avanza la ley de soberanía sobre Malvinas · Llega el Grupo de los Veinte a Miami: Xi confirmado, cena con Trump el martes y Sudáfrica afuera · Puigdemont vuelve a Cataluña después de nueve años y entra al Parlament rodeado de alcaldes · Actualización: las protestas de Hezbolá en Beirut cumplen doce días y el Gobierno no retrocede · Ataques informáticos atribuidos a la inteligencia artificial tiran los sistemas de desempleo de al menos diecisiete estados · Los hutíes intensifican el asedio de Taiz y la coalición saudí dice haber derribado dos misiles contra Riad",
-  "url": "https://gabrielaledesmaarg-sketch.github.io/la-mesa-podcast/audio/la-mesa-2026-12-12-tarde.mp3",
-  "bytes": 10056349,
-  "segundos": 1256,
-  "pubDate": "Sat, 12 Dec 2026 18:40:00 +0100",
-  "orden": "2026-12-12 18:40"
  }
 ]
