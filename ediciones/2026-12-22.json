@@ -1,0 +1,192 @@
+{
+  "fecha": "2026-12-22",
+  "hora": "07:05",
+  "turno": "mañana",
+  "hosts": {"A": "Martina", "B": "Tomás"},
+  "titular": "Estados Unidos aprueba endurecer la venta de chips a China y golpea a las tecnológicas de Corea, el Golfo suma ataques, Anthropic y OpenAI lanzan modelos y Argentina vive un día clave en el Congreso",
+  "intro": [
+    {"who": "A", "text": "Buen día. Es martes veintidós de diciembre y esto es La Mesa. Soy Martina."},
+    {"who": "B", "text": "Y yo Tomás. Hoy: Estados Unidos endurece la venta de chips a China, más ataques en el Golfo, el presupuesto italiano llega a su votación final en la Cámara, un día clave en el Congreso argentino y nuevos modelos de Anthropic y OpenAI."}
+  ],
+  "notas": [
+    {
+      "id": "chips-china-congreso",
+      "cat": "Economía",
+      "region": "Estados Unidos, China y Corea del Sur",
+      "titulo": "El Congreso de Estados Unidos aprueba por unanimidad endurecer la venta de chips de inteligencia artificial a China, y caen las tecnológicas de Corea del Sur",
+      "resumen": "La Cámara de Representantes aprobó el lunes, por trescientos treinta y uno votos contra cero, un paquete que endurece los controles a la exportación de chips avanzados y de máquinas para fabricarlos hacia China. El Senado ya lo había votado el domingo, así que solo falta la firma de Trump, que todavía no dijo qué hará. El paquete suma tres leyes: más control del Congreso sobre esas ventas, medidas contra el contrabando y una que pide a los países aliados igualar las reglas estadounidenses sobre equipos de fabricación. Esta mañana la bolsa de Seúl abrió en baja y SK Hynix y Samsung retrocedieron; ayer en Wall Street cayeron fabricantes de equipos como Applied Materials y KLA.",
+      "importa": "Los chips son el petróleo de la inteligencia artificial: quien controla su fabricación marca el ritmo de la carrera tecnológica. Y la ley no solo mira a China, también presiona a los aliados que le venden máquinas.",
+      "contexto": "Durante la Guerra Fría, Estados Unidos y sus aliados crearon en mil novecientos cuarenta y nueve un comité, conocido como COCOM, para impedir que la tecnología sensible llegara al bloque soviético. Funcionó hasta mil novecientos noventa y cuatro. Hoy la lógica es parecida, pero el producto clave es el chip, cuya fabricación depende de muy pocas empresas en el mundo. Un control de exportaciones es, en simple, una lista de cosas que un país prohíbe vender a otro sin permiso.",
+      "fuentes": [
+        {"n": "Seoul Economic Daily", "u": "https://en.sedaily.com/market/2026/12/22/kospi-opens-lower-as-us-chip-curbs-chill-wall-street-rally"},
+        {"n": "Saxo", "u": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--22-december-2026-22122026"},
+        {"n": "investingLive", "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-korean-chip-shares-slide/"}
+      ],
+      "debate": [
+        {"who": "B", "text": "Ojo con el detalle: no es solo vender chips, es vender las máquinas para hacerlos. Algunos analistas coreanos temen que alcance incluso al mantenimiento de equipos ya instalados. Si eso se confirma, las empresas de Corea con fábricas en China quedan en una posición incómoda. Por eso Seúl reaccionó hoy más que Wall Street."},
+        {"who": "A", "text": "Hay una ironía histórica. Los controles de la Guerra Fría frenaron a la Unión Soviética, pero también la empujaron a copiar y a desarrollar tecnología propia. China ya invierte enormemente en sus chips. La pregunta abierta es si estas leyes la frenan o la aceleran."},
+        {"who": "B", "text": "Y un punto que no está cerrado: Trump no dijo si firma. El año pasado ya negoció permisos de venta de chips a China a cambio de una parte de los ingresos. La unanimidad del Congreso le pone presión, pero el veto existe. Lo votado es un hecho; su aplicación todavía es una incógnita."}
+      ]
+    },
+    {
+      "id": "golfo-ormuz-kuwait",
+      "cat": "Medio Oriente",
+      "region": "Golfo Pérsico",
+      "titulo": "La guerra del Golfo no afloja: más barcos alcanzados en Ormuz y frente a Omán, y la Guardia Revolucionaria iraní dice que atacó una base en Kuwait",
+      "resumen": "El domingo dos barcos fueron alcanzados por proyectiles en el estrecho de Ormuz y se incendiaron, y el lunes otro petrolero fue golpeado frente a Sohar, en Omán, según la agencia marítima británica UKMTO. La Guardia Revolucionaria iraní afirma que disparó misiles contra una batería Patriot estadounidense en la base de Ali Al Salem, en Kuwait; Kuwait dijo que sus defensas respondieron a ataques con misiles y drones. Estados Unidos sostiene que en su bloqueo naval desvió ciento setenta y cuatro barcos y dejó pasar ciento veintidós por razones humanitarias. Medios estatales iraníes dicen que dos petroleros no autorizados chocaron con minas, algo que no está confirmado de forma independiente.",
+      "importa": "Por Ormuz pasa cerca de una quinta parte del petróleo del mundo. El barril Brent ronda los noventa dólares, y cada ataque se siente en el precio de la energía y en la inflación europea.",
+      "contexto": "No es la primera guerra de petroleros en el Golfo. Entre mil novecientos ochenta y cuatro y mil novecientos ochenta y ocho, durante la guerra entre Irán e Irak, más de cuatrocientos barcos fueron atacados, y Estados Unidos terminó escoltando petroleros kuwaitíes con su propia bandera. La geografía explica la fragilidad: en su punto más angosto, el estrecho mide poco más de treinta kilómetros de ancho.",
+      "fuentes": [
+        {"n": "Gulf News", "u": "https://gulfnews.com/uae/middle-east-war-houthis-attack-saudi-port-as-two-ships-hit-in-strait-of-hormuz-1.500790905"},
+        {"n": "Saxo", "u": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--22-december-2026-22122026"}
+      ],
+      "debate": [
+        {"who": "A", "text": "Hay que leer con cuidado cada parte. Lo que confirma la agencia británica son barcos alcanzados; quién disparó, en varios casos, no está establecido. Lo de las minas y el ataque a la batería Patriot son afirmaciones iraníes. Y lo que dicen Trump y Rubio, que el tránsito volvió al ochenta por ciento, tampoco tiene datos públicos que lo respalden."},
+        {"who": "B", "text": "Para el bolsillo: el Brent subió seis por ciento la semana pasada y ronda los noventa dólares. No se dispara más porque el mercado espera un exceso de oferta en dos mil veintisiete y Arabia Saudita exporta más. Es un equilibrio frágil: un ataque grande a una terminal lo rompe."},
+        {"who": "A", "text": "Y el conflicto ya se derrama: ayer hablábamos del puerto saudí de Jazán, golpeado por los hutíes en el mar Rojo. Ormuz y el mar Rojo, camino al canal de Suez, son dos puertas del petróleo hacia Europa. Si ambas quedan bajo fuego, Italia lo siente en la energía y en sus puertos."}
+      ]
+    },
+    {
+      "id": "italia-presupuesto-votacion-final",
+      "cat": "Europa",
+      "region": "Italia",
+      "titulo": "Italia: la Cámara vota esta noche el presupuesto y el Senado le daría el sí definitivo el treinta de diciembre",
+      "resumen": "Después de la votación de confianza del lunes, que según la agencia Adnkronos el gobierno superó, la Cámara de Diputados vota hoy por la noche la ley de presupuesto. Luego el texto pasa al Senado, que le daría la aprobación final el treinta de diciembre. Entre las medidas hay un nuevo perdón para construcciones irregulares, otra edición de la cancelación con descuento de deudas fiscales, cambios en la jubilación anticipada y una baja al cinco por ciento del impuesto fijo para ciertos alquileres. La comisión tuvo que corregir siete normas y quitó una sobre las autonomías de Trento y Bolzano por falta de fondos.",
+      "importa": "El presupuesto define impuestos, jubilaciones y gasto público para todos los que viven en Italia. Tiene que estar aprobado antes del treinta y uno de diciembre.",
+      "contexto": "La Constitución italiana, en su artículo ochenta y uno, exige aprobar cada año la ley de presupuesto; si no llega a tiempo, el Parlamento puede autorizar un ejercicio provisorio de hasta cuatro meses. La cuestión de confianza es una herramienta típica del sistema parlamentario: el gobierno ata su supervivencia a una votación y así evita cientos de enmiendas. Los críticos dicen que vacía el debate, pero gobiernos de todos los colores la usaron para el presupuesto.",
+      "fuentes": [
+        {"n": "Adnkronos", "u": "https://www.adnkronos.com/politica/manovra-governo-fiducia-camera-misure_1gIlbmROC2DoFIpae5rkVN"},
+        {"n": "Sky TG24", "u": "https://tg24.sky.it/politica/2026/12/17/manovra-camera-timing-iter-ultime-notizie"}
+      ],
+      "debate": [
+        {"who": "B", "text": "El perdón de construcciones irregulares tiene una lógica fiscal clara: el Estado cobra ahora multas que de otro modo no cobraría. El problema es el incentivo. Si cada tantos años hay perdón, quien construye sin permiso aprende que conviene esperar. Los economistas llaman a esto riesgo moral."},
+        {"who": "A", "text": "Italia tiene una historia larga con estos perdones: hubo grandes amnistías de construcción en mil novecientos ochenta y cinco, en mil novecientos noventa y cuatro y en dos mil tres. Para ver el costo en el paisaje, recomiendo Le mani sulla città, la película de Francesco Rosi de mil novecientos sesenta y tres sobre la especulación inmobiliaria en Nápoles."},
+        {"who": "B", "text": "Lo que todavía no sabemos es el impacto real en las cuentas: las cifras de recaudación se conocerán con el texto definitivo. Y un dato de agenda: la votación final de hoy en la Cámara se transmite en vivo, después de las siete de la tarde."}
+      ]
+    },
+    {
+      "id": "argentina-dia-clave-congreso-cadena",
+      "cat": "Argentina",
+      "region": "Argentina",
+      "titulo": "Día clave en Argentina: Diputados vota el presupuesto y el Súper RIGI, el Senado trata el acuerdo comercial con Estados Unidos y a la noche habla Milei",
+      "resumen": "Hoy martes, a las quince, Diputados hace una sesión especial para dar sanción definitiva al presupuesto de dos mil veintisiete y al llamado Súper RIGI, que volvieron con cambios del Senado. Al mediodía, el Senado trata el acuerdo de comercio e inversiones recíprocas con Estados Unidos. A las veinte y treinta, que en Italia serán las cero y treinta del miércoles, Milei habla por cadena nacional durante unos veinte minutos: un balance del año y sus planes para dos mil veintisiete, que es año de elecciones presidenciales. El contenido es reservado y no se descarta un anuncio.",
+      "importa": "El presupuesto es el mapa de gastos e impuestos del Estado, y el acuerdo con Estados Unidos puede cambiar aranceles y reglas de inversión. Todo llega un día después del paro de la central obrera.",
+      "contexto": "El RIGI, el Régimen de Incentivo para Grandes Inversiones, nació con la Ley Bases de dos mil veinticuatro: ofrece beneficios fiscales, aduaneros y cambiarios estables por décadas a quienes inviertan montos muy altos. Detrás hay una vieja discusión latinoamericana: cómo atraer capital sin hipotecar el futuro fiscal. La cadena nacional obliga a todos los canales y radios a transmitir, y la ley la reserva para situaciones de trascendencia institucional; su uso siempre generó debate, con distintos gobiernos.",
+      "fuentes": [
+        {"n": "MercoPress", "u": "https://es.mercopress.com/2026/12/21/milei-hablara-por-cadena-nacional-el-martes-y-no-descarta-un-anuncio-oficial"},
+        {"n": "Panorama Directo", "u": "https://panoramadirecto.com/milei-hablara-por-cadena-nacional-en-medio-de-una-jornada-clave-en-el-congreso-que-se-sabe-del-mensaje/"},
+        {"n": "Mejor Informado", "u": "https://www.mejorinformado.com/nacionales/milei-hablara-cadena-nacional-este-martes-hara-balance-2026-anticipara-planes-ano-electoral_1797891575"}
+      ],
+      "debate": [
+        {"who": "B", "text": "Sobre el Súper RIGI: la versión original ya daba estabilidad por treinta años. La ampliación busca más inversiones grandes, sobre todo en minería y energía. El punto a mirar es el costo fiscal: cada beneficio es un impuesto que no se cobra. Los defensores dicen que sin el régimen esa inversión no llegaría; los críticos, que llegaría igual."},
+        {"who": "A", "text": "A mí me interesa el acuerdo con Estados Unidos. Argentina discute su inserción en el mundo desde la generación del ochenta, que apostó a exportar, hasta la industrialización por sustitución de importaciones del siglo veinte. Este acuerdo vuelve a la pregunta de fondo: con quién y cómo se integra el país."},
+        {"who": "B", "text": "Lo que no sabemos es qué dirá Milei. Hay versiones de un anuncio, pero nada confirmado. Separemos expectativa de hecho: mañana tendremos los resultados de las votaciones y el discurso para analizarlos con datos."}
+      ]
+    },
+    {
+      "id": "anthropic-opus-sonnet-56",
+      "cat": "Inteligencia artificial",
+      "region": "Estados Unidos",
+      "titulo": "Anthropic lanza Claude Opus cinco punto seis y Sonnet cinco punto seis, en medio de la polémica por bloquear su uso en investigación para entrenar otros modelos",
+      "resumen": "Anthropic presentó el lunes dos modelos nuevos, Claude Opus cinco punto seis y Claude Sonnet cinco punto seis, al mismo precio que los anteriores. Una evaluación independiente, la de Artificial Analysis, ubica a Opus cinco punto seis primero en su índice de inteligencia. El lanzamiento llega con una restricción anunciada el viernes por el cofundador Sam McCandlish: el modelo no ayudará en investigación sobre el preentrenamiento de modelos de lenguaje, y esas consultas se derivan a una versión anterior. La empresa calcula que afectará a menos del uno por mil de las sesiones; críticos como el jefe de Hugging Face lo llamaron una muy mala decisión.",
+      "importa": "Es la primera vez que un gran laboratorio limita a propósito lo que su modelo puede aportar a la construcción de modelos de otros. Abre un debate de fondo entre seguridad y concentración de poder.",
+      "contexto": "En mil novecientos setenta y cinco, en la conferencia de Asilomar, en California, los biólogos que acababan de aprender a combinar ADN de distintos organismos se fijaron reglas antes de que lo hicieran los gobiernos. Desde entonces es el ejemplo clásico de autorregulación científica. La diferencia es que acá la empresa limita a sus clientes, pero no a sus propios investigadores. Preentrenar es la primera etapa, la más cara, en la que un modelo aprende de enormes cantidades de texto.",
+      "fuentes": [
+        {"n": "The Decoder", "u": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/"},
+        {"n": "SiliconANGLE", "u": "https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/"},
+        {"n": "Gizmodo", "u": "https://gizmodo.com/anthropic-doubles-down-on-decision-to-add-controversial-new-safeguard-to-claude-2000854976"}
+      ],
+      "debate": [
+        {"who": "B", "text": "Primero el negocio: mismo precio y mejor rendimiento es una guerra de precios encubierta. Según Artificial Analysis, Opus cinco punto seis rinde como el modelo más caro de la casa a una décima parte del costo por tarea. Para las empresas que pagan por uso, eso pesa más que cualquier récord."},
+        {"who": "A", "text": "Lo filosófico es más interesante. Anthropic argumenta riesgos: que modelos peligrosos se difundan sin controles o que el progreso supere la supervisión humana. Sus críticos responden que la ciencia avanza abierta y que esta regla protege su ventaja. Los dos argumentos tienen peso; lo que no hay todavía es evidencia de cuál riesgo es mayor."},
+        {"who": "B", "text": "Hay también un costado político: la empresa apoya leyes con esperas de sesenta a noventa días antes de entrenar modelos de frontera, que afectarían a toda la industria. Y admitió un error: en junio debilitó respuestas sin avisar a los usuarios. Esa transparencia tardía explica parte de la desconfianza actual."},
+        {"who": "A", "text": "Un dato más: la empresa entró ayer al índice Nasdaq cien y su acción cayó más de cuatro por ciento en el día. El mercado también opina."}
+      ]
+    },
+    {
+      "id": "farm-bill-dop-italianas",
+      "cat": "Europa",
+      "region": "Italia y Estados Unidos",
+      "titulo": "La nueva ley agrícola de Estados Unidos trata como nombres comunes al parmesano, el gorgonzola o el nero d'avola, e Italia pide una respuesta europea",
+      "resumen": "El Congreso estadounidense aprobó el dieciocho de diciembre la ley agrícola de dos mil veintiséis, que espera la firma de Trump. La norma considera de uso común nombres como parmesano, grana, asiago, fontina, gorgonzola, romano y bologna, y variedades de uva como barbera, aglianico, fiano, montepulciano y nero d'avola. Así, productores de Estados Unidos podrían usarlos libremente, y Washington empujaría ese criterio en acuerdos con otros países. El ministro de Agricultura, Francesco Lollobrigida, escribió al comisario europeo Christophe Hansen, y el canciller Antonio Tajani dice que trabaja con la Comisión para reforzar las protecciones.",
+      "importa": "Las denominaciones de origen italianas mueven más de veintiún mil millones de euros en producción, y unos dos mil setecientos millones se exportan a Estados Unidos. Dentro de la Unión Europea la protección sigue intacta, pero se debilita en terceros mercados.",
+      "contexto": "Una denominación de origen protegida liga un nombre a un territorio y a un método: el Parmigiano Reggiano solo puede venir de una zona entre Parma, Reggio Emilia, Módena y partes de Bolonia y Mantua. Europa armó su sistema común en mil novecientos noventa y dos, aunque Francia ya protegía sus vinos desde los años treinta. Estados Unidos, en cambio, protege nombres sobre todo con marcas registradas, y por eso allí parmesan es un queso genérico desde hace décadas.",
+      "fuentes": [
+        {"n": "Euronews", "u": "https://www.euronews.com/2026/12/21/us-farm-bill-lets-american-producers-use-italian-dop-names-as-generic-brands"},
+        {"n": "Fondazione Qualivita", "u": "https://www.qualivita.it/news/farm-bill-usa-espropriano-i-nomi-dei-prodotti-italiani-lollobrigida-allerta-lue-i-consorzi-denunciano-furto-di-patrimonio-secolare/"},
+        {"n": "Sky TG24", "u": "https://tg24.sky.it/mondo/2026/12/20/grana-parmigiano-stati-uniti-donald-trump-farm-bill"}
+      ],
+      "debate": [
+        {"who": "A", "text": "Un caso muestra lo enredado del tema: montepulciano es una uva, la del Montepulciano d'Abruzzo, pero también un pueblo de Toscana que hace el Vino Nobile con otra uva, la sangiovese. Detrás de cada nombre hay siglos de geografía. Para profundizar, La cocina italiana, historia de una cultura, de Alberto Capatti y Massimo Montanari."},
+        {"who": "B", "text": "En economía es una pelea de reglas: indicación geográfica contra marca. Para un productor de Wisconsin, parmesan es un nombre que su familia usa hace generaciones. Para Italia, es apropiarse de una reputación construida durante siglos. Y en el fondo hay dinero: el nombre permite cobrar más caro."},
+        {"who": "A", "text": "Ojo con el tono: algunos medios italianos hablan de expropiación. Lo verificable es que la ley pasó el Congreso y falta la firma. Lo que no sabemos es cómo responderá Bruselas: puede ser una negociación técnica o abrir otro frente comercial con Washington."}
+      ]
+    },
+    {
+      "id": "beirut-puerto-acusacion-bitar",
+      "cat": "Justicia internacional",
+      "region": "Líbano",
+      "titulo": "Actualización: el juez Tarek Bitar publica la acusación por la explosión del puerto de Beirut y hay ex altos mandos detenidos",
+      "resumen": "El juez Tarek Bitar dio a conocer su acusación por la explosión de agosto de dos mil veinte en el puerto de Beirut, causada por parte de dos mil setecientas cincuenta toneladas de nitrato de amonio almacenadas durante años. Según Reuters, Bitar concluyó que fue una acumulación de errores y no una conspiración, y recomendó cargos por negligencia con posible intención. El ex jefe del ejército Jean Kahwaji y otros siete ex funcionarios de seguridad quedaron detenidos, y hay órdenes de captura contra el ex primer ministro Hassan Diab, que está en Estados Unidos. Según la prensa regional, el caso del ex presidente Michel Aoun requiere un paso por el Parlamento.",
+      "importa": "Fue una de las mayores explosiones no nucleares de la historia y se volvió un símbolo de impunidad en Líbano. Por primera vez, altos mandos quedan detenidos por la causa.",
+      "contexto": "La investigación estuvo paralizada más de un año por demandas de los propios políticos acusados, que pedían apartar al juez. Líbano arrastra una cultura de impunidad desde la amnistía de mil novecientos noventa y uno, que perdonó la mayoría de los crímenes de la guerra civil. Las cifras de muertos difieren según la fuente: Reuters habla de más de doscientos veinte, y Arab News de doscientos treinta y cinco.",
+      "fuentes": [
+        {"n": "Reuters, vía The Spokesman-Review", "u": "https://www.spokesman.com/stories/2026/dec/21/lebanese-judge-indicts-former-officials-over-deadl/"},
+        {"n": "Arab News, vía Eurasia Review", "u": "https://www.eurasiareview.com/22122026-beirut-port-blast-judge-issues-indictment-orders-arrest-of-former-military-political-leaders/"}
+      ],
+      "debate": [
+        {"who": "A", "text": "Para las familias es un momento enorme: una de ellas contó que temblaba, reía y lloraba a la vez. Pero la historia libanesa invita a la prudencia. Entre acusar y condenar hay un camino largo, y varios acusados están fuera del país o tienen órdenes sin ejecutar."},
+        {"who": "B", "text": "Hay un concepto jurídico clave: negligencia con posible intención. No dice que alguien quiso la explosión, sino que conocía el riesgo y lo aceptó. Se parece a lo que en el derecho penal argentino se llama dolo eventual. Es una acusación grave, pero habrá que probarla ante el tribunal."},
+        {"who": "A", "text": "Para entender las heridas de ese país, vale leer a Amin Maalouf, libanés y miembro de la Academia Francesa. Su ensayo Identidades asesinas explica muy bien cómo conviven y chocan las pertenencias en Líbano."}
+      ]
+    },
+    {
+      "id": "openai-gpt-ada-cyber",
+      "cat": "Inteligencia artificial",
+      "region": "Estados Unidos",
+      "titulo": "OpenAI presenta GPT-Ada y un modelo de ciberseguridad, pero solo para clientes elegidos, y cierra el año con cincuenta y un modelos lanzados",
+      "resumen": "OpenAI anunció el lunes GPT-Ada, el primer modelo de un programa llamado Voyager, y GPT seis punto dos Cyber, que describe como su modelo más fuerte para encontrar vulnerabilidades. Ninguno está abierto al público: se accede por solicitud, y la empresa no dio precios ni fechas de disponibilidad general. GPT-Ada fue probado en diseño de chips, programación, desarrollo de videojuegos y física; entre sus primeros usuarios se mencionan AMD, Shopify y Epic Games. La propia OpenAI reconoce que retrocedió frente a su modelo anterior en tres áreas de seguridad. Según dijo a la revista Fortune, lanzó cincuenta y un modelos en dos mil veintiséis, casi uno por semana.",
+      "importa": "Marca una tendencia: los modelos más potentes ya no llegan primero al público sino a socios elegidos. El acceso a la mejor inteligencia artificial empieza a ser un privilegio comercial.",
+      "contexto": "El nombre evoca a Ada Lovelace, la matemática inglesa que en mil ochocientos cuarenta y tres publicó notas sobre la máquina analítica de Charles Babbage, con lo que muchos consideran el primer programa de computadora. Ella intuyó que una máquina podría manipular símbolos y no solo números, e incluso componer música. Que la tecnología más potente llegue primero a unos pocos tampoco es nuevo: las primeras grandes computadoras se alquilaban a gobiernos y grandes empresas.",
+      "fuentes": [
+        {"n": "Fortune", "u": "https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/"},
+        {"n": "Digital Boom", "u": "https://adigitalboom.com/news/gpt-ada/"}
+      ],
+      "debate": [
+        {"who": "B", "text": "La estrategia tiene sentido de negocio: lanzar primero a clientes grandes permite cobrar caro, probar en casos reales y limitar riesgos. En marketing se parece al acceso exclusivo o la lista de espera, que además genera deseo. Y cincuenta y un modelos en un año muestran una competencia tan feroz que se lanza casi cada semana."},
+        {"who": "A", "text": "Para el marketing y los creadores de contenido, la lección es doble. Primero, las herramientas cambian tan rápido que conviene probar varias en lugar de casarse con una. Segundo, si los mejores modelos quedan reservados, las grandes marcas pueden adelantarse meses a las pequeñas en productos y campañas."},
+        {"who": "B", "text": "Y hay que marcar lo no verificado: los rendimientos los informa la propia empresa, sin pruebas independientes todavía. Además, el mismo día Anthropic lanzó sus modelos nuevos. Esa coincidencia difícilmente sea casual: es una carrera por la atención antes de fin de año."}
+      ]
+    },
+    {
+      "id": "spacex-starship-vuelo-16",
+      "cat": "Ciencia y clima",
+      "region": "Estados Unidos",
+      "titulo": "SpaceX atrapa por primera vez su nuevo propulsor gigante y hoy intenta recuperar también la nave: sería el primer cohete orbital recuperado entero",
+      "resumen": "El lunes despegó desde Texas el vuelo dieciséis de Starship. Unos seis minutos y medio después, la torre de lanzamiento atrapó con sus brazos mecánicos al propulsor Super Heavy, el primero de la versión tres. La nave llegó a órbita y liberó veinticuatro satélites Starlink. SpaceX intentará atraparla hoy cerca de las catorce y cuarenta y cinco de la costa este de Estados Unidos, las veinte y cuarenta y cinco en Italia, si los sistemas están sanos y recibe permiso para volar sobre tierra.",
+      "importa": "Si se recuperan las dos partes, se acerca la idea de un cohete que se reutiliza como un avión, lo que podría bajar mucho el costo de llegar al espacio.",
+      "contexto": "Durante décadas, los cohetes se descartaban después de cada uso, como si un avión se tirara tras cada vuelo. El transbordador espacial de la NASA era en parte reutilizable, pero necesitaba meses de reparaciones entre misiones. SpaceX atrapó un propulsor con la torre por primera vez en octubre de dos mil veinticuatro, y la nave fue atrapada por primera vez en el vuelo quince, en noviembre.",
+      "fuentes": [
+        {"n": "SpaceQ", "u": "https://spaceq.ca/starship-flight-16-first-v3-booster-catch/"},
+        {"n": "StockAnalysis", "u": "https://stockanalysis.com/news/spacex-starship-flight-16-booster-catch/"}
+      ],
+      "debate": [
+        {"who": "B", "text": "La economía es simple: el combustible es barato comparado con el cohete. Si el cohete se reutiliza, el costo por kilo enviado al espacio puede caer mucho. Eso cambia el negocio de los satélites, de las comunicaciones y, a futuro, de la exploración."},
+        {"who": "A", "text": "Hay algo de mito en esto: Julio Verne imaginó en De la Tierra a la Luna, de mil ochocientos sesenta y cinco, un cañón gigante para llegar al espacio. La literatura siempre fue delante de la ingeniería. Ahora, ojo: atrapar la nave hoy no está garantizado, y la propia empresa dice que solo lo intentará si todo está en orden."}
+      ]
+    }
+  ],
+  "breves": [
+    {"titulo": "Naciones Unidas tendría una jefa interina", "texto": "El Consejo de Seguridad recomendó a la guyanesa Catherine Pollard como secretaria general interina, sin posibilidad de aspirar al cargo permanente. El mandato de Guterres termina el treinta y uno de diciembre.", "fuente": {"n": "Euronews", "u": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief"}},
+    {"titulo": "Ciberataques en Europa: el Banco Central Europeo sugiere tener algo de efectivo", "texto": "Tras ataques al fisco belga, con datos de unos seiscientos mil contribuyentes, y a un banco estatal portugués, una integrante del Banco Central Europeo recomendó tener efectivo a mano ante posibles interrupciones. Por ahora, la recomendación la informa una sola fuente.", "fuente": {"n": "SBS News", "u": "https://news.sbs.co.kr/english/article.do?news_id=N1008903726"}},
+    {"titulo": "Macron propone una nueva misión internacional en el sur del Líbano", "texto": "De visita a las tropas francesas de los cascos azules, el presidente francés pidió una nueva misión multinacional para el sur del Líbano.", "fuente": {"n": "Euronews", "u": "https://www.euronews.com/2026/12/21/macron-calls-for-new-multinational-mission-in-southern-lebanon-as-he-visits-french-troops"}},
+    {"titulo": "Drones sobre el mar Negro", "texto": "Aviones F-16 rumanos derribaron un presunto dron ruso sobre el mar Negro, un día después de que tres barcos comerciales fueran alcanzados por drones en aguas rumanas.", "fuente": {"n": "Euronews", "u": "https://www.euronews.com/video/2026/12/21/video-shows-romanian-f-16s-shooting-down-drone-over-black-sea"}},
+    {"titulo": "China cancela el estreno de Dune: Parte Tres", "texto": "La premiere china de la película se suspendió después de que la persona a cargo del vestuario mencionara al Dalai Lama como una de sus inspiraciones.", "fuente": {"n": "Euronews", "u": "https://www.euronews.com/2026/12/21/chinese-premiere-of-dune-part-three-cancelled-after-costume-designer-credits-dalai-lama"}},
+    {"titulo": "Eslovenia, la economía del año según The Economist", "texto": "La revista británica ubicó a Eslovenia en el primer lugar de su ranking de economías con mejor desempeño en dos mil veintiséis.", "fuente": {"n": "Euronews", "u": "https://www.euronews.com/2026/12/21/slovenia-tops-the-economists-ranking-of-best-performing-economies-in-2026"}},
+    {"titulo": "Récords de calor, anticipados con un año de ventaja", "texto": "Un estudio del Centro de Supercomputación de Barcelona muestra que los récords de calor pueden preverse hasta un año antes, sobre todo en los trópicos durante los años de El Niño.", "fuente": {"n": "BrightSurf", "u": "https://www.brightsurf.com/news/LMJYOERL/record-breaking-heat-events-can-be-predicted-up-to-a-year-in-advance-new-bsc-study-shows.html"}}
+  ],
+  "cierre": [
+    {"who": "A", "text": "Para hoy, una recomendación con sabor: en el Decamerón, Boccaccio imaginó el país de Bengodi, donde había una montaña de parmesano rallado y gente que no hacía otra cosa que macarrones y ravioles. Es del siglo catorce. Seis siglos después, ese nombre sigue valiendo una pelea entre continentes."},
+    {"who": "B", "text": "Eso es todo por esta mañana. A la tarde, nueva edición, con la votación del presupuesto en Roma y el intento de SpaceX de atrapar su nave. Que tengas un muy buen martes."}
+  ]
+}
