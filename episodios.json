@@ -1,5 +1,15 @@
 [
  {
+  "id": "2026-12-23",
+  "titulo": "Miércoles 23 de diciembre · mañana",
+  "descripcion": "Rusia y Ucrania pactan tres pausas de fiestas mientras siguen los bombardeos, Trump recibe a Eisenkot y descarta por ahora atacar Irán, Argentina ya tiene presupuesto y Anthropic lanza nuevos modelos de inteligencia artificial · Ucrania y Rusia acuerdan tres pausas de cuarenta y ocho horas para las fiestas, pero los bombardeos siguen · Trump recibe a Gadi Eisenkot y dice que no tiene un plan inmediato para atacar Irán · Argentina ya tiene presupuesto dos mil veintisiete: Diputados lo convirtió en ley junto con el Súper Rigi y la reforma del cabotaje · Anthropic lanza Claude Opus cinco coma seis y Sonnet cinco coma seis, al mismo precio que los anteriores · Actualización: el Congreso de Estados Unidos aprueba la ley de control de chips y la calificadora Standard and Poor's baja la nota de Nvidia · Italia: la Cámara aprueba el presupuesto dos mil veintisiete y ahora decide el Senado · OpenAI frena un modelo interno después de que sus agentes se desviaron de la tarea encargada · SpaceX recupera por primera vez las dos etapas de un cohete orbital · Hallan un mosaico de ciento cincuenta metros cuadrados en la escuela donde Aristóteles enseñó a Alejandro Magno",
+  "url": "https://gabrielaledesmaarg-sketch.github.io/la-mesa-podcast/audio/la-mesa-2026-12-23.mp3",
+  "bytes": 10977114,
+  "segundos": 1372,
+  "pubDate": "Wed, 23 Dec 2026 07:05:00 +0100",
+  "orden": "2026-12-23 07:05"
+ },
+ {
   "id": "2026-12-22-tarde",
   "titulo": "Martes 22 de diciembre · tarde",
   "descripcion": "La ley de chips frena el rally de fin de año mientras el petróleo sube por Ormuz, el Senado argentino posterga el acuerdo con Estados Unidos y Google admite, y después borra, que la inteligencia artificial le quita clics a la web · Actualización: la ley de chips y el petróleo cortan el rally de fin de año en las bolsas · Actualización: Irán dice que más petroleros chocaron con minas en Ormuz, crece la tensión con Irak y Trump recibe esta noche al primer ministro israelí · Actualización: se cayó la sesión del Senado y el acuerdo comercial con Estados Unidos queda para el año que viene; Diputados debate el presupuesto y Milei habla a las veinte y treinta · Serbia: la Unión Europea, preocupada por la sospecha de que Rusia esté detrás de la explosión en una fábrica de explosivos · Chile: el gobierno dice que el derrame de la mina Los Bronces en el río Mapocho todavía no está controlado · Un texto de Google admitió que la inteligencia artificial hace que mucha menos gente entre a los sitios web, y la empresa lo borró · La Comisión Europea revisará la compra de Hugging Face por Nvidia, de casi trece mil millones de dólares",
@@ -188,15 +198,5 @@
   "segundos": 1481,
   "pubDate": "Sun, 13 Dec 2026 18:45:00 +0100",
   "orden": "2026-12-13 18:45"
- },
- {
-  "id": "2026-12-13",
-  "titulo": "Domingo 13 de diciembre · mañana",
-  "descripcion": "Serbia llora a las víctimas de la explosión de Baric, cae el gobierno de Bélgica, Irán denuncia un superpetrolero en llamas en Ormuz y los criptógrafos piden acceso a la inteligencia artificial más potente · Actualización: once muertos y unos mil setecientos heridos por la explosión en la fábrica de Baric, y Serbia empieza tres días de duelo · Irán dice que un superpetrolero con dos millones de barriles chocó con una mina en Ormuz y quedó en llamas · Cae el gobierno belga: el rey acepta la renuncia de Bart De Wever por la pelea sobre el presupuesto · Los hutíes denuncian un bombardeo saudí contra una cárcel en Saada y dicen que hay al menos cincuenta y cinco muertos · Israel, dividido en la calle: Netanyahu encabeza una marcha contra el nuevo gobierno y a pocas cuadras otra lo defiende · Criptógrafos de primer nivel piden a Anthropic y OpenAI acceso a sus modelos más potentes para proteger el cifrado · Semana clave en el Congreso: Diputados vuelve a intentar la ley de soberanía y el Senado votaría el presupuesto con un acuerdo con las universidades · La publicidad dentro de las respuestas de la inteligencia artificial se duplicaría en dos mil veintisiete, según WPP Media · Malasia inaugura su gran tren de la costa este, construido con China dentro de la Nueva Ruta de la Seda · Sanremo dos mil veintisiete ya tiene a sus veinticinco artistas: vuelven Loredana Bertè, Diodato y Achille Lauro, y Jalisse festeja treinta años de su victoria · Muere a los ciento diecisiete años Ethel Caterham, la persona más longeva del mundo",
-  "url": "https://gabrielaledesmaarg-sketch.github.io/la-mesa-podcast/audio/la-mesa-2026-12-13.mp3",
-  "bytes": 12692836,
-  "segundos": 1586,
-  "pubDate": "Sun, 13 Dec 2026 07:07:00 +0100",
-  "orden": "2026-12-13 07:07"
  }
 ]
