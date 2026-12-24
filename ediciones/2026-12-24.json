@@ -1,0 +1,505 @@
+{
+ "fecha": "2026-12-24",
+ "hora": "07:04",
+ "turno": "mañana",
+ "hosts": {
+  "A": "Martina",
+  "B": "Tomás"
+ },
+ "titular": "Empieza la tregua de Navidad en Ucrania después de un bombardeo feroz, Estados Unidos y China estiran su paz comercial seis meses, Francia adelanta sus presidenciales y la justicia condena al equipo médico de Maradona",
+ "intro": [
+  {
+   "who": "A",
+   "text": "Buen día. Es jueves veinticuatro de diciembre, Nochebuena, y esto es La Mesa. Soy Martina."
+  },
+  {
+   "who": "B",
+   "text": "Y yo Tomás. Hoy: la primera tregua de fiestas en Ucrania, que llegó después de uno de los peores bombardeos del mes; la prórroga de la tregua comercial entre Estados Unidos y China; Francia, que mueve la fecha de su elección presidencial; y en Argentina, la condena por la muerte de Maradona y los dólares para pagar la deuda de enero."
+  }
+ ],
+ "notas": [
+  {
+   "id": "ucrania-tregua-navidad",
+   "cat": "Europa",
+   "region": "Ucrania y Rusia",
+   "titulo": "Rusia bombardea Ucrania durante horas y después arranca la primera tregua de Navidad",
+   "resumen": "En la madrugada y la mañana del miércoles, Rusia lanzó misiles y drones contra Kiev y otras ciudades. Según Reuters, murieron al menos diecinueve personas; otros medios hablan de diecisiete. Zelenski dijo que Rusia disparó setenta y seis misiles, treinta y seis de ellos balísticos, y doscientos cuarenta drones. En Zaporiyia murieron nueve personas y en Kiev dos, con una escuela alcanzada y cortes de luz y agua. Un dron dañó una oficina de la Cruz Roja y un edificio diplomático, y Canadá convocó al embajador ruso. La primera de tres pausas de cuarenta y ocho horas empezó en la noche del miércoles.",
+   "importa": "Es la primera prueba concreta de las treguas negociadas con mediación de Trump. Si se respeta, abre una pequeña puerta para hablar de algo más largo; si no, refuerza la desconfianza mutua.",
+   "contexto": "La imagen clásica de una pausa navideña en guerra es la tregua espontánea de mil novecientos catorce, cuando soldados británicos y alemanes salieron de las trincheras en el frente occidental. Aquella pausa no fue acordada por los gobiernos, y la de hoy sí. Un detalle cultural: Ucrania pasó en dos mil veintitrés su Navidad oficial al veinticinco de diciembre, separándose del calendario juliano que sigue la Iglesia ortodoxa rusa, que la celebra el siete de enero. Por eso hay una tregua para cada Navidad.",
+   "fuentes": [
+    {
+     "n": "ABC News (Australia), con Reuters",
+     "u": "https://www.abc.net.au/news/2026-12-24/ukraine-russia-ceasefire-strikes/107533644"
+    },
+    {
+     "n": "The National",
+     "u": "https://www.thenationalnews.com/news/europe/2026/12/23/russia-mounts-ferocious-attack-on-kyiv-a-day-before-ceasefire/"
+    },
+    {
+     "n": "The Washington Post",
+     "u": "https://www.washingtonpost.com/world/2026/12/23/russia-ukraine-war-kyiv-missiles-attack/45c36690-feb3-11f1-80de-af242cb53285_story.html"
+    },
+    {
+     "n": "Euronews",
+     "u": "https://www.euronews.com/2026/12/23/canada-summons-russian-ambassador-after-kyiv-strike-damages-diplomatic-building"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Lo que me impresiona es el patrón: golpear lo más fuerte posible justo antes de la pausa. Ya pasó otras veces. La tregua de mil novecientos catorce nació desde abajo, entre soldados. Esta nace desde arriba, entre gobiernos que siguen desconfiando. Para entender la diferencia, recomiendo la película francesa Joyeux Noël, de Christian Carion, sobre aquella noche en las trincheras."
+    },
+    {
+     "who": "B",
+     "text": "Hay que separar hechos de versiones. Las cifras de misiles las da Zelenski, y Rusia dice que atacó industria militar y energía, y niega apuntar a civiles. Lo verificable es que hubo muertos civiles, una escuela dañada y cortes de servicios. Si la tregua se respetó durante la noche, todavía no hay un balance independiente."
+    },
+    {
+     "who": "A",
+     "text": "Y el ataque a un edificio diplomático tiene peso propio. La protección de las misiones diplomáticas es una de las normas más antiguas del derecho internacional, codificada en la Convención de Viena de mil novecientos sesenta y uno. Por eso Canadá reaccionó convocando al embajador, que es la forma clásica de protesta formal."
+    },
+    {
+     "who": "B",
+     "text": "En términos económicos, cada pausa sirve para reparar redes eléctricas en pleno invierno. Pero tres pausas de cuarenta y ocho horas no son un alto el fuego. Lo importante será ver si después de Año Nuevo y de la Navidad ortodoxa alguien propone extenderlas. Eso todavía no está sobre la mesa."
+    }
+   ]
+  },
+  {
+   "id": "ormuz-minas-petroleros",
+   "cat": "Medio Oriente",
+   "region": "Irán y el golfo Pérsico",
+   "titulo": "Ormuz: la Guardia Revolucionaria de Irán dice que tres petroleros explotaron al chocar con minas",
+   "resumen": "La Guardia Revolucionaria iraní afirmó el miércoles que tres petroleros explotaron tras chocar con minas en el estrecho de Ormuz. Según su versión, usaban rutas que Irán considera ilegales, pese a la protección aérea de Estados Unidos. El comando militar estadounidense para la región no había confirmado los hechos. Washington advirtió que las hostilidades con Irán pueden escalar rápidamente. Además, aprobó la venta a Arabia Saudita de un sistema de alerta de misiles por doce mil millones de dólares, mientras los hutíes de Yemen retoman sus ataques.",
+   "importa": "Por Ormuz pasa una parte enorme del petróleo del mundo. Cada incidente encarece el seguro de los barcos y presiona el precio de la energía, también en Europa.",
+   "contexto": "Esto tiene un antecedente directo: la llamada guerra de los petroleros, entre mil novecientos ochenta y siete y mil novecientos ochenta y ocho. En plena guerra entre Irán e Irak, Estados Unidos escoltó petroleros kuwaitíes con bandera estadounidense, y una fragata suya chocó con una mina iraní. Las minas son un arma barata que obliga a gastar muchísimo en defensa. Es un ejemplo clásico de guerra asimétrica.",
+   "fuentes": [
+    {
+     "n": "Euronews",
+     "u": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz"
+    },
+    {
+     "n": "Euronews",
+     "u": "https://www.euronews.com/2026/12/23/us-approves-12-billion-missile-warning-system-deal-for-saudi-arabia-as-houthi-attacks-resu"
+    },
+    {
+     "n": "Shafaq News",
+     "u": "https://shafaq.com/en/Middle-East/IRGC-Three-oil-tankers-hit-naval-mines-in-Strait-of-Hormuz"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Primero, lo no verificado: la explosión de los tres petroleros es una afirmación iraní, sin confirmación independiente al cierre de esta edición. Lo que sí está confirmado es la venta de armas a Arabia Saudita. Y desde hace semanas hay un patrón de incidentes similares reportados por Irán en el estrecho."
+    },
+    {
+     "who": "A",
+     "text": "El estrecho de Ormuz es una de esas geografías que deciden la historia. En la Edad Media el reino de Ormuz controlaba el comercio entre la India y el golfo, y los portugueses lo tomaron en el siglo dieciséis justamente por eso. Quien domina un cuello de botella, domina el flujo."
+    },
+    {
+     "who": "B",
+     "text": "Y el concepto económico clave es la prima de riesgo. Aunque no se hunda ningún barco, las aseguradoras suben las tarifas y algunos armadores eligen rutas más largas. Ese costo termina en el precio de la nafta y de la calefacción. Por eso un comunicado militar puede mover los mercados antes que cualquier hecho comprobado."
+    }
+   ]
+  },
+  {
+   "id": "eeuu-china-tregua-busan",
+   "cat": "Economía",
+   "region": "Estados Unidos y China",
+   "titulo": "Estados Unidos y China prorrogan seis meses su tregua comercial, hasta el diez de julio",
+   "resumen": "El secretario del Tesoro de Estados Unidos, Scott Bessent, anunció el miércoles que el acuerdo comercial de Busan se extiende seis meses, hasta el diez de julio de dos mil veintisiete. La prórroga fue acordada entre Trump y Xi Jinping. La noticia llega en un momento tenso: el Congreso estadounidense aprobó una ley para restringir la exportación de chips de inteligencia artificial, y según Reuters China evalúa responder con límites a las tierras raras. Las bolsas europeas subieron el miércoles pese a la presión de Washington para que sus aliados también limiten chips a China.",
+   "importa": "Evita por ahora una nueva guerra de aranceles entre las dos mayores economías del mundo, aunque el conflicto por la tecnología sigue abierto.",
+   "contexto": "El acuerdo de Busan nació del encuentro entre Trump y Xi en Corea del Sur, en octubre de dos mil veinticinco. Allí Estados Unidos bajó algunos aranceles y China suspendió controles a la exportación de tierras raras y volvió a comprar soja estadounidense. Un arancel es un impuesto a lo que se importa: lo paga quien compra, no el país que vende. El gran precedente histórico es la ley Smoot Hawley de mil novecientos treinta, que subió aranceles en Estados Unidos y ayudó a hundir el comercio mundial en la Gran Depresión.",
+   "fuentes": [
+    {
+     "n": "The Standard (Hong Kong), con Reuters",
+     "u": "https://www.thestandard.com.hk/world/article/352223/US-and-China-agree-on-6-month-extension-of-Busan-trade-pact"
+    },
+    {
+     "n": "SBS News",
+     "u": "https://news.sbs.co.kr/english/article.do?news_id=N1008908408"
+    },
+    {
+     "n": "ANI",
+     "u": "https://www.aninews.in/news/world/us/us-china-agree-to-6-month-extension-of-busan-agreement-until-july-202720261224033940/"
+    },
+    {
+     "n": "Euronews",
+     "u": "https://www.euronews.com/2026/12/23/european-stocks-rise-despite-us-bid-to-extend-china-chip-curbs-to-allies"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Lo que se prorroga es una tregua, no la paz. Seis meses dan previsibilidad a empresas y agricultores, pero la tensión de fondo se trasladó a la tecnología: chips por un lado, tierras raras por el otro. Son dos palancas en las que cada uno depende del otro, y eso explica por qué ninguno quiere romper del todo."
+    },
+    {
+     "who": "A",
+     "text": "Me parece interesante que el nombre sea Busan, una ciudad portuaria. La historia del comercio entre Oriente y Occidente siempre se escribió en puertos, desde Cantón en el siglo dieciocho hasta hoy. Para profundizar recomiendo La guerra de los chips, de Chris Miller, que explica por qué un semiconductor vale hoy tanto como un barril de petróleo en los años setenta."
+    },
+    {
+     "who": "B",
+     "text": "Una advertencia: que China restrinja tierras raras es por ahora una evaluación reportada por Reuters, no una decisión. Y la ley de chips todavía necesita la firma de Trump. Lo importante es que el mercado leyó la prórroga como una señal de calma."
+    }
+   ]
+  },
+  {
+   "id": "francia-adelanta-presidenciales",
+   "cat": "Europa",
+   "region": "Francia",
+   "titulo": "Francia adelanta una semana su elección presidencial: será el once y el veinticinco de abril",
+   "resumen": "El Palacio del Elíseo anunció el miércoles que la elección presidencial de dos mil veintisiete será el once de abril, con segunda vuelta el veinticinco. Las fechas previstas eran el dieciocho de abril y el dos de mayo. El cambio busca evitar que el balotaje caiga al día siguiente del Primero de Mayo, una jornada de grandes marchas en un país atravesado por protestas estudiantiles y sociales.",
+   "importa": "Francia es la segunda economía de la Unión Europea y su única potencia nuclear. Quién suceda a Macron definirá buena parte del rumbo europeo en defensa y en Ucrania.",
+   "contexto": "La Quinta República nació en mil novecientos cincuenta y ocho, diseñada a medida de Charles de Gaulle, y desde mil novecientos sesenta y dos el presidente se elige por voto directo en dos vueltas. Macron no puede presentarse: una reforma de dos mil ocho limita el mandato a dos períodos consecutivos. El Primero de Mayo, día de los trabajadores, recuerda las huelgas de Chicago de mil ochocientos ochenta y seis y en Francia es casi un ritual político.",
+   "fuentes": [
+    {
+     "n": "The Standard (Hong Kong)",
+     "u": "https://www.thestandard.com.hk/world/article/352201/France-presidential-election-brought-forward-to-April-11-and-25"
+    },
+    {
+     "n": "Euronews",
+     "u": "https://www.euronews.com/2026/12/23/france-reschedules-2027-presidential-election-following-may-day-concerns"
+    },
+    {
+     "n": "La Chaîne Parlementaire",
+     "u": "https://lcp.fr/index%2ephp/actualites/presidentielle-2027-les-dates-du-premier-et-du-second-tour-fixees-438582"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Francia tiene una relación casi teatral con la calle. De mil setecientos ochenta y nueve a mayo del sesenta y ocho, la protesta forma parte de la identidad política. Que un gobierno mueva una elección para que no coincida con una marcha dice mucho del peso simbólico que todavía tiene el Primero de Mayo."
+    },
+    {
+     "who": "B",
+     "text": "Hay dos lecturas posibles. Una, prudente: evitar tensiones y problemas de seguridad el día de votar. Otra, crítica: algunos sectores pueden ver un intento de quitarle a la protesta su efecto sobre el balotaje. Por ahora no hay evidencia de lo segundo; es una interpretación, no un hecho."
+    },
+    {
+     "who": "A",
+     "text": "Para entender el sistema francés recomiendo un clásico, El Antiguo Régimen y la Revolución, de Alexis de Tocqueville. Explica cómo Francia centralizó el poder mucho antes de la Revolución, y eso ayuda a ver por qué el presidente francés concentra tanto."
+    }
+   ]
+  },
+  {
+   "id": "argentina-deuda-enero-swap",
+   "cat": "Argentina",
+   "region": "Argentina",
+   "titulo": "Con el swap chino y un crédito regional, el Gobierno ya tiene casi todos los dólares para pagar la deuda del nueve de enero",
+   "resumen": "El nueve de enero Argentina debe pagar unos cuatro mil cuatrocientos millones de dólares a los tenedores de bonos Bonares y Globales. Según La Nación, el Banco Central usó el equivalente a unos mil setecientos ochenta millones de dólares del swap con el banco central de China para reforzar la liquidez. Además, el Banco de Desarrollo de América Latina aprobó un crédito de doscientos cincuenta millones de dólares que llega a fin de mes. Con eso, el Gobierno tiene cubierto más del ochenta y cinco por ciento de lo que necesita. El riesgo país rondó los ochocientos puntos, con subas y bajas en la semana.",
+   "importa": "Pagar en término es clave para que baje el costo de financiarse del Estado y de las empresas argentinas, y para volver algún día a los mercados internacionales.",
+   "contexto": "Un swap de monedas es un intercambio entre dos bancos centrales: cada uno le presta su moneda al otro, como un seguro de liquidez. Argentina firmó el primero con China en dos mil nueve. El riesgo país mide cuánto más que Estados Unidos paga Argentina por endeudarse: ochocientos puntos significan unos ocho puntos porcentuales extra por año. Los Bonares y Globales nacieron de la reestructuración de deuda de dos mil veinte.",
+   "fuentes": [
+    {
+     "n": "La Nación",
+     "u": "https://www.lanacion.com.ar/economia/con-el-swap-chino-el-gobierno-ya-tiene-casi-todos-los-dolares-para-los-pagos-de-deuda-de-enero-nid21122026/"
+    },
+    {
+     "n": "Ámbito",
+     "u": "https://www.ambito.com/deuda-la-caf-aprobo-un-credito-us250-millones-que-el-gobierno-usara-completar-el-pago-bonistas-n6358155/amp"
+    },
+    {
+     "n": "La Gaceta",
+     "u": "https://www.lagaceta.com.ar/nota/amp/1167974/economia/riesgo-pais-bajo-791-puntos-calma-cambiaria-prueba.html"
+    },
+    {
+     "n": "Página 12",
+     "u": "https://www.pagina12.com.ar/2026/12/22/el-riesgo-pais-volvio-al-alza/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "La buena noticia es que el pago está prácticamente asegurado. La pregunta es cómo: se paga con un préstamo de China y otro de un banco regional, no con dólares genuinos de un superávit externo. Es patear parte del problema hacia adelante. No es raro, muchos países lo hacen, pero conviene decirlo con claridad."
+    },
+    {
+     "who": "A",
+     "text": "Hay una ironía geopolítica: un gobierno que se alinea fuerte con Estados Unidos usa el seguro financiero chino para pagar. La historia argentina está llena de estas paradojas. En el siglo diecinueve fue la deuda con la banca Baring de Londres; hoy el prestamista de última instancia puede estar en Pekín."
+    },
+    {
+     "who": "B",
+     "text": "Y el riesgo país en ochocientos sigue siendo alto: otros países de la región suelen pagar bastante menos. Para bajar en serio hacen falta reservas propias en el Banco Central, y ahí está la discusión de dos mil veintisiete. Economistas oficialistas y opositores tienen lecturas muy distintas sobre ese punto."
+    }
+   ]
+  },
+  {
+   "id": "maradona-condena-equipo-medico",
+   "cat": "Argentina",
+   "region": "Argentina",
+   "titulo": "Condenan a seis profesionales de la salud por la muerte de Maradona; el médico Leopoldo Luque recibió diez años",
+   "resumen": "Un tribunal de San Isidro condenó a seis de los siete acusados por la muerte de Diego Maradona, ocurrida el veinticinco de noviembre de dos mil veinte en Tigre. El neurocirujano Leopoldo Luque recibió diez años de prisión por homicidio con dolo eventual por omisión. La psiquiatra Agustina Cosachov, nueve años, y la coordinadora Nancy Forlini, ocho. El psicólogo Carlos Díaz recibió cuatro años, y otros dos acusados, penas en suspenso. Ninguno va preso por ahora: los jueces rechazaron la detención inmediata hasta que la Casación confirme las condenas.",
+   "importa": "Es uno de los juicios más seguidos de la historia argentina y fija un criterio sobre la responsabilidad de los equipos médicos en la internación domiciliaria.",
+   "contexto": "El dolo eventual es un concepto jurídico clave: no se acusa de querer matar, sino de haber previsto que la muerte podía ocurrir y aceptarlo igual. Esta condena llega tras un primer juicio que se anuló en dos mil veinticinco, cuando se supo que una jueza participaba de un documental sobre el caso. Maradona es un mito que excede el fútbol, sobre todo en Nápoles, donde lo veneran como a un santo laico.",
+   "fuentes": [
+    {
+     "n": "Buenos Aires Herald",
+     "u": "https://buenosairesherald.com/sports/stars/maradona/diego-maradona-death-trial-lead-medical-advisor-sentenced-to-10-years"
+    },
+    {
+     "n": "La Gaceta",
+     "u": "https://www.lagaceta.com.ar/nota/1168047/deportes/condenaron-10-anos-prision-leopoldo-luque-muerte-diego-maradona.html"
+    },
+    {
+     "n": "Euronews",
+     "u": "https://www.euronews.com/video/2026/12/23/he-can-now-rest-in-peace-maradonas-daughters-and-fans-react-to-verdict"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Las hijas de Maradona dijeron que ahora su padre puede descansar en paz. Hay algo muy antiguo en esa idea: desde Antígona, en la tragedia griega, la justicia para los muertos es una forma de cerrar el duelo. Y la noticia se sigue también en Nápoles, donde Diego es casi un santo laico."
+    },
+    {
+     "who": "B",
+     "text": "Conviene precisar que la sentencia no es firme. Las defensas van a apelar y la Casación puede confirmar, reducir o anular. Por eso nadie está preso. No es un privilegio: es la regla general del proceso penal argentino, la presunción de inocencia hasta la condena firme."
+    },
+    {
+     "who": "A",
+     "text": "En Nápoles, los murales de Diego en los Barrios Españoles son lugar de peregrinación. Pero el caso abre una discusión ética que va más allá del mito: con un paciente famoso, cuánto decide él, cuánto su entorno y cuánto los médicos."
+    },
+    {
+     "who": "B",
+     "text": "Exacto, y esa discusión importa más allá de Maradona. La internación domiciliaria creció mucho en todo el mundo por costos. El fallo pone el foco en quién es responsable cuando el control falla. Es un tema que los sistemas de salud van a tener que mirar."
+    }
+   ]
+  },
+  {
+   "id": "openai-chatgpt-finanzas-astra",
+   "cat": "Inteligencia artificial",
+   "region": "Estados Unidos",
+   "titulo": "OpenAI renueva su ChatGPT para bancos y fondos con su modelo GPT seis coma tres Astra",
+   "resumen": "OpenAI presentó el veintidós de diciembre una actualización de ChatGPT para Servicios Financieros basada en su modelo GPT seis coma tres Astra. Suma un buscador financiero propio, filtros para analizar empresas, estimaciones de consenso de la bolsa de Londres y datos de compañías privadas de la firma Grata. Según pruebas internas de la propia OpenAI, en cincuenta y seis tareas de banca de inversión su modelo superó a Claude Fable cinco coma dos, de Anthropic, a un costo unas setenta por ciento menor. Entre los clientes nombra al banco BBVA y a la firma Evercore.",
+   "importa": "Muestra hacia dónde va el negocio de la inteligencia artificial: productos especializados por industria, con datos exclusivos, más que chatbots generales.",
+   "contexto": "En economía se habla de integración vertical cuando una empresa controla varias etapas de la cadena. Aquí OpenAI no solo vende el modelo, sino también el acceso a datos y la interfaz de trabajo del banco. Es parecido a lo que hizo Bloomberg en los años ochenta con su terminal: el valor no estaba en la computadora, sino en los datos que entregaba.",
+   "fuentes": [
+    {
+     "n": "OpenAI",
+     "u": "https://openai.com/index/chatgpt-financial-services-updates/"
+    },
+    {
+     "n": "The Next Web",
+     "u": "https://thenextweb.com/news/openai-chatgpt-financial-services-gpt-6-3-astra-search-update"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Ojo con la comparación contra Anthropic: es una prueba hecha por la propia OpenAI, sin auditoría independiente. Lo relevante para el negocio es otra cosa: el precio por tarea. Si un análisis cuesta setenta por ciento menos, los bancos pueden automatizar trabajo de analistas junior. Ahí está el impacto real en empleo y márgenes."
+    },
+    {
+     "who": "A",
+     "text": "Siempre me interesa quién controla la información. En el Renacimiento, los banqueros florentinos como los Médici sacaban ventaja de su red de corresponsales en toda Europa, que les daba noticias antes que a nadie. Hoy la ventaja es tener datos que nadie más tiene, integrados en el mismo lugar."
+    },
+    {
+     "who": "B",
+     "text": "Y para el marketing esto deja una lección clara. Las herramientas generales se vuelven commodity; lo que vale es la versión especializada, con datos propios del sector. Una consultora que arme flujos con datos de sus clientes y del mercado va a valer más que una que solo usa el chatbot de turno."
+    }
+   ]
+  },
+  {
+   "id": "deepmind-agente-seguridad",
+   "cat": "Inteligencia artificial",
+   "region": "Global",
+   "titulo": "Google DeepMind presenta un guardián que revisa en tiempo real lo que hacen los agentes de inteligencia artificial",
+   "resumen": "Google DeepMind describió un agente de supervisión de seguridad que revisa cada acción de un agente de inteligencia artificial antes de ejecutarla. Combina reglas fijas, herramientas de seguridad de Google y un juicio de inteligencia artificial solo cuando hace falta. Según la empresa, en pruebas de ataque externas redujo casi a un tercio las inyecciones de instrucciones exitosas, y deja pasar sin interrupción cerca del noventa y nueve por ciento de las acciones normales. Ya protege acciones internas de los desarrolladores de Google y empieza a aplicarse en la aplicación Gemini y en la herramienta Antigravity.",
+   "importa": "Los agentes que navegan, leen correos y ejecutan tareas solos son el gran lanzamiento de esta etapa, y su principal punto débil es que pueden ser engañados.",
+   "contexto": "Una inyección de instrucciones es un texto escondido en una página o un documento que el agente lee y obedece como si fuera una orden del usuario. Es, literalmente, un caballo de Troya: un regalo aparentemente inocente que esconde al enemigo, como en la Odisea y la Eneida. La solución de DeepMind es separar quien ejecuta de quien vigila, un principio tan viejo como la división de poderes.",
+   "fuentes": [
+    {
+     "n": "Google DeepMind",
+     "u": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    },
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/deepmind-security-oversight-agent/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Me gusta la metáfora de Montesquieu: para que el poder no abuse, hace falta que otro poder lo frene. Aquí un agente actúa y otro lo controla. La pregunta filosófica de fondo es la de Juvenal en Roma: quién vigila a los vigilantes."
+    },
+    {
+     "who": "B",
+     "text": "Los números son de la propia Google, con pruebas de una firma externa, Gray Swan. Bajar los ataques exitosos es un avance, pero no los elimina. En negocio, esto es clave: ninguna empresa va a dejar que un agente pague facturas o envíe correos si no puede auditar qué hizo y por qué."
+    },
+    {
+     "who": "A",
+     "text": "Y para quienes hacen marketing y crean contenido hay una consecuencia concreta. Si un agente lee tu web o tu newsletter para resumirla, alguien puede esconder texto para manipularlo. Conviene revisar qué herramientas con agentes se conectan al correo o a las redes de una marca, y con qué permisos."
+    }
+   ]
+  },
+  {
+   "id": "malasia-crisis-anwar",
+   "cat": "Asia",
+   "region": "Malasia",
+   "titulo": "Malasia: el partido histórico del país abandona el gobierno de Anwar Ibrahim",
+   "resumen": "La coalición Barisan Nasional, liderada por el partido UMNO, retiró su apoyo al gobierno de unidad del primer ministro Anwar Ibrahim. Los siete ministros y cinco viceministros del UMNO renunciaron. Anwar asegura que mantiene una mayoría cómoda gracias a trece legisladores opositores e independientes, y reorganizó su gabinete con un nuevo ministro de Finanzas. Pero ya no tiene los dos tercios necesarios para reformar la Constitución. Las próximas elecciones deben hacerse antes de febrero de dos mil veintiocho.",
+   "importa": "Malasia es una pieza clave del sudeste asiático y de la cadena mundial de semiconductores, y la inestabilidad política puede afectar inversiones.",
+   "contexto": "El UMNO gobernó Malasia sin interrupción desde la independencia, en mil novecientos cincuenta y siete, hasta dos mil dieciocho. Perdió aquel año tras el escándalo del fondo estatal 1MDB, por el que el ex primer ministro Najib Razak terminó condenado. Anwar tiene una biografía de novela: fue viceprimer ministro, pasó años preso y llegó al poder recién en dos mil veintidós.",
+   "fuentes": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim"
+    },
+    {
+     "n": "The Standard (Hong Kong)",
+     "u": "https://www.thestandard.com.hk/world/article/352203/All-12-Umno-ministers-deputies-resign-from-Malaysian-PM-Anwars-govt"
+    },
+    {
+     "n": "South China Morning Post",
+     "u": "https://scmp.com/week-asia/politics/article/3378790/malaysias-barisan-nasional-quits-pm-anwars-government"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Desde lo económico, Malasia es un gran centro de ensamblado y prueba de chips. Los inversores toleran gobiernos frágiles, pero no la parálisis. Si Anwar conserva la mayoría simple puede gobernar, aunque sin reformas grandes. La clave es si adelanta elecciones o si aparece una moción contra él."
+    },
+    {
+     "who": "A",
+     "text": "Malasia es un mosaico: malayos, chinos e indios, con una historia colonial británica que dejó instituciones parlamentarias al estilo de Westminster. Para entender esa sociedad recomiendo las novelas de Tan Twan Eng, un escritor malasio que fue finalista del premio Booker en dos mil doce con una historia ambientada en la Malasia de posguerra."
+    },
+    {
+     "who": "B",
+     "text": "Hay que marcar lo que no sabemos: cuántos legisladores van a seguir realmente a Anwar en una votación. Él dice que tiene mayoría, la oposición dice que no. Hasta que haya una votación en el Parlamento, son declaraciones."
+    }
+   ]
+  },
+  {
+   "id": "kenia-fin-ebola",
+   "cat": "Ciencia y salud",
+   "region": "Kenia y África oriental",
+   "titulo": "Kenia declara terminado su brote de ébola después de cuarenta y dos días sin casos nuevos",
+   "resumen": "El Ministerio de Salud de Kenia declaró el miércoles el fin del brote de ébola, tras cuarenta y dos días sin casos confirmados nuevos. El brote, de la especie Bundibugyo, empezó en octubre con un viajero infectado que llegó desde la República Democrática del Congo a través de Uganda. Kenia registró nueve casos confirmados y dos muertes. Pero la epidemia de fondo, con centro en el Congo, sigue activa y es la segunda más grande registrada en el mundo.",
+   "importa": "Es una buena noticia para la región, pero la contención depende de lo que pase en el Congo, donde la epidemia continúa.",
+   "contexto": "Los cuarenta y dos días no son arbitrarios: equivalen al doble del período máximo de incubación del virus, que es de veintiún días. El ébola fue identificado en mil novecientos setenta y seis y toma su nombre de un río del entonces Zaire. La especie Bundibugyo lleva el nombre de un distrito de Uganda, y hasta donde se sabe la vacuna más usada fue desarrollada contra otra especie, la Zaire.",
+   "fuentes": [
+    {
+     "n": "Taipei Times",
+     "u": "https://www.taipeitimes.com/News/world/archives/2026/12/24/2003870040"
+    },
+    {
+     "n": "The Standard (Hong Kong)",
+     "u": "https://www.thestandard.com.hk/world/article/352202/Kenya-declares-end-of-Ebola-outbreak-after-42-day-countdown"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Las epidemias siempre viajaron por las rutas del comercio. La peste negra llegó a Europa en barcos genoveses en mil trescientos cuarenta y siete. Acá fue un viajero por tierra. Para profundizar, recomiendo Contagio, de David Quammen, que cuenta cómo los virus saltan de los animales a las personas."
+    },
+    {
+     "who": "B",
+     "text": "Kenia muestra que la detección temprana funciona: nueve casos es un brote contenido. El dato que preocupa es el del Congo, la segunda epidemia más grande de la historia. Ahí hay conflicto armado, desplazados y poca infraestructura, y eso es lo que hace tan difícil cortar la cadena de contagios."
+    },
+    {
+     "who": "A",
+     "text": "Y hay una dimensión económica que a veces se olvida: cada brote cierra fronteras y frena el comercio regional. Por eso estas declaraciones oficiales importan tanto como los datos médicos."
+    }
+   ]
+  },
+  {
+   "id": "espana-boicot-eurovision",
+   "cat": "Cultura",
+   "region": "España y Europa",
+   "titulo": "España confirma que no irá a Eurovisión dos mil veintisiete por la participación de Israel",
+   "resumen": "España confirmó que boicoteará el festival de Eurovisión de dos mil veintisiete por la participación de Israel, en protesta por la guerra en Gaza. El presidente de la televisión pública española ya lo había anticipado en septiembre. Irlanda también anunció su boicot. España es uno de los cinco grandes países que más aportan al festival.",
+   "importa": "Eurovisión es el mayor evento musical televisado de Europa, y la retirada de un gran financista muestra cómo la política internacional atraviesa también la cultura popular.",
+   "contexto": "Eurovisión nació en mil novecientos cincuenta y seis en Lugano, Suiza, con siete países, como proyecto de la Unión Europea de Radiodifusión para unir al continente después de la guerra. Italia lo ganó tres veces: con Gigliola Cinquetti en mil novecientos sesenta y cuatro, Toto Cutugno en mil novecientos noventa y Måneskin en dos mil veintiuno. Y la política nunca estuvo ausente: en dos mil veintidós se excluyó a Rusia tras la invasión de Ucrania.",
+   "fuentes": [
+    {
+     "n": "Euronews",
+     "u": "https://www.euronews.com/2026/12/23/spain-confirms-eurovision-2027-boycott-over-israels-participation"
+    },
+    {
+     "n": "Euronews",
+     "u": "https://www.euronews.com/culture/2026/09/22/head-of-spains-rtve-backs-ongoing-eurovision-boycott-over-israels-participation"
+    },
+    {
+     "n": "Euro Weekly News",
+     "u": "https://euroweeklynews.com/2026/09/17/2027-eurovision-dilemma-for-spain-after-ireland-boycotts-should-the-competition-be-scrapped-altogether/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "La cultura popular siempre fue un escenario político. Pensemos en los Juegos Olímpicos de Moscú en mil novecientos ochenta y de Los Ángeles en mil novecientos ochenta y cuatro, boicoteados por un bloque y luego por el otro. Eurovisión se presenta como apolítica, pero nació justamente con una misión política: reconciliar Europa."
+    },
+    {
+     "who": "B",
+     "text": "Quienes apoyan el boicot dicen que es coherente con la exclusión de Rusia en dos mil veintidós. Quienes se oponen responden que se castiga a artistas, no a gobiernos, y que los casos no son iguales. Son dos posiciones legítimas en el debate europeo, y la organización mantiene a Israel."
+    },
+    {
+     "who": "A",
+     "text": "Y hay un dato que explica el peso del gesto: los cinco grandes, Francia, Alemania, Italia, España y Reino Unido, tienen pase directo a la final porque financian buena parte del festival. Sin España, el festival pierde audiencia y dinero, algo que no pasa con el boicot de un país chico."
+    }
+   ]
+  }
+ ],
+ "breves": [
+  {
+   "titulo": "Los europeos ven a la Unión como un refugio de estabilidad",
+   "texto": "Según el Eurobarómetro de otoño, siete de cada diez europeos ven a la Unión Europea como un lugar de estabilidad en un mundo convulsionado. La confianza en la Comisión Europea llegó al cincuenta y tres por ciento, su nivel más alto desde dos mil cuatro.",
+   "fuente": {
+    "n": "Euronews",
+    "u": "https://www.euronews.com/2026/12/23/europeans-see-the-eu-as-place-of-stability-in-troubled-world-eurobarometer-survey-finds"
+   }
+  },
+  {
+   "titulo": "Hungría recupera fondos europeos congelados",
+   "texto": "El primer ministro húngaro, Péter Magyar, anunció que su país recibirá diez mil millones de euros de fondos europeos que habían sido retenidos durante el gobierno de Viktor Orbán por problemas de Estado de derecho.",
+   "fuente": {
+    "n": "The Standard (Hong Kong)",
+    "u": "https://www.thestandard.com.hk/world/article/352200/Hungary-to-receive-10-billion-in-frozen-EU-funds-PM"
+   }
+  },
+  {
+   "titulo": "Italia: el presupuesto pasa al Senado",
+   "texto": "La Cámara de Diputados aprobó el presupuesto de dos mil veintisiete con doscientos diez votos a favor. Ahora debe aprobarlo el Senado antes del treinta y uno de diciembre; si no, el Estado entra en un régimen provisorio de gastos.",
+   "fuente": {
+    "n": "Milano Finanza",
+    "u": "https://www.milanofinanza.it/news/manovra-via-libera-della-camera-con-210-voti-favorevoli-il-testo-ora-passa-al-senato-tutte-le-novita-202612222202577230"
+   }
+  },
+  {
+   "titulo": "Polonia pide tener efectivo y el tanque lleno en las fiestas",
+   "texto": "El viceministro de Energía polaco recomendó a la población cargar combustible y guardar algo de efectivo durante las fiestas, tras ciberataques que dejaron sin funcionar estaciones de servicio de la petrolera Orlen. El gobierno no atribuyó oficialmente los ataques.",
+   "fuente": {
+    "n": "Taipei Times",
+    "u": "https://www.taipeitimes.com/News/world/archives/2026/12/24/2003870040"
+   }
+  },
+  {
+   "titulo": "Mistral crea un equipo de ciencia con el CERN y el CNRS",
+   "texto": "La empresa francesa de inteligencia artificial Mistral lanzó Mistral Discovery, un equipo de investigación científica con socios como el CERN, el CNRS y la firma ASML. Promete publicar métodos, datos y modelos abiertos; los resultados en olimpíadas de matemática que anuncia son propios y no auditados.",
+   "fuente": {
+    "n": "Mistral",
+    "u": "https://mistral.ai/news/mistral-discovery"
+   }
+  },
+  {
+   "titulo": "Wall Street sube con Nvidia, pero con cautela",
+   "texto": "Las bolsas de Estados Unidos cerraron en alza el miércoles, impulsadas por los fabricantes de chips. Los últimos datos de inflación reforzaron la expectativa de que la Reserva Federal vuelva a subir las tasas el año próximo.",
+   "fuente": {
+    "n": "The Standard (Hong Kong)",
+    "u": "https://www.thestandard.com.hk/finance/article/352219/Wall-St-ends-higher-on-Nvidia-but-trade-choppy-as-inflation-data-spurs-caution"
+   }
+  },
+  {
+   "titulo": "Tormenta navideña en el noreste de Estados Unidos",
+   "texto": "Nueva Jersey declaró el estado de emergencia ante una tormenta con lluvias fuertes, viento e inundaciones, en uno de los días de más viajes del año.",
+   "fuente": {
+    "n": "The Standard (Hong Kong)",
+    "u": "https://www.thestandard.com.hk/world/article/352221/New-Jersey-declares-state-of-emergency-ahead-of-Christmas-storm"
+   }
+  }
+ ],
+ "cierre": [
+  {
+   "who": "A",
+   "text": "Para esta Nochebuena, en relación con Maradona, recomiendo Fue la mano de Dios, de Paolo Sorrentino. Es la historia de un chico napolitano en los años ochenta, cuando Diego llegó al Nápoles, y es también una carta de amor a esa ciudad. Ideal para verla en Italia."
+  },
+  {
+   "who": "B",
+   "text": "Eso es todo por esta mañana. A la tarde, nueva edición. Feliz Nochebuena para todos."
+  }
+ ]
+}
