@@ -1,0 +1,195 @@
+{
+  "fecha": "2026-12-24",
+  "hora": "18:40",
+  "turno": "tarde",
+  "hosts": {"A": "Martina", "B": "Tomás"},
+  "titular": "La tregua de Navidad en Ucrania resiste con acusaciones cruzadas, Medio Oriente celebra entre ataques, España arranca su nueva legislatura y el cine despide a Clint Eastwood",
+  "intro": [
+    {"who": "A", "text": "Buenas tardes. Es jueves veinticuatro de diciembre, Nochebuena, y esto es La Mesa, edición de la tarde. Soy Martina."},
+    {"who": "B", "text": "Y yo Tomás. Esta tarde: cómo va la tregua de Navidad en Ucrania; una Nochebuena tensa en Medio Oriente; España, que estrena Parlamento con el Partido Popular y Vox; la entrevista de Milei en streaming; los nuevos modelos de inteligencia artificial; y la despedida de Clint Eastwood."}
+  ],
+  "notas": [
+    {
+      "id": "ucrania-tregua-actualizacion",
+      "cat": "Europa",
+      "region": "Ucrania y Rusia",
+      "titulo": "Actualización: la tregua de Navidad en Ucrania se sostiene en lo grueso, pero las dos partes se acusan de violarla",
+      "resumen": "La pausa de cuarenta y ocho horas empezó el miércoles a las nueve de la noche y dura hasta el veintiséis. Según Zelenski, desde el inicio no hubo ataques rusos con misiles, bombas aéreas ni enjambres de drones, pero sí disparos de artillería, drones de corto alcance y armas livianas en pueblos del frente. El ejército ucraniano habla de más de cien violaciones; el Ministerio de Defensa ruso, de trescientas cuarenta y seis por parte de Ucrania. Ninguna de las dos cifras está verificada de forma independiente. Estados Unidos abrió un canal para monitorear la tregua, y líderes europeos, entre ellos Macron, Merz y Meloni, pidieron un alto el fuego continuo hasta el ocho de enero.",
+      "importa": "Es la primera prueba real de la mediación estadounidense. Si la calma general se mantiene pese a los incidentes, crece la presión para unir las tres pausas en una sola.",
+      "contexto": "Conviene distinguir palabras que se usan como sinónimos. Una tregua es una pausa acotada en el tiempo; un alto el fuego suele ser más amplio y sin fecha de vencimiento; un armisticio pone fin a los combates; y la paz exige un tratado. El ejemplo clásico es Corea: el armisticio de mil novecientos cincuenta y tres frenó la guerra, pero nunca se firmó un tratado de paz, y las dos Coreas siguen técnicamente en guerra.",
+      "fuentes": [
+        {"n": "LBC", "u": "https://www.lbc.co.uk/article/russia-ukraine-break-christmas-ceasefire-5Hjdpsb_2/"},
+        {"n": "The Independent, vía AOL", "u": "https://www.aol.com/articles/russia-accused-breaking-christmas-ceasefire-135443000.html"},
+        {"n": "NPR", "u": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"}
+      ],
+      "debate": [
+        {"who": "B", "text": "Separemos hechos de versiones. El hecho es que no hubo ataques masivos con misiles. Las cifras de violaciones son de cada bando y sirven, sobre todo, para culpar al otro. Lo nuevo es el canal de monitoreo de Estados Unidos: sin un árbitro que registre los incidentes, cualquier tregua se rompe por acusaciones."},
+        {"who": "A", "text": "Fijate el gesto europeo: piden un alto el fuego continuo hasta el ocho de enero, uniendo la Navidad occidental con la ortodoxa. Es una idea con historia. En la Edad Media, la Iglesia promovía la Tregua de Dios, que prohibía combatir en ciertos días sagrados. Era una forma de ponerle límites a la guerra cuando no se la podía terminar."},
+        {"who": "B", "text": "Pero hay un dato que enfría el optimismo. El Kremlin dijo que hay tres treguas acordadas y que no se tomó ninguna otra decisión. O sea, la extensión que propone Zelenski no está sobre la mesa. Lo que hay que mirar es el veintiséis a la noche: si vuelven los misiles, o si la calma se estira sola."}
+      ]
+    },
+    {
+      "id": "medio-oriente-nochebuena",
+      "cat": "Medio Oriente",
+      "region": "Gaza, Líbano, Arabia Saudita y Cisjordania",
+      "titulo": "Nochebuena en Medio Oriente: misas en Belén, ataques en Gaza y los hutíes contra Arabia Saudita",
+      "resumen": "Mientras los cristianos de la región empezaban a celebrar, un ataque israelí sobre una casa en el sur de Gaza mató a un matrimonio, según el hospital Nasser; Israel dijo que apuntaba a un militante de Hamás. El Ministerio de Salud de Gaza cuenta al menos mil ochocientos veinte palestinos muertos desde el alto el fuego de octubre de dos mil veinticinco. Los hutíes de Yemen dijeron haber atacado una refinería y una central eléctrica en Riad y una refinería en Yanbu; la agencia Associated Press no pudo verificarlo. En Beirut, la municipalidad reconstruyó el árbol de Navidad quemado durante protestas de simpatizantes de Hezbolá, que niega la autoría. En Belén, bandas de scouts desfilaron por la plaza del Pesebre.",
+      "importa": "La región llega a la Navidad con varios frentes abiertos a la vez: Gaza, Yemen, el desarme de Hezbolá en el Líbano y la tensión con Irán. Cualquiera puede escalar.",
+      "contexto": "La basílica de la Natividad, en Belén, fue mandada a construir por el emperador Constantino y su madre Elena en el siglo cuarto, sobre la gruta donde la tradición ubica el nacimiento de Jesús. Fue reconstruida en el siglo sexto bajo Justiniano y es una de las iglesias en uso más antiguas del mundo. En dos mil doce se convirtió en el primer sitio palestino declarado Patrimonio de la Humanidad por la Unesco.",
+      "fuentes": [
+        {"n": "Associated Press, vía ClickOnDetroit", "u": "https://www.clickondetroit.com/news/world/2026/12/24/attacks-hit-gaza-and-saudi-arabia-as-christmas-celebrations-start-and-other-mideast-news/"},
+        {"n": "The Washington Post", "u": "https://www.washingtonpost.com/national/2026/12/24/christmas-mideast-houthis-gaza-iran-24-december-2026/3b57cb4c-ff80-11f1-80de-af242cb53285_story.html"}
+      ],
+      "debate": [
+        {"who": "A", "text": "El árbol de Beirut es un símbolo poderoso. Los cristianos son alrededor de un tercio de la población libanesa, y el Líbano se construyó sobre un delicado reparto de poder entre comunidades religiosas. Quemar un árbol de Navidad en plena protesta por el desarme de Hezbolá toca una fibra muy sensible. Por eso la reconstrucción rápida también es un mensaje político."},
+        {"who": "B", "text": "Atención a lo que no está verificado. Los ataques hutíes son una afirmación de su vocero, y la coalición saudita solo confirmó haber derribado drones sobre Riad el miércoles, sin víctimas. En Gaza, las cifras del Ministerio de Salud no distinguen entre civiles y combatientes. Son datos que hay que leer con su fuente al lado."},
+        {"who": "A", "text": "Y hay algo que me conmueve: la Navidad en Belén es también un termómetro. Durante los dos años de guerra las celebraciones se suspendieron. Que haya bandas y desfiles no significa paz, pero sí que la vida cotidiana intenta volver. Para entender esta tierra recomiendo Jerusalén, la biografía, de Simon Sebag Montefiore."}
+      ]
+    },
+    {
+      "id": "espana-nueva-legislatura",
+      "cat": "Europa",
+      "region": "España",
+      "titulo": "España estrena Parlamento: el Partido Popular preside las dos cámaras con apoyo de Vox, pero el gobierno sigue sin acuerdo",
+      "resumen": "Las nuevas Cortes españolas se constituyeron el miércoles, tras las elecciones del veintinueve de noviembre. Con los votos del Partido Popular y de Vox, Cayetana Álvarez de Toledo fue elegida presidenta del Congreso, y Pedro Rollán fue reelegido al frente del Senado. Es el único pacto cerrado entre ambos partidos casi un mes después de votar. Alberto Núñez Feijóo presiona para formar un gobierno de coalición, pero Vox dice que entrar está al cincuenta por ciento y decidirá en la primera quincena de enero. El rey Felipe Sexto hará la ronda de consultas el veintiocho y el veintinueve de diciembre.",
+      "importa": "España es la cuarta economía de la zona euro. Si Vox entra al gabinete, sería la primera vez que forma parte de un gobierno nacional, y eso cambia el mapa de la derecha europea.",
+      "contexto": "Según el artículo noventa y nueve de la Constitución española, el candidato necesita mayoría absoluta, ciento setenta y seis de trescientos cincuenta diputados, en la primera votación. Si no la logra, cuarenta y ocho horas después le alcanza con más votos a favor que en contra. Si en dos meses nadie es investido, se disuelven las Cortes y se vuelve a votar. El Partido Popular tiene ciento treinta y cuatro escaños con su aliado navarro, y Vox, cincuenta y dos.",
+      "fuentes": [
+        {"n": "elDiario.es", "u": "https://www.eldiario.es/politica/nuevo-congreso-echa-andar-pp-presiona-gobierno-coalicion-vox-ve-50_1_13754646.html"},
+        {"n": "Toute l'Europe", "u": "https://www.touteleurope.eu/vie-politique-des-etats-membres/espagne-le-pp-et-vox-s-entendent-pour-prendre-les-commandes-du-parlement-avant-de-negocier-le-futur-gouvernement/"},
+        {"n": "Página 12", "u": "https://www.pagina12.com.ar/2026/12/21/pp-y-vox-sellan-el-control-parlamentario-y-ponen-rumbo-a-la-moncloa/"}
+      ],
+      "debate": [
+        {"who": "A", "text": "Un detalle que nos toca de cerca: la nueva presidenta del Congreso, Cayetana Álvarez de Toledo, nació en Madrid pero se crió en Buenos Aires. Y un eco histórico: el Congreso funciona desde mil ochocientos cincuenta en el mismo palacio de Madrid, custodiado por dos leones de bronce hechos con cañones fundidos."},
+        {"who": "B", "text": "Lo interesante es la estrategia de Vox. Le conviene más negociar desde afuera, apoyando leyes a cambio de concesiones, que cargar con el desgaste de gobernar. Es el dilema clásico de los partidos que crecen desde los márgenes. Para Feijóo, en cambio, un gobierno en minoría con apoyo externo es más frágil para aprobar presupuestos."},
+        {"who": "A", "text": "Y hay que decir que esto se lee distinto según desde dónde se mire. Para el Partido Popular, es la alternancia normal después de años de gobierno socialista. Para la izquierda, es la llegada de la extrema derecha al poder. Son interpretaciones políticas; el hecho es que todavía no hay acuerdo de gobierno."}
+      ]
+    },
+    {
+      "id": "onu-pollard-interina",
+      "cat": "Justicia internacional",
+      "region": "Naciones Unidas",
+      "titulo": "Naciones Unidas tendrá por primera vez una secretaria general interina: la guyanesa Catherine Pollard",
+      "resumen": "El mandato de António Guterres termina el treinta y uno de diciembre, y el Consejo de Seguridad no logró ponerse de acuerdo en un sucesor tras once rondas de votación en cinco meses. Por eso recomendó por unanimidad a Catherine Pollard, una alta funcionaria guyanesa de la organización, como secretaria general provisoria del uno de enero al veintiocho de febrero. La Asamblea General debe aprobarlo; la votación estaba prevista para estos días. La favorita, la costarricense Rebeca Grynspan, tiene la oposición de Estados Unidos y Rusia; la emiratí Lana Nusseibeh, la del Reino Unido.",
+      "importa": "Sin un líder pleno, Naciones Unidas entra en un año de guerras y crisis humanitarias con un mando provisorio cuyas atribuciones ni siquiera están definidas en la Carta.",
+      "contexto": "La Carta de Naciones Unidas establece que el secretario general lo nombra la Asamblea a recomendación del Consejo de Seguridad, donde cada uno de los cinco miembros permanentes tiene poder de veto. El único antecedente de un jefe provisorio es de mil novecientos sesenta y uno, cuando Dag Hammarskjöld murió en un accidente aéreo en la actual Zambia y el birmano U Thant asumió como interino. En ochenta y un años, los nueve secretarios generales fueron hombres, y el único latinoamericano fue el peruano Javier Pérez de Cuéllar.",
+      "fuentes": [
+        {"n": "Al Jazeera", "u": "https://aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next"},
+        {"n": "The Times of Israel", "u": "https://www.timesofisrael.com/security-council-taps-senior-un-official-catherine-pollard-as-caretaker-secretary-general/"},
+        {"n": "Khaleej Times", "u": "https://www.khaleejtimes.com/world/un-security-council-catherine-pollard-interim-secretary-general"}
+      ],
+      "debate": [
+        {"who": "B", "text": "Esto es el veto en acción. Cada gran potencia bloquea al candidato que no le conviene, y el resultado es la parálisis. En economía diríamos que es un problema de coordinación: todos prefieren un secretario a ninguno, pero nadie cede primero. Además, el uno de enero cambian cinco miembros no permanentes del Consejo, y eso puede mover los votos."},
+        {"who": "A", "text": "Hay una paradoja simbólica: la primera mujer al frente de Naciones Unidas llega por descarte y de forma provisoria. Pollard es contadora y pasó más de treinta años en la administración interna: quizás por eso fue aceptable para todos. Para entender el cargo recomiendo leer sobre Hammarskjöld: su antecesor, Trygve Lie, le advirtió que asumía el trabajo más imposible del mundo."},
+        {"who": "B", "text": "Lo que no sabemos es cuánto poder real tendrá. Ni la Carta ni la resolución definen qué puede hacer una secretaria interina. Si en febrero sigue el bloqueo, habrá que prorrogarla, y la organización pierde peso justo cuando más se la necesita para mediar."}
+      ]
+    },
+    {
+      "id": "mercados-nochebuena-imperial",
+      "cat": "Economía",
+      "region": "Europa y Estados Unidos",
+      "titulo": "Mercados de Nochebuena: Londres suma seis subas seguidas, impulsada por la puja por la tabacalera Imperial Brands",
+      "resumen": "En una media jornada con poco volumen, el índice principal de Londres subió alrededor de cero coma cuatro por ciento y encadenó seis sesiones en alza. París ganó cerca de cero coma tres por ciento, y el índice europeo amplio subió cero coma dos. Frankfurt, Milán y Zúrich no abrieron. La estrella fue Imperial Brands, que saltó cerca de cinco por ciento: su directorio se inclina a recomendar una oferta de Altria y Japan Tobacco de cuarenta libras por acción, unos treinta mil millones de libras en total. El Brent rondó los noventa dólares y el oro subió a unos tres mil seiscientos treinta y ocho dólares la onza. Wall Street abrió una sesión corta, que cierra a las siete de la tarde hora de Italia.",
+      "importa": "Las bolsas europeas cierran el año cerca de máximos, pese a la inflación persistente y a una Reserva Federal que volvió a subir las tasas. La compra de Imperial sería una de las mayores de la historia del tabaco.",
+      "contexto": "Los operadores llaman rally de Papá Noel a la tendencia de las bolsas a subir en los últimos cinco días hábiles del año y los dos primeros del siguiente. El término lo acuñó Yale Hirsch en su Almanaque del Inversor de mil novecientos setenta y dos. Hay una ironía histórica en Imperial: nació en mil novecientos uno, cuando trece tabacaleras británicas se unieron para frenar la invasión de la American Tobacco Company. Esa guerra comercial terminó en mil novecientos dos con la creación de British American Tobacco.",
+      "fuentes": [
+        {"n": "MLQ", "u": "https://mlq.ai/news/ftse-100-and-stoxx-600-edge-higher-in-christmas-eve-half-day-as-xetra-shuts/"},
+        {"n": "Share Talk", "u": "https://www.share-talk.com/ftse-100-closes-higher-as-imperial-brands-takeover-fuels-christmas-eve-santa-rally/"},
+        {"n": "Business Wire, comunicado de Altria", "u": "https://www.businesswire.com/news/home/20261220907767/en/Altria-Announces-Further-Improved-Possible-Offer-for-Imperial-Brands-plc"}
+      ],
+      "debate": [
+        {"who": "B", "text": "Ojo con estas subas: con poco volumen, pocas operaciones mueven los índices. El rally de Papá Noel es más una regularidad estadística que una ley. Lo real es la oferta por Imperial: es la quinta propuesta en pocas semanas, y la Comisión de Adquisiciones británica extendió hasta el quince de enero el plazo para una oferta firme."},
+        {"who": "A", "text": "El tabaco tiene una historia cultural fascinante. Llegó a Europa desde América en el siglo dieciséis y Jean Nicot, embajador francés en Lisboa, lo promovió en la corte; de su apellido viene la palabra nicotina. Hoy las tabacaleras se reinventan con productos sin combustión, y por eso pelean por marcas y redes de distribución."},
+        {"who": "B", "text": "Y un dato para Milán: la bolsa italiana estuvo cerrada, así que el impacto local se verá recién el lunes. Lo que hay que mirar después de las fiestas es la inflación estadounidense de enero y la próxima reunión de la Reserva Federal, a fin de mes. Eso pesa más que cualquier rally navideño."}
+      ]
+    },
+    {
+      "id": "argentina-milei-rosemblat",
+      "cat": "Argentina",
+      "region": "Argentina",
+      "titulo": "Milei se sentó dos horas con Pedro Rosemblat en un streaming desde la Casa Rosada: errores admitidos, cruces y final abrupto",
+      "resumen": "El presidente Javier Milei dio el miércoles una entrevista en vivo de más de dos horas al periodista Pedro Rosemblat, desde la Casa Rosada, transmitida por el canal de streaming Gelatina. Hablaron de los jubilados y la represión en las protestas, del caso de la criptomoneda Libra, de denuncias en la Agencia de Discapacidad y de Malvinas. Sobre Libra, Milei calificó su publicación como un error enorme, aunque sostuvo que no hubo estafa. La charla terminó de forma abrupta tras un cruce sobre la cantante Lali Espósito, pareja del entrevistador. Según distintos medios, el pico de audiencia superó las setecientas mil personas en simultáneo.",
+      "importa": "Es un formato inusual: un presidente en vivo, durante horas, frente a un entrevistador abiertamente opositor, a menos de un año de la campaña de dos mil veintisiete.",
+      "contexto": "El primer gran debate presidencial televisado fue el de John Kennedy y Richard Nixon en mil novecientos sesenta: quienes lo escucharon por radio creyeron que ganó Nixon, y quienes lo vieron por televisión, Kennedy. En Argentina, el primer debate presidencial se hizo recién en dos mil quince, y una ley de dos mil dieciséis lo volvió obligatorio. Hoy el escenario se mudó al streaming, con audiencias que antes solo tenía la televisión abierta.",
+      "fuentes": [
+        {"n": "Infobae", "u": "https://www.infobae.com/politica/2026/12/23/conformidad-en-el-gobierno-por-la-entrevista-con-rosemblat-que-conclusion-saco-la-mesa-politica/"},
+        {"n": "iProfesional", "u": "https://www.iprofesional.com/politica/473241-domado-y-la-imagen-de-la-derrota-repercusiones-tras-entrevista-de-rosemblat-a-milei"},
+        {"n": "La Capital", "u": "https://www.lacapital.com.ar/politica/milei-rosemblat-las-reacciones-los-politicos-del-oficialismo-y-la-oposicion-n10299359.html"},
+        {"n": "Agencia Noticias Argentinas", "u": "https://noticiasargentinas.com/politica/-paliza-monumental---la-lectura-de-la-casa-rosada-de-la-entrevista-de-milei_a6b2c4873edb09bb18399c00e"}
+      ],
+      "debate": [
+        {"who": "A", "text": "Lo de Kennedy y Nixon nos enseña algo: el medio cambia el mensaje, como decía Marshall McLuhan. Un streaming de dos horas no es un debate de televisión de noventa minutos. Permite repreguntar, se viraliza en recortes y cada bando arma su propia versión. Por eso el Gobierno habla de paliza y la oposición dice lo contrario, viendo lo mismo."},
+        {"who": "B", "text": "Exacto: quién ganó es una interpretación, no un hecho. Los hechos son lo que se dijo. Milei reconoció un error en Libra y negó delito; la causa judicial es otra cosa. Las cifras de audiencia varían según el medio, de setecientas mil a ochocientas mil personas en vivo. Lo que nadie discute es que fue un evento masivo."},
+        {"who": "A", "text": "Y para quienes hacen marketing y contenido, la lección es clara: la conversación pública se mudó a formatos largos y en vivo, donde el clip de treinta segundos decide la narrativa. Un presidente eligió un canal de streaming opositor en lugar de un noticiero. Eso dice mucho sobre dónde está hoy la atención."}
+      ]
+    },
+    {
+      "id": "claude-opus-5-6-gpt-cyber",
+      "cat": "Inteligencia artificial",
+      "region": "Estados Unidos",
+      "titulo": "Anthropic lanza Claude Opus cinco coma seis y OpenAI responde con un modelo especializado en ciberseguridad",
+      "resumen": "Anthropic presentó el veintiuno de diciembre Claude Opus cinco coma seis y Claude Sonnet cinco coma seis, al mismo precio que sus versiones anteriores. La empresa destaca mejoras en visión, programación, lectura de gráficos y documentos densos, y la creación de modelos en tres dimensiones; Sonnet pasa a ser el modelo por defecto en las cuentas gratuitas. Anthropic mantiene filtros que desvían a modelos anteriores las consultas sensibles de biología, ciberseguridad y criptografía. Casi al mismo tiempo, OpenAI lanzó GPT seis coma dos Cyber, para clientes seleccionados, y afirma que supera a sus rivales en encontrar fallas de seguridad. Los resultados de ambos son, en su mayoría, pruebas de las propias empresas.",
+      "importa": "La carrera ya no es solo por el modelo más inteligente, sino por el más útil para tareas concretas y el más seguro de usar. La ciberseguridad se volvió un campo de competencia y también de riesgo.",
+      "contexto": "En tecnología se habla de doble uso cuando una misma herramienta sirve para proteger y para atacar. Un modelo que encuentra fallas en un programa puede ayudar a repararlas o a explotarlas. El precedente histórico es la criptografía: durante la Segunda Guerra Mundial, el equipo de Alan Turing en Bletchley Park descifró la máquina Enigma, y desde entonces los Estados tratan el cifrado como un asunto de seguridad nacional.",
+      "fuentes": [
+        {"n": "Anthropic", "u": "https://www.anthropic.com/news/claude-opus-5-6"},
+        {"n": "Constellation Research", "u": "https://www.constellationr.com/insights/news/anthropic-launches-claude-opus-56-claude-sonnet-56"},
+        {"n": "The Hacker News", "u": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"}
+      ],
+      "debate": [
+        {"who": "B", "text": "Lo que importa para el negocio es que el precio no sube mientras la capacidad mejora. Eso es deflación tecnológica: cada año se obtiene más por el mismo dinero. Pero cuidado con las comparaciones de rendimiento: casi todas las publican las propias empresas. Solo un índice externo, el de Artificial Analysis, ubica a Opus cinco coma seis arriba de sus rivales."},
+        {"who": "A", "text": "Y para el marketing y los creadores de contenido, el cambio más concreto es que los modelos leen mejor gráficos, documentos largos y diseños. Eso sirve para auditar presentaciones, revisar campañas o armar prototipos visuales. Una advertencia: estas herramientas aceleran el trabajo, pero el criterio sobre qué mensaje construir sigue siendo humano."},
+        {"who": "B", "text": "Lo de la ciberseguridad merece atención. OpenAI dice que su modelo ayudó a encontrar fallas graves en sistemas reales, pero no dio detalles verificables. Las dos empresas restringen el acceso a estas capacidades. La pregunta regulatoria de dos mil veintisiete será quién decide quién puede usarlas."}
+      ]
+    },
+    {
+      "id": "kaiser-enfermeras-huelga-ia",
+      "cat": "Inteligencia artificial",
+      "region": "California, Estados Unidos",
+      "titulo": "Veinticinco mil enfermeras de California hicieron huelga por el uso de inteligencia artificial en los hospitales",
+      "resumen": "Unas veinticinco mil enfermeras y enfermeros de Kaiser Permanente, uno de los mayores sistemas de salud de Estados Unidos, hicieron una huelga de cuarenta y ocho horas el lunes y el martes en veintidós centros de California. El sindicato, la Asociación de Enfermeras de California, pide proteger los datos de los pacientes, limitar la responsabilidad de las enfermeras cuando un sistema de inteligencia artificial causa un daño y poder negarse a usar herramientas que consideren inseguras. Kaiser responde que usa la inteligencia artificial de forma responsable y que no reemplaza el juicio clínico, y calificó la huelga de irresponsable en plena temporada de gripe.",
+      "importa": "Es una de las primeras grandes huelgas del sector salud centradas en la inteligencia artificial. Lo que se firme puede convertirse en modelo para otros convenios laborales.",
+      "contexto": "El miedo a la máquina tiene antecedentes famosos. Entre mil ochocientos once y mil ochocientos dieciséis, los luditas ingleses rompían telares mecánicos en Nottingham; no odiaban la tecnología en sí, sino cómo se usaba para bajar salarios y calidad. Un antecedente más cercano es la huelga de guionistas de Hollywood de dos mil veintitrés: duró ciento cuarenta y ocho días y terminó con cláusulas que limitan el uso de inteligencia artificial en la escritura.",
+      "fuentes": [
+        {"n": "Associated Press, vía ABC7", "u": "https://abc7.com/post/AP-US-Kaiser-Nurses-Strike/20186956/"},
+        {"n": "Fox LA", "u": "https://www.foxla.com/news/kaiser-strike-over-ai-in-workplace-december-2026"},
+        {"n": "Common Dreams", "u": "https://www.commondreams.org/news/kaiser-nurses-strike-ai"}
+      ],
+      "debate": [
+        {"who": "A", "text": "Me interesa que la discusión no es tecnología sí o no, sino quién responde cuando algo sale mal. Es la pregunta de Mary Shelley en Frankenstein: el creador abandona a su criatura y no se hace cargo de las consecuencias. Las enfermeras piden algo muy concreto: que la responsabilidad no recaiga sobre ellas por decisiones de un algoritmo."},
+        {"who": "B", "text": "Desde lo económico, los hospitales invierten en inteligencia artificial para bajar costos y compensar la falta de personal. El conflicto es por cómo se reparten esos ahorros y esos riesgos. Kaiser dice que una enfermera con cinco años gana unos doscientos veinte mil dólares al año; el sindicato responde que el tema no es salarial, sino de seguridad del paciente."},
+        {"who": "A", "text": "Y es un tema que va a llegar a todos los sectores, también al marketing. Quien implemente inteligencia artificial en un equipo va a tener que responder tres preguntas: qué datos usa, quién revisa lo que produce y quién se hace cargo de un error. Las empresas que lo definan antes van a evitar muchos conflictos."}
+      ]
+    },
+    {
+      "id": "clint-eastwood-muere",
+      "cat": "Cultura",
+      "region": "Estados Unidos e Italia",
+      "titulo": "Murió Clint Eastwood a los noventa y seis años: del western italiano de Sergio Leone a cuatro premios Oscar",
+      "resumen": "Clint Eastwood murió por causas naturales en su rancho de Carmel, California, según confirmó su familia. Tenía noventa y seis años. Saltó a la fama con la trilogía del western de Sergio Leone, como el hombre sin nombre, y con Harry el Sucio. Como director ganó cuatro premios Oscar, por Los imperdonables y por Million Dollar Baby, y dirigió su última película, Jurado número dos, a los noventa y tres años. Steven Spielberg, Morgan Freeman y Arnold Schwarzenegger encabezaron los homenajes.",
+      "importa": "Se va una de las últimas figuras que unen el Hollywood clásico con el cine contemporáneo, y alguien cuya carrera nació, en buena medida, en Italia.",
+      "contexto": "Por un puñado de dólares, de mil novecientos sesenta y cuatro, fue una versión no autorizada de Yojimbo, de Akira Kurosawa, y Leone firmó los créditos con el seudónimo Bob Robertson. Los críticos bautizaron estas películas como spaghetti western: se rodaban en buena parte en el desierto de Almería, en España, y en los estudios de Cinecittà, en Roma. La música de Ennio Morricone, con silbidos, campanas y guitarras eléctricas, cambió para siempre el sonido del cine.",
+      "fuentes": [
+        {"n": "CBS News", "u": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/"},
+        {"n": "Yahoo Entertainment", "u": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/clint-eastwood-dead-96-020013635.html"},
+        {"n": "Euronews", "u": "https://www.euronews.com/video/2026/12/23/steven-spielberg-morgan-freeman-and-arnold-schwarzenegger-lead-tributes-for-clint-eastwood"}
+      ],
+      "debate": [
+        {"who": "A", "text": "Hay algo hermoso en que un actor estadounidense de una serie de televisión se haya convertido en mito gracias a un director romano. Leone tomó el western, el género más americano, y lo reinventó con una mirada europea: silencios largos, primeros planos de ojos, violencia casi operística. Para profundizar recomiendo la biografía de Leone escrita por Christopher Frayling."},
+        {"who": "B", "text": "Y una lección de negocios: por la primera película cobró quince mil dólares; para la tercera negoció doscientos cincuenta mil y una Ferrari. Después se volvió su propio productor y controló sus proyectos durante décadas, con presupuestos ajustados y rodajes rápidos. Fue también alcalde de Carmel, una faceta política menos conocida."},
+        {"who": "A", "text": "Su obra como director es muy discutida y eso es parte de su riqueza. Los imperdonables desarma el mito del héroe del oeste que él mismo había construido. Algunos críticos leen en su cine una mirada conservadora; otros, una reflexión moral sobre la violencia. Las dos lecturas conviven, y vale la pena verlo para formar la propia."}
+      ]
+    }
+  ],
+  "breves": [
+    {"titulo": "Perú: otro aluvión por El Niño deja al menos veintitrés muertos en Puno", "texto": "Un deslizamiento de tierra sepultó un tramo de la carretera Interoceánica en San Gabán, en el sur de Perú, y mató al menos a veintitrés personas. El país atraviesa el fenómeno de El Niño más fuerte desde que hay registros, en mil novecientos cincuenta, y está en estado de emergencia.", "fuente": {"n": "The Korea Times, con Reuters", "u": "https://www.koreatimes.co.kr/world/20261223/latest-landslide-in-southern-peru-kills-at-least-23-people"}},
+    {"titulo": "SpaceX recupera por primera vez las dos etapas de su cohete Starship", "texto": "La empresa de Elon Musk logró recuperar tanto el propulsor como la nave de su cohete gigante, un paso clave hacia cohetes totalmente reutilizables y viajes más baratos al espacio.", "fuente": {"n": "Euronews", "u": "https://www.euronews.com/video/2026/12/23/spacex-recovers-both-stages-of-starship-rocket-for-the-first-time"}},
+    {"titulo": "Rusia cita a juicio al ex ministro de Defensa británico Ben Wallace", "texto": "Wallace dijo que un tribunal militar ruso lo citó a juicio en Nochebuena acusado de colaborar con el terrorismo. La cancillería británica calificó el proceso de político e infundado.", "fuente": {"n": "LBC", "u": "https://www.lbc.co.uk/article/russia-ukraine-break-christmas-ceasefire-5Hjdpsb_2/"}},
+    {"titulo": "Trump dice que Israel no necesitará ayuda militar estadounidense después de dos mil veintiocho", "texto": "El presidente de Estados Unidos afirmó que la asistencia militar a Israel dejará de ser necesaria tras ese año, cuando vence el actual acuerdo de diez años entre ambos países.", "fuente": {"n": "Euronews", "u": "https://www.euronews.com/video/2026/12/23/trump-says-israel-will-no-longer-need-us-military-aid-after-2028"}},
+    {"titulo": "Líbano: Hezbolá pausa dos días sus protestas por Navidad", "texto": "Tras más de tres semanas de cortes de calles contra los planes para desarmarlo, Hezbolá anunció una pausa de dos días por las fiestas. El primer ministro libanés había criticado los bloqueos en Beirut.", "fuente": {"n": "Associated Press, vía ClickOnDetroit", "u": "https://www.clickondetroit.com/news/world/2026/12/24/attacks-hit-gaza-and-saudi-arabia-as-christmas-celebrations-start-and-other-mideast-news/"}}
+  ],
+  "cierre": [
+    {"who": "A", "text": "Para esta Nochebuena, en homenaje a Clint Eastwood, recomiendo El bueno, el malo y el feo, de Sergio Leone, de mil novecientos sesenta y seis. Es una película italiana sobre una guerra americana, filmada en España, con música de Morricone. Verla esta noche, desde Italia, es una forma linda de entender cómo el cine cruza fronteras."},
+    {"who": "B", "text": "Eso es todo por esta tarde. Mañana temprano, nueva edición. Buenas noches, y feliz Navidad."}
+  ]
+}
