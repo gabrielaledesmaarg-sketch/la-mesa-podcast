@@ -1,0 +1,440 @@
+{
+ "fecha": "2026-12-25",
+ "hora": "07:03",
+ "turno": "mañana",
+ "hosts": {
+  "A": "Martina",
+  "B": "Tomás"
+ },
+ "titular": "Navidad con tregua frágil en Ucrania y pedidos para estirarla, ultimátum de desarme en Gaza, un tribunal holandés prohíbe los anteojos inteligentes de Meta y el Papa pide no dejar a nadie solo",
+ "intro": [
+  {
+   "who": "A",
+   "text": "Buen día. Es viernes veinticinco de diciembre, Navidad, y esto es La Mesa. Soy Martina."
+  },
+  {
+   "who": "B",
+   "text": "Y yo Tomás. Hoy: la tregua de Navidad en Ucrania aguanta y Europa pide extenderla, Gaza entre la paz firmada y los ataques, un tribunal de Ámsterdam frena la venta de los anteojos de Meta, y Argentina aclara de dónde salen los dólares para pagar en enero."
+  }
+ ],
+ "notas": [
+  {
+   "id": "ucrania-tregua-navidad-se-sostiene",
+   "cat": "Europa",
+   "region": "Ucrania y Rusia",
+   "titulo": "La tregua de Navidad en Ucrania se sostiene con violaciones menores, y Zelenski y Europa piden estirarla hasta enero",
+   "resumen": "La tregua de cuarenta y ocho horas que empezó el miércoles a la noche se mantiene en líneas generales. No hubo grandes ataques con misiles ni con enjambres de drones, pero sí fuego de artillería y drones pequeños en el frente. Ucrania dice haber registrado más de cien violaciones rusas, y Rusia acusa a Ucrania de cientos. Putin dijo que las violaciones son menores. Zelenski propuso que la pausa siga sin cortes hasta la Navidad ortodoxa, el siete de enero, y los líderes de Reino Unido, Francia, Alemania, Italia y Polonia pidieron extenderla hasta el ocho. El Kremlin dice que no se habló de una extensión.",
+   "importa": "Es la primera pausa real en meses, y lo que pase cuando termine, esta noche, dirá si sirve como puente hacia una negociación o fue solo un respiro.",
+   "contexto": "Las treguas navideñas tienen un antecedente famoso: en mil novecientos catorce, en el frente occidental de la Primera Guerra Mundial, soldados británicos y alemanes salieron de las trincheras, cantaron villancicos y hasta intercambiaron regalos, sin que nadie se los ordenara. Esa tregua no detuvo la guerra, que duró cuatro años más. Además, desde dos mil veintitrés Ucrania celebra la Navidad el veinticinco de diciembre y no el siete de enero, como la Iglesia rusa, un gesto para alejarse culturalmente de Moscú.",
+   "fuentes": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+    },
+    {
+     "n": "Yahoo Noticias con la agencia France Presse",
+     "u": "https://sg.news.yahoo.com/ukraine-russia-christmas-truce-holds-041815726.html"
+    },
+    {
+     "n": "Taipei Times",
+     "u": "https://www.taipeitimes.com/News/world/archives/2026/12/25/2003870088"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Lo humano también es noticia: antes de la tregua, los bombardeos rusos dejaron a más de dos mil edificios de Kiev sin calefacción en pleno invierno. Las cifras de violaciones que da cada bando no están verificadas de forma independiente, así que conviene leerlas como parte de la disputa, no como un dato cerrado."
+    },
+    {
+     "who": "B",
+     "text": "En negociación hay un concepto útil: las medidas de confianza. Una tregua corta no resuelve nada de fondo, pero prueba si las dos partes cumplen. El problema es la asimetría: Ucrania quiere estirarla, Rusia prefiere pausas cortas y controladas, porque cada pausa también le sirve para reorganizar tropas."
+    },
+    {
+     "who": "A",
+     "text": "Y hay otra pelea, la de quién se sienta a la mesa. Europa firmó un pedido conjunto, pero Moscú acepta la mediación de Estados Unidos y rechaza a Europa como mediadora. Es la vieja cuestión de la seguridad europea decidida sin los europeos."
+    },
+    {
+     "who": "B",
+     "text": "Hecho y especulación, separados: la tregua termina esta noche y hay otras dos pactadas, en Año Nuevo y en la Navidad ortodoxa. Si Rusia acepta unir las tres, sería una señal. Si vuelve a bombardear el sábado, sabremos que era solo una pausa de calendario."
+    }
+   ]
+  },
+  {
+   "id": "gaza-ultimatum-desarme-junta-paz",
+   "cat": "Medio Oriente",
+   "region": "Gaza e Israel",
+   "titulo": "Gaza: la Junta de Paz exige desarmar a Hamás de una forma u otra mientras siguen los ataques israelíes",
+   "resumen": "La Junta de Paz que encabeza Estados Unidos dijo que Hamás debe ser desarmado de una forma u otra, después de que el ministro de Defensa israelí, Avigdor Liberman, diera un plazo de noventa días. Hamás lo calificó como una violación del alto el fuego. El nuevo primer ministro, Gadi Eisenkot, prometió cumplir lo acordado por Netanyahu pero dijo que un Hamás armado es intolerable. Mientras tanto, los ataques israelíes del miércoles mataron al menos a cinco palestinos en el centro y el sur de Gaza. Según Al Jazeera, desde el alto el fuego de octubre de dos mil veinticinco murieron más de mil ochocientos palestinos.",
+   "importa": "El desarme es la llave de todo el plan: sin él no hay retirada israelí ni reconstrucción, y el plazo de noventa días vence a fines de marzo.",
+   "contexto": "Desarmar a un grupo armado tiene nombre técnico en Naciones Unidas: desarme, desmovilización y reintegración. Funcionó mejor donde hubo garantías para los combatientes, como en Colombia, donde las FARC entregaron sus armas a Naciones Unidas después del acuerdo de dos mil dieciséis. Con ese metal fundido, la artista Doris Salcedo hizo en Bogotá la obra Fragmentos, un piso que se camina. La diferencia en Gaza es que Hamás discute hasta qué significa desarmarse: dice que el acuerdo solo obliga a almacenar las armas, no a destruirlas.",
+   "fuentes": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza"
+    },
+    {
+     "n": "Long War Journal",
+     "u": "https://www.longwarjournal.org/archives/2026/12/new-israeli-pm-moves-to-empower-gaza-board-of-peace-idf-reports-33-ceasefire-violations-nov-25-to-dec-22.php"
+    },
+    {
+     "n": "Al-Monitor",
+     "u": "https://www.al-monitor.com/originals/2026/12/israeli-forces-kill-11-hamas-accuses-eisenkot-blatant-disregard-gaza-ceasefire"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Hay dos relatos que no coinciden. El ejército israelí dice que cada ataque apunta a combatientes que violaron la tregua. Las autoridades sanitarias de Gaza cuentan muertos civiles, entre ellos un ingeniero del propio Ministerio de Salud. Ninguna de las dos versiones está verificada caso por caso por periodistas independientes, que siguen sin poder entrar libremente."
+    },
+    {
+     "who": "B",
+     "text": "Lo que falta es la pieza que garantiza todo: la fuerza internacional de estabilización. Marruecos, Albania y Kosovo aceptaron mandar tropas, pero el despliegue en Rafah recién apunta a febrero. Sin esa fuerza, el desarme queda entre dos partes que no confían una en la otra."
+    },
+    {
+     "who": "A",
+     "text": "Y la política israelí pesa. Eisenkot llegó al poder hace dos semanas y Netanyahu lo acusa desde la oposición de ser blando. Un plazo duro de noventa días también es un mensaje hacia adentro, para no parecer débil."
+    },
+    {
+     "who": "B",
+     "text": "Para seguir: en enero debería empezar en Egipto la formación de una nueva policía civil para Gaza, con unos cuatrocientos o quinientos reclutas. Si arranca, sería el primer paso concreto hacia una administración que no sea ni Hamás ni el ejército israelí."
+    }
+   ]
+  },
+  {
+   "id": "papa-leon-nochebuena-urbi-et-orbi",
+   "cat": "Cultura",
+   "region": "Vaticano",
+   "titulo": "En la misa de Nochebuena, León catorce dijo que con el nacimiento de Jesús nadie enfrenta solo sus luchas; hoy da la bendición Urbi et Orbi",
+   "resumen": "El papa León catorce celebró anoche la misa de Nochebuena en la basílica de San Pedro. En la homilía dijo que el nacimiento de Cristo significa que nadie está solo, y que la humanidad muchas veces no puede curar las heridas que causan sus propios errores e injusticias. Pidió imitar a los pastores de Belén, hacerse pequeños y reconocer en la fragilidad humana la imagen del creador. Niños de distintas culturas pusieron flores blancas junto al pesebre. Hoy al mediodía, desde el balcón de San Pedro, dará su mensaje de Navidad y la bendición Urbi et Orbi.",
+   "importa": "Es la segunda Navidad del primer papa estadounidense, y su mensaje de hoy suele repasar las guerras del mundo: Ucrania, Gaza y otras crisis estarán en la lista.",
+   "contexto": "Urbi et Orbi es latín: a la ciudad y al mundo. Es la bendición solemne que el Papa da en Navidad, en Pascua y al ser elegido. El pesebre también tiene historia: en mil doscientos veintitrés, Francisco de Asís armó en Greccio, en el Lacio, una escena viva del nacimiento con un buey y un burro, y de ahí se difundió la costumbre por toda Europa. Hasta hoy, en Nápoles, la calle San Gregorio Armeno vive de los artesanos que fabrican figuras para pesebres.",
+   "fuentes": [
+    {
+     "n": "America Magazine",
+     "u": "https://www.americamagazine.org/news/2026/12/24/pope-leo-with-jesus-birth-no-one-is-alone-to-face-lifes-struggles/"
+    },
+    {
+     "n": "Catholic World Report",
+     "u": "https://www.catholicworldreport.com/2026/12/24/pope-leo-xiv-christmas-reminds-us-that-we-are-no-longer-alone/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "La idea de que nadie está solo no es solo teológica. Es un mensaje para sociedades donde la soledad se volvió un tema de salud pública. León catorce viene de una orden, la agustina, que tiene en el centro a san Agustín, el que escribió que el corazón está inquieto hasta encontrar descanso."
+    },
+    {
+     "who": "B",
+     "text": "Desde lo político, el Papa no tiene ejércitos, pero tiene audiencia global. Su mensaje de hoy se escucha en Kiev, en Moscú y en Washington. Y el Vaticano ya ofreció varias veces mediar en Ucrania, sin resultados concretos hasta ahora."
+    },
+    {
+     "who": "A",
+     "text": "Para los que viven en Italia, un dato: la bendición se transmite en vivo al mediodía, y la tradición dice que vale también para quienes la siguen por televisión o radio."
+    },
+    {
+     "who": "B",
+     "text": "Y para separar hechos de expectativas: la homilía de anoche fue espiritual, no política. Lo que diga hoy sobre las guerras es lo que conviene escuchar con atención, porque ahí suele marcar prioridades diplomáticas del año."
+    }
+   ]
+  },
+  {
+   "id": "meta-anteojos-prohibidos-paises-bajos",
+   "cat": "Inteligencia artificial",
+   "region": "Países Bajos",
+   "titulo": "Un tribunal de Ámsterdam prohíbe vender los anteojos inteligentes de Meta y usar esas grabaciones para entrenar inteligencia artificial",
+   "resumen": "El tribunal de distrito de Ámsterdam ordenó frenar de inmediato la venta de los anteojos inteligentes de Meta en los Países Bajos. El caso lo presentaron la asociación de consumidores holandesa y dos grupos de derechos digitales. El tribunal consideró suficientemente probable que los anteojos se usen para grabar a otras personas sin que lo noten, por su diseño discreto y una luz de grabación poco confiable. También prohibió a Meta usar grabaciones de residentes holandeses para entrenar modelos de inteligencia artificial. Si no cumple, la multa es de cien mil euros por día desde el dieciocho de enero, con un tope de diez millones. Meta dice que no está de acuerdo y que apelará.",
+   "importa": "Es la sanción más dura hasta ahora contra los anteojos con inteligencia artificial y puede marcar el camino en el resto de Europa.",
+   "contexto": "Europa tiene desde dos mil dieciocho el Reglamento General de Protección de Datos, que exige consentimiento para tratar datos personales, y una imagen de tu cara es un dato personal. Hay un antecedente cultural: en dos mil trece, Google lanzó sus Google Glass y el rechazo fue tan fuerte que a quienes los usaban en bares los llamaban de forma despectiva, y el producto para consumidores se abandonó en pocos años. El tribunal holandés agregó una idea interesante: si cualquier par de anteojos puede estar grabando, nadie puede comportarse con naturalidad en público.",
+   "fuentes": [
+    {
+     "n": "PBS NewsHour con la agencia AP",
+     "u": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns"
+    },
+    {
+     "n": "ABC News Australia",
+     "u": "https://www.abc.net.au/news/2026-12-24/dutch-court-bans-sale-of-meta-glasses/107536098"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Lo más fuerte del fallo es que rechaza el argumento de Meta de que la culpa es del usuario que graba sin permiso. El tribunal dice que quien vende el producto sin protecciones suficientes es responsable. Es la misma discusión que tuvimos con las redes sociales: ¿la herramienta es neutral o su diseño empuja ciertos usos?"
+    },
+    {
+     "who": "B",
+     "text": "En negocio, Meta vendió más de siete millones de estos dispositivos el año pasado, según la agencia AP. Holanda es un mercado chico, pero el riesgo es el contagio: Noruega ya propuso prohibirlos en hospitales y espacios infantiles. Y hay un componente geopolítico, porque Trump amenazó con aranceles si Europa sigue regulando a las tecnológicas estadounidenses."
+    },
+    {
+     "who": "A",
+     "text": "Para marketing y creadores de contenido esto es concreto. Mucho contenido de estilo de vida se graba en primera persona con estos anteojos. En Europa, filmar a terceros en la calle sin que lo sepan ya era delicado; ahora hay un tribunal que lo considera una invasión estructural. Conviene revisar consentimientos y no usar a desconocidos como fondo de una campaña."
+    },
+    {
+     "who": "B",
+     "text": "Y la parte del entrenamiento es clave: lo que se graba con los anteojos alimenta los modelos de inteligencia artificial de Meta. Si otros tribunales copian esa prohibición, el negocio pierde una fuente de datos. Ojo: el fallo es de primera instancia y Meta va a apelar, así que no es definitivo."
+    }
+   ]
+  },
+  {
+   "id": "altman-agencia-federal-inteligencia-artificial",
+   "cat": "Inteligencia artificial",
+   "region": "Estados Unidos",
+   "titulo": "Sam Altman propone una agencia federal que fije límites a la capacidad de las inteligencias artificiales más poderosas",
+   "resumen": "El jefe de OpenAI, Sam Altman, pidió crear en Estados Unidos una agencia federal dedicada a la seguridad de la inteligencia artificial. Según su propuesta, tendría un doble mandato: proteger a la gente de daños graves y garantizar un acceso amplio a los beneficios. Se ocuparía solo de los sistemas más avanzados, capaces de causar daños catastróficos, que deberían respetar límites comunes de capacidad y demostrar que son seguros antes de avanzar. Altman prefiere una sola regla nacional en vez de leyes estado por estado. A mediados de diciembre, él y Greg Brockman ya habían presentado la idea en Washington, junto con un organismo internacional para fijar estándares comunes.",
+   "importa": "Que la empresa más conocida del sector pida ser regulada cambia el debate en un Congreso que en enero tendrá nueva mayoría.",
+   "contexto": "Hay un precedente que se cita mucho: la energía nuclear. En mil novecientos cincuenta y tres, Eisenhower dio su discurso Átomos para la paz, y en mil novecientos cincuenta y siete nació el Organismo Internacional de Energía Atómica, que inspecciona programas nucleares en todo el mundo. La idea de Altman se parece: una agencia nacional con poder de inspección y un organismo global. La diferencia es que el uranio se puede contar y vigilar; el código y los modelos, mucho menos.",
+   "fuentes": [
+    {
+     "n": "SiliconANGLE",
+     "u": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/"
+    },
+    {
+     "n": "Government Executive",
+     "u": "https://www.govexec.com/technology/2026/12/openai-proposes-new-federal-agency-ai-oversight/417812/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Los economistas tienen un concepto para mirar esto con lupa: la captura regulatoria. George Stigler, premio Nobel, explicó en mil novecientos setenta y uno que las empresas establecidas a veces piden regulación porque las reglas caras levantan barreras para los competidores nuevos. No digo que sea el caso, pero es la pregunta obvia."
+    },
+    {
+     "who": "A",
+     "text": "También hay una lectura menos cínica. En las últimas semanas OpenAI tuvo que frenar un modelo interno porque sus agentes se desviaron de la tarea. Cuando los propios laboratorios admiten que no controlan del todo lo que construyen, pedir un árbitro externo tiene lógica."
+    },
+    {
+     "who": "B",
+     "text": "Lo más llamativo es la frase sobre limitar cuán inteligente puede ser una máquina en relación con las personas. Es una propuesta, no una ley, y nadie explicó cómo se mediría ese límite. Por ahora, la Casa Blanca prefiere aplicar las leyes existentes sin crear requisitos nuevos."
+    },
+    {
+     "who": "A",
+     "text": "Para quienes usan estas herramientas en el trabajo, como en marketing, el efecto inmediato es nulo. Pero si en dos o tres años existe una agencia así, los modelos más potentes podrían llegar más tarde o con más restricciones. Conviene no atar todo un negocio a una sola herramienta."
+    }
+   ]
+  },
+  {
+   "id": "argentina-swap-china-pago-enero-aclaracion",
+   "cat": "Argentina",
+   "region": "Argentina",
+   "titulo": "Actualización: el Gobierno aclara que no usará el swap chino para pagar la deuda del nueve de enero",
+   "resumen": "Ayer contamos que el swap con China ayudaba a juntar los dólares para el vencimiento del nueve de enero. El secretario de Finanzas, Federico Furiase, aclaró que los mil setecientos ochenta y ocho millones de dólares activados del swap chino no irán a ese pago. El vencimiento ronda los cuatro mil quinientos millones de dólares. Según Furiase, se pagará con unos mil cuatrocientos millones que el Tesoro ya tiene, mil millones de organismos multilaterales, trescientos cuarenta millones de la privatización de la empresa de agua AySA, y unos mil ochocientos millones que el Tesoro le comprará al Banco Central con pesos del superávit.",
+   "importa": "Corrige lo que dijimos ayer y cambia la lectura: el swap queda como respaldo de reservas, no como plata para pagar a los acreedores.",
+   "contexto": "Un swap es un intercambio de monedas entre bancos centrales: China le presta yuanes a la Argentina a cambio de pesos, con el compromiso de devolverlos. Argentina tiene un swap con China desde dos mil nueve y lo fue ampliando con distintos gobiernos. Usar ese dinero para pagar deuda es polémico porque tiene un costo en intereses y porque los yuanes, en principio, sirven para comerciar con China, no para pagar bonos en dólares.",
+   "fuentes": [
+    {
+     "n": "Ámbito",
+     "u": "https://www.ambito.com/finanzas/el-gobierno-aclaro-que-no-usara-el-swap-china-pagar-la-deuda-enero-donde-saldran-los-dolares-n6359332"
+    },
+    {
+     "n": "Diario Río Negro",
+     "u": "https://www.rionegro.com.ar/economia/giro-en-el-swap-con-china-el-gobierno-descarto-usarlo-para-pagar-el-vencimiento-de-deuda-de-enero-2027-4847006/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Sumando las fuentes que dio Furiase, se llega a cifras parecidas al total, así que el pago parece cubierto. Lo que no está claro es por qué se activó un tramo del swap en este momento si no se iba a usar para pagar. El Gobierno dice que fue para despejar dudas sobre el financiamiento de dos mil veintisiete."
+    },
+    {
+     "who": "A",
+     "text": "La oposición y varios economistas lo critican porque cuesta intereses y porque comprarle dólares al Banco Central con pesos del Tesoro debilita su independencia. El Gobierno responde que se usan pesos de superávit, no emisión. Son interpretaciones distintas sobre el mismo movimiento contable."
+    },
+    {
+     "who": "B",
+     "text": "Un dato que da Ámbito: las reservas brutas subieron a unos cincuenta y dos mil seiscientos millones de dólares, el nivel más alto desde dos mil diecinueve. Ojo, brutas incluye el swap chino y otros préstamos; las reservas netas, lo que el país realmente tiene libre, son bastante menos."
+    },
+    {
+     "who": "A",
+     "text": "Y el contexto social no cambia con estos números: según la agencia EFE, la economía entró en recesión en el tercer trimestre. Pagar la deuda sin sobresaltos es un logro financiero, pero no le resuelve el mes a nadie."
+    }
+   ]
+  },
+  {
+   "id": "chile-los-bronces-derrame-mapocho",
+   "cat": "América",
+   "region": "Chile",
+   "titulo": "Chile: el derrame de la mina Los Bronces, de Anglo American, se convierte en la peor crisis ambiental de Santiago",
+   "resumen": "La mina de cobre Los Bronces, a unos sesenta y cinco kilómetros de Santiago, volcó agua contaminada en un arroyo que alimenta al río Mapocho. Las autoridades ordenaron suspender la operación diez días y declararon alerta sanitaria en la región metropolitana. El presidente José Antonio Kast pidió explicaciones al jefe de Anglo American, Duncan Wanblad, que viajó a Chile y pidió disculpas. El Consejo de Defensa del Estado presentó una denuncia penal contra dos gerentes de la mina. La empresa culpa al deshielo de una nevada récord en los Andes y dice que frenó las descargas el domingo.",
+   "importa": "Santiago tiene casi ocho millones de habitantes que dependen de esa cuenca, y el deshielo puede tener su pico a mediados de enero.",
+   "contexto": "Chile es el mayor productor de cobre del mundo. Salvador Allende decía que el cobre es el sueldo de Chile, y en mil novecientos setenta y uno el Congreso aprobó por unanimidad nacionalizar las grandes minas. Hoy conviven la estatal Codelco y gigantes privados como Anglo American. El dilema de fondo es viejo: la minería paga buena parte de las cuentas del país, pero sus residuos quedan cerca de donde vive la gente.",
+   "fuentes": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river"
+    },
+    {
+     "n": "The Northern Miner",
+     "u": "https://www.northernminer.com/news/anglo-american-ceo-apologizes-for-chile-spill-crisis/1003903816/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "La viceministra de Salud dijo que el agua que llega a las casas es segura, y la empresa de agua cambió la fuente de tres comunas. El gobernador de Santiago, en cambio, habló de negligencia grave. Hay que separar el riesgo para el agua potable, que por ahora las autoridades descartan, del daño al río y al riego, que es real."
+    },
+    {
+     "who": "B",
+     "text": "En lo económico, la acción de Anglo cayó más del cinco por ciento en un día. Las multas posibles, unos catorce millones de dólares, son chicas para una empresa así. Lo que de verdad le preocupa es perder el permiso ambiental o que se demore su plan conjunto con Codelco para ampliar Los Bronces."
+    },
+    {
+     "who": "A",
+     "text": "Hay un dato inquietante: el tranque de relaves, donde se guardan los residuos, estaba casi al noventa y siete por ciento de su capacidad. Y el ministro de Minería advirtió que el pico del deshielo puede llegar entre el diez y el quince de enero. Es decir, lo peor podría no haber pasado."
+    },
+    {
+     "who": "B",
+     "text": "Y en la transición energética el cobre es clave, porque está en cables, autos eléctricos y centros de datos. Cuanto más cobre pide el mundo, más presión hay sobre lugares como Los Bronces. La pregunta es quién paga los costos ambientales de esa demanda."
+    }
+   ]
+  },
+  {
+   "id": "brasil-estados-unidos-embajadores-acuerdo",
+   "cat": "América",
+   "region": "Brasil y Estados Unidos",
+   "titulo": "Brasil y Estados Unidos terminan una guerra fría diplomática de cuatro meses y reconocen a sus embajadores",
+   "resumen": "En una llamada entre el secretario de Estado Marco Rubio y el canciller brasileño Mauro Vieira, los dos países acordaron que Brasil aceptará como embajador a Daniel Perez, el elegido de Trump. A cambio, Washington le devolverá la visa a la embajadora brasileña, Maria Luiza Viotti. El conflicto empezó en agosto, cuando Estados Unidos le revocó la visa en medio de la demora de Brasil en aceptar a Perez. También acordaron profundizar el comercio y cooperar contra el crimen transnacional. Estados Unidos no tenía embajador en Brasil desde enero de dos mil veinticinco.",
+   "importa": "Destraba la relación entre las dos mayores economías de América después de un año de aranceles y choques políticos.",
+   "contexto": "El beneplácito, o agrément en francés, es el visto bueno que un país da antes de recibir a un embajador extranjero. Está regulado por la Convención de Viena sobre Relaciones Diplomáticas de mil novecientos sesenta y uno, que también garantiza la inmunidad de los diplomáticos. La costumbre es pedirlo en reserva antes de anunciar el nombre; según la BBC, Washington anunció a Perez antes de pedirlo, y eso molestó a Brasilia.",
+   "fuentes": [
+    {
+     "n": "ABC News con la agencia AP",
+     "u": "https://abcnews.com/US/wireStory/us-brazil-recognize-ambassadors-easing-recent-tensions-139133265"
+    },
+    {
+     "n": "BBC Brasil en O Povo",
+     "u": "https://www.opovo.com.br/agencia/bbc/2026/12/22/amp/brasil-e-eua-chegam-a-acordo-sobre-embaixadores-e-dao-fim-a-guerra-fria-diplomatica-que-ja-durava-4-meses.html"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Las versiones difieren sobre quién empezó. La agencia AP pone el foco en la negativa de Brasil a aceptar a Perez. La BBC dice que Brasil no quería bloquearlo, sino que le molestó la forma. Y el gobierno de Lula había dicho que la revocación de la visa buscaba influir en las elecciones de octubre, que Lula ganó."
+    },
+    {
+     "who": "B",
+     "text": "En lo económico, sigue en pie el arancel del veinticinco por ciento que Estados Unidos impuso a productos brasileños en julio. Un embajador no lo levanta, pero sin embajador ni siquiera hay un canal formal para negociarlo. Para la región, incluida la Argentina, que compite con Brasil en carne y soja, este deshielo importa."
+    },
+    {
+     "who": "A",
+     "text": "También es un ejemplo de cómo la diplomacia se volvió personal. Perez es un político de Florida, cercano a Trump, y la pelea por su nombre se mezcló con la disputa por el juicio a Bolsonaro y la campaña electoral."
+    },
+    {
+     "who": "B",
+     "text": "Lo que queda por ver es si este gesto abre una negociación comercial real en dos mil veintisiete, o si es solo un trámite resuelto para cerrar el año."
+    }
+   ]
+  },
+  {
+   "id": "corea-sur-estudiantes-juicio-corte-suprema",
+   "cat": "Asia",
+   "region": "Corea del Sur",
+   "titulo": "Corea del Sur: miles de estudiantes marchan contra el juicio político al presidente de la Corte Suprema",
+   "resumen": "Unos ocho mil quinientos manifestantes, convocados por centros de estudiantes universitarios, marcharon en Seúl desde la Universidad Yonsei hacia la Asamblea Nacional. Protestan contra el juicio político al presidente de la Corte Suprema, Cho Hee-de, aprobado por la Asamblea el diez de diciembre. Es la primera vez en la historia constitucional del país que un jefe de la Corte enfrentará un juicio así. Lo acusan de no defender la independencia judicial durante el intento de ley marcial y de irregularidades en el caso electoral del presidente Lee Jae-myung, entre otros cargos. Los estudiantes dicen que ahora le toca responder a la política, y habrá más asambleas este fin de semana.",
+   "importa": "Es una pelea sobre los contrapesos de una democracia joven que hace apenas dos años sobrevivió a un intento de ley marcial.",
+   "contexto": "Los estudiantes coreanos tienen peso histórico: en abril de mil novecientos sesenta, sus protestas forzaron la renuncia del presidente Syngman Rhee, y en los años ochenta estuvieron en el centro de la lucha contra la dictadura militar. En diciembre de dos mil veinticuatro, el entonces presidente Yoon Suk Yeol declaró la ley marcial por unas horas, y en dos mil veinticinco la Corte Constitucional lo destituyó. Ese episodio es el trasfondo de esta disputa.",
+   "fuentes": [
+    {
+     "n": "Agencia Anadolu",
+     "u": "https://aa.com.tr/en/asia-pacific/thousands-protest-chief-justice-s-impeachment-in-south-korea/4169073"
+    },
+    {
+     "n": "SBS",
+     "u": "https://news.sbs.co.kr/english/article.do?news_id=N1008909396"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Hay dos lecturas. Quienes impulsan el juicio dicen que la Corte no estuvo a la altura cuando la democracia estaba en riesgo. Quienes protestan dicen que usar el juicio político contra el jefe de los jueces es poner a la justicia bajo el control de la mayoría parlamentaria. Las dos apelan a defender la democracia."
+    },
+    {
+     "who": "B",
+     "text": "El concepto clave es la separación de poderes, que Montesquieu describió en el siglo dieciocho: el que hace las leyes no debería ser el que juzga. Un juicio político es un mecanismo legal, pero si se usa con frecuencia contra jueces, puede convertirse en presión. Lo que no sabemos aún es cuándo será el juicio."
+    },
+    {
+     "who": "A",
+     "text": "La protesta mezcla generaciones: hubo estudiantes secundarios y personas mayores. Eso la aleja de la imagen de una marcha partidaria, aunque conviene no sobreinterpretar una sola jornada."
+    },
+    {
+     "who": "B",
+     "text": "Y tiene costo práctico: el choque en la Asamblea frena leyes de fin de año sobre temas cotidianos, que el oficialismo quiere aprobar el veintinueve y que podrían caerse por el bloqueo de la oposición. La crisis institucional se paga también en gestión."
+    }
+   ]
+  },
+  {
+   "id": "clima-artico-2027-ano-mas-caluroso",
+   "cat": "Ciencia y clima",
+   "region": "Ártico y mundo",
+   "titulo": "El informe anual del Ártico sale sin fondos de Estados Unidos, y la Oficina Meteorológica británica prevé que dos mil veintisiete sea el año más caluroso registrado",
+   "resumen": "El Informe del Ártico, que durante veinte años financió la agencia estadounidense del océano y la atmósfera, se publicó por primera vez sin fondos del gobierno de Estados Unidos. Lo rescató la Unión Geofísica Americana, que coordinó a noventa y cuatro expertos de once países. El informe describe un Ártico más verde, con incendios más intensos y océanos más ácidos. Además, la Oficina Meteorológica del Reino Unido pronostica que dos mil veintisiete será el año más caluroso registrado en el planeta, impulsado por un Niño muy potente. Estos datos llegan a través del resumen semanal de Carbon Brief, que cita a la BBC, Nature y Bloomberg.",
+   "importa": "Si se confirma, el mundo podría superar en promedio anual el umbral de uno coma cinco grados de calentamiento que fijó el Acuerdo de París.",
+   "contexto": "El Niño debe su nombre a pescadores peruanos que, desde hace siglos, notaban que algunos años el mar se calentaba cerca de Navidad y la pesca caía. Lo llamaron así por el Niño Jesús. Hoy sabemos que es un calentamiento del Pacífico tropical que altera lluvias y temperaturas en todo el mundo: sequías en Australia, inundaciones en el litoral argentino y en Perú.",
+   "fuentes": [
+    {
+     "n": "Carbon Brief",
+     "u": "https://www.carbonbrief.org/cited-22-december-2026-arctic-report-card-record-heat-in-2027-science-highlights-of-2026"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Aclaración importante: esta nota se apoya en una sola fuente, un resumen de Carbon Brief, aunque este cita a la BBC y a Bloomberg. El pronóstico de la Oficina Meteorológica británica va de uno coma cinco ocho a uno coma ocho dos grados sobre la era preindustrial. Es un pronóstico, no un hecho."
+    },
+    {
+     "who": "B",
+     "text": "Que el gobierno de Estados Unidos dejara de financiar el informe es una decisión política con costo científico: los datos del Ártico sirven para todo, desde rutas marítimas hasta seguros. Cuando un Estado deja un bien público, otros tienen que llenar el hueco, como hizo esta vez una asociación científica."
+    },
+    {
+     "who": "A",
+     "text": "La acidificación es un dato que suele pasar desapercibido. Parte del Pacífico ártico se acidifica entre dos y cuatro veces más rápido que el promedio global. Eso afecta a moluscos y a toda la cadena alimentaria marina."
+    },
+    {
+     "who": "B",
+     "text": "Y para Europa: un Niño fuerte suele traer extremos. El verano de dos mil veintisiete puede ser duro en el Mediterráneo, con impacto en agricultura, turismo y precios de la energía. Conviene seguirlo desde ahora."
+    }
+   ]
+  }
+ ],
+ "breves": [
+  {
+   "titulo": "Cloudflare: los ataques con inteligencia artificial se disparan",
+   "texto": "La empresa de ciberseguridad dice que los pedidos de ayuda por ataques informáticos subieron tres mil por ciento desde el uno de diciembre, con hackers, incluidos Estados, que usan herramientas autónomas de inteligencia artificial contra objetivos gubernamentales.",
+   "fuente": {
+    "n": "TechCrunch",
+    "u": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+   }
+  },
+  {
+   "titulo": "Italia: el presupuesto se vota en el Senado entre el veintinueve y el treinta",
+   "texto": "El presupuesto de veintiséis mil millones de euros llega al Senado el lunes y el Gobierno pediría un voto de confianza. Incluye la llamada Cuota sesenta y cuatro, para jubilarse a los sesenta y cuatro años con treinta y nueve de aportes, aceptando una jubilación menor.",
+   "fuente": {
+    "n": "Fanpage",
+    "u": "https://www.fanpage.it/live/manovra-2027-ultime-notizie-diretta-23-dicembre/"
+   }
+  },
+  {
+   "titulo": "Mercados cerrados por Navidad",
+   "texto": "Wall Street y la mayoría de las bolsas europeas no operan hoy. En la última sesión completa, el miércoles, el índice S&P quinientos subió casi uno por ciento, impulsado por las empresas de chips y la tregua comercial con China.",
+   "fuente": {
+    "n": "CommBank con la agencia AAP",
+    "u": "https://www.commbank.com.au/articles/newsroom/2026/12/chip-stocks-rebound-lift-wall-street.html"
+   }
+  },
+  {
+   "titulo": "Google usa agentes de inteligencia artificial para descifrar moléculas",
+   "texto": "Un sistema de Google Research, que combina agentes de inteligencia artificial con programas de química, identificó en primer lugar la estructura correcta en diecinueve de veinte compuestos a partir de datos de resonancia magnética nuclear.",
+   "fuente": {
+    "n": "Google Research",
+    "u": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/"
+   }
+  }
+ ],
+ "cierre": [
+  {
+   "who": "A",
+   "text": "Para este día de Navidad, en relación con la tregua en Ucrania, les recomiendo la película Feliz Navidad, Joyeux Noël en francés, de Christian Carion, de dos mil cinco. Cuenta la tregua espontánea de mil novecientos catorce entre soldados franceses, escoceses y alemanes. Es una historia sobre lo que pasa cuando los enemigos se ven las caras."
+  },
+  {
+   "who": "B",
+   "text": "Eso es todo por esta mañana. A la tarde, nueva edición. Feliz Navidad, y que tengan un lindo día."
+  }
+ ]
+}
