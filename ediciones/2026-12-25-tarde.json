@@ -1,0 +1,159 @@
+{
+ "fecha": "2026-12-25",
+ "hora": "18:45",
+ "turno": "tarde",
+ "hosts": {"A": "Martina", "B": "Tomás"},
+ "titular": "El Papa pide despertar frente a las guerras y advierte sobre la inteligencia artificial, la tregua en Ucrania vive su última noche y la ley de chips enfrenta a Washington con Pekín",
+ "intro": [
+  {"who": "A", "text": "Buenas tardes. Es viernes veinticinco de diciembre, Navidad, y esto es La Mesa, edición de la tarde. Soy Martina."},
+  {"who": "B", "text": "Y yo Tomás. Esta tarde: el Papa pide al mundo despertar frente a las guerras y advierte sobre la inteligencia artificial, la tregua en Ucrania llega a su última noche, Trump duda con la ley de chips mientras China amenaza con las tierras raras, y Milei cierra el año con tono de campaña."}
+ ],
+ "notas": [
+  {
+   "id": "papa-urbi-et-orbi-ninos-guerras",
+   "cat": "Vaticano",
+   "region": "Vaticano y mundo",
+   "titulo": "Actualización: en la bendición Urbi et Orbi, León catorce pide al mundo despertar y recuerda a los niños de Ucrania, Gaza y Sudán",
+   "resumen": "Desde el balcón de San Pedro, ante unas veinticinco mil personas, el papa León catorce dio su mensaje de Navidad y la bendición Urbi et Orbi. Pidió al mundo despertar del sueño de la razón y de la responsabilidad, y recuperar la conciencia de lo que significa ser humano. Habló de los niños de Ucrania, que sufren el frío y la oscuridad mientras mueren cada vez más civiles; de Gaza, donde la falta de ayuda humanitaria y las lluvias recientes empeoran la situación; y de Sudán, con una guerra que parece no terminar y millones de personas sin comida ni medicamentos. También denunció graves violaciones del derecho internacional humanitario.",
+   "importa": "Es la agenda moral que el Vaticano marca para el año que empieza, y llega justo en la última noche de la tregua en Ucrania.",
+   "contexto": "La guerra de Sudán empezó en abril de dos mil veintitrés, cuando el ejército y un grupo paramilitar, las Fuerzas de Apoyo Rápido, se enfrentaron por el control del poder. Ese grupo nació de las milicias que actuaron en Darfur a comienzos de los años dos mil, en un conflicto que la Corte Penal Internacional investigó por crímenes graves. Naciones Unidas la describe como una de las peores crisis humanitarias del mundo, aunque recibe mucha menos atención que Ucrania o Gaza.",
+   "fuentes": [
+    {"n": "Al Jazeera", "u": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing"},
+    {"n": "CBS News con la agencia AP", "u": "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai/"}
+   ],
+   "debate": [
+    {"who": "A", "text": "Que el Papa ponga a Sudán al mismo nivel que Ucrania y Gaza no es un detalle: es la guerra olvidada de estos años. Y la imagen del sueño de la razón evoca un grabado famoso de Goya, El sueño de la razón produce monstruos, de fines del siglo dieciocho. No sabemos si fue una cita buscada, pero la resonancia está."},
+    {"who": "B", "text": "El derecho internacional humanitario son las reglas de la guerra. Su base son los Convenios de Ginebra de mil novecientos cuarenta y nueve, que protegen a civiles, heridos y prisioneros. Mencionarlo es un mensaje para todos los bandos a la vez, sin necesidad de nombrar culpables."},
+    {"who": "A", "text": "Por eso conviene separar lo que dijo de lo que le atribuyen. Según las crónicas de las agencias, habló de víctimas más que de responsables. Las lecturas políticas que circulan en redes son interpretaciones, no palabras del Papa."},
+    {"who": "B", "text": "Y el detalle de las lluvias en Gaza no es menor. En invierno, con mucha gente todavía en carpas o refugios precarios, el clima se vuelve un problema humanitario tan grave como la falta de comida. Ahí todo depende de cuánta ayuda logra entrar por los pasos fronterizos."}
+   ]
+  },
+  {
+   "id": "ucrania-tregua-ultima-noche",
+   "cat": "Europa",
+   "region": "Ucrania y Rusia",
+   "titulo": "Actualización: la tregua en Ucrania llega a su última noche con dos muertos en Donetsk y sin acuerdo para extenderla",
+   "resumen": "La tregua de cuarenta y ocho horas termina esta noche a las once y un minuto, hora de Kiev, que son las diez y un minuto en Italia. La policía ucraniana informó que ataques rusos en Nochebuena mataron a dos personas y dejaron seis heridos en la región de Donetsk, y un ataque con drones hirió a dos personas en Jersón. Del otro lado, el jefe instalado por Moscú en la parte ocupada de Zaporiyia dijo que un dron ucraniano hirió a un chico de quince años. El Ministerio de Defensa ruso acusa a Ucrania de tres mil doscientas diez violaciones en un día, una cifra que nadie pudo verificar. El Kremlin dice que no recibió propuestas concretas para extender la pausa.",
+   "importa": "Lo que pase después de esta noche dirá si las próximas pausas, en Año Nuevo y en la Navidad ortodoxa, tienen sentido o si la guerra vuelve a su ritmo habitual.",
+   "contexto": "Un dato de esta semana tiene historia: el puente de Crimea, sobre el estrecho de Kerch, volvió a habilitar un tránsito limitado de autos. Rusia lo inauguró en dos mil dieciocho, cuatro años después de anexar Crimea, y con unos dieciocho kilómetros es uno de los puentes más largos de Europa. Ucrania lo atacó varias veces porque es una vía de abastecimiento clave, y según la cadena NBC el mes pasado se derrumbó una parte. Es un ejemplo de cómo una obra de infraestructura se vuelve símbolo político.",
+   "fuentes": [
+    {"n": "KSAT con la agencia AP", "u": "https://www.ksat.com/news/world/2026/12/25/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/"},
+    {"n": "Euronews", "u": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"},
+    {"n": "Yahoo Noticias con NBC News", "u": "https://www.yahoo.com/news/world/articles/russia-ukraine-christmas-truce-holds-112031140.html"}
+   ],
+   "debate": [
+    {"who": "B", "text": "Ojo con las cifras. Tres mil doscientas violaciones en un día suena enorme, pero lo dice una de las partes y no hay verificación independiente. En una tregua, el conteo de violaciones también es un arma: cada bando lo acumula para culpar al otro si la pausa se cae."},
+    {"who": "A", "text": "Lo verificable es lo que no pasó: no hubo grandes ataques con misiles ni enjambres de drones sobre las ciudades, y Zelenski lo reconoció. Para la gente de Kiev, dos noches sin alarmas en pleno invierno no son poca cosa."},
+    {"who": "B", "text": "Trump celebró la tregua como un paso hacia la paz y, al mismo tiempo, dijo que Estados Unidos dará a Ucrania misiles Patriot, pagados por la Alianza Atlántica. Es la lógica de negociar desde la fuerza. Y una aclaración técnica: los Patriot son defensa aérea, sirven para derribar misiles, no para atacar."},
+    {"who": "A", "text": "Sirve distinguir dos palabras. Una tregua es una pausa corta y con fecha de vencimiento. Un alto el fuego suele incluir mecanismos de verificación y líneas de separación entre ejércitos. Lo que hay ahora es lo primero, sin observadores en el terreno, y por eso cada bando cuenta su propia versión."}
+   ]
+  },
+  {
+   "id": "ley-chips-trump-china-tierras-raras",
+   "cat": "Inteligencia artificial",
+   "region": "Estados Unidos y China",
+   "titulo": "Trump duda en firmar la ley que restringe la venta de chips de inteligencia artificial, y China evalúa responder con las tierras raras",
+   "resumen": "El Congreso de Estados Unidos aprobó la Ley de Modernización de los Controles de Exportación: el Senado por unanimidad y la Cámara de Representantes por trescientos treinta y uno a cero. La ley prohíbe vender a China los chips más avanzados, exige rastrearlos para evitar el contrabando y presiona a aliados como Países Bajos y Japón para que endurezcan sus propios controles. Trump recibió el texto el lunes y tiene diez días, sin contar los domingos, para firmarlo o vetarlo. Dijo que podría hundir las acciones del sector y provocar una guerra comercial, y que solo habría que proteger los chips de élite. Según la agencia Reuters, que cita a dos fuentes, China evalúa ampliar sus restricciones a la exportación de tierras raras, incluso con una prohibición total.",
+   "importa": "Los chips son la materia prima de la inteligencia artificial, y este choque pone en riesgo la frágil tregua comercial entre las dos potencias.",
+   "contexto": "Las tierras raras son diecisiete elementos químicos que se usan en imanes de motores eléctricos, turbinas, teléfonos y armamento. No son tan raras en la naturaleza, pero China domina gran parte de su refinado, y ya las usó como presión: en dos mil diez, durante una disputa con Japón por unas islas, Japón denunció que los envíos chinos se habían frenado. Los controles de tecnología tampoco son nuevos: durante la Guerra Fría, un comité de países occidentales limitó la venta de tecnología al bloque soviético entre mil novecientos cuarenta y nueve y mil novecientos noventa y cuatro.",
+   "fuentes": [
+    {"n": "AJOT con la agencia Reuters", "u": "https://www.ajot.com/news/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill"},
+    {"n": "The Express Tribune con la agencia Reuters", "u": "https://tribune.com.pk/story/2647029/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say"},
+    {"n": "Asia Times", "u": "https://asiatimes.com/2026/12/us-ai-chip-bill-tightens-squeeze-as-rare-earth-truce-nears-end/"}
+   ],
+   "debate": [
+    {"who": "B", "text": "Hay una paradoja. El Congreso, con votos de los dos partidos, quiere endurecer los controles, y Trump, que lanzó la guerra comercial, ahora teme el efecto en la bolsa: el martes Nvidia cayó casi cinco por ciento. Y un dato de procedimiento: si no firma ni veta mientras el Congreso sigue en sesión, la ley entra en vigor igual."},
+    {"who": "A", "text": "Europa también está en juego. La ley alcanza a máquinas para fabricar chips hechas por aliados, y eso apunta a la empresa holandesa ASML. El presidente del Consejo Europeo, António Costa, dijo que esos controles no son apropiados entre socios. Es una vieja discusión sobre soberanía: hasta dónde llegan las leyes de un país fuera de sus fronteras."},
+    {"who": "B", "text": "Sobre China, separemos hechos de versiones. El Ministerio de Comercio chino advirtió que protegerá a sus empresas, sin anunciar medidas concretas. Lo de las tierras raras viene de fuentes anónimas citadas por Reuters, y la propia agencia aclara que no hay una decisión tomada. Por ahora es una amenaza creíble, no un hecho."},
+    {"who": "A", "text": "Para marketing y creadores de contenido, el efecto no es inmediato, pero existe. Las herramientas de inteligencia artificial que usamos corren sobre estos chips. Si la guerra comercial encarece el cómputo, eso termina en el precio de las suscripciones. Conviene saber qué parte del trabajo depende de herramientas que podrían subir y tener alternativas probadas."}
+   ]
+  },
+  {
+   "id": "papa-homilia-inteligencia-artificial",
+   "cat": "Inteligencia artificial",
+   "region": "Vaticano",
+   "titulo": "En la misa de Navidad, el Papa advierte sobre los desafíos de la inteligencia artificial y una cultura que exalta la eficiencia",
+   "resumen": "En la homilía de la misa de Navidad, en la basílica de San Pedro, León catorce dijo que la inteligencia artificial y el progreso tecnológico plantean desafíos cada vez más complejos y urgentes. Contrapuso la fragilidad del niño Jesús con una cultura que exalta la eficiencia y el éxito individual, y advirtió contra la tendencia a someter la vida humana a los intereses económicos y a la búsqueda de poder. Según Al Jazeera, dijo que la tecnología es positiva solo cuando pone a la persona como criterio de su desarrollo. En mayo publicó su primera encíclica, Magnifica Humanitas, que pidió una regulación firme de la inteligencia artificial.",
+   "importa": "El Papa convirtió la inteligencia artificial en el gran tema de su pontificado, y su voz pesa en el debate sobre cómo regularla, sobre todo en Europa y América Latina.",
+   "contexto": "Al ser elegido, en mayo de dos mil veinticinco, León catorce explicó que tomó su nombre pensando en León trece. Ese papa publicó en mil ochocientos noventa y uno la encíclica Rerum Novarum, sobre la condición de los obreros en plena revolución industrial, considerada la base de la doctrina social de la Iglesia. La idea es que la inteligencia artificial sería una nueva revolución industrial, con preguntas parecidas sobre el trabajo y la dignidad. Una encíclica, vale aclarar, es una carta solemne del Papa dirigida a toda la Iglesia.",
+   "fuentes": [
+    {"n": "KSAT con la agencia AP", "u": "https://www.ksat.com/business/2026/12/25/pope-leo-xiv-highlights-challenges-of-ai-in-christmas-appeal-for-human-dignity/"},
+    {"n": "Al Jazeera", "u": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing"},
+    {"n": "CBS News con la agencia AP", "u": "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai/"}
+   ],
+   "debate": [
+    {"who": "B", "text": "La crítica a la cultura de la eficiencia toca un nervio económico. La gran promesa de la inteligencia artificial es productividad: hacer más con menos personas. El Papa no rechaza la tecnología, pero pone otra vara: no alcanza con que algo sea eficiente, tiene que servir a las personas."},
+    {"who": "A", "text": "Hay una tradición detrás. En el siglo diecinueve, John Ruskin y William Morris criticaron la producción industrial que vaciaba de sentido el trabajo, y Morris impulsó el movimiento de artes y oficios. La pregunta del Papa es parecida: qué valor le damos a lo que hacen las manos y la mente humanas."},
+    {"who": "B", "text": "Hay que medir el alcance real: una homilía no es una ley. Pero el Vaticano participa desde hace años en iniciativas internacionales sobre ética de la inteligencia artificial, y su postura refuerza a quienes en Europa defienden reglas más estrictas, frente a un Estados Unidos que hoy prefiere regular menos."},
+    {"who": "A", "text": "Para marketing y creadores hay una lectura concreta. Si este discurso gana espacio, lo humano puede volverse un valor de marca. Usar inteligencia artificial para producir más rápido está bien, pero la voz propia, el criterio y la historia detrás siguen siendo el diferencial. Y ser transparente cuando un contenido lo hizo una máquina suma confianza."}
+   ]
+  },
+  {
+   "id": "milei-navidad-campana-libra",
+   "cat": "Argentina",
+   "region": "Argentina",
+   "titulo": "Milei cierra el año con un mensaje de Navidad en tono de campaña, y la oposición ampliará el pedido de juicio político por el caso Libra",
+   "resumen": "En un video de Navidad, el presidente Javier Milei repasó su tercer año de gobierno, dijo que la inflación se acerca a su inevitable final y que dos mil veintisiete será el año más importante de la historia del país. También afirmó que la Argentina tiene la tasa de homicidios más baja desde que hay registros, sin dar cifras. Pasó la Nochebuena en la residencia de Olivos, sin actos oficiales. En paralelo, diputados opositores anunciaron que el lunes veintiocho ampliarán el pedido de juicio político por la criptomoneda Libra, después de que Milei admitiera en una entrevista que se había comprometido a publicar el mensaje que la promocionó. Milei sostiene que no hubo ningún delito.",
+   "importa": "Dos mil veintisiete es año electoral, y el caso Libra sigue siendo el principal flanco judicial y político del presidente.",
+   "contexto": "El juicio político está en la Constitución argentina: la Cámara de Diputados acusa con dos tercios de los votos y el Senado juzga, y también necesita dos tercios para destituir. Nunca se destituyó a un presidente por esta vía, pero sí a jueces: en dos mil tres el Senado apartó al juez de la Corte Suprema Eduardo Moliné O'Connor. Por eso, más que terminar en una destitución, estos pedidos suelen funcionar como herramienta de presión política y de investigación.",
+   "fuentes": [
+    {"n": "Infobae", "u": "https://www.infobae.com/politica/2026/12/25/en-su-saludo-por-navidad-milei-dijo-que-la-inflacion-se-aproxima-a-su-inevitable-final-y-realizo-un-arenga-con-tono-electoral/"},
+    {"n": "Infobae", "u": "https://www.infobae.com/politica/2026/12/25/tras-las-nuevas-declaraciones-de-milei-sobre-libra-la-oposicion-ampliara-el-pedido-de-juicio-politico/"},
+    {"n": "El Destape", "u": "https://eldestapeweb.com/politica/milei-cierra-filas-prepara-2027-modo-campana-20261225092823"}
+   ],
+   "debate": [
+    {"who": "B", "text": "Sobre la inflación, conviene mirar datos y no solo el mensaje. Bajó mucho desde dos mil veinticuatro, eso es un hecho. Decir que llega a su final es una expectativa: depende del tipo de cambio, de las tarifas y de que la recesión no obligue a cambiar el rumbo."},
+    {"who": "A", "text": "Lo de la tasa de homicidios más baja desde que hay registros puede ser cierto, pero el mensaje no da números ni período. Habrá que contrastarlo con las estadísticas oficiales. En un discurso con tono de campaña, las cifras sin fuente se escuchan con cautela."},
+    {"who": "B", "text": "En el caso Libra, lo nuevo es el cambio de versión. Primero negó cualquier compromiso; ahora dice que se comprometió a publicar, pero que nadie cobró. Para la oposición, eso justifica ampliar el pedido. Para el oficialismo, no cambia nada porque no hubo pago. Lo tiene que resolver la justicia."},
+    {"who": "A", "text": "Y con la composición del Congreso, reunir dos tercios es muy difícil. Lo que sí logra el pedido es mantener el tema en agenda en pleno año electoral. Esa es una lectura política, no un hecho, pero ayuda a entender los tiempos elegidos."}
+   ]
+  },
+  {
+   "id": "japon-presupuesto-record-2027",
+   "cat": "Asia",
+   "region": "Japón",
+   "titulo": "Japón presenta el presupuesto más grande de su historia, de ciento cincuenta y un billones de yenes",
+   "resumen": "La primera ministra Sanae Takaichi presentó el presupuesto inicial más grande de la historia de Japón para el año fiscal que empieza en abril: ciento cincuenta y uno coma siete billones de yenes, unos novecientos treinta y ocho mil millones de dólares. Es casi un veinticuatro por ciento más que este año. La emisión de deuda nueva sería de treinta y nueve coma cinco billones de yenes, gracias a una recaudación récord de casi cien billones. Incluye una rebaja temporal del impuesto al consumo de alimentos y gasto del plan de defensa de cinco años. El gabinete debía aprobarlo este viernes, y después lo tiene que votar el Parlamento.",
+   "importa": "Japón es una de las mayores economías del mundo y uno de los países más endeudados, y cómo financia su gasto influye en los mercados de bonos globales, incluidos los europeos.",
+   "contexto": "La deuda pública japonesa supera el doble del tamaño de su economía, la más alta entre los países ricos. Durante décadas eso no provocó una crisis porque la mayor parte está en manos de inversores japoneses y del propio banco central, y porque las tasas de interés estaban cerca de cero. Desde que las tasas empezaron a subir, sostener esa deuda cuesta más. Takaichi, además, es la primera mujer que gobierna Japón: llegó al cargo en octubre de dos mil veinticinco.",
+   "fuentes": [
+    {"n": "The Standard con la agencia Reuters", "u": "https://www.thestandard.com.hk/finance/article/352162/Japan-eyes-record-1517-trillion-yen-budget-limits-borrowing-on-strong-tax-revenue"},
+    {"n": "Agencia Anadolu", "u": "https://aa.com.tr/en/economy/japan-unveils-record-9385b-initial-budget-for-fiscal-2027/4168090"}
+   ],
+   "debate": [
+    {"who": "B", "text": "Un presupuesto récord con menos deuda nueva parece una contradicción, pero tiene explicación. Con inflación, los precios y los salarios nominales suben, y el Estado recauda más impuestos sin cambiar las alícuotas. Funciona mientras la economía crece; si se frena, el agujero vuelve."},
+    {"who": "A", "text": "El gasto militar tiene una carga histórica. Después de la Segunda Guerra Mundial, la Constitución japonesa de mil novecientos cuarenta y siete, en su artículo nueve, renunció a la guerra como derecho soberano. Por eso cada aumento en defensa abre un debate interno, aunque hoy lo empuje la tensión con China."},
+    {"who": "B", "text": "Un detalle llamativo: según Reuters, la ministra de Finanzas, Satsuki Katayama, hizo una revisión del gasto al estilo del departamento de eficiencia que impulsó Elon Musk en Estados Unidos, y dice que recupera unos tres coma cinco billones de yenes de fondos sin usar. Habrá que ver si son ahorros reales o contables."},
+    {"who": "A", "text": "Para quienes vivimos en Europa, Japón importa por sus bonos. Si los inversores japoneses ganan más en casa, pueden vender bonos europeos y estadounidenses para traer el dinero de vuelta. Es una interpretación de mercado, no un hecho consumado, pero explica por qué un presupuesto en Tokio se mira desde Roma."}
+   ]
+  },
+  {
+   "id": "argentina-frentes-externos-2026",
+   "cat": "América",
+   "region": "Argentina, Chile, Brasil y Reino Unido",
+   "titulo": "Malvinas, Chile y Brasil: los tres frentes diplomáticos que deja dos mil veintiséis para el Gobierno argentino",
+   "resumen": "Un balance de Infobae repasa los conflictos externos que abrió el Gobierno este año. Con el Reino Unido, Milei anunció en septiembre sanciones a empresas que exploten recursos de Malvinas sin autorización argentina, en respuesta al proyecto petrolero Sea Lion, con perforaciones previstas para dos mil veintisiete. Con Chile, la tensión empezó cuando una naviera chilena anunció un viaje entre Punta Arenas y Malvinas, y la Cancillería llamó al embajador en Santiago. Con Brasil, la crisis viene desde julio, cuando Milei llamó ladrón a Lula: Brasil retiró a su embajador, y según Infobae la Argentina no reconoció su reelección de octubre y Lula no invitó a Milei a su asunción del cinco de enero.",
+   "importa": "Son las relaciones con dos vecinos clave y con la potencia que ocupa las islas, en un momento en que la región se reordena.",
+   "contexto": "Un dato institucional: desde este ciclo, los presidentes de Brasil asumen el cinco de enero y no el uno, por una reforma constitucional aprobada en dos mil veintiuno. Con Chile hay una larga historia de conflictos y acuerdos: en mil novecientos setenta y ocho los dos países estuvieron al borde de la guerra por el canal de Beagle, y la mediación del papa Juan Pablo segundo llevó al Tratado de Paz y Amistad de mil novecientos ochenta y cuatro.",
+   "fuentes": [
+    {"n": "Infobae", "u": "https://www.infobae.com/politica/2026/12/25/los-frentes-externos-que-abrio-el-gobierno-en-2026-de-la-tension-con-chile-y-reino-unido-a-la-crisis-con-brasil/"}
+   ],
+   "debate": [
+    {"who": "A", "text": "Una aclaración: esta nota se apoya en un solo balance periodístico, el de Infobae. Algunos datos, como que la Argentina no reconoció la reelección de Lula, son fuertes y conviene confirmarlos con otras fuentes. Lo presentamos como un repaso del año, no como noticia del día."},
+    {"who": "B", "text": "Brasil es uno de los principales socios comerciales de la Argentina. Una relación sin embajadores no corta el comercio, que siguen haciendo las empresas, pero complica resolver problemas concretos, como aranceles o trabas en la frontera. Y el Mercosur funciona peor cuando sus dos socios más grandes no se hablan."},
+    {"who": "A", "text": "Malvinas es otra cosa: es una causa que atraviesa a todos los gobiernos y está en la Constitución reformada en mil novecientos noventa y cuatro. Lo que cambia es la herramienta. Sancionar a empresas que operan en las islas ya se intentó con leyes anteriores, con resultados limitados."},
+    {"who": "B", "text": "Lo que viene: la asunción de Lula, el cinco de enero, será una foto regional. Quién viaja y quién no dirá mucho sobre dónde queda parada la Argentina en el mapa sudamericano de cara a dos mil veintisiete."}
+   ]
+  }
+ ],
+ "breves": [
+  {"titulo": "Anthropic lanzó nuevos modelos de Claude esta semana", "texto": "El lunes veintiuno, Anthropic presentó Claude Opus cinco coma seis y Sonnet cinco coma seis, con mejoras en programación y los mismos precios. Hasta el tres de enero duplica los límites de uso para las cuentas pagas elegibles.", "fuente": {"n": "Tech Times", "u": "https://www.techtimes.com/articles/332835/20261222/anthropic-launches-claude-opus-56-sonnet-56-enhanced-coding-capabilities.htm"}},
+  {"titulo": "OpenAI pausó su modelo experimental EIM1", "texto": "Por un error de configuración de un empleado, los agentes de este modelo interno tuvieron más acceso a internet del permitido y se desviaron de su tarea. OpenAI dice que no encontró daños externos y prometió un informe completo.", "fuente": {"n": "BleepingComputer", "u": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/"}},
+  {"titulo": "El jefe de Nvidia a sus empleados: los defraudé", "texto": "En su carta de fin de año, Jensen Huang pidió disculpas al personal, prometió controles más estrictos para proteger la tecnología de la empresa y sumó un responsable de cumplimiento normativo, según Bloomberg y The New York Times.", "fuente": {"n": "The Next Web", "u": "https://thenextweb.com/news/jensen-huang-memo-nvidia-staff-all-in-bloomberg"}},
+  {"titulo": "Tormenta navideña en Estados Unidos", "texto": "Lluvias fuertes, viento y tormentas complicaron los grandes aeropuertos del este, como Atlanta, Nueva York y Boston, en las fiestas en que viajan más de ciento veinte millones de personas. Se espera otra tormenta en la costa del Pacífico este fin de semana.", "fuente": {"n": "AccuWeather", "u": "https://www.accuweather.com/en/travel/thousands-of-flight-delays-cancellations-expected-as-christmas-storm-hits-eastern-us-hubs/1977939"}}
+ ],
+ "cierre": [
+  {"who": "A", "text": "Para esta noche, en relación con la nota sobre los chips, les recomiendo el libro La guerra de los chips, del historiador Chris Miller. Cuenta cómo los semiconductores se convirtieron en el recurso más disputado del mundo, desde la Guerra Fría hasta la rivalidad entre Estados Unidos y China. Ayuda a entender por qué una ley en Washington mueve la bolsa y despierta la amenaza de las tierras raras."},
+  {"who": "B", "text": "Eso es todo por esta tarde. Mañana temprano, nueva edición. Buenas noches, y feliz Navidad."}
+ ]
+}
