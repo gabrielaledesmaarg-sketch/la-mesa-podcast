@@ -1,5 +1,15 @@
 [
  {
+  "id": "2026-12-26-tarde",
+  "titulo": "Sábado 26 de diciembre · tarde",
+  "descripcion": "Bangladesh en tensión por el regreso anunciado de Sheikh Hasina, Kiev sin agua tras el ataque posterior a la tregua y Trump confirma que firmará el freno a los chips para China · Actualización: el ataque a Kiev después de la tregua deja un muerto, trece heridos y barrios enteros sin agua · Bangladesh se paraliza ante el regreso anunciado de Sheikh Hasina, la ex primera ministra condenada a muerte en ausencia · Trump confirma que firmará la ley que restringe la venta de chips de inteligencia artificial a China, y Pekín amenaza con represalias · Trump duda de que Rusia esté detrás de las explosiones en una fábrica serbia, aunque informes de inteligencia apuntan a Moscú · Trinidad y Tobago rebaja sus relaciones con Cuba y retira a sus diplomáticos de La Habana: la isla queda más aislada en su propio vecindario · El primer ministro británico, Andy Burnham, dice en su mensaje de Navidad que las Malvinas seguirán siendo británicas mientras sus habitantes lo deseen · El Niño golpea a Sudamérica: sesenta y cuatro muertos por un alud en Perú y más de veinticinco por inundaciones en Paraguay · Balance legislativo: Milei cierra un año sin vetos y con casi todas sus leyes clave aprobadas, pero con la imagen en baja · El Papa León catorce usó su bendición de Navidad para pedir un despertar de conciencias frente a la inteligencia artificial y las guerras",
+  "url": "https://gabrielaledesmaarg-sketch.github.io/la-mesa-podcast/audio/la-mesa-2026-12-26-tarde.mp3",
+  "bytes": 11445228,
+  "segundos": 1430,
+  "pubDate": "Sat, 26 Dec 2026 18:45:00 +0100",
+  "orden": "2026-12-26 18:45"
+ },
+ {
   "id": "2026-12-26",
   "titulo": "Sábado 26 de diciembre · mañana",
   "descripcion": "Rusia vuelve a atacar Kiev una hora después de terminada la tregua de Navidad, Finlandia derriba lo que sería un misil ruso y un estudio muestra que los chatbots ceden ante pacientes que insisten · Una hora después de terminada la tregua de Navidad, Rusia vuelve a atacar Kiev con misiles · Finlandia derriba lo que sería un misil crucero ruso armado: su primer combate aéreo en su territorio desde la Segunda Guerra Mundial · Irán y Estados Unidos cierran el año en un empate armado: más petroleros en llamas en Ormuz, drones contra Kuwait y amenazas de Trump · Un estudio en Science muestra que los chatbots abandonan el consejo médico seguro cuando el paciente insiste · Nueva York firma la ley más dura del país contra la expansión de los grandes centros de datos · Milei dijo que los palestinos son neonazis y que todo lo que hace Israel es legítima defensa; Hamás lo acusó de decadencia moral · Las reservas del Banco Central tocan su nivel más alto desde dos mil diecinueve, cerca de cincuenta y tres mil millones de dólares · Mercados a fin de año: el dólar vive su mejor año desde dos mil quince y el euro su peor caída en once años · Río de Janeiro vive la Navidad con su alerta de calor más alta de la historia · Sudán dice que combatió a paramilitares que cruzaron desde Etiopía, y crece el temor a una guerra regional · Se estrena en Estados Unidos Artificial, la película del italiano Luca Guadagnino sobre la crisis de Sam Altman en OpenAI",
@@ -188,15 +198,5 @@
   "segundos": 1669,
   "pubDate": "Thu, 17 Dec 2026 07:03:00 +0100",
   "orden": "2026-12-17 07:03"
- },
- {
-  "id": "2026-12-16-tarde",
-  "titulo": "Miércoles 16 de diciembre · tarde",
-  "descripcion": "Segundo día del gran canje entre Rusia y Ucrania con los enviados de Trump en la frontera, cuatro estados demandan para frenar la inteligencia artificial más avanzada, Estados Unidos renueva el salvavidas financiero a la Argentina y Venezuela empieza a liberar presos indultados · Actualización: segundo día del mayor canje de la guerra, con Witkoff y Kushner en la frontera y Zelenski dispuesto a dar un paso al costado · Cuatro estados demandan a OpenAI, Anthropic, Google, Meta y otros para frenar el entrenamiento de los modelos de inteligencia artificial más avanzados · Estados Unidos renueva por un año el acuerdo de veinte mil millones de dólares con la Argentina y el riesgo país baja a la zona de novecientos puntos · Europa toca su mínimo en tres semanas en la víspera del Banco Central Europeo, el lujo italiano sufre y Wall Street busca rebotar con los chips · Venezuela empieza a liberar presos tras un indulto a más de mil personas: el Foro Penal ya confirmó doscientas dos excarcelaciones · OpenAI pide a Washington una agencia federal para la inteligencia artificial y un organismo internacional que la acompañe · Arabia Saudita intercepta un misil hutí lanzado contra Riad y el gobierno yemení alerta que un millón seiscientas mil personas pasan hambre en Taiz · Corea del Norte lanza un misil balístico al mar dos días antes de la cumbre entre Trump y el presidente surcoreano",
-  "url": "https://gabrielaledesmaarg-sketch.github.io/la-mesa-podcast/audio/la-mesa-2026-12-16-tarde.mp3",
-  "bytes": 9825845,
-  "segundos": 1228,
-  "pubDate": "Wed, 16 Dec 2026 18:45:00 +0100",
-  "orden": "2026-12-16 18:45"
  }
 ]
