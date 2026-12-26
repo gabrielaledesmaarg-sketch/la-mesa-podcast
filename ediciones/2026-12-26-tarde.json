@@ -1,0 +1,194 @@
+{
+  "fecha": "2026-12-26",
+  "hora": "18:45",
+  "turno": "tarde",
+  "hosts": {"A": "Martina", "B": "Tomás"},
+  "titular": "Bangladesh en tensión por el regreso anunciado de Sheikh Hasina, Kiev sin agua tras el ataque posterior a la tregua y Trump confirma que firmará el freno a los chips para China",
+  "intro": [
+    {"who": "A", "text": "Buenas tardes. Es sábado veintiséis de diciembre y esto es La Mesa, edición de la tarde. Soy Martina."},
+    {"who": "B", "text": "Y yo Tomás. Esta tarde: miles de personas en la calle en Bangladesh ante el regreso anunciado de la ex primera ministra Sheikh Hasina, el balance del ataque a Kiev después de la tregua, la ley de chips que Trump promete firmar y que China amenaza con responder, y el mensaje navideño del primer ministro británico a las Malvinas."}
+  ],
+  "notas": [
+    {
+      "id": "kiev-tarde-agua-calor",
+      "cat": "Europa",
+      "region": "Ucrania",
+      "titulo": "Actualización: el ataque a Kiev después de la tregua deja un muerto, trece heridos y barrios enteros sin agua",
+      "resumen": "Según los servicios de emergencia ucranianos, el ataque con misiles balísticos de la madrugada dejó un muerto y trece personas hospitalizadas, aunque el balance final todavía no está claro. El alcalde Vitali Klitschko dijo que el golpe a la infraestructura dejó sin agua a la margen izquierda del río Dniéper y a parte de la derecha. El Ministerio de Defensa ruso afirmó que atacó una central de calor y electricidad que, según Moscú, abastece a los militares. La fuerza aérea ucraniana informó setenta y tres drones lanzados durante la noche, de los cuales derribó cincuenta y seis. El Kremlin dijo que Putin no recibió propuestas concretas para extender la tregua.",
+      "importa": "El blanco no fue el frente sino los servicios básicos de una capital de casi tres millones de personas en pleno invierno. Y quedan dos pausas previstas, la de Año Nuevo y la de la Navidad ortodoxa, que ahora llegan con menos confianza.",
+      "contexto": "El derecho de la guerra tiene reglas precisas sobre esto. El Protocolo Adicional Primero a los Convenios de Ginebra, de mil novecientos setenta y siete, define qué es un objetivo militar y prohíbe atacar los bienes indispensables para la supervivencia de la población civil, entre ellos las instalaciones de agua potable. El problema son las instalaciones de uso doble, que sirven a civiles y a militares a la vez: ahí está la zona gris que ambos bandos explotan en sus comunicados.",
+      "fuentes": [
+        {"n": "CBS y AFP vía Yahoo News", "u": "https://www.yahoo.com/news/world/articles/russia-attacks-kyiv-missiles-ceasefire-012937931.html"},
+        {"n": "Globe TV", "u": "https://globetv.app/news/world-news-24-hours-december-26-2026"},
+        {"n": "Xinhua", "u": "https://english.news.cn/20261226/0762c2cb8f7245f7827d08ff28ab12ea/c.html"}
+      ],
+      "debate": [
+        {"who": "B", "text": "A la mañana teníamos explosiones y poco más. Ahora hay un primer balance oficial: un muerto y trece hospitalizados. Hay que decir que es provisorio. Y fíjense en el relato ruso: no habla de la ciudad, habla de una central que, según Moscú, alimenta al ejército. Esa frase busca encuadrar el ataque como legítimo."},
+        {"who": "A", "text": "Y del otro lado, Klitschko habla de gente sin agua en diciembre. Es la misma central contada desde dos lugares. Por eso conviene separar el hecho, que es el impacto y los cortes, de la interpretación, que es si ese blanco era militar o civil. Eso no lo resuelve un comunicado, lo resuelven investigaciones independientes."},
+        {"who": "B", "text": "Lo diplomático también se movió poco. El enviado estadounidense Jared Kushner agradeció a quienes sostuvieron la tregua, mientras el Kremlin dice que nadie le propuso nada concreto para extenderla. La próxima prueba es la pausa de Año Nuevo: si también se rompe, el proceso de paz pierde su único resultado visible."}
+      ]
+    },
+    {
+      "id": "bangladesh-hasina-regreso",
+      "cat": "Asia",
+      "region": "Bangladesh",
+      "titulo": "Bangladesh se paraliza ante el regreso anunciado de Sheikh Hasina, la ex primera ministra condenada a muerte en ausencia",
+      "resumen": "La Liga Awami, el partido de Hasina, anunció que la ex primera ministra, de setenta y nueve años, intentará volver desde la India el lunes por el paso fronterizo terrestre de Benapole. Según la policía, unos quince mil simpatizantes se concentraron este sábado en el distrito de Faridpur, algunos con machetes y bombas incendiarias, y quemaron neumáticos y casillas de peaje. El partido convocó un cierre total de cuarenta y ocho horas, y los cortes de rutas aislaron de la capital a más de una docena de distritos. El gobierno dice que Hasina solo puede volver extraditada para cumplir su condena, y desplegó fuerzas especiales y furgones de detenidos cerca de la frontera.",
+      "importa": "Bangladesh tiene más de ciento setenta millones de habitantes y es uno de los grandes exportadores textiles del mundo. Según la policía y organizaciones de derechos humanos, los choques políticos ya dejaron al menos veintiséis muertos desde noviembre, y el lunes puede ser el día más tenso desde la caída de Hasina.",
+      "contexto": "Hasina es hija de Sheikh Mujibur Rahman, el padre de la independencia de Bangladesh, que se separó de Pakistán en mil novecientos setenta y uno. En agosto de mil novecientos setenta y cinco, un golpe militar mató a Mujib y a casi toda su familia; Hasina sobrevivió porque estaba en el extranjero y vivió exiliada en la India hasta su regreso en mil novecientos ochenta y uno. Gobernó durante dos décadas en total, hasta que una revuelta estudiantil la derrocó en agosto de dos mil veinticuatro. En noviembre de dos mil veinticinco fue condenada a muerte en ausencia por crímenes contra la humanidad por la represión de esa revuelta, en la que, según Naciones Unidas, murieron unas mil cuatrocientas personas.",
+      "fuentes": [
+        {"n": "AFP vía Yahoo News", "u": "https://www.yahoo.com/news/world/articles/thousands-protest-bangladesh-ousted-pm-092643602.html"},
+        {"n": "Al Jazeera", "u": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return"},
+        {"n": "Daily Tribune, con AFP", "u": "https://tribune.net.ph/2026/12/26/thousands-protest-as-ousted-pm-hasina-plans-return-from-exile"}
+      ],
+      "debate": [
+        {"who": "A", "text": "La historia parece repetirse a propósito. Hace cuarenta y cinco años, Hasina volvió del exilio en la India y fue recibida como la heredera de su padre. Ahora intenta el mismo gesto, pero con una condena a muerte encima. Su partido dice que todo ciudadano tiene derecho a volver a su país. El gobierno responde que vuelva, pero para ir presa."},
+        {"who": "B", "text": "Lo que no sabemos: no está claro si la India la va a dejar cruzar, ni qué pasará en la frontera. Nueva Delhi dijo que es un tema entre Hasina y su gobierno, y el pedido de extradición está en revisión legal. Lo confirmado es la escalada verbal: un dirigente del Partido Nacionalista, hoy en el poder, amenazó con golpear a los manifestantes."},
+        {"who": "A", "text": "Y el dato de fondo es humano: Naciones Unidas calcula unas mil cuatrocientas víctimas en la represión de dos mil veinticuatro. Para muchas familias, el regreso de Hasina no es una noticia política, es una herida abierta. Hasina rechaza los cargos y llama al juicio una broma jurídica."},
+        {"who": "B", "text": "Para Europa también importa. Bangladesh es uno de los principales proveedores de ropa de la Unión Europea, y los cierres totales frenan fábricas y puertos. Si el conflicto se prolonga, las marcas de moda lo van a sentir en sus cadenas de suministro antes que en los titulares."}
+      ]
+    },
+    {
+      "id": "chips-china-ley-trump",
+      "cat": "Inteligencia artificial",
+      "region": "Estados Unidos y China",
+      "titulo": "Trump confirma que firmará la ley que restringe la venta de chips de inteligencia artificial a China, y Pekín amenaza con represalias",
+      "resumen": "El Congreso de Estados Unidos aprobó por unanimidad en ambas cámaras la Ley de Modernización de los Controles de Exportación. Endurece la venta de chips avanzados y de equipos para fabricarlos, obliga a las empresas a rastrear sus chips para evitar el contrabando, le da al Congreso más control sobre las licencias y presiona a aliados como los Países Bajos y Japón. Trump, que la había criticado, dijo que puede causar muchos problemas pero que la va a firmar y que no la vetará. La cancillería china dijo que la ley daña gravemente la relación bilateral y prometió contramedidas, y Reuters informó que Pekín evalúa restringir o incluso prohibir la exportación de tierras raras.",
+      "importa": "Los chips avanzados son el insumo central de la inteligencia artificial. La ley llega justo después de que ambos países extendieran su tregua comercial hasta el diez de julio, y una respuesta china con tierras raras podría golpear a industrias de todo el mundo, también la europea.",
+      "contexto": "Los controles de exportación como arma geopolítica no son nuevos. En mil novecientos cuarenta y nueve, Estados Unidos y sus aliados crearon un comité para coordinar qué tecnología no se le vendía al bloque soviético; funcionó hasta mil novecientos noventa y cuatro y fue reemplazado en mil novecientos noventa y seis por el Arreglo de Wassenaar. La diferencia es que hoy el rival chino también tiene cartas: domina buena parte del refinado mundial de tierras raras, metales indispensables para motores eléctricos, imanes y armamento.",
+      "fuentes": [
+        {"n": "Reuters vía Yahoo News", "u": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html"},
+        {"n": "Arab News, con Reuters", "u": "https://www.arabnews.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures-3017718"},
+        {"n": "Axios", "u": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"},
+        {"n": "South China Morning Post", "u": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures"}
+      ],
+      "debate": [
+        {"who": "B", "text": "Lo curioso es la política interna: una ley aprobada por unanimidad que el propio presidente firma a regañadientes. Axios señala que un veto probablemente habría sido anulado por el Congreso. Trump eligió firmar y decir que no le parece necesaria. Es una manera de no perder una votación sin hacer suya la política."},
+        {"who": "A", "text": "Y China responde con un argumento de soberanía: dice que la ley obliga a otros países a alinearse con medidas unilaterales. Es interesante porque Pekín se presenta como defensor de los Países Bajos o de Japón, que son justamente aliados de Washington. En diplomacia, cada uno se viste con el principio que le conviene."},
+        {"who": "B", "text": "Lo de las tierras raras todavía es un informe de Reuters, no una decisión. Pero sería un golpe serio: si China corta ese insumo, suben los costos de autos eléctricos, turbinas y electrónica en todo el mundo. Para las empresas de inteligencia artificial, menos chips disponibles significa servicios más caros y planes de expansión más lentos."},
+        {"who": "A", "text": "Para profundizar, recomiendo La guerra de los chips, del historiador Chris Miller, publicado en dos mil veintidós. Cuenta cómo un componente diminuto se volvió el petróleo del siglo veintiuno, y por qué Taiwán está en el centro de todo."}
+      ]
+    },
+    {
+      "id": "serbia-explosiones-trump-rusia",
+      "cat": "Europa",
+      "region": "Serbia",
+      "titulo": "Trump duda de que Rusia esté detrás de las explosiones en una fábrica serbia, aunque informes de inteligencia apuntan a Moscú",
+      "resumen": "El doce de diciembre, una serie de explosiones en la fábrica estatal de explosivos Prva Iskra, en Barič, a unos treinta kilómetros de Belgrado, mató a veinte personas e hirió a más de mil setecientas, según el Ministerio del Interior serbio. Consultado por la prensa, Trump preguntó por qué sería Rusia y dijo que podría haber sido un accidente. El New York Times informó que la inteligencia estadounidense atribuye el hecho al servicio de inteligencia militar ruso, y la agencia Associated Press habló de sospechas preliminares de sabotaje. Moscú lo calificó como un ataque informativo contra la relación ruso serbia, y Belgrado no descarta el sabotaje.",
+      "importa": "Si se confirma el sabotaje, sería uno de los ataques más letales en suelo europeo atribuidos a Rusia fuera de Ucrania. Y la duda pública del presidente de Estados Unidos contrasta con lo que dicen sus propias agencias.",
+      "contexto": "Hay un precedente directo. En dos mil catorce explotaron depósitos de municiones en Vrbětice, en la República Checa, y en dos mil veintiuno el gobierno checo acusó oficialmente a la misma inteligencia militar rusa, lo que desató la expulsión masiva de diplomáticos. Serbia, en cambio, tiene un vínculo histórico con Rusia, alimentado por la tradición ortodoxa y por el recuerdo de los bombardeos de la alianza atlántica en mil novecientos noventa y nueve. A la vez es candidata a entrar en la Unión Europea desde dos mil doce, y vive en ese equilibrio.",
+      "fuentes": [
+        {"n": "NBC News vía Yahoo News", "u": "https://www.yahoo.com/news/world/articles/why-russia-trump-questions-cause-135948884.html"},
+        {"n": "Globe TV", "u": "https://globetv.app/news/world-news-24-hours-december-26-2026"}
+      ],
+      "debate": [
+        {"who": "A", "text": "El contexto serbio cambió mucho este año. Según la prensa estadounidense, en octubre una coalición nacida del movimiento estudiantil desplazó al presidente Aleksandar Vučić, que durante años mantuvo buena relación con Moscú. Y Rusia ya había criticado a Belgrado porque municiones fabricadas en Serbia terminaron en Ucrania, algo que Serbia niega haber vendido de forma directa."},
+        {"who": "B", "text": "Hay que separar niveles de certeza. Un informe periodístico que cita fuentes de inteligencia no es una acusación oficial, y la agencia Associated Press habla de hallazgos preliminares. Trump puede tener razón en pedir prudencia. Pero su frase, por qué sería Rusia, se lee en Europa como una señal de que Washington no quiere complicar su diálogo con Moscú."},
+        {"who": "A", "text": "Lo que más pesa es el número: veinte muertos y más de mil setecientos heridos en una localidad de seis mil habitantes que tuvo que ser evacuada. Sea accidente o sabotaje, es una tragedia que merece una investigación transparente, y Serbia todavía no dijo públicamente qué sospecha."}
+      ]
+    },
+    {
+      "id": "cuba-aislamiento-caribe",
+      "cat": "América",
+      "region": "Cuba, Trinidad y Tobago y Colombia",
+      "titulo": "Trinidad y Tobago rebaja sus relaciones con Cuba y retira a sus diplomáticos de La Habana: la isla queda más aislada en su propio vecindario",
+      "resumen": "La cancillería de Trinidad y Tobago anunció en Nochebuena que rebaja sus relaciones diplomáticas con Cuba y retira a su personal de La Habana con efecto inmediato. El presidente cubano Miguel Díaz-Canel lo calificó como un acto de sumisión a lo que llamó dictados imperiales, y la cancillería cubana habló de una decisión infame e injustificada. Cuba recordó que Trinidad y Tobago fue el primer país caribeño en votar en Naciones Unidas contra la resolución que pide levantar el embargo estadounidense. El catorce de diciembre, el presidente colombiano Abelardo de la Espriella ya había roto relaciones con Cuba y con Nicaragua.",
+      "importa": "Bajo presión de Washington, que en enero cortó el suministro de combustible a la isla, Cuba pierde aliados en el Caribe y en América del Sur. Eso agrava una crisis económica y humanitaria que ya era profunda.",
+      "contexto": "En mil novecientos sesenta y dos, la Organización de los Estados Americanos suspendió a Cuba y la mayoría de los países de la región cortó lazos con La Habana. Diez años después, el ocho de diciembre de mil novecientos setenta y dos, cuatro países caribeños recién independizados, Barbados, Guyana, Jamaica y Trinidad y Tobago, establecieron relaciones con Cuba desafiando ese aislamiento. Por eso la decisión de este jueves tiene un peso simbólico: rompe una tradición caribeña de más de medio siglo.",
+      "fuentes": [
+        {"n": "Trinidad Guardian", "u": "https://guardian.co.tt/news/cuba-accuses-tt-of-bowing-to-us-pressure-6.2.2737814.8bb34e7865"},
+        {"n": "Jamaica Observer, con AFP", "u": "https://www.jamaicaobserver.com/2026/12/15/cuba-accuses-colombia-subordination-us-ties-severed/"},
+        {"n": "Xinhua", "u": "https://english.news.cn/20261226/0762c2cb8f7245f7827d08ff28ab12ea/c.html"}
+      ],
+      "debate": [
+        {"who": "A", "text": "La ironía histórica es fuerte: Cuba fue la sede de las negociaciones de paz entre el gobierno colombiano y la guerrilla de las Fuerzas Armadas Revolucionarias de Colombia, que terminaron en el acuerdo de dos mil dieciséis. Hoy Colombia le corta relaciones. Y la primera ministra de Trinidad y Tobago, Kamla Persad-Bissessar, había firmado en dos mil catorce la declaración de América Latina como zona de paz."},
+        {"who": "B", "text": "Desde la economía política, esto es lo que se llama presión de terceros: Washington no solo sanciona a Cuba, también hace costoso para otros mantener el vínculo. Los gobiernos que se alinean lo presentan como una defensa de la democracia. Los críticos dicen que es obediencia. Las dos lecturas conviven, y cada país hace su cálculo de costos."},
+        {"who": "A", "text": "Para leer esta noche, una novela que retrata la isla con humor y melancolía: Nuestro hombre en La Habana, de Graham Greene, de mil novecientos cincuenta y ocho. Es una sátira del espionaje que muestra cómo las grandes potencias proyectan sus miedos sobre Cuba."}
+      ]
+    },
+    {
+      "id": "malvinas-burnham-milei",
+      "cat": "Argentina",
+      "region": "Argentina, Reino Unido e islas Malvinas",
+      "titulo": "El primer ministro británico, Andy Burnham, dice en su mensaje de Navidad que las Malvinas seguirán siendo británicas mientras sus habitantes lo deseen",
+      "resumen": "En su primer mensaje navideño a los isleños como primer ministro, Andy Burnham reafirmó el compromiso británico con el derecho de los habitantes a la autodeterminación. También habló de planes de desarrollo para el período dos mil veintiséis a dos mil treinta, de un nuevo puerto en Puerto Argentino, que los británicos llaman Stanley, y del derecho de los isleños a explotar sus recursos naturales. El mensaje llega días después de que Milei dijera que su alineamiento con Trump ayudará a recuperar las islas, descartando la vía militar. Según la prensa británica citada por MercoPress, Londres estudia vetar el ingreso de la Argentina al Acuerdo Transpacífico, aunque eso no está confirmado oficialmente.",
+      "importa": "Muestra que el acercamiento de Milei a Washington no cambió la posición británica. Y abre un frente comercial: la disputa por Malvinas podría afectar la estrategia argentina de entrar en grandes acuerdos de comercio.",
+      "contexto": "El Reino Unido ocupa las islas desde mil ochocientos treinta y tres. En mil novecientos sesenta y cinco, la Asamblea General de Naciones Unidas aprobó la resolución dos mil sesenta y cinco, que reconoce la disputa de soberanía e invita a ambos países a negociar. Después de la guerra de mil novecientos ochenta y dos, en la que murieron seiscientos cuarenta y nueve argentinos, Londres se apoya en la autodeterminación de los isleños, que en un referéndum de dos mil trece votaron casi por unanimidad seguir siendo británicos. La Argentina responde con el principio de integridad territorial: dos principios de la Carta de Naciones Unidas enfrentados.",
+      "fuentes": [
+        {"n": "MercoPress", "u": "https://es.mercopress.com/2026/12/26/burnham-en-navidad-las-falklands-seguiran-siendo-britanicas-mientras-sus-habitantes-lo-deseen"},
+        {"n": "MercoPress", "u": "https://es.mercopress.com/2026/12/26/milei-reconoce-la-recesion-y-suaviza-su-discurso-de-cara-a-la-campana-de-2027"}
+      ],
+      "debate": [
+        {"who": "A", "text": "La clave está en una palabra: autodeterminación. Para Londres, los isleños son un pueblo con derecho a decidir. Para la Argentina, son una población trasladada por la potencia ocupante, y por eso el principio que corresponde es el de integridad territorial. No es un detalle semántico: es el corazón jurídico de la disputa desde hace sesenta años."},
+        {"who": "B", "text": "Milei apostó a que la cercanía con Trump le diera palanca. Burnham le responde, sin nombrarlo, que nada cambió. Además, el gobierno no respondió todavía al mensaje. Y hay una contradicción a resolver: Infobae cuenta una ley sobre soberanía en Malvinas entre las aprobadas este año, mientras MercoPress la describe en debate. Los relatos difieren."},
+        {"who": "A", "text": "Para leer esta noche, Los pichiciegos, de Rodolfo Fogwill, escrita durante la guerra de mil novecientos ochenta y dos y publicada al año siguiente. Cuenta la historia de soldados que se esconden bajo tierra para sobrevivir. Es una de las miradas más crudas y menos épicas sobre aquella guerra."}
+      ]
+    },
+    {
+      "id": "el-nino-peru-paraguay",
+      "cat": "Ciencia y clima",
+      "region": "Perú y Paraguay",
+      "titulo": "El Niño golpea a Sudamérica: sesenta y cuatro muertos por un alud en Perú y más de veinticinco por inundaciones en Paraguay",
+      "resumen": "En el distrito de San Gabán, en la región peruana de Puno, un alud del lunes ya dejó sesenta y cuatro muertos, según la fiscalía citada por una radio local. El miércoles, defensa civil contaba unos sesenta desaparecidos. El alud destruyó más de dos kilómetros de la Carretera Interoceánica y dejó aisladas a más de diez mil personas. En Paraguay, las lluvias vinculadas a El Niño dejaron más de veinticinco muertos y casi doce mil familias desplazadas o evacuadas en Asunción, y el gobierno declaró una catástrofe climática por ciento veinte días. Brasil envió una misión humanitaria con treinta y ocho bomberos militares.",
+      "importa": "El mismo fenómeno que esta mañana mostrábamos como calor extremo en Río aparece ahora como lluvias y aludes en los Andes y en la cuenca del río Paraguay. Es una crisis regional, con costos humanos y económicos que van a seguir sumándose hasta el otoño.",
+      "contexto": "La Carretera Interoceánica, terminada a comienzos de la década de dos mil diez, une el oeste de Brasil con los puertos peruanos del Pacífico atravesando la selva y la cordillera. San Gabán está justo donde los Andes caen hacia la Amazonía, con laderas muy empinadas y lluvias intensas: un terreno donde el agua arrastra montañas enteras. Asunción, en cambio, está sobre el río Paraguay, y sus barrios ribereños, los bañados, son los primeros en inundarse cuando el río crece.",
+      "fuentes": [
+        {"n": "Anadolu Agency", "u": "https://aa.com.tr/en/americas/death-toll-in-peru-landslide-climbs-to-64-as-rescue-operations-continue/4170490"},
+        {"n": "South China Morning Post, con AFP", "u": "https://scmp.com/news/world/americas/article/3379224/dozens-missing-peru-mountain-mudslide-death-toll-passes-60"},
+        {"n": "MercoPress", "u": "https://es.mercopress.com/2026/12/26/brasil-envia-una-mision-humanitaria-a-paraguay-donde-las-inundaciones-dejan-mas-de-25-muertos"}
+      ],
+      "debate": [
+        {"who": "B", "text": "Hay un dato político: la presidenta peruana, Keiko Fujimori, dijo que no irá a la cena de líderes que Trump organiza en Florida el veintinueve de diciembre, para encabezar la emergencia. Cuando una catástrofe le cambia la agenda internacional a un presidente, es señal de su magnitud."},
+        {"who": "A", "text": "Y hay que ser cuidadosos con las cifras. Los muertos confirmados suben día a día y los desaparecidos son una estimación de hace tres días. Lo que sí es firme es la lógica geográfica: el agua no golpea igual en todos lados, sino donde la pendiente o la pobreza dejan a la gente más expuesta."},
+        {"who": "B", "text": "Desde la economía, una ruta cortada es comercio cortado. La Interoceánica es un corredor clave entre Brasil y el Pacífico, y Paraguay depende de sus ríos para exportar soja. La ayuda brasileña también tiene una lectura regional: la cooperación entre vecinos es la primera infraestructura frente al clima."}
+      ]
+    },
+    {
+      "id": "congreso-2026-milei-balance",
+      "cat": "Argentina",
+      "region": "Argentina",
+      "titulo": "Balance legislativo: Milei cierra un año sin vetos y con casi todas sus leyes clave aprobadas, pero con la imagen en baja",
+      "resumen": "Según un balance de Infobae, el oficialismo aprobó en dos mil veintiséis la mayoría de los proyectos que consideraba vitales: la reforma laboral, la baja de la edad de imputabilidad, la ratificación del acuerdo entre el Mercosur y la Unión Europea, la reforma de la carta orgánica del Banco Central, una reforma política que suspende las primarias abiertas, simultáneas y obligatorias, y el presupuesto de dos mil veintisiete. No usó ningún veto, contra siete en dos mil veinticinco. Quedó pendiente el acuerdo comercial con Estados Unidos, que no tuvo quórum en el Senado. Al mismo tiempo, una encuesta de la Universidad de San Andrés citada por MercoPress le da treinta y cinco por ciento de aprobación y sesenta y uno de desaprobación.",
+      "importa": "El Gobierno llega a un año electoral, con presidenciales en octubre de dos mil veintisiete, con un Congreso que le respondió pero con una economía que, según analistas, entró en recesión técnica.",
+      "contexto": "Las primarias abiertas, simultáneas y obligatorias se crearon en dos mil nueve para que los partidos eligieran candidatos con el voto de toda la ciudadanía. Suspenderlas cambia el modo en que se arman las alianzas para dos mil veintisiete. Para lograr apoyos con un bloque propio minoritario, el Gobierno usó herramientas clásicas del federalismo argentino, como los Aportes del Tesoro Nacional, transferencias que el Poder Ejecutivo reparte entre las provincias con bastante discrecionalidad.",
+      "fuentes": [
+        {"n": "Infobae", "u": "https://www.infobae.com/politica/2026/12/26/congreso-2026-milei-domino-la-agenda-aprobo-casi-todos-los-proyectos-clave-y-fortalecio-su-esquema-de-alianzas/"},
+        {"n": "MercoPress", "u": "https://es.mercopress.com/2026/12/26/milei-reconoce-la-recesion-y-suaviza-su-discurso-de-cara-a-la-campana-de-2027"}
+      ],
+      "debate": [
+        {"who": "B", "text": "En términos de gobernabilidad, es un año fuerte: pasar de siete vetos a ninguno indica que el Gobierno negoció antes en lugar de chocar después. Lo hizo con gobernadores, con fondos y obras. Esa es la parte menos vistosa de la política, pero la que hace que las leyes salgan."},
+        {"who": "A", "text": "Y sin embargo la calle cuenta otra historia. Según MercoPress, la inflación anda cerca del treinta por ciento anual y la desaprobación supera el sesenta por ciento en algunas encuestas. Un analista citado dice que el cambio de tono de Milei, que ahora usa la palabra recesión, es más necesidad que convicción. Es una interpretación, no un dato."},
+        {"who": "B", "text": "Hay que mirar el calendario: el nueve de enero vence deuda, en febrero hay sesiones extraordinarias y el catorce de febrero vota Neuquén, la primera elección provincial del ciclo. Ahí se verá si la fortaleza en el Congreso se traduce en votos o si el bolsillo pesa más."}
+      ]
+    },
+    {
+      "id": "papa-leon-navidad-ia",
+      "cat": "Inteligencia artificial",
+      "region": "Vaticano",
+      "titulo": "El Papa León catorce usó su bendición de Navidad para pedir un despertar de conciencias frente a la inteligencia artificial y las guerras",
+      "resumen": "En la bendición Urbi et Orbi, ante unas veinticinco mil personas en la plaza de San Pedro, León catorce pidió despertar y recuperar la conciencia de lo que significa ser humanos. Dijo que la velocidad del avance tecnológico, en medio de tantos conflictos, exige un despertar de las conciencias. Mencionó el sufrimiento de los civiles en Sudán, Ucrania y Gaza, dijo que a Gaza no llega ayuda suficiente y denunció graves violaciones del derecho humanitario, sin dar detalles. En la misa de Navidad ya había advertido sobre la tendencia a someter la vida humana a los intereses económicos y a la búsqueda de poder.",
+      "importa": "La Iglesia católica, con más de mil millones de fieles, convirtió la inteligencia artificial en uno de los ejes de este pontificado. Su voz pesa en el debate ético y regulatorio, sobre todo en Europa y América Latina.",
+      "contexto": "Urbi et Orbi significa en latín a la ciudad y al mundo. Cuando el cardenal Robert Prevost eligió llamarse León en mayo de dos mil veinticinco, explicó que lo hacía por León trece, el Papa que en mil ochocientos noventa y uno publicó la encíclica Rerum Novarum sobre los obreros de la revolución industrial. León catorce dijo que la inteligencia artificial es una nueva revolución industrial, y en mayo de este año presentó su primera encíclica, dedicada a ese tema.",
+      "fuentes": [
+        {"n": "Reuters vía Yahoo News", "u": "https://www.yahoo.com/news/articles/pope-leo-sounds-alarm-ai-094333531.html"},
+        {"n": "Globe TV", "u": "https://globetv.app/news/world-news-24-hours-december-26-2026"}
+      ],
+      "debate": [
+        {"who": "A", "text": "Me parece notable la continuidad histórica. León trece habló de las fábricas y del trabajo humano cuando las máquinas de vapor cambiaban el mundo. León catorce habla de algoritmos con la misma pregunta de fondo: qué lugar le queda a la persona cuando la técnica avanza más rápido que nuestra capacidad de pensarla."},
+        {"who": "B", "text": "Desde la economía, su crítica apunta a algo concreto: la carrera por la inteligencia artificial está guiada por inversiones gigantescas y por la competencia entre potencias, como vimos con los chips. Sus defensores dirán que esa carrera trae productividad y avances médicos. El Papa no niega eso, pide que la persona no quede subordinada al rendimiento."},
+        {"who": "A", "text": "Y hay una lectura para el marketing y los creadores de contenido. Si una figura con tanta audiencia insiste en lo humano, el público se vuelve más sensible a lo que suena automático o engañoso. Para las marcas, ser transparentes sobre cuándo usan inteligencia artificial deja de ser un detalle técnico y pasa a ser parte de la confianza."},
+        {"who": "B", "text": "Exacto. Y en un mercado saturado de contenido generado por máquinas, lo escaso pasa a ser la voz propia, la experiencia real y el criterio. Lo escaso, en economía, es lo que gana valor."}
+      ]
+    }
+  ],
+  "breves": [
+    {"titulo": "Italia: último Consejo de Ministros del año, con la ayuda militar a Ucrania", "texto": "El martes veintinueve el gobierno de Meloni aprobaría un decreto para extender a dos mil veintisiete la autorización de ayuda militar a Ucrania, que vence a fin de año. El treinta y uno, Mattarella dará su tradicional mensaje de fin de año.", "fuente": {"n": "Open", "u": "https://www.open.online/2026/12/25/natale-come-lo-passano-politici-italiani/"}},
+    {"titulo": "Yemen: los hutíes atribuyen a Arabia Saudita el ataque al puerto de Ras Isa", "texto": "Según la televisión de los hutíes, citada por Xinhua, fueron ataques aéreos saudíes, con al menos un muerto y diez heridos. Otras versiones hablan de dos muertos, y la autoría no fue confirmada de forma independiente.", "fuente": {"n": "Xinhua", "u": "https://english.news.cn/20261226/0762c2cb8f7245f7827d08ff28ab12ea/c.html"}},
+    {"titulo": "Israel: Eisenkot busca recomponer la relación con los demócratas estadounidenses", "texto": "El primer ministro israelí Gadi Eisenkot habló con Hakeem Jeffries y Chuck Schumer, que en enero tendrán más poder en el Congreso, y reafirmó su compromiso con el plan de paz para Gaza. La tregua sigue siendo frágil, con ataques casi diarios.", "fuente": {"n": "Xinhua", "u": "https://english.news.cn/20261226/0762c2cb8f7245f7827d08ff28ab12ea/c.html"}},
+    {"titulo": "Una demanda acusa a Meta de usar contenidos de medios para respuestas que casi no los enlazan", "texto": "Según documentos judiciales citados en un resumen especializado, la revista Entrepreneur afirma que Meta entrenó su modelo con cientos de miles de sus páginas y que muy pocas respuestas de su asistente enlazaban a fuentes externas. Son acusaciones de una de las partes, todavía no probadas.", "fuente": {"n": "JC's AI Digest", "u": "https://buttondown.com/JacopoCastellano/archive/ai-digest-2026-12-26/"}}
+  ],
+  "cierre": [
+    {"who": "A", "text": "Para esta noche, una recomendación ligada a las Malvinas: Los pichiciegos, de Rodolfo Fogwill. La escribió en pocos días, en plena guerra de mil novecientos ochenta y dos, sin haber pisado las islas, y aun así se volvió uno de los grandes libros sobre aquella guerra. Sirve para entender por qué la cuestión Malvinas sigue siendo, antes que nada, una herida humana."},
+    {"who": "B", "text": "Eso es todo por esta tarde. Mañana temprano, nueva edición. Buenas noches."}
+  ]
+}
