@@ -1,0 +1,159 @@
+{
+  "fecha": "2026-12-27",
+  "hora": "18:45",
+  "turno": "tarde",
+  "hosts": {"A": "Martina", "B": "Tomás"},
+  "titular": "Serbia elige presidente tras la caída de Vucic, Bangladesh blinda su frontera ante el regreso de Hasina y el Caribe estrecha el cerco de combustible sobre Cuba",
+  "intro": [
+    {"who": "A", "text": "Buenas tardes. Es domingo veintisiete de diciembre y esto es La Mesa, edición de la tarde. Soy Martina."},
+    {"who": "B", "text": "Y yo Tomás. Esta tarde: Serbia vota para elegir presidente con muy poca participación, Bangladesh blinda la frontera antes del regreso de Sheikh Hasina, el cerco de combustible sobre Cuba suma otro capítulo y los bancos le ponen límites a los agentes de inteligencia artificial."}
+  ],
+  "notas": [
+    {
+      "id": "serbia-eleccion-presidencial",
+      "cat": "Europa",
+      "region": "Serbia",
+      "titulo": "Serbia elige presidente con muy baja participación, dos meses después de que el movimiento estudiantil derrotara a Vucic",
+      "resumen": "Serbia votó este domingo para elegir presidente, en la primera elección desde que la Lista de Estudiantes ganó en octubre la mayoría del Parlamento, con ciento cuarenta de doscientas cincuenta bancas. Compiten tres candidatos: el químico Radomir Saicic, de sesenta y cinco años, apoyado por los estudiantes y considerado favorito; Ivica Dacic, líder socialista y aliado de Vucic; y el empresario Bogoljub Karic, sancionado por la Unión Europea por sus vínculos con el régimen bielorruso. El Partido Progresista de Vucic boicotea la votación. Según la comisión electoral, a las cuatro de la tarde había votado el veinticinco por ciento del padrón, contra el cincuenta y seis por ciento a la misma hora en octubre. Las urnas cierran a las ocho de la noche, y si nadie supera la mitad de los votos habrá segunda vuelta dentro de quince días.",
+      "importa": "Es el paso que completa el cambio de poder en un país candidato a entrar en la Unión Europea y con fuertes lazos con Rusia. Y se vota a la sombra de las explosiones en una fábrica de explosivos que mataron a veinte personas, que la inteligencia occidental sospecha que fueron un sabotaje ruso, algo que Moscú niega.",
+      "contexto": "No es la primera vez que los estudiantes cambian la historia de Serbia. En mil novecientos noventa y ocho, en la Universidad de Belgrado, nació Otpor, que en serbio significa resistencia, un movimiento juvenil que fue clave para la caída de Slobodan Milosevic el cinco de octubre de dos mil. Esta nueva ola empezó en noviembre de dos mil veinticuatro, cuando se derrumbó el techo de la estación de tren de Novi Sad y murieron dieciséis personas. La tragedia se convirtió en un símbolo de la corrupción en la obra pública.",
+      "fuentes": [
+        {"n": "PBS NewsHour (Associated Press)", "u": "https://pbs.org/newshour/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure"},
+        {"n": "Euronews", "u": "https://www.euronews.com/2026/12/26/serbia-holds-presidential-elections-after-factory-blast-and-political-shift"},
+        {"n": "Anadolu", "u": "https://www.aa.com.tr/en/europe/low-voter-turnout-marks-serbia-s-snap-presidential-election/4172543"},
+        {"n": "N1", "u": "https://n1info.rs/english/news/serbia-presidential-election-turnout-4pm-crta"}
+      ],
+      "debate": [
+        {"who": "A", "text": "La baja participación tiene varias lecturas. Puede ser el boicot del partido de Vucic, las fiestas de fin de año o la sensación de que la batalla grande ya se ganó en octubre. Un dato alentador: los observadores independientes no registraron presiones sobre los votantes hasta la tarde, cuando en octubre las vieron en casi un tercio de las mesas."},
+        {"who": "B", "text": "Hay un concepto útil acá: la legitimidad de origen. Un presidente elegido con poca participación gana igual, pero llega más débil para negociar. De todos modos, en Serbia el poder real está en el primer ministro. Los estudiantes ya propusieron a Dejan Soskic, ex presidente del Banco Central, y el gobierno se formaría a mediados de enero."},
+        {"who": "A", "text": "Sobre las explosiones, separemos hechos y sospechas. Hecho: veinte muertos y más de mil setecientos heridos el doce de diciembre. Sospecha: fuentes occidentales citadas por la agencia Associated Press hablan de sabotaje ruso. Lo curioso es que el propio Saicic pidió no culpar a Rusia antes de tiempo. La investigación sigue abierta, con ayuda de la agencia judicial europea."},
+        {"who": "B", "text": "Y para la economía, Serbia es una pieza delicada: depende del gas ruso y a la vez vende sobre todo a la Unión Europea. El nuevo gobierno tendrá que elegir con cuidado. Mañana, con los resultados, sabremos si hay segunda vuelta."}
+      ]
+    },
+    {
+      "id": "bangladesh-hasina-vispera",
+      "cat": "Asia",
+      "region": "Bangladesh e India",
+      "titulo": "Actualización: Bangladesh militariza la frontera en la víspera del regreso de Sheikh Hasina, y la fiscalía promete arrestarla en el acto",
+      "resumen": "El fiscal jefe del tribunal de crímenes internacionales de Bangladesh, Aminul Islam, inspeccionó este domingo el paso fronterizo de Benapole y dijo que Hasina será arrestada apenas cruce y trasladada a Daca. Su partido, la Liga Awami, sostiene que llegará mañana lunes por ese paso desde la India. El ministro del Interior, Salahuddin Ahmed, advirtió que cualquier disturbio será reprimido con mano dura. Hay vehículos blindados del ejército en la ruta hacia la frontera, se suspendieron hasta el treinta y uno de diciembre los trenes que cruzan el puente sobre el río Padma y se frenó el comercio fronterizo. Según la agencia de noticias Press Trust of India, al menos once personas murieron en enfrentamientos entre el diecinueve y el veintiséis de diciembre.",
+      "importa": "Mañana puede ser un día de violencia en un país de más de ciento setenta millones de habitantes. Además, Hasina tiene el pasaporte revocado, así que no está claro cómo viajaría, y la India, que le dio refugio, queda en el centro de la escena.",
+      "contexto": "La frontera que Hasina quiere cruzar tiene una historia dolorosa. En mil novecientos cuarenta y siete, cuando terminó el dominio británico, el abogado Cyril Radcliffe trazó en pocas semanas la línea que partió Bengala entre la India y Pakistán Oriental, que luego sería Bangladesh. La Partición provocó uno de los mayores desplazamientos de población de la historia. Benapole y Petrapole, a cada lado de esa línea, forman hoy uno de los pasos terrestres más transitados entre los dos países.",
+      "fuentes": [
+        {"n": "The Korea Times (AFP)", "u": "https://www.koreatimes.co.kr/world/20261227/ousted-pm-hasina-to-be-arrested-immediately-if-she-returns-bangladesh"},
+        {"n": "Siasat (Press Trust of India)", "u": "https://www.siasat.com/bangladesh-steps-up-security-ahead-of-sheikh-hasinas-return-3609226/"}
+      ],
+      "debate": [
+        {"who": "A", "text": "Hay un antecedente que estremece, y es de esta fecha. La paquistaní Benazir Bhutto volvió del exilio en octubre de dos mil siete, y un atentado contra su caravana en Karachi dejó más de cien muertos. El veintisiete de diciembre de ese año, hace exactamente diecinueve años, la asesinaron en Rawalpindi. En el sur de Asia, estos regresos son momentos de altísimo riesgo."},
+        {"who": "B", "text": "Desde lo jurídico, el punto es la extradición. Bangladesh la pidió varias veces y la India dice que está en revisión legal, sin comprometerse. Muchos tratados de extradición incluyen una excepción por delitos políticos, y cada gobierno interpreta qué es político. Esa zona gris le da margen a Nueva Delhi para no decidir."},
+        {"who": "A", "text": "Marquemos lo no verificado. Que Hasina ya esté en Calcuta, o un audio atribuido a ella que circula en redes, no se pudo confirmar. Tampoco sabemos cómo cruzaría sin pasaporte válido. Puede ser un regreso real, un gesto para movilizar a su base, o las dos cosas a la vez."},
+        {"who": "B", "text": "Y hay un costo económico inmediato. Benapole es la gran puerta del comercio con la India, y frenarlo, aunque sea unos días, golpea a importadores y exportadores. Sumado a los trenes suspendidos, el país paga caro cada jornada de tensión política."}
+      ]
+    },
+    {
+      "id": "cuba-cerco-combustible",
+      "cat": "América",
+      "region": "Cuba y el Caribe",
+      "titulo": "República Dominicana incauta doscientos sesenta y cinco mil litros de diésel que iban a Cuba, y el cerco energético sobre la isla se estrecha",
+      "resumen": "Las autoridades dominicanas incautaron el sábado unos setenta mil galones de diésel, cerca de doscientos sesenta y cinco mil litros, que viajaban hacia Cuba en el buque Grace, con bandera de las islas Comoras. El combustible iba en diez contenedores mal etiquetados, que no coincidían con la carga declarada, en el puerto de Haina. En la inspección ayudaron agencias de aduanas y de investigación de Estados Unidos, y el barco es investigado por las leyes contra el contrabando. Desde enero, Washington amenaza con aranceles a los países que vendan combustible a Cuba, lo que agravó la escasez en la isla. El jueves, Trump dijo que el secretario de Estado, Marco Rubio, está hablando con La Habana, y describió a Cuba como un país muy debilitado.",
+      "importa": "Muestra que la presión sobre Cuba ya no es solo militar: se ejerce también a través de sus vecinos. En las últimas semanas Colombia rompió relaciones con La Habana y Trinidad y Tobago retiró a sus diplomáticos, y ahora un tercer país de la región actúa contra un envío de combustible.",
+      "contexto": "Lo que usa Washington se llama sanciones secundarias: no castiga solo a Cuba, sino a terceros que comercien con ella. Su gran antecedente es la ley Helms-Burton, de mil novecientos noventa y seis, que permitió sancionar a empresas extranjeras con negocios en la isla. La Unión Europea respondió ese mismo año con un estatuto de bloqueo que prohíbe a sus empresas acatar esas sanciones. El debate de fondo es si un país puede imponer sus leyes fuera de su territorio, lo que los juristas llaman extraterritorialidad.",
+      "fuentes": [
+        {"n": "Macau Daily Times (Associated Press)", "u": "https://macaudailytimes.com.mo/ap-dc44950b2b0bf90b9931e6a265db58d4.html"},
+        {"n": "The Star (Reuters)", "u": "https://www.thestar.com.my/news/world/2026/12/25/trump-says-rubio-speaking-to-cuba-describes-country-as-in-039a-very-weakened-state039"},
+        {"n": "Al Jazeera", "u": "https://aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave"}
+      ],
+      "debate": [
+        {"who": "B", "text": "Expliquemos lo de la bandera. Las Comoras, un archipiélago del océano Índico, funcionan como lo que se llama una bandera de conveniencia: países que registran barcos con pocos controles y bajos costos. Es habitual en el comercio que esquiva sanciones, porque complica saber quién es el verdadero dueño. La bandera sola no prueba nada, pero es una señal que los investigadores miran."},
+        {"who": "A", "text": "Y seamos precisos: el buque está bajo investigación, no hay condena. Lo que sí es un hecho es el efecto en la vida cotidiana cubana. Sin combustible no hay electricidad, ni transporte, ni bombeo de agua. Las sanciones se diseñan contra gobiernos, pero las sienten primero las familias."},
+        {"who": "B", "text": "Sobre las conversaciones con Rubio, Trump no dio detalles, y las fuentes que consultamos no recogen una confirmación cubana. Puede ser una negociación real o parte de la presión. Es la vieja estrategia de la zanahoria y el garrote: se asfixia la economía y a la vez se deja abierta una puerta para negociar."},
+        {"who": "A", "text": "Para entender la isla por dentro, recomiendo al escritor cubano Leonardo Padura, en especial El hombre que amaba a los perros, sobre el asesino de Trotski. Muestra cómo la gran historia del siglo veinte se filtra en la vida de la gente común en La Habana."}
+      ]
+    },
+    {
+      "id": "osce-presidencias",
+      "cat": "Europa",
+      "region": "Europa y el Cáucaso",
+      "titulo": "La Organización para la Seguridad y la Cooperación en Europa destraba su crisis: Noruega, Azerbaiyán, Austria y Armenia la presidirán hasta dos mil treinta",
+      "resumen": "El consejo permanente del organismo acordó por unanimidad, el sábado en Viena, recomendar a Noruega, Azerbaiyán, Austria y Armenia como presidentes para los años dos mil veintisiete a dos mil treinta, según diplomáticos citados por la agencia Associated Press. La decisión todavía no es definitiva: queda sujeta a un procedimiento de silencio, y cualquiera de los cincuenta y siete cancilleres puede vetarla por escrito hasta la tarde del treinta y uno de diciembre. Georgia, que había bloqueado el acuerdo por quedar afuera, retiró su objeción. Antes, Turquía había vetado la candidatura de Chipre. Suiza, que ejerce la presidencia actual, termina su mandato el treinta y uno a medianoche.",
+      "importa": "Sin presidencia, el organismo quedaba paralizado: no podría renovar sus misiones ni desplegar observadores si se firma un alto el fuego en Ucrania, una tarea que ya cumplió allí entre dos mil catorce y dos mil veintidós.",
+      "contexto": "El organismo nació de la Conferencia de Helsinki: el primero de agosto de mil novecientos setenta y cinco, treinta y cinco países, entre ellos Estados Unidos y la Unión Soviética, firmaron el Acta Final. Fue un gran puente diplomático de la Guerra Fría. Su capítulo de derechos humanos parecía letra muerta, pero en mil novecientos setenta y seis disidentes soviéticos fundaron en Moscú el Grupo Helsinki para exigir su cumplimiento. En mil novecientos noventa y cinco la conferencia se convirtió en organización permanente.",
+      "fuentes": [
+        {"n": "Macau Daily Times (Associated Press)", "u": "https://macaudailytimes.com.mo/ap-75d385b707df81de4d461bf59956687d.html"},
+        {"n": "Brussels Signal", "u": "https://brusselssignal.eu/2026/12/georgia-blocks-us-swiss-deal-on-osce-leadership/"},
+        {"n": "Report.az", "u": "https://report.az/en/foreign-politics/osce-could-enter-2027-without-a-chair-for-first-time-bayramov-says"}
+      ],
+      "debate": [
+        {"who": "A", "text": "Lo más simbólico es que en la misma lista estén Armenia y Azerbaiyán, que se enfrentaron durante décadas por Nagorno Karabaj. En agosto de dos mil veinticinco firmaron en la Casa Blanca una declaración de paz. Verlos turnarse al frente de un organismo de seguridad europea habría sido impensable hace pocos años."},
+        {"who": "B", "text": "El problema estructural es la regla de la unanimidad. Cincuenta y siete países, incluida Rusia, tienen derecho a veto. Los economistas lo llaman el problema de la acción colectiva: cuantos más actores pueden bloquear, más difícil es decidir. Por eso un solo país, Georgia o Turquía, pudo frenar todo durante semanas."},
+        {"who": "A", "text": "Y ojo con dar el tema por cerrado. Hasta el jueves treinta y uno cualquier canciller puede vetar el paquete. Rusia no aparece como objetora en esta información, pero en el pasado usó su veto para trabar presupuestos y misiones del organismo."},
+        {"who": "B", "text": "Para Europa, que el organismo sobreviva importa más de lo que parece. Es uno de los pocos foros donde Rusia y Occidente todavía se sientan a la misma mesa. Si llega un alto el fuego en Ucrania, alguien tendrá que verificarlo en el terreno, y esa experiencia ya existe."}
+      ]
+    },
+    {
+      "id": "bancos-agentes-inteligencia-artificial",
+      "cat": "Inteligencia artificial",
+      "region": "Europa y Estados Unidos",
+      "titulo": "Los bancos le ponen límites a los agentes de inteligencia artificial: BBVA prohibirá darles las contraseñas y HSBC no los deja operar",
+      "resumen": "El banco español BBVA cambiará el contrato con sus clientes para prohibirles compartir las claves bancarias con agentes de inteligencia artificial, es decir, programas que actúan en nombre del usuario. La regla rige desde el veinticuatro de febrero de dos mil veintisiete: quien lo haga igual quedará obligado por las operaciones del agente, y el banco no responderá por sus errores. El británico HSBC informó el dieciséis de diciembre que no permite que agentes externos entren a las cuentas de sus clientes. En Estados Unidos, Wells Fargo y JPMorgan Chase agregaron cláusulas que hacen responsable al cliente por lo que haga un agente que él autorizó. Lo informaron en los últimos días el sitio The Next Web y la revista especializada The Paypers.",
+      "importa": "Los agentes que compran, pagan o reservan por nosotros son la gran apuesta de las empresas de inteligencia artificial para dos mil veintisiete. Si los bancos no les abren la puerta, ese negocio choca con un límite claro, y mientras tanto el riesgo queda del lado del usuario.",
+      "contexto": "En economía esto se conoce como el problema del principal y el agente, que Michael Jensen y William Meckling formalizaron en mil novecientos setenta y seis: cuando alguien actúa en tu nombre, puede equivocarse o tener otros incentivos, y hay que decidir quién paga los errores. Europa ya tuvo un debate parecido. Desde dos mil dieciocho, una directiva europea de pagos obliga a los bancos a dar acceso a aplicaciones de terceros autorizadas, pero por canales seguros y sin que el cliente tenga que entregarles su contraseña.",
+      "fuentes": [
+        {"n": "The Next Web", "u": "https://thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause"},
+        {"n": "The Paypers", "u": "https://thepaypers.com/fintech/news/bbva-wells-fargo-and-hsbc-set-terms-for-third-party-ai-agent-access"},
+        {"n": "Anthropic (registro de cambios de Claude)", "u": "https://claude.com/changelog/saved-logins-for-browser-tasks"}
+      ],
+      "debate": [
+        {"who": "B", "text": "El negocio de fondo es enorme. Si un agente puede pagar por vos, las empresas de inteligencia artificial se meten entre el banco y su cliente, y eso amenaza la relación más valiosa que tiene un banco. Hay dos lecturas posibles: prudencia legítima ante un riesgo nuevo, o defensa de su territorio comercial. Probablemente sean las dos."},
+        {"who": "A", "text": "Lo interesante es que las propias tecnológicas también se cubren. Anthropic lanzó este mes, en versión de prueba, una función para que su asistente inicie sesión en sitios web por el usuario, y aclara que muchos bancos quedan afuera. La confianza no se decreta: se construye paso a paso, como pasó con la banca por internet hace un cuarto de siglo."},
+        {"who": "B", "text": "Para el marketing y los creadores de contenido hay una consecuencia práctica. Se viene el llamado comercio agéntico: un agente compara y compra en lugar de la persona. La marca ya no convence solo a un humano, también a una máquina que lee precios, condiciones y reseñas. Y si el pago falla por estas reglas, la venta se cae al final."},
+        {"who": "A", "text": "Un último detalle práctico: en el caso de BBVA, el cliente que no acepte el cambio tiene dos meses para cancelar el contrato, y el silencio cuenta como aceptación. Es un buen motivo para leer esas notificaciones del banco que casi todos archivamos sin abrir."}
+      ]
+    },
+    {
+      "id": "argentina-economia-dos-velocidades",
+      "cat": "Argentina",
+      "region": "Argentina",
+      "titulo": "Argentina cierra la semana con el riesgo país debajo de ochocientos puntos, pero con una economía de dos velocidades",
+      "resumen": "En la semana corta de Navidad, el índice Merval de la bolsa porteña subió dos coma cuatro por ciento y los bonos en dólares ganaron alrededor de uno por ciento. El riesgo país que calcula el banco JP Morgan bajó a setecientos noventa y un puntos, por primera vez debajo de ochocientos desde fines de octubre. La inflación de noviembre fue de uno coma cinco por ciento, la más baja del año, y de treinta y uno coma nueve por ciento en doce meses. Pero la actividad de octubre quedó estancada y cayó uno coma ocho por ciento frente a un año antes: el comercio bajó cinco coma seis por ciento y la industria dos coma seis, mientras la extracción de petróleo creció trece coma ocho. Mañana lunes vuelven a operar los mercados.",
+      "importa": "El mensaje es mixto: los inversores ven menos riesgo, pero la economía real no despega en todos los sectores. Y en dos mil veintisiete vencen cerca de veinticuatro mil millones de dólares de deuda externa, empezando por el pago del nueve de enero.",
+      "contexto": "Cuando un sector exportador crece mucho y el resto se estanca, los economistas hablan a veces de enfermedad holandesa. El término lo acuñó la revista The Economist en mil novecientos setenta y siete para describir a los Países Bajos después de descubrir gas en Groningen: entraron tantas divisas que la moneda se fortaleció y la industria perdió competitividad. Es un riesgo, no un destino, y no todos los economistas creen que hoy se aplique a la Argentina.",
+      "fuentes": [
+        {"n": "Infobae", "u": "https://www.infobae.com/economia/2026/12/26/semana-financiera-los-activos-argentinos-consolidaron-una-recuperacion-de-fin-de-ano/"},
+        {"n": "El Día", "u": "https://www.eldia.com/economia-dominical/una-economia-con-tibias-senales-de-estabilidad-pero-todavia-bajo-presion-economia-dominical_1798347012"},
+        {"n": "La Nación", "u": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-hoy-a-cuanto-cotiza-este-domingo-27-de-diciembre-nid27122026/"}
+      ],
+      "debate": [
+        {"who": "B", "text": "Un dato ayuda a entender la tensión. Según Infobae, el dólar mayorista subió cerca de doce por ciento en el año, y la inflación rondó el treinta. Eso se llama apreciación real: los precios en pesos suben más que el dólar y el país se encarece medido en dólares. Ayuda a bajar la inflación, pero complica a la industria y al turismo."},
+        {"who": "A", "text": "Conviene separar las fuentes. Los números de mercado son de esta semana; los de actividad son del instituto oficial de estadística, con dos meses de retraso. Y el contraste es el que vienen marcando los críticos: una macroeconomía más ordenada, con comercios e industrias que todavía no lo sienten."},
+        {"who": "B", "text": "El petróleo, sobre todo el de Vaca Muerta, es la buena noticia: trae dólares genuinos. La pregunta para dos mil veintisiete es si esos dólares se derraman al resto o quedan concentrados. El riesgo país debajo de ochocientos ayuda, pero todavía está lejos del nivel que permitiría endeudarse barato en los mercados."}
+      ]
+    },
+    {
+      "id": "ciclon-bomba-costa-este",
+      "cat": "Ciencia y clima",
+      "region": "Estados Unidos",
+      "titulo": "Un posible ciclón bomba se forma frente a la costa este de Estados Unidos y amenaza con nieve y viento antes de Año Nuevo",
+      "resumen": "Los meteorólogos siguen una tormenta que puede formarse entre este domingo y el martes frente a la costa este de Estados Unidos, entre las Carolinas y el sur de Nueva Inglaterra. Si se intensifica como prevén varios modelos, alcanzaría la categoría de ciclón bomba. En el corredor de la ruta noventa y cinco, que une Washington, Nueva York y Boston, lo más probable es lluvia y viento, con nevadas fuertes en el interior de Nueva Inglaterra y el norte del estado de Nueva York el lunes y el martes. También hay riesgo de inundaciones costeras si el viento coincide con la marea alta. La trayectoria todavía es incierta, y un pequeño desvío cambia lluvia por nieve.",
+      "importa": "Llega en plena semana de viajes de fin de año, pocos días después de otra tormenta navideña que dejó el suelo empapado. Afecta a la región más poblada del país y a aeropuertos que son nodos clave de los vuelos hacia Europa.",
+      "contexto": "La expresión ciclón bomba no habla de cuánto daño hace una tormenta, sino de qué tan rápido se intensifica. La definieron los meteorólogos Frederick Sanders y John Gyakum, del Instituto Tecnológico de Massachusetts, en un artículo de mil novecientos ochenta: una caída de la presión central de unos veinticuatro milibares en veinticuatro horas. El combustible suele ser el contraste entre el aire frío del continente y las aguas cálidas de la corriente del Golfo.",
+      "fuentes": [
+        {"n": "Meteored", "u": "https://www.theweather.com/news/forecasts/potential-bomb-cyclone-could-hit-the-east-coast-ahead-of-new-year-s-eve.html"},
+        {"n": "Gizmodo", "u": "https://gizmodo.com/a-massive-bomb-cyclone-may-slam-the-east-coast-early-next-week-2000856198"}
+      ],
+      "debate": [
+        {"who": "A", "text": "Las tormentas del Atlántico norte tienen su propia literatura. Recomiendo La tormenta perfecta, de Sebastian Junger, de mil novecientos noventa y siete, sobre el pesquero Andrea Gail, que desapareció en una tormenta de octubre de mil novecientos noventa y uno frente a Nueva Inglaterra. Es periodismo narrativo de primer nivel y explica muy bien cómo se combinan los sistemas."},
+        {"who": "B", "text": "Desde la economía, un buen pronóstico vale porque permite anticiparse. Las aerolíneas cancelan vuelos antes para no dejar aviones atrapados, y eso cuesta menos que improvisar. Pero cuando la trayectoria es incierta, como ahora, decidir temprano también tiene un costo: si la tormenta se desvía, cancelaste para nada."},
+        {"who": "A", "text": "Y separemos ciencia de titulares. Hay estudios que vinculan océanos más cálidos con tormentas más húmedas, pero atribuir una tormenta puntual al cambio climático requiere análisis específicos que para esta todavía no existen. Por ahora es un pronóstico, no un hecho: conviene seguir a los servicios meteorológicos oficiales."}
+      ]
+    }
+  ],
+  "breves": [
+    {"titulo": "China acelera sus reglas sobre datos para entrenar inteligencia artificial", "texto": "La Administración Nacional de Datos de China dijo que acelerará una política sobre el uso de datos obtenidos legalmente para entrenar modelos de inteligencia artificial. El borrador recibió más de quinientos comentarios públicos, y se espera una norma en el primer trimestre de dos mil veintisiete.", "fuente": {"n": "AI Weekly", "u": "https://aiweekly.co/alerts/chinas-nda-to-speed-up-rules-for-ai-training-on-lawful-data"}},
+    {"titulo": "Ucrania probará sentencias de tránsito redactadas con inteligencia artificial", "texto": "El Ministerio de Transformación Digital anunció un plan piloto para que la inteligencia artificial redacte borradores de fallos en casos de tránsito sencillos, que los jueces podrán firmar, corregir o rechazar. Todavía no tiene fecha de inicio y choca con una opinión del Consejo de Jueces que rechaza que una máquina proponga el resultado.", "fuente": {"n": "Rio Rundown", "u": "https://riorundown.substack.com/p/ai-news-dec-26-2026-ai-products-security"}},
+    {"titulo": "Google descubre una puerta trasera escondida durante un año en Linux", "texto": "Investigadores de Google hallaron código malicioso en anacron, un componente de la distribución Debian que llegó también a Ubuntu y a Kali. Permitía que un usuario con acceso limitado tomara el control total del equipo, y ya hay versiones corregidas.", "fuente": {"n": "AI Weekly", "u": "https://aiweekly.co/alerts/google-finds-year-old-anacron-backdoor-in-debian-ubuntu-kali"}}
+  ],
+  "cierre": [
+    {"who": "A", "text": "Para esta noche, una recomendación que conecta con Serbia: Un puente sobre el Drina, de Ivo Andrić, publicada en mil novecientos cuarenta y cinco. Andrić ganó el Nobel de Literatura en mil novecientos sesenta y uno. La novela recorre casi cuatro siglos de historia balcánica a través de un puente otomano en Visegrad, y muestra cómo los pueblos de la región convivieron, chocaron y se reinventaron. Ideal para entender por qué en los Balcanes el pasado nunca termina de cerrarse."},
+    {"who": "B", "text": "Eso es todo por esta tarde. Mañana temprano, nueva edición. Buenas noches."}
+  ]
+}
