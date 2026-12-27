@@ -1,0 +1,444 @@
+{
+  "fecha": "2026-12-27",
+  "hora": "07:15",
+  "turno": "mañana",
+  "hosts": {
+    "A": "Martina",
+    "B": "Tomás"
+  },
+  "titular": "Estados Unidos acumula aviones y barcos cerca de Cuba, Irak pone a todas sus fuerzas en alerta máxima por una milicia proiraní e Israel dice que alcanzó al jefe militar de Hezbolá",
+  "intro": [
+    {
+      "who": "A",
+      "text": "Buen día. Es domingo veintisiete de diciembre y esto es La Mesa. Soy Martina."
+    },
+    {
+      "who": "B",
+      "text": "Y yo Tomás. Hoy: Estados Unidos refuerza su presencia militar alrededor de Cuba, Irak en alerta máxima, el golpe israelí al jefe militar de Hezbolá, y una investigación que muestra cómo hackers de Corea del Norte usaron chatbots estadounidenses para robar más de cuatrocientos millones de dólares."
+    }
+  ],
+  "notas": [
+    {
+      "id": "cuba-despliegue-eeuu",
+      "cat": "América",
+      "region": "Cuba y Estados Unidos",
+      "titulo": "Estados Unidos concentra aviones cisterna y un buque cerca de Cuba, mientras Trump todavía no decide si usará la fuerza",
+      "resumen": "Entre el jueves y el sábado aterrizaron en Florida al menos dieciséis aviones cisterna de la Fuerza Aérea, ocho en Tampa y ocho cerca de Jacksonville. Un buque de apoyo de la Marina fue visto frente a la costa oriental de Cuba, y el Comando Sur hace ejercicios en el Caribe, incluso cerca de Guantánamo. Según la cadena de televisión estadounidense CNN, funcionarios anónimos dicen que los planes contra Cuba se intensificaron, pero que Trump no tomó una decisión. El embajador ante Naciones Unidas, Mike Waltz, dijo que el gobierno cubano está más aislado que nunca. En La Habana, los Comités de Defensa de la Revolución advirtieron que cualquier agresión terminaría en un baño de sangre, e Irán expresó su solidaridad con Cuba.",
+      "importa": "Un ataque contra Cuba sería la mayor crisis en el Caribe en décadas y llegaría después de la operación estadounidense en Venezuela. Además, legisladores en Washington recuerdan que una acción militar necesitaría la autorización del Congreso.",
+      "contexto": "La base de Guantánamo funciona bajo un arrendamiento firmado en mil novecientos tres, cuando Cuba acababa de nacer como república, bajo fuerte tutela estadounidense. En mil novecientos sesenta y uno fracasó la invasión de Bahía de Cochinos, organizada por la inteligencia de Estados Unidos con exiliados cubanos. Un año después, la crisis de los misiles puso al mundo al borde de una guerra nuclear. Desde entonces, la isla es un símbolo de la Guerra Fría que nunca terminó del todo.",
+      "fuentes": [
+        {
+          "n": "Business Standard (con información de CNN)",
+          "u": "https://www.business-standard.com/world-news/us-bolsters-military-presence-near-cuba-as-trump-weighs-possible-action-126122700057_1.html"
+        },
+        {
+          "n": "Anadolu",
+          "u": "https://www.aa.com.tr/en/world/morning-briefing-dec-27-2026/4172144"
+        },
+        {
+          "n": "Fox News",
+          "u": "https://www.foxnews.com/politics/cuba-regime-shaky-losing-footing-un-ambassador-mike-waltz-says"
+        },
+        {
+          "n": "WLRN",
+          "u": "https://www.wlrn.org/americas/2026-12-22/us-military-is-carrying-out-exercises-in-the-caribbean-sea-near-cuba"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Separemos lo confirmado de lo que se dice. Confirmado: los aviones cisterna, el buque y los ejercicios. Lo demás, que los planes se aceleraron o que un blanco posible serían los drones cubanos, viene de fuentes anónimas. El Pentágono no explicó los movimientos. Y conviene recordar que mostrar fuerza también es una forma de presión, sin que eso implique un ataque."
+        },
+        {
+          "who": "B",
+          "text": "Exacto. Los aviones cisterna son una pista técnica: sirven para reabastecer en vuelo a cazas y bombarderos, o sea, para operaciones largas. Pero también se usan en maniobras. En economía de la guerra se habla de señalización costosa: mover recursos caros vuelve creíble una amenaza. La pregunta es si busca forzar una negociación o preparar una operación."
+        },
+        {
+          "who": "A",
+          "text": "Y hay un dato político. Según la prensa estadounidense, Washington negoció durante meses que algunos dirigentes cubanos se fueran al exilio, y no lo logró. Desde La Habana, el discurso es de resistencia total. Ese choque de relatos es lo que hay que mirar esta semana, más que las declaraciones encendidas de ambos lados."
+        },
+        {
+          "who": "B",
+          "text": "Un último punto: la isla arrastra hace años una crisis económica profunda, con apagones y escasez. Eso debilita al gobierno, pero también puede volver más impredecible cualquier escalada. Una operación en Cuba, dicen los analistas, sería mucho más difícil que la de Venezuela."
+        }
+      ]
+    },
+    {
+      "id": "irak-alerta-maxima",
+      "cat": "Medio Oriente",
+      "region": "Irak",
+      "titulo": "Irak pone a todas sus fuerzas en alerta máxima después de que una milicia proiraní amenazara a la embajada de Estados Unidos",
+      "resumen": "El sábado, la oficina del comandante en jefe iraquí ordenó a todas las fuerzas militares y de seguridad del país pasar a la alerta máxima. La orden llegó después de que el gobierno arrestara a varios comandantes de Kataib Hezbolá, una milicia apoyada por Irán. La milicia respondió pidiendo a los vecinos que se alejaran de la embajada estadounidense en Bagdad, y amenazó al banco y a las empresas vinculadas al primer ministro, Ali al Zaidi. Zaidi ordenó disolver las tres brigadas del grupo y sacarlo de su bastión de Jurf al Sakhar. Un medio estadounidense dijo que Estados Unidos atacó a elementos iraníes, pero Reuters no pudo confirmarlo.",
+      "importa": "Es la prueba más dura en años de si el Estado iraquí puede imponerse a las milicias. Y ocurre en plena tensión entre Estados Unidos e Irán, con riesgo de que Irak vuelva a ser el campo de batalla de otros.",
+      "contexto": "Muchas de estas milicias se integraron a las Fuerzas de Movilización Popular, creadas en dos mil catorce tras un llamado del ayatolá Alí al Sistani para frenar al Estado Islámico. Ganaron prestigio en esa guerra, pero después conservaron armas y lealtades propias, muchas veces hacia Teherán. El sociólogo alemán Max Weber definió al Estado moderno como quien tiene el monopolio de la violencia legítima. Irak vive justamente sin ese monopolio.",
+      "fuentes": [
+        {
+          "n": "The National",
+          "u": "https://www.thenationalnews.com/news/mena/2026/12/26/iran-backed-kataib-hezbollah-threatens-to-attack-us-embassy-in-baghdad-as-commanders-arrested"
+        },
+        {
+          "n": "Al-Monitor (Reuters)",
+          "u": "https://www.al-monitor.com/originals/2026/12/iraq-puts-nationwide-security-forces-highest-alert-after-militia-threat"
+        },
+        {
+          "n": "Anadolu",
+          "u": "https://www.aa.com.tr/en/middle-east/iraq-puts-military-security-forces-on-highest-alert-after-kataib-hezbollah-threats/4171874"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "Esto es una lección de soberanía en vivo. Soberanía no es solo tener bandera y fronteras: es que nadie más que el Estado decida quién usa armas adentro. Cuando una milicia amenaza al banco del primer ministro, está diciendo que tiene poder económico y militar propio. Zaidi decidió enfrentarla, con apoyo de Washington."
+        },
+        {
+          "who": "A",
+          "text": "Y hay que marcar lo no verificado. La milicia dice que atacó con drones una base estadounidense en Kuwait. También circula que Estados Unidos golpeó a fuerzas iraníes. Ninguna de las dos cosas está confirmada de forma independiente. Lo confirmado es la alerta, los arrestos y la retirada de Jurf al Sakhar, que según medios oficiales fue pacífica."
+        },
+        {
+          "who": "B",
+          "text": "Un dato interesante: el canciller iraní llamó a su colega iraquí para pedir calma. Teherán no parece querer perder Irak, que es su vecino más importante y uno de sus principales socios comerciales. Eso puede moderar a la milicia, o no."
+        },
+        {
+          "who": "A",
+          "text": "Para profundizar, recomiendo Night Draws Near, del periodista Anthony Shadid, en inglés, sobre los iraquíes comunes durante la invasión de dos mil tres. Explica por qué la autoridad del Estado allí es tan frágil."
+        }
+      ]
+    },
+    {
+      "id": "hezbola-abu-issa",
+      "cat": "Medio Oriente",
+      "region": "Líbano e Israel",
+      "titulo": "Israel dice que alcanzó al jefe militar de Hezbolá cerca de Beirut; la organización no confirmó su muerte",
+      "resumen": "El ejército israelí dijo que bombardeó en la zona de Monte Líbano, al sur de Beirut, a Bilal Abu Issa, jefe de estado mayor militar de Hezbolá. Primero lo dio como probablemente muerto y esperaba una confirmación final; luego afirmó que lo había matado. Abu Issa había asumido hace alrededor de un año, tras la muerte de su antecesor en otro ataque israelí. Hezbolá no confirmó la muerte. Al mismo tiempo, el aeropuerto de Beirut suspende vuelos durante seis horas este domingo por protestas que bloquean los accesos.",
+      "importa": "Sería el tercer jefe militar de Hezbolá alcanzado por Israel, lo que muestra una gran capacidad de inteligencia. Pero también aumenta el riesgo de una nueva escalada en un Líbano que sigue políticamente frágil.",
+      "contexto": "Hezbolá nació a comienzos de los años ochenta, durante la invasión israelí al Líbano de mil novecientos ochenta y dos, con apoyo de la Guardia Revolucionaria iraní. El Líbano se organiza desde el Pacto Nacional de mil novecientos cuarenta y tres con un reparto del poder entre comunidades religiosas: un presidente cristiano maronita, un primer ministro musulmán sunita y un presidente del parlamento chiita. Hezbolá es a la vez partido político, red social y milicia armada.",
+      "fuentes": [
+        {
+          "n": "The Times of Israel",
+          "u": "https://www.timesofisrael.com/liveblog_entry/idf-says-hezbollah-military-chief-was-target-of-beirut-area-strike-was-likely-killed/"
+        },
+        {
+          "n": "Anadolu",
+          "u": "https://www.aa.com.tr/en/world/morning-briefing-dec-27-2026/4172144"
+        },
+        {
+          "n": "Anadolu",
+          "u": "https://www.aa.com.tr/en/middle-east/lebanon-suspends-flights-at-beirut-airport-for-6-hours-over-protests/4172099"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Lo honesto es decir que tenemos una sola versión: la del ejército israelí. Hezbolá suele tardar en confirmar estas muertes, o no las confirma. Así que hablemos de un ataque confirmado y de una muerte anunciada por Israel."
+        },
+        {
+          "who": "B",
+          "text": "Desde lo estratégico, Israel aplica lo que los militares llaman decapitación: eliminar a la cúpula para desorganizar al enemigo. La historia muestra resultados mixtos. A veces debilita, otras veces aparecen líderes más radicales. Hezbolá sobrevivió en mil novecientos noventa y dos al asesinato de su secretario general Abbas Musawi, y su sucesor lo hizo más fuerte."
+        },
+        {
+          "who": "A",
+          "text": "Y no hay que perder de vista la política interna libanesa. Las protestas en la ruta del aeropuerto muestran a un país tenso, con un Estado que intenta recuperar autoridad. Es el mismo dilema que vemos hoy en Irak: milicias más fuertes que las instituciones."
+        }
+      ]
+    },
+    {
+      "id": "corea-del-norte-chatbots-cripto",
+      "cat": "Inteligencia artificial",
+      "region": "Corea del Norte y Estados Unidos",
+      "titulo": "Hackers de Corea del Norte usaron ChatGPT, Gemini, Claude y Grok para robar más de cuatrocientos millones de dólares en criptomonedas",
+      "resumen": "Una investigación del diario The Wall Street Journal revela que operadores norcoreanos usaron herramientas de inteligencia artificial estadounidenses en casi todas las etapas de sus ataques. Atacaron a más de mil cuatrocientas víctimas y robaron, según el diario, más de cuatrocientos millones de dólares en criptomonedas, además de documentos, contraseñas y datos de pasaportes. Usaban la inteligencia artificial para escribir programas maliciosos, elegir objetivos y suplantar a personas en videollamadas falsas. La policía federal estadounidense llama a la operación FaceStealer. OpenAI y Anthropic dicen que cerraron las cuentas vinculadas, y Google dice que sus servicios prohíben ayudar en ciberataques.",
+      "importa": "Muestra que la inteligencia artificial ya multiplica la productividad del crimen organizado de un Estado sancionado. Y que la suplantación por video, con la cara y la voz de alguien conocido, es ahora una amenaza real para empresas y personas.",
+      "contexto": "Corea del Norte vive bajo fuertes sanciones internacionales por su programa nuclear, y el robo informático es una de sus fuentes de divisas. La policía federal estadounidense le atribuyó el ataque a Sony Pictures en dos mil catorce, y en dos mil dieciséis hackers vinculados a Pyongyang robaron ochenta y un millones de dólares del banco central de Bangladesh. Expertos de Naciones Unidas sostienen que ese dinero ayuda a financiar sus programas de armas.",
+      "fuentes": [
+        {
+          "n": "The Express Tribune (Anadolu)",
+          "u": "https://tribune.com.pk/story/2647524/north-korean-hackers-use-us-ai-tools-to-steal-over-400m-in-crypto-report"
+        },
+        {
+          "n": "Seoul Economic Daily",
+          "u": "https://en.sedaily.com/business/2026/12/26/north-korean-hackers-used-chatgpt-gemini-to-steal-crypto"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "En términos económicos, la inteligencia artificial le bajó el costo al delito. Antes, una estafa sofisticada necesitaba muchos especialistas. Ahora, un equipo chico hace el trabajo de uno grande. Para las empresas tecnológicas esto es un problema de negocio: cada caso así presiona por más controles y más regulación."
+        },
+        {
+          "who": "A",
+          "text": "Hay que aclarar el alcance. Las cifras salen del análisis que hizo el diario de servidores ligados a la operación, y la pérdida la estima también la policía federal estadounidense. Que las empresas cerraron cuentas lo dicen ellas mismas. Lo inquietante es el método: robar la imagen de alguien y usarla en una videollamada para engañar a sus contactos."
+        },
+        {
+          "who": "B",
+          "text": "Y acá va algo práctico para el marketing y los creadores de contenido. Tu cara y tu voz son un activo, y cuanto más contenido publicás, más material hay para imitarte. Conviene acordar con clientes y equipos una palabra clave o un segundo canal para confirmar pedidos urgentes, sobre todo de pagos."
+        },
+        {
+          "who": "A",
+          "text": "Para pensar esto con más profundidad, recomiendo This Is How They Tell Me the World Ends, de la periodista Nicole Perlroth, sobre el mercado de las armas cibernéticas. Fue escrito antes de esta ola, pero explica muy bien la lógica de fondo."
+        }
+      ]
+    },
+    {
+      "id": "ucrania-ataque-antes-de-tregua",
+      "cat": "Europa",
+      "region": "Ucrania y Rusia",
+      "titulo": "Zelenski advierte que Rusia prepara un ataque masivo antes de la tregua de Año Nuevo",
+      "resumen": "El presidente ucraniano, Volodímir Zelenski, dijo que la inteligencia de su país tiene información de que Rusia prepara un ataque masivo pocos días antes de Año Nuevo. Según el diario Kyiv Independent, después de la tregua de Navidad negociada por Estados Unidos hay previstas dos más: del treinta de diciembre al primero de enero, y del cinco al siete de enero, por la Navidad ortodoxa. El viernes, una hora después de terminada la tregua navideña, Rusia volvió a atacar Kiev. En paralelo, el presidente de Finlandia, Alexander Stubb, dijo que Rusia es la mayor amenaza para su país, pero que hace falta hablar directamente con Putin para terminar la guerra.",
+      "importa": "Las treguas cortas son una novedad en esta guerra, pero si llegan rodeadas de bombardeos masivos pueden perder credibilidad. Y el invierno vuelve a convertir la red eléctrica y la calefacción en blancos.",
+      "contexto": "La tregua de Navidad más famosa ocurrió en mil novecientos catorce, en las trincheras del frente occidental de la Primera Guerra Mundial: soldados británicos y alemanes salieron a saludarse, sin permiso de sus mandos. Fue espontánea y no se repitió con esa escala. Las treguas de hoy, en cambio, se negocian entre gobiernos y sirven también para medir la voluntad de cada parte. Ucrania celebra la Navidad el veinticinco de diciembre desde dos mil veintitrés, alejándose del calendario ortodoxo ruso.",
+      "fuentes": [
+        {
+          "n": "Kyiv Independent (vía My.ua)",
+          "u": "https://my.ua/en/news/cluster/2026-12-26-russia-preparing-massive-strikes-on-ukraine-ahead-of-new-year-s-ceasefire-zelensky-says"
+        },
+        {
+          "n": "Fox News",
+          "u": "https://www.foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years"
+        },
+        {
+          "n": "Anadolu",
+          "u": "https://www.aa.com.tr/en/world/morning-briefing-dec-27-2026/4172144"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "La advertencia de Zelenski se basa en su propia inteligencia, y no podemos verificarla. Pero el patrón de las últimas semanas, con ataques justo antes y justo después de la tregua de Navidad, le da cierto peso. Lo que sí conviene decir es que las fechas de las próximas treguas las conocemos por una sola fuente."
+        },
+        {
+          "who": "B",
+          "text": "Hay una lógica fría detrás. Antes de una pausa, cada bando intenta maximizar el daño, porque sabe que después tendrá las manos atadas por unos días. Los economistas lo llaman efecto anticipación: si sabés que un precio va a subir, comprás antes. En la guerra pasa algo parecido con los ataques."
+        },
+        {
+          "who": "A",
+          "text": "Y lo de Stubb es interesante porque viene del país que acaba de derribar lo que sería un misil ruso. Finlandia combina firmeza militar con la idea de que, al final, alguien tiene que sentarse con Moscú. Es la vieja tradición finlandesa de convivir con un vecino enorme."
+        }
+      ]
+    },
+    {
+      "id": "china-ley-inteligencia-artificial",
+      "cat": "Inteligencia artificial",
+      "region": "China",
+      "titulo": "China empieza a debatir su primera ley general de inteligencia artificial",
+      "resumen": "El comité permanente del parlamento chino se reúne del veintiocho al treinta y uno de diciembre en Pekín y tiene en agenda una propuesta de ley de inteligencia artificial enviada por el gobierno. Lo confirmó un vocero de la comisión de asuntos legislativos. Todavía no se publicó el texto del proyecto. Será una primera revisión, no una votación final. Analistas especializados prevén tres lecturas y consultas públicas, con una aprobación probable hacia fines de dos mil veintisiete.",
+      "importa": "China y la Unión Europea serían las dos grandes potencias con una ley integral de inteligencia artificial, mientras Estados Unidos sigue sin una norma federal equivalente. Las reglas chinas afectan a cualquier empresa que quiera operar en ese mercado.",
+      "contexto": "Hasta ahora China reguló por partes: en dos mil veintitrés aprobó medidas sobre inteligencia artificial generativa y en dos mil veinticinco reglas que obligan a etiquetar contenido creado por máquinas. La Unión Europea aprobó su ley de inteligencia artificial en dos mil veinticuatro, con un enfoque por niveles de riesgo, aunque postergó algunas obligaciones hasta dos mil veintisiete y dos mil veintiocho. Son dos filosofías distintas: una centrada en el control estatal de la información y otra en los derechos de las personas.",
+      "fuentes": [
+        {
+          "n": "CGTN",
+          "u": "https://news.cgtn.com/news/2026-12-24/China-s-top-legislature-to-review-draft-AI-law-financial-bills-1T8LvEZj2mI/p.html"
+        },
+        {
+          "n": "China Daily (Xinhua)",
+          "u": "https://global.chinadaily.com.cn/a/202612/22/WS6b29d148e4b03ebf851a3ab0.html"
+        },
+        {
+          "n": "Tech Times",
+          "u": "https://www.techtimes.com/articles/332996/20261225/china-ai-law-heads-lawmakers-generative-ai-penalties-still-lean-other-statutes.htm"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "Desde el negocio, una ley general da previsibilidad. Las empresas chinas saben a qué atenerse y las extranjeras también. Pero el punto clave son las sanciones: hoy las reglas sobre inteligencia artificial generativa solo permiten advertencias y suspensiones, y las multas dependen de otras leyes. Una ley propia podría cambiar eso."
+        },
+        {
+          "who": "A",
+          "text": "Ojo con anticipar el contenido: no hay texto público. Lo que sabemos es la agenda. Y es simbólico que coincida con la ley que Trump dijo que firmará para frenar la venta de chips avanzados a China. Cada potencia arma su propio marco, y la tecnología se vuelve también territorio."
+        },
+        {
+          "who": "B",
+          "text": "Para quien trabaja en marketing con marcas que venden en China, hay algo concreto: el etiquetado obligatorio del contenido generado con inteligencia artificial ya rige allí. Una campaña con imágenes creadas por máquina tiene que avisarlo. Es probable que la ley nueva consolide esa obligación."
+        }
+      ]
+    },
+    {
+      "id": "italia-presupuesto-senado",
+      "cat": "Europa",
+      "region": "Italia",
+      "titulo": "Italia: el último presupuesto de la legislatura llega al Senado, con rebaja de impuestos y un polémico perdonazo para construcciones irregulares",
+      "resumen": "La Cámara de Diputados aprobó el martes veintidós la ley de presupuesto para dos mil veintisiete, y el Senado debe darle la aprobación final antes del treinta y uno de diciembre. Es una maniobra de unos veintiséis mil millones de euros, la última antes de las elecciones de dos mil veintisiete. Incluye una baja del impuesto a la renta para ingresos medios hasta cincuenta y cinco mil euros, un aumento de impuestos a bancos y aseguradoras, y la reapertura de los antiguos perdones a construcciones irregulares de mil novecientos ochenta y cinco, noventa y cuatro y dos mil tres. El Banco de Italia estima un crecimiento de cero coma nueve por ciento este año y de cero coma siete el próximo.",
+      "importa": "Para quienes viven en Italia, define impuestos y beneficios del año que viene. Y el perdón a las construcciones irregulares reabre un debate de fondo sobre el territorio, el riesgo hidrogeológico y la recaudación fácil.",
+      "contexto": "Si el presupuesto no se aprueba antes del treinta y uno de diciembre, la Constitución italiana permite un ejercicio provisorio de hasta cuatro meses, algo que todos los gobiernos tratan de evitar. Los perdones a construcciones irregulares tienen historia: el primero fue de mil novecientos ochenta y cinco, con el gobierno de Bettino Craxi, y los siguientes en mil novecientos noventa y cuatro y dos mil tres, con gobiernos de Silvio Berlusconi. Sus críticos dicen que premian a quien violó la ley y alientan nuevas irregularidades.",
+      "fuentes": [
+        {
+          "n": "RSI",
+          "u": "https://www.rsi.ch/info/mondo/Italia-la-Camera-approva-la-legge-di-bilancio-tra-le-polemiche--4339216.html"
+        },
+        {
+          "n": "Swissinfo (EFE)",
+          "u": "https://www.swissinfo.ch/spa/el-gobierno-de-meloni-acelera-la-tramitaci%c3%b3n-de-%c3%baltimos-presupuestos-antes-de-fin-de-a%c3%b1o/92577734"
+        },
+        {
+          "n": "il Giornale",
+          "u": "https://www.ilgiornale.it/news/governo/meloni-incassa-manovra-e-unita-ora-le-partite-libia-e-consulta/"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "El perdón a construcciones irregulares es un clásico de las finanzas públicas italianas: el Estado cobra rápido a cambio de regularizar. Se habla de entre tres y cuatro millones de trámites pendientes y hasta ocho mil millones de euros. El problema económico es el incentivo: si la gente espera otro perdón, construir sin permiso parece una apuesta razonable."
+        },
+        {
+          "who": "A",
+          "text": "Y hay una dimensión cultural y geográfica. Italia es un país de laderas, ríos y suelos frágiles, con inundaciones y deslizamientos frecuentes. Por eso el texto excluye las zonas con riesgo hidrogeológico. Pero urbanistas y ambientalistas advierten que regularizar viviendas en lugares delicados puede salir caro después."
+        },
+        {
+          "who": "B",
+          "text": "Del lado del gobierno, el argumento es otro: bajar impuestos a la clase media y estimular el empleo con descuentos por contrataciones estables, financiado en parte por bancos y aseguradoras. La oposición dice que es un presupuesto electoral. Las dos cosas pueden ser ciertas a la vez."
+        }
+      ]
+    },
+    {
+      "id": "sudan-etiopia-frontera",
+      "cat": "África",
+      "region": "Sudán y Etiopía",
+      "titulo": "Estados Unidos pide el fin inmediato de los combates en Sudán, tras ataques de paramilitares lanzados desde la frontera con Etiopía",
+      "resumen": "El Departamento de Estado de Estados Unidos dijo estar profundamente preocupado porque las Fuerzas de Apoyo Rápido lanzaron el veinticinco de diciembre ataques terrestres y con drones contra el ejército sudanés desde el otro lado de la frontera, en los estados de Gedaref y Nilo Azul. Pidió el fin inmediato de las hostilidades y que los países vecinos dejen de dar apoyo material. Sudán acusa a Etiopía de permitir esos ataques y lo llamó una declaración de guerra. Etiopía rechaza que se le atribuyan las acciones de los paramilitares y pide un alto el fuego.",
+      "importa": "La guerra de Sudán ya mató a decenas de miles y desplazó a millones. Si se convierte en un conflicto entre Sudán y Etiopía, todo el Cuerno de África, una zona clave para el comercio por el mar Rojo, quedaría más inestable.",
+      "contexto": "La guerra empezó en abril de dos mil veintitrés entre el ejército sudanés y las Fuerzas de Apoyo Rápido, que descienden de las milicias yanyauid de Darfur. Sudán y Etiopía arrastran además una disputa por Al Fashaga, un triángulo de tierras fértiles en la frontera de Gedaref. Y el Nilo Azul, que nace en Etiopía, alimenta la gran represa etíope del Renacimiento, que inquieta a Sudán y a Egipto.",
+      "fuentes": [
+        {
+          "n": "Anadolu",
+          "u": "https://www.aa.com.tr/en/americas/us-calls-for-immediate-end-to-hostilities-in-sudan-amid-tensions-with-ethiopia/4172133"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Acá hay acusaciones cruzadas y poca verificación independiente en el terreno. Lo que está confirmado es la declaración estadounidense y las posiciones oficiales de Jartum y Adís Abeba. Si Etiopía permitió o no los ataques, no está probado."
+        },
+        {
+          "who": "B",
+          "text": "Lo que preocupa a los economistas es el efecto dominó. El mar Rojo ya sufrió años de ataques a barcos. Sumar una guerra entre dos países grandes del Cuerno de África encarece seguros, fletes y alimentos en una región donde millones dependen de la ayuda humanitaria."
+        },
+        {
+          "who": "A",
+          "text": "Para entender las raíces históricas de Sudán, recomiendo River Spirit, de la escritora sudanesa Leila Aboulela, ambientada en el Sudán de fines del siglo diecinueve. Muestra que las fronteras y las lealtades de esa región tienen una historia muy larga."
+        }
+      ]
+    },
+    {
+      "id": "bangladesh-hasina-regreso",
+      "cat": "Asia",
+      "region": "Bangladesh e India",
+      "titulo": "Bangladesh en vilo: el partido de Sheikh Hasina anuncia que la ex primera ministra cruzará mañana la frontera desde la India",
+      "resumen": "La Liga Awami anunció que Sheikh Hasina volverá a Bangladesh el lunes veintiocho por el paso fronterizo terrestre de Petrapole y Benapole, y convocó a una recepción masiva. Antes había hablado de una llegada entre el veinticinco y el veintisiete. El gobierno de Bangladesh dice que la arrestará apenas entre al país. Hasina fue condenada a muerte en ausencia el año pasado por crímenes de lesa humanidad, cargos que niega. Desde el anuncio, enfrentamientos en el sur del país dejaron nueve muertos.",
+      "importa": "Su regreso puede desatar una crisis política y violencia en un país de más de ciento setenta millones de habitantes, y pone a prueba la relación entre Bangladesh y la India, que le dio refugio.",
+      "contexto": "Hasina es hija de Sheikh Mujibur Rahman, padre fundador de Bangladesh tras la guerra de independencia de mil novecientos setenta y uno contra Pakistán. Gobernó durante quince años seguidos hasta que una revuelta estudiantil la obligó a huir a la India en agosto de dos mil veinticuatro. La represión de esas protestas es la base de su condena.",
+      "fuentes": [
+        {
+          "n": "Khaleej Times",
+          "u": "https://www.khaleejtimes.com/world/asia/bangladesh-sheikh-hasina-return-december-28-petrapole-benapole-land-port"
+        },
+        {
+          "n": "Siasat",
+          "u": "https://www.siasat.com/hasina-announces-dec-28-return-to-bangladesh-via-benapole-land-port-3608151/"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Que vuelva sabiendo que la van a detener es un gesto político muy calculado. Busca convertirse en mártir o en símbolo, y movilizar a su base. Pero las fechas ya cambiaron una vez, así que hasta que no cruce la frontera, es un anuncio y no un hecho."
+        },
+        {
+          "who": "B",
+          "text": "La India queda en una posición incómoda. Bangladesh pidió su extradición y Nueva Delhi nunca respondió formalmente. Si la deja salir, se desentiende; si la retiene, choca con su vecino. En derecho internacional, la extradición siempre combina reglas jurídicas con cálculo diplomático."
+        },
+        {
+          "who": "A",
+          "text": "Y no olvidemos las víctimas: nueve muertos en pocos días. Más allá de lo que se piense de Hasina, el riesgo inmediato es la violencia en la calle."
+        }
+      ]
+    },
+    {
+      "id": "mercados-fin-de-ano-reserva-federal",
+      "cat": "Economía",
+      "region": "Estados Unidos y mercados globales",
+      "titulo": "Última semana del año en los mercados: todos miran las minutas de la Reserva Federal, que volvió a subir las tasas",
+      "resumen": "Wall Street entra en la última semana de dos mil veintiséis pendiente de las minutas de la reunión de diciembre de la Reserva Federal, que se publican el miércoles. En esa reunión la Reserva Federal subió las tasas y sugirió más aumentos en dos mil veintisiete. El índice Standard and Poor's quinientos rebotó siete por ciento en una semana, pero sigue más de cinco por ciento debajo de su récord de octubre y va camino a cerrar el año con una suba cercana al ocho por ciento. La inflación subyacente que mira la Reserva Federal está en tres coma cuatro por ciento anual, y los mercados descuentan al menos dos subas más el año que viene.",
+      "importa": "Tasas más altas en Estados Unidos encarecen el crédito en todo el mundo, fortalecen al dólar y presionan a países endeudados en esa moneda, como Argentina.",
+      "contexto": "Las minutas son el resumen detallado de la discusión interna de la Reserva Federal, y los inversores las leen buscando matices sobre lo que viene. El antecedente clásico de subas para frenar la inflación es Paul Volcker, que a comienzos de los años ochenta llevó las tasas cerca del veinte por ciento. Provocó una recesión dura, pero quebró la inflación de los años setenta.",
+      "fuentes": [
+        {
+          "n": "Reuters (vía Kitco)",
+          "u": "https://www.kitco.com/news/off-the-wire/2026-12-24/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "Expliquemos el mecanismo. Cuando sube la tasa, el dinero de hoy vale más que las ganancias futuras. Por eso caen las acciones de empresas que prometen crecer mucho más adelante, como muchas tecnológicas. Y el dólar se fortalece porque los bonos estadounidenses pagan más. Es lo que vimos este año."
+        },
+        {
+          "who": "A",
+          "text": "Lo curioso es el contexto: hace pocos años el mundo esperaba bajas de tasas. Ahora, con guerras, petróleo caro por el estrecho de Ormuz y aranceles, la inflación volvió. Ninguna institución económica funciona en el vacío: la geopolítica entra por la puerta de la Reserva Federal."
+        },
+        {
+          "who": "B",
+          "text": "Para Argentina, que cierra el año con reservas récord desde dos mil diecinueve, esto importa mucho: un dólar fuerte y tasas altas encarecen la deuda y complican volver a los mercados. Es un viento en contra para dos mil veintisiete, cuando hay vencimientos importantes."
+        }
+      ]
+    }
+  ],
+  "breves": [
+    {
+      "titulo": "Argentina: Milei usó su mensaje de Navidad para prometer el fin de la inflación",
+      "texto": "El presidente volvió a celebrar su gestión y anticipó un dos mil veintisiete electoral. Sus críticos señalan que evitó mencionar los costos sociales del ajuste.",
+      "fuente": {
+        "n": "Página 12",
+        "u": "https://www.pagina12.com.ar/2026/12/25/en-su-mensaje-de-navidad-milei-anticipo-un-2027-electoral-y-volvio-a-celebrar-su-gestion/"
+      }
+    },
+    {
+      "titulo": "Chad: al menos cincuenta y seis soldados muertos en un ataque de Boko Haram",
+      "texto": "Según medios locales, el ataque fue contra una patrulla cerca de la frontera con Níger, en la región del lago Chad, y dejó además ciento cuarenta y cinco heridos.",
+      "fuente": {
+        "n": "La Libre Belgique",
+        "u": "https://www.lalibre.be/dernieres-depeches/2026/12/25/tchad-lourd-bilan-apres-une-attaque-de-boko-haram-contre-une-patrouille-LSI76KCTY5GNTEONLKFHZBJHXQ/"
+      }
+    },
+    {
+      "titulo": "Reino Unido: miles de vuelos sufrieron interferencias en su posicionamiento satelital",
+      "texto": "Seis aerolíneas británicas registraron más de dos mil trescientos incidentes en un año, la mayoría cerca de la frontera rusa. Se sospecha de Rusia, aunque no está probado, y los expertos dicen que la seguridad de los pasajeros no estuvo en riesgo.",
+      "fuente": {
+        "n": "Anadolu",
+        "u": "https://www.aa.com.tr/en/eurasia/suspected-russian-gps-hacking-hits-thousands-of-uk-commercial-flights-report/4172139"
+      }
+    },
+    {
+      "titulo": "Israel: miles de manifestantes contra el gobierno de Eisenkot en Tel Aviv",
+      "texto": "La protesta, convocada por el líder opositor Benjamín Netanyahu, pidió la caída del gobierno por depender del apoyo de partidos árabes.",
+      "fuente": {
+        "n": "Anadolu",
+        "u": "https://www.aa.com.tr/en/world/morning-briefing-dec-27-2026/4172144"
+      }
+    },
+    {
+      "titulo": "Microsoft exige suscripción para la inteligencia artificial del Bloc de notas y de Paint",
+      "texto": "Una prueba del sitio Windows Latest confirma que las funciones para escribir y reescribir textos y el generador de imágenes piden iniciar sesión y una suscripción paga a Microsoft trescientos sesenta y cinco. Es otra señal de que las herramientas creativas con inteligencia artificial dejan de ser gratuitas.",
+      "fuente": {
+        "n": "Windows Latest",
+        "u": "https://www.windowslatest.com/2026/12/22/paint-and-notepad-have-been-account-free-since-windows-1-0-but-windows-11-now-wants-a-microsoft-account-before-you-can-use-their-ai-tools/"
+      }
+    },
+    {
+      "titulo": "El servicio meteorológico británico prevé que dos mil veintisiete sea el año más caluroso registrado",
+      "texto": "Lo atribuye en parte a un fuerte fenómeno de El Niño. El informe anual sobre el Ártico, publicado por primera vez sin fondos del gobierno estadounidense, señala una acidificación récord del océano en la cuenca del Pacífico ártico.",
+      "fuente": {
+        "n": "Carbon Brief",
+        "u": "https://www.carbonbrief.org/cited-22-december-2026-arctic-report-card-record-heat-in-2027-science-highlights-of-2026"
+      }
+    }
+  ],
+  "cierre": [
+    {
+      "who": "A",
+      "text": "Para este domingo, una recomendación que conecta con Cuba: Nuestro hombre en La Habana, de Graham Greene, publicada en mil novecientos cincuenta y ocho. Es la sátira de un vendedor de aspiradoras convertido en espía británico, que inventa informes para cobrar. Hay una película de Carol Reed con Alec Guinness. Una lección sobre cómo la inteligencia fabrica sus propias amenazas."
+    },
+    {
+      "who": "B",
+      "text": "Eso es todo por esta mañana. A la tarde, nueva edición. Que tengas un muy buen domingo."
+    }
+  ]
+}
