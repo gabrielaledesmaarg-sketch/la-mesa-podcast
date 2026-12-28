@@ -1,0 +1,513 @@
+{
+ "fecha": "2026-12-28",
+ "hora": "07:06",
+ "turno": "mañana",
+ "hosts": {
+  "A": "Martina",
+  "B": "Tomás"
+ },
+ "titular": "Hasina intenta volver a Bangladesh con una orden de arresto esperándola, Serbia elige a un químico del movimiento estudiantil y el Caribe se ofrece a mediar entre Washington y La Habana",
+ "intro": [
+  {
+   "who": "A",
+   "text": "Buen día. Es lunes veintiocho de diciembre y esto es La Mesa. Soy Martina."
+  },
+  {
+   "who": "B",
+   "text": "Y yo Tomás. Hoy: el regreso anunciado de Sheikh Hasina a Bangladesh, el triunfo arrollador de Radomir Saičić en Serbia, la oferta de mediación del Caribe entre Estados Unidos y Cuba, y la ley de chips que Trump no quiso firmar pero tampoco va a frenar."
+  }
+ ],
+ "notas": [
+  {
+   "id": "hasina-regreso-frontera",
+   "cat": "Asia",
+   "region": "Bangladesh e India",
+   "titulo": "Hoy es el día anunciado para el regreso de Sheikh Hasina a Bangladesh, y la fiscalía promete arrestarla apenas cruce la frontera",
+   "resumen": "Según su partido, la Liga Awami, la ex primera ministra Sheikh Hasina, de setenta y nueve años, intentará entrar hoy desde India por el paso fronterizo de Benapole. Fue condenada a muerte en ausencia en noviembre de dos mil veinticinco por crímenes de lesa humanidad, por la represión de las protestas de dos mil veinticuatro. El fiscal jefe, Aminul Islam, dijo el domingo que será detenida de inmediato y llevada a Daca. Hay guardias armados y vehículos blindados en la frontera, y Bangladesh envió el domingo un nuevo pedido de extradición a India, que dice tenerlo en revisión legal. A primera hora de la mañana no había confirmación de que Hasina se hubiera movido hacia el paso.",
+   "importa": "Su regreso puede reabrir la herida más profunda de la política bengalí justo cuando el país había vuelto a tener un gobierno electo. Desde noviembre, los choques entre facciones dejaron al menos veintiséis muertos.",
+   "contexto": "Hasina es hija de Sheikh Mujibur Rahman, el padre de la independencia de Bangladesh, que se separó de Pakistán en mil novecientos setenta y uno tras una guerra brutal. Mujib fue asesinado en mil novecientos setenta y cinco junto a gran parte de su familia, y ella sobrevivió porque estaba en el exterior. Durante décadas, la política del país fue un duelo entre dos mujeres, Hasina y Khaleda Zia, al que la prensa llamó la batalla de las begums. No es la primera vez que Hasina desafía un veto para volver: ya lo hizo en dos mil siete, frente a un gobierno interino.",
+   "fuentes": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence"
+    },
+    {
+     "n": "Korea Times (con información de la agencia France-Presse)",
+     "u": "https://www.koreatimes.co.kr/world/20261227/ousted-pm-hasina-to-be-arrested-immediately-if-she-returns-bangladesh"
+    },
+    {
+     "n": "Free Press Journal",
+     "u": "https://www.freepressjournal.in/world/sheikh-hasina-bangladesh-return-live-updates-petrapole-benapole-border-extradition-dhaka-latest-news"
+    },
+    {
+     "n": "Chatham House",
+     "u": "https://www.chathamhouse.org/2026/12/sheikh-hasinas-planned-return-bangladesh-has-upended-countrys-return-normalcy"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Lo confirmado es la amenaza de arresto y el despliegue en la frontera. Lo que no sabemos es si ella realmente va a cruzar. Varios analistas dudan de que quiera entregarse a la justicia, y piensan que busca una imagen: la líder que vuelve y es detenida. En política bengalí, el martirio también es un capital."
+    },
+    {
+     "who": "B",
+     "text": "Hay un punto de derecho que conviene entender. India y Bangladesh tienen un tratado de extradición de dos mil trece, pero permite rechazar pedidos de carácter político. Si Hasina se queda del lado indio, Nueva Delhi puede seguir revisando sin decidir. Si cruza, el problema pasa a ser de Daca y de sus tribunales."
+    },
+    {
+     "who": "A",
+     "text": "Y hay un dato que incomoda a todos. Naciones Unidas estima unas mil cuatrocientas muertes en la represión de dos mil veinticuatro. Pero su condena a muerte en ausencia también recibió críticas por las garantías del proceso. Se puede pedir justicia por las víctimas y, a la vez, exigir un juicio con defensa real."
+    },
+    {
+     "who": "B",
+     "text": "Exacto. Y el costo económico ya está a la vista: el bloqueo de rutas del fin de semana aisló al sur del país de la capital. Bangladesh vive de exportar ropa, y cada jornada de caos golpea a una industria que emplea a millones, la mayoría mujeres."
+    }
+   ]
+  },
+  {
+   "id": "serbia-saicic-presidente",
+   "cat": "Europa",
+   "region": "Serbia",
+   "titulo": "Serbia elige presidente a Radomir Saičić, el candidato del movimiento estudiantil, con cerca del ochenta y siete por ciento de los votos",
+   "resumen": "Con casi el noventa y nueve por ciento de las mesas contadas, el químico y académico Radomir Saičić, de sesenta y cinco años, obtenía alrededor del ochenta y siete por ciento. Muy lejos quedaron el ministro del Interior saliente, Ivica Dačić, con casi el nueve por ciento, y el empresario Bogoljub Karić, con algo más del cuatro. El Partido Progresista Serbio de Aleksandar Vučić no presentó candidato y llamó a no votar. Se estima que votó solo alrededor del treinta por ciento del padrón, aunque no hay cifra oficial. El resultado definitivo lo debe confirmar la comisión electoral en los próximos días.",
+   "importa": "Cierra la transición que empezó con la renuncia de Vučić en septiembre y el triunfo de la Lista Estudiantil en las legislativas de octubre. Pero la baja participación le deja al nuevo presidente una legitimidad que la oposición va a discutir.",
+   "contexto": "Todo empezó el primero de noviembre de dos mil veinticuatro, cuando se derrumbó el techo de la estación de tren de Novi Sad y murieron dieciséis personas. Los estudiantes convirtieron ese duelo en un reclamo contra la corrupción que creció durante dos años. Serbia ya había vivido un cambio desde la calle: el cinco de octubre de dos mil, una revuelta masiva obligó a Slobodan Milošević a reconocer su derrota electoral. Esta vez, el cambio llegó por las urnas.",
+   "fuentes": [
+    {
+     "n": "Euronews",
+     "u": "https://www.euronews.com/2026/12/27/serbias-student-backed-radomir-saicic-claims-decisive-election-victory"
+    },
+    {
+     "n": "Poliwave (resultados preliminares)",
+     "u": "https://www.poliwave.com/rs/live/president-2026"
+    },
+    {
+     "n": "Earth Elects (resultados de la comisión electoral)",
+     "u": "https://earthelects.com/serbia/president-live/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Es una imagen poderosa: un profesor de química elegido por un movimiento nacido de estudiantes de luto. Recuerda a la Revolución de Terciopelo checa, cuando un dramaturgo, Václav Havel, llegó a la presidencia. Pero el entusiasmo no garantiza saber gobernar un Estado con instituciones capturadas durante años."
+    },
+    {
+     "who": "B",
+     "text": "Y el número que hay que mirar no es el ochenta y siete, es el treinta. Si se confirma esa participación, Saičić fue votado por una cuarta parte del padrón. El boicot del partido de Vučić fue una estrategia: no competir para después decir que el presidente no representa a todos."
+    },
+    {
+     "who": "A",
+     "text": "Hay que ser justos con los dos lados. Un boicot es una decisión legítima, pero también es una forma de esconder una derrota que las legislativas de octubre ya habían mostrado. Y el partido de Vučić justificó su boicot por detenciones e investigaciones contra los suyos, algo que hay que seguir de cerca."
+    },
+    {
+     "who": "B",
+     "text": "Para Europa, la pregunta es concreta. Serbia es candidata a entrar en la Unión Europea y mantuvo durante años una relación cercana con Rusia y China. Un gobierno nacido de la protesta anticorrupción puede acelerar reformas, pero también hereda fuertes inversiones chinas en minería e infraestructura."
+    }
+   ]
+  },
+  {
+   "id": "cuba-caribe-mediacion",
+   "cat": "América",
+   "region": "Cuba, Estados Unidos y el Caribe",
+   "titulo": "La Comunidad del Caribe se ofrece a mediar entre Estados Unidos y Cuba, mientras Trump dice que decidirá en las próximas semanas si usa la fuerza",
+   "resumen": "El domingo, los jefes de gobierno de la Comunidad del Caribe ofrecieron facilitar un diálogo entre Washington y La Habana para evitar una confrontación militar, siempre que ambos gobiernos acepten. Guyana se reservó su posición y Trinidad y Tobago se desmarcó: días antes había retirado a su personal diplomático de La Habana. Según un recuento de la agencia France-Presse, hay al menos veintidós aviones militares estadounidenses desplegados en bases de Florida, y un buque de la Marina fue visto frente a la costa oriental de Cuba. El Comando Sur habla de ejercicios de rutina. Trump dijo que decidirá en las próximas semanas, y el presidente cubano, Miguel Díaz-Canel, afirmó que Cuba nunca se rendirá.",
+   "importa": "Es la primera iniciativa regional concreta para frenar una escalada que lleva un año. Que dos miembros del bloque se aparten muestra cuánto divide Cuba al propio Caribe.",
+   "contexto": "La Comunidad del Caribe nació en mil novecientos setenta y tres con el Tratado de Chaguaramas, firmado en Trinidad y Tobago, para unir a pequeñas naciones que acababan de independizarse del Reino Unido. Ni Cuba ni Estados Unidos son miembros. La idea de que el Caribe es la zona de influencia natural de Washington viene de la Doctrina Monroe, de mil ochocientos veintitrés. Para estos países, una guerra a pocas millas sería también una crisis de turismo, refugiados y combustible.",
+   "fuentes": [
+    {
+     "n": "IOL (con información de la agencia France-Presse)",
+     "u": "https://iol.co.za/news/world/2026-12-27-caricom-offers-to-mediate-uscuba-talks-amid-fears-of-military-action/"
+    },
+    {
+     "n": "Caribbean National Weekly",
+     "u": "https://www.caribbeannationalweekly.com/posts/caricom-offers-to-mediate-us-cuba-tensions-as-trinidad-and-tobago-rejects-regional-statement"
+    },
+    {
+     "n": "ABC News",
+     "u": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Separemos hechos de interpretaciones. Hechos: los aviones, el buque y los ejercicios cerca de Guantánamo. Lo que viene de fuentes anónimas es que el Pentágono revisó planes para una operación. Que haya planes no significa que haya decisión; los ejércitos planifican todo el tiempo. Pero el contexto de Venezuela hace que nadie lo tome como rutina."
+    },
+    {
+     "who": "A",
+     "text": "Lo interesante es quién habla. Países pequeños, muchos con menos habitantes que una ciudad mediana, intentan ser puente entre una superpotencia y una isla bloqueada. Es la vieja tradición de los no alineados: cuando no tenés fuerza militar, tu poder es la palabra y la mesa de diálogo."
+    },
+    {
+     "who": "B",
+     "text": "Y la grieta interna tiene explicación económica. Guyana es hoy una potencia petrolera con fuerte inversión estadounidense, y Trinidad y Tobago colaboró con Washington en la operación sobre Venezuela, según la agencia France-Presse. Cuando dependés de un socio, tu neutralidad tiene un precio."
+    },
+    {
+     "who": "A",
+     "text": "Para profundizar, recomiendo Las venas abiertas de América Latina, de Eduardo Galeano, leído con espíritu crítico, porque es un libro militante. Y como contrapeso, cualquier buena historia de la Guerra Fría en el Caribe. La región lleva dos siglos discutiendo lo mismo: cuánto puede decidir sola."
+    }
+   ]
+  },
+  {
+   "id": "libano-hezbollah-bekaa",
+   "cat": "Medio Oriente",
+   "region": "Líbano, Israel e Irán",
+   "titulo": "Israel mata al jefe militar de Hezbollah cerca de Beirut y bombardea el valle de la Bekaa, y el presidente libanés habla de escalada peligrosa",
+   "resumen": "Un ataque aéreo israelí al sur de Beirut mató el sábado a Mohammad Ali Sharaf, conocido como Abu Issa, a quien Israel describe como jefe del estado mayor de Hezbollah, junto a otras dos personas. Al día siguiente, Israel lanzó una ola de bombardeos en el valle de la Bekaa, en el este del país, e incluso emitió una orden de evacuación, la primera en meses. El presidente libanés, Joseph Aoun, calificó los ataques como una violación flagrante de la soberanía. Irán los llamó acto terrorista, y su jefe atómico, Mohammad Eslami, dijo que el programa nuclear iraní sigue sin bajar el ritmo, algo que Trump cuestionó en sus redes.",
+   "importa": "Es el golpe más alto contra Hezbollah en mucho tiempo y pone a prueba un alto el fuego frágil, en un año marcado por la guerra de Estados Unidos e Israel contra Irán.",
+   "contexto": "Hezbollah nació a comienzos de los años ochenta, con apoyo iraní, tras la invasión israelí del Líbano de mil novecientos ochenta y dos. La Bekaa es su retaguardia histórica, pero también es uno de los grandes tesoros del Mediterráneo: allí está Baalbek, con templos romanos colosales, como el de Baco, uno de los mejor conservados del mundo antiguo. El alto el fuego entre Israel y Líbano vigente desde noviembre de dos mil veinticuatro fue negociado con mediación de Estados Unidos y Francia.",
+   "fuentes": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander"
+    },
+    {
+     "n": "ANI",
+     "u": "https://www.aninews.in/news/world/asia/dangerous-escalation-aoun-condemns-israeli-strikes-in-lebanon-after-hezbollah-military-chief-hamas-commander-killed20261227150338/"
+    },
+    {
+     "n": "Al Jazeera (cobertura en vivo)",
+     "u": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Hay una tensión que define al Líbano de hoy. Aoun es un presidente que quiere un Estado con monopolio de las armas, y cada ataque israelí le hace más difícil convencer a Hezbollah de desarmarse. La guerra externa fortalece a la milicia que el propio Estado intenta controlar."
+    },
+    {
+     "who": "B",
+     "text": "Desde la lógica israelí, el argumento es que Hezbollah se estaba rearmando y que eliminar mandos es prevención. Desde el derecho internacional, un alto el fuego obliga a las dos partes, y cada lado acusa al otro de violarlo primero. Ese punto no está verificado de manera independiente."
+    },
+    {
+     "who": "A",
+     "text": "Y hay que nombrar el costo civil: en el ataque cerca de Beirut resultaron heridos una madre y su hijo. En la Bekaa, las órdenes de evacuación desplazan a familias enteras en pleno invierno."
+    },
+    {
+     "who": "B",
+     "text": "En lo económico, miren el petróleo. El barril Brent está cerca de ochenta y ocho dólares, contra unos setenta y dos antes de la guerra con Irán de febrero. Cada escalada en la región sostiene ese sobreprecio, y lo terminamos pagando en Europa en la energía y en la inflación."
+    }
+   ]
+  },
+  {
+   "id": "ucrania-ataques-ano-nuevo",
+   "cat": "Europa",
+   "region": "Ucrania, Rusia y Polonia",
+   "titulo": "Rusia mata al menos a trece personas en Ucrania tras la tregua de Navidad, y Zelensky advierte de un ataque masivo antes de Año Nuevo",
+   "resumen": "Una ola de ataques rusos mató al menos a trece personas en varias regiones, entre ellas Donetsk, Járkov, Mykolaiv y Kremenchuk, según autoridades locales. Ocurrió días después de que venciera una tregua de cuarenta y ocho horas por Navidad. Zelensky dijo tener información de inteligencia sobre un ataque masivo antes de Año Nuevo; la próxima tregua está prevista del treinta y uno de diciembre al dos de enero. Ucrania afirma que atacó una fábrica rusa de componentes de misiles usando solo misiles propios, algo que Rusia no confirmó. En Polonia, el ministro de Defensa dijo que un dron que cayó en el sudeste era probablemente ruso.",
+   "importa": "La guerra se acerca a su quinto aniversario sin negociación real, y los ataques sobre la energía y el agua en pleno invierno apuntan a quebrar la resistencia civil.",
+   "contexto": "Atacar la calefacción y la electricidad en invierno es una estrategia vieja: busca que el frío haga el trabajo que no logran los tanques. Rusia conoce ese poder del invierno desde el otro lado, porque fue clave en la derrota de Napoleón en mil ochocientos doce. Que Ucrania ataque con misiles fabricados por ella misma importa: en abril de dos mil veintidós, un misil ucraniano Neptuno hundió el crucero ruso Moskvá, y desde entonces la industria propia es una prioridad para depender menos de los aliados.",
+   "fuentes": [
+    {
+     "n": "Al Jazeera (con información de la agencia Associated Press)",
+     "u": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"
+    },
+    {
+     "n": "Euronews",
+     "u": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Un detalle que cambia la ecuación: un misil propio no necesita permiso de nadie para usarse contra territorio ruso. Durante años, Estados Unidos y otros aliados pusieron límites al uso de sus armas. Producir en casa es también una forma de soberanía estratégica."
+    },
+    {
+     "who": "A",
+     "text": "Pero hay que marcar que esa afirmación es solo ucraniana, igual que las cifras de mil setecientos cincuenta drones en una semana. Son plausibles, pero no hay verificación independiente. Lo que sí está documentado por las autoridades locales son los muertos y los edificios destruidos en Donetsk."
+    },
+    {
+     "who": "B",
+     "text": "Las treguas cortas tienen algo de teatro diplomático. Putin dice que quiere restablecer lazos con Europa, mientras bombardea en las horas siguientes a cada pausa. Para los mercados, nada de esto sugiere un acuerdo cercano: el riesgo sigue en el precio del gas europeo."
+    },
+    {
+     "who": "A",
+     "text": "Una lectura para entender cómo se vive esto desde adentro: La guerra no tiene rostro de mujer, de Svetlana Alexiévich, premio Nobel de Literatura en dos mil quince. Habla de la Segunda Guerra Mundial, pero su método de escuchar a la gente común sirve para cualquier guerra."
+    }
+   ]
+  },
+  {
+   "id": "chips-ley-sin-firma",
+   "cat": "Inteligencia artificial",
+   "region": "Estados Unidos y China",
+   "titulo": "Trump dice que no firmará la ley que endurece la exportación de chips de inteligencia artificial a China, pero la dejará convertirse en ley",
+   "resumen": "El Congreso aprobó por unanimidad la Ley de Modernización de los Controles de Exportación: el Senado sin votos en contra y la Cámara de Representantes por trescientos treinta y uno a cero. Trump había dicho en Nochebuena que la firmaría, pero ahora sostiene que no es necesaria y que daña la relación con China, aunque no la vetará. La ley prohíbe licencias para vender a empresas chinas los chips más avanzados, como los Blackwell de Nvidia, limita el acceso chino a esos chips a través de la nube y exige rastrear los que se envían a centros de datos en el exterior. Las acciones ligadas a la inteligencia artificial cayeron ante la expectativa de que entre en vigor en los próximos días.",
+   "importa": "Define quién puede entrenar los modelos de inteligencia artificial más potentes. Y llega pocos días después de que Washington y Pekín extendieran seis meses su tregua comercial.",
+   "contexto": "Controlar la tecnología del rival no es nuevo: durante la Guerra Fría, Occidente coordinaba qué no vender al bloque soviético a través de un comité creado en mil novecientos cuarenta y nueve. En la Constitución de Estados Unidos, si el presidente no firma ni veta una ley en diez días, sin contar domingos, con el Congreso en sesión, la ley entra en vigor igual. Para profundizar, el libro La guerra de los chips, del historiador Chris Miller, explica por qué los semiconductores son el petróleo del siglo veintiuno.",
+   "fuentes": [
+    {
+     "n": "ABC News",
+     "u": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+    },
+    {
+     "n": "Business Today",
+     "u": "https://www.businesstoday.in/world/story/trump-refuses-to-sign-china-chip-export-control-bill-but-will-let-it-become-law-without-veto-575815-2026-12-28"
+    },
+    {
+     "n": "Associated Press (vía WDBO)",
+     "u": "https://www.wdbo.com/news/business/asian-shares-us/FXXNGQOVUQ7Y3PGHQLSF3RZ4OU/"
+    },
+    {
+     "n": "NBC News (tregua comercial)",
+     "u": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Esto es un caso de manual: un presidente que negocia con China en lo comercial y un Congreso que, por unanimidad, ve a China como amenaza tecnológica. Trump no vetó porque un veto sería anulado con esos números. No firmar es un mensaje a Pekín: esto no es idea mía."
+    },
+    {
+     "who": "A",
+     "text": "Y el argumento de Trump tiene una parte razonable que vale escuchar: cada restricción empuja a China a fabricar sus propios chips. Pasó con las sanciones a Huawei, que aceleraron su desarrollo propio. Los controles compran tiempo, pero no detienen a un país con esa escala y ese ahorro."
+    },
+    {
+     "who": "B",
+     "text": "Para las empresas, el efecto es directo. Nvidia pierde un mercado enorme para sus chips más caros, y China puede responder con su arma favorita: las tierras raras, minerales clave para la electrónica. Por eso la tregua comercial de seis meses es tan frágil."
+    },
+    {
+     "who": "A",
+     "text": "Para quien usa inteligencia artificial en su trabajo, la lección es que la tecnología que parece infinita depende de una cadena física muy concentrada. Si se encarece el cómputo, se encarecen las herramientas. No es inmediato, pero conviene no construir todo un negocio sobre precios que pueden cambiar."
+    }
+   ]
+  },
+  {
+   "id": "agentes-inician-sesion",
+   "cat": "Inteligencia artificial",
+   "region": "Global",
+   "titulo": "Los agentes de inteligencia artificial empiezan a iniciar sesión por nosotros, y bancos y estafadores ya reaccionan",
+   "resumen": "Anthropic abrió en versión de prueba una función que permite a su asistente Claude guardar contraseñas de sitios web e iniciar sesión en nombre del usuario, por ahora para suscriptores pagos en Estados Unidos. La empresa dice que oculta los campos de contraseña al modelo, que las claves vencen a los noventa días y que bloquea muchos bancos. En paralelo, el banco español BBVA cambió su contrato: desde el veinticuatro de febrero, compartir contraseñas con agentes de inteligencia artificial queda bajo responsabilidad del cliente. Y una investigación de The Wall Street Journal reveló que operadores norcoreanos usaron cuatro asistentes estadounidenses en casi cada paso de un robo de criptomonedas de unos cuatrocientos millones de dólares.",
+   "importa": "Pasamos de herramientas que responden a herramientas que actúan con nuestra identidad. Eso abre productividad nueva, pero también un nuevo terreno de responsabilidad legal y de fraude.",
+   "contexto": "Las contraseñas informáticas nacieron a comienzos de los años sesenta en el Instituto Tecnológico de Massachusetts, para que varios usuarios compartieran una misma computadora. Toda la seguridad digital se construyó sobre una idea: detrás de cada clave hay una persona. Los agentes rompen ese supuesto. El derecho ya conoce la figura del mandato, cuando alguien actúa en nombre de otro, pero nunca pensó en un mandatario que es un programa.",
+   "fuentes": [
+    {
+     "n": "AI Weekly (con información de The Next Web)",
+     "u": "https://aiweekly.co/alerts/anthropic-opens-claude-saved-logins-beta-to-us-paid-users"
+    },
+    {
+     "n": "AI Weekly (con información de The Next Web)",
+     "u": "https://aiweekly.co/alerts/bbva-bars-customers-from-sharing-passwords-with-ai-agents"
+    },
+    {
+     "n": "AI Weekly (con información de The Wall Street Journal)",
+     "u": "https://aiweekly.co/alerts/north-koreas-facestealer-tapped-four-us-chatbots-for-400m-theft"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Miremos el incentivo. Las empresas de inteligencia artificial necesitan que sus agentes hagan tareas completas para justificar suscripciones caras. Los bancos, en cambio, no quieren pagar por errores de un programa que no controlan. La cláusula del BBVA es un traslado de riesgo al cliente, y otros bancos van a copiarla."
+    },
+    {
+     "who": "A",
+     "text": "Hay que separar las promesas de los hechos. Que las claves vencen o que el modelo no ve la contraseña es lo que dice la empresa; no hay auditoría independiente. Y especialistas en seguridad ya mostraron que estos navegadores con agentes pueden ser manipulados con instrucciones escondidas en una página."
+    },
+    {
+     "who": "B",
+     "text": "Para el marketing, esto cambia el embudo. Si el agente del cliente entra, compara y compra, tu sitio tiene que ser legible para una máquina: precios claros, procesos simples, nada de trucos visuales. Y los programas de fidelidad pensados para retener a una persona tal vez no funcionen con un agente que siempre busca la mejor oferta."
+    },
+    {
+     "who": "A",
+     "text": "Y para los creadores de contenido, una advertencia práctica: no le den a ningún agente acceso a sus cuentas de redes sin entender qué puede publicar o borrar. El caso norcoreano muestra que la misma herramienta que ahorra horas también sirve para fabricar estafas a escala."
+    }
+   ]
+  },
+  {
+   "id": "ebola-congo-siete-mil",
+   "cat": "Ciencia y salud",
+   "region": "República Democrática del Congo",
+   "titulo": "El ébola ya mató a más de siete mil personas en el Congo, y la Organización Mundial de la Salud pide una tregua humanitaria",
+   "resumen": "El Ministerio de Salud congoleño reporta más de siete mil muertes y casi catorce mil casos confirmados en la epidemia que empezó en mayo en la provincia de Ituri. La causa es el virus Bundibugyo, una variante rara del ébola sin vacuna aprobada ni tratamiento específico; hay un ensayo de vacuna en marcha. Según la Organización Mundial de la Salud, seis de cada diez muertes ocurren fuera de los centros de tratamiento, y hubo ciento treinta y ocho ataques contra el sistema de salud desde mayo. Su director, Tedros Adhanom Ghebreyesus, pidió al Consejo de Seguridad treguas de al menos seis meses en el este del país. Cuatro de las ocho provincias afectadas llevan cuarenta y dos días sin casos nuevos.",
+   "importa": "Es ya uno de los peores brotes de ébola de la historia, y muestra cómo una guerra puede convertir una enfermedad controlable en una catástrofe.",
+   "contexto": "El ébola fue identificado en mil novecientos setenta y seis cerca del río Ébola, en el entonces Zaire, que le dio el nombre. La peor epidemia conocida fue la de África Occidental entre dos mil catorce y dos mil dieciséis, con más de once mil muertos. La variante Bundibugyo se identificó en dos mil siete en Uganda, y por eso la vacuna aprobada contra la cepa Zaire no está autorizada para esta variante. Con atención a tiempo, la supervivencia puede llegar al ochenta por ciento.",
+   "fuentes": [
+    {
+     "n": "Euronews",
+     "u": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo"
+    },
+    {
+     "n": "EEW Magazine (con información de la agencia Associated Press)",
+     "u": "https://www.eewmagazineonline.com/latest-news/2026/12/26/congo-ebola-death-toll-7000-children"
+    },
+    {
+     "n": "Organización Mundial de la Salud",
+     "u": "https://www.who.int/news-room/speeches/item/who-director-general-s-remarks-at-united-nations-security-council-briefing-on-ebola-in-the-democratic-republic-of-the-congo---9-december-2026"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Lo que más me impresiona es que la mitad de los enfermos muere, cuando con atención temprana podría sobrevivir la gran mayoría. El virus es letal, pero lo que mata de verdad es la imposibilidad de llegar a un hospital en zonas de guerra. Es una epidemia política tanto como sanitaria."
+    },
+    {
+     "who": "B",
+     "text": "Y la comparación con dos mil catorce es útil. Aquella vez el mundo reaccionó tarde y gastó mucho más después. La prevención siempre es más barata, pero los presupuestos de ayuda internacional se recortaron en varios países ricos. Hay que preguntar quién paga ahora la vacuna en ensayo."
+    },
+    {
+     "who": "A",
+     "text": "Una aclaración sobre las cifras: son oficiales del gobierno congoleño y no fueron verificadas de forma independiente. Probablemente estén subestimadas, porque muchas muertes en zonas rebeldes no llegan a registrarse."
+    },
+    {
+     "who": "B",
+     "text": "Para entender el fondo del conflicto en el este del Congo, recomiendo leer sobre los minerales de la región, como el coltán, el estaño y el oro, que terminan en nuestros teléfonos. La riqueza del subsuelo financia a grupos armados, y esos grupos son los que hoy impiden vacunar."
+    }
+   ]
+  },
+  {
+   "id": "mercados-cierre-2026",
+   "cat": "Economía",
+   "region": "Mercados globales",
+   "titulo": "Los mercados cierran un año agitado: Wall Street gana cerca de ocho por ciento, pero con inflación alta y una Reserva Federal que sube tasas",
+   "resumen": "Las bolsas asiáticas abrieron la semana en baja: Tokio cayó cuatro décimas y Seúl más de uno y medio por ciento. El índice bursátil más seguido de Wall Street va camino a cerrar dos mil veintiséis con una suba cercana al ocho por ciento, tras recuperar siete por ciento en la última semana, aunque sigue más de cinco por ciento debajo de su récord de octubre. La inflación de fondo en Estados Unidos está en tres coma cuatro por ciento anual, y la Reserva Federal, ahora presidida por Kevin Warsh, subió las tasas dos veces este año. El miércoles se publican las minutas de su última reunión. El petróleo Brent ronda los ochenta y ocho dólares.",
+   "importa": "Un año de suba de tasas encarece el crédito en todo el mundo, desde hipotecas en Europa hasta la deuda de países emergentes como Argentina.",
+   "contexto": "Subir la tasa de interés es como enfriar la economía: el crédito se encarece, se consume e invierte menos y los precios dejan de subir tan rápido. El ejemplo clásico es Paul Volcker, que a partir de mil novecientos setenta y nueve llevó las tasas a niveles altísimos para frenar una inflación de dos dígitos, a costa de una recesión dura. La lección de esa época es que la credibilidad del banco central vale tanto como sus decisiones.",
+   "fuentes": [
+    {
+     "n": "Associated Press (vía WDBO)",
+     "u": "https://www.wdbo.com/news/business/asian-shares-us/FXXNGQOVUQ7Y3PGHQLSF3RZ4OU/"
+    },
+    {
+     "n": "Reuters (vía Business Recorder)",
+     "u": "https://www.brecorder.com/news/40455582/wall-street-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Lo raro de este año es la combinación: bolsas que suben y un banco central que endurece. Normalmente, tasas más altas castigan a las acciones. Lo que sostuvo a Wall Street fue la apuesta por la inteligencia artificial. Por eso la ley de chips pesa: toca el motor de la suba."
+    },
+    {
+     "who": "A",
+     "text": "Y hay un dato que no es menor: Warsh es nuevo al frente de la Reserva Federal y eligió endurecer. La independencia del banco central frente al poder político es una idea moderna y frágil. Vale la pena mirar cómo se lleva esa relación con la Casa Blanca en dos mil veintisiete."
+    },
+    {
+     "who": "B",
+     "text": "Los mercados ya descuentan al menos dos subas más el año que viene. Para Europa eso significa un dólar fuerte y petróleo caro en euros. Para quien tiene ahorros, la lección es simple: después de varios años de dinero barato, el costo del dinero volvió."
+    }
+   ]
+  },
+  {
+   "id": "italia-meloni-elecciones",
+   "cat": "Europa",
+   "region": "Italia",
+   "titulo": "Meloni cierra el año como el gobierno más largo de la historia republicana y apunta a elecciones en mayo con una ley electoral cuestionada",
+   "resumen": "Según un análisis de la agencia LaPresse, el gobierno de Giorgia Meloni superó este año el récord de duración de la República. La hipótesis de votar en marzo perdió fuerza y en Roma se trabaja con mayo, en una jornada que junte las elecciones generales con las municipales; la decisión final depende del presidente, Sergio Mattarella. La nueva ley electoral, apodada Stabilicum, está impugnada: da un premio de setenta diputados y treinta y cinco senadores a la lista que llegue al cuarenta y dos por ciento en ambas cámaras, y si nadie llega, el reparto es proporcional puro. El general Roberto Vannacci y su partido siguen fuera de la coalición de derecha.",
+   "importa": "Italia tendrá un año electoral con la primera ministra buscando la reelección, algo inusual en un país famoso por la corta vida de sus gobiernos. Y lo que se decida en Roma pesa en la Unión Europea.",
+   "contexto": "La República Italiana nació con el referéndum de mil novecientos cuarenta y seis y tuvo más de sesenta gobiernos. Los premios de mayoría tienen mala fama en Italia: la ley Acerbo de mil novecientos veintitrés le dio a Mussolini dos tercios de las bancas con solo un cuarto de los votos. En mil novecientos cincuenta y tres, otra reforma con premio fue bautizada por la oposición como ley estafa. Por eso cada cambio electoral despierta sospechas.",
+   "fuentes": [
+    {
+     "n": "LaPresse",
+     "u": "https://www.lapresse.it/politica/2026/12/27/giorgia-meloni-punta-al-bis-a-palazzo-chigi-la-partita-si-gioca-su-data-voto-alleati-e-legge-elettorale/"
+    },
+    {
+     "n": "ViviCentro",
+     "u": "https://vivicentro.it/ultime-notizie/per-meloni-record-longevita-da-ucraina-e-iran-a-referendum-e-conti-pubblici-un-2026-sulle-montagne-russe/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Para quien vive en Milán, esto es casi una rareza histórica: un gobierno que dura. Los defensores de la ley dicen que el premio da estabilidad, justamente lo que Italia nunca tuvo. Los críticos responden que un premio grande con un umbral alcanzable puede convertir una minoría en mayoría absoluta."
+    },
+    {
+     "who": "B",
+     "text": "Hay que ser precisos: con un umbral del cuarenta y dos por ciento, no es la ley Acerbo. Pero la discusión de fondo es la misma de siempre en las democracias: ¿qué preferís, representación fiel o gobiernos que puedan gobernar? Cada sistema elige un punto en esa balanza."
+    },
+    {
+     "who": "A",
+     "text": "Y la fecha también es estrategia. Votar en mayo, junto con municipales, puede subir la participación, y eso suele favorecer a quien gobierna con buena imagen. Que la decisión dependa del Quirinal y que la ley esté impugnada agrega incertidumbre real."
+    },
+    {
+     "who": "B",
+     "text": "En lo económico, los mercados miran a Italia por su deuda, una de las más altas de Europa. Un gobierno estable suele bajar la prima de riesgo, que es lo que el país paga de más frente a Alemania para financiarse. Eso explica por qué los inversores prefieren la continuidad, más allá de la ideología."
+    }
+   ]
+  },
+  {
+   "id": "argentina-inundaciones-litoral",
+   "cat": "Argentina",
+   "region": "Argentina, Litoral",
+   "titulo": "El Paraná crece más de lo previsto en Corrientes, con más de diez mil afectados en el Litoral, y el Congreso deja leyes clave para febrero",
+   "resumen": "El río Paraná llegó a ocho metros setenta en Corrientes, por encima de los ocho previstos, y seguía subiendo. En Paso de la Patria, cerca del ochenta por ciento de la zona urbana está bajo el agua. Hay unos dos mil evacuados en Corrientes y más de diez mil afectados en todo el Litoral. Tras la visita de Karina Milei, el gobernador Juan Pablo Valdés dijo que la Nación se comprometió a financiar defensas costeras, y la ministra de Seguridad, Alejandra Monteoliva, advirtió que vienen semanas muy duras. En el Congreso, el acuerdo comercial con Estados Unidos y la llamada Ley Malvinas quedaron pendientes, probablemente para sesiones extraordinarias en febrero.",
+   "importa": "La emergencia pone a prueba la relación entre Nación y provincias en un año preelectoral, y la oposición reclama obras hídricas que, según denuncia, están frenadas.",
+   "contexto": "El Litoral ya vivió grandes crecidas del Paraná en mil novecientos ochenta y tres y en mil novecientos noventa y ocho, ambas asociadas al fenómeno de El Niño, que calienta el Pacífico y trae lluvias extremas a la cuenca del Plata. Para entender la relación entre el río y la gente, vale leer a Juan L. Ortiz, el gran poeta entrerriano, cuya obra está hecha del paisaje de ríos e islas del Litoral.",
+   "fuentes": [
+    {
+     "n": "El Día",
+     "u": "https://www.eldia.com/politica-y-economia/avance-del-agua-en-el-litoral-nacion-comprometio-fondos-politica-y-economia_1798434922"
+    },
+    {
+     "n": "Noticias de Bariloche (con información de Clarín)",
+     "u": "https://www.noticiasdebariloche.com.ar/del-acuerdo-con-estados-unidos-a-la-ley-malvinas-los-proyectos-claves-del-gobierno-que-quedaron-pendientes-en-el-congreso/"
+    },
+    {
+     "n": "La Nación",
+     "u": "https://www.lanacion.com.ar/politica/karina-milei-viajara-a-las-zonas-afectadas-por-las-inundaciones-junto-con-santilli-presti-y-nid26122026/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Hay una discusión fiscal de fondo. El gobierno repartió fondos de emergencia a cinco provincias, y la provincia de Buenos Aires los llamó limosnas, diciendo que se ejecutó menos de la mitad de lo recaudado para obras hídricas. Son datos de una parte en conflicto y conviene contrastarlos, pero el debate sobre prevención versus emergencia es real."
+    },
+    {
+     "who": "A",
+     "text": "Y la prevención es siempre la gran olvidada, porque no se inaugura. Una obra que evita una inundación no sale en las fotos. El Litoral sabe que el río vuelve, y cada crecida recuerda que la geografía no negocia con los ciclos políticos."
+    },
+    {
+     "who": "B",
+     "text": "En el Congreso, lo que quedó pendiente es importante para la economía: el acuerdo de comercio e inversión con Estados Unidos no tuvo quórum porque faltaron aliados. Eso muestra que, a menos de un año de las presidenciales, el gobierno todavía depende de negociar voto por voto."
+    }
+   ]
+  }
+ ],
+ "breves": [
+  {
+   "titulo": "Sudán declara a Etiopía estado agresor",
+   "texto": "El consejo de seguridad sudanés, encabezado por el general Abdel Fattah al Burhan, acusa a Etiopía de dejar pasar a las Fuerzas de Apoyo Rápido por la frontera. Etiopía siempre negó ayudar a esa milicia, y casi cinco mil personas huyeron de la zona de Gallabat en un solo día.",
+   "fuente": {
+    "n": "Euronews",
+    "u": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks"
+   }
+  },
+  {
+   "titulo": "Estados Unidos aprueba un análisis de sangre para detectar varios cánceres",
+   "texto": "La agencia de medicamentos estadounidense aprobó el test Galleri, de la empresa Grail, que además bajó su precio a setecientos noventa y nueve dólares. Promete detectar señales de distintos tipos de cáncer en una sola muestra de sangre.",
+   "fuente": {
+    "n": "The Rundown",
+    "u": "https://www.therundown.ai/news/galleri-fda-approval-price-screening-benefits"
+   }
+  },
+  {
+   "titulo": "Una píldora de psilocibina entra en revisión para tratar la depresión",
+   "texto": "La empresa Compass presentó ante la agencia de medicamentos de Estados Unidos su tratamiento basado en el compuesto activo de los hongos alucinógenos. Sería un paso inédito para las terapias psicodélicas, aunque la aprobación no está garantizada.",
+   "fuente": {
+    "n": "The Rundown",
+    "u": "https://www.therundown.ai/news/compass-psilocybin-pill-fda-review-depression"
+   }
+  },
+  {
+   "titulo": "Malasia evita una crisis de gobierno",
+   "texto": "Una coalición aliada al primer ministro Anwar Ibrahim desistió de retirar a sus ministros y aceptó una orden real de permanecer en el gobierno. El papel del rey como árbitro es una particularidad de la monarquía malaya, que rota entre los sultanes del país.",
+   "fuente": {
+    "n": "The Standard",
+    "u": "https://www.thestandard.com.hk/news/article/352446/Morning-Recap-December-28-2026"
+   }
+  },
+  {
+   "titulo": "Tragedia antes de un concierto en Camerún",
+   "texto": "Al menos veintiún personas murieron en una avalancha frente a un estadio de Yaundé antes de un recital del rapero Tiakola, según un balance provisorio del gobierno. Las autoridades investigan la organización del evento.",
+   "fuente": {
+    "n": "Euronews",
+    "u": "https://www.euronews.com/2026/12/27/at-least-nine-killed-in-crowd-crush-outside-stadium-ahead-of-concert-in-cameroon"
+   }
+  }
+ ],
+ "cierre": [
+  {
+   "who": "A",
+   "text": "Para este lunes, una recomendación que conecta con Italia y sus leyes electorales: El gatopardo, de Giuseppe Tomasi di Lampedusa, publicado en mil novecientos cincuenta y ocho. Ahí está la frase más citada de la política italiana: si queremos que todo siga como está, es necesario que todo cambie. Y la película de Luchino Visconti, con Burt Lancaster, es una joya."
+  },
+  {
+   "who": "B",
+   "text": "Eso es todo por esta mañana. A la tarde, nueva edición. Que tengas un muy buen comienzo de semana."
+  }
+ ]
+}
