@@ -1,0 +1,472 @@
+{
+  "fecha": "2026-12-28",
+  "hora": "18:35",
+  "turno": "tarde",
+  "hosts": {
+    "A": "Martina",
+    "B": "Tomás"
+  },
+  "titular": "Estados Unidos bombardea La Habana y Cuba rompe relaciones con Washington; Hasina llega a la frontera pero no logra entrar a Bangladesh, y en Europa las bolsas suben empujadas por la defensa",
+  "intro": [
+    {
+      "who": "A",
+      "text": "Buenas tardes. Es lunes veintiocho de diciembre y esto es La Mesa, edición de la tarde. Soy Martina."
+    },
+    {
+      "who": "B",
+      "text": "Y yo Tomás. Esta tarde: el ataque de Estados Unidos contra La Habana y la reacción del mundo, Italia incluida; Sheikh Hasina frenada en la frontera; nuevas minas en el estrecho de Ormuz; y un juicio en Singapur por chips de inteligencia artificial desviados a China."
+    }
+  ],
+  "notas": [
+    {
+      "id": "cuba-ataque-la-habana",
+      "cat": "América",
+      "region": "Cuba y Estados Unidos",
+      "titulo": "Actualización: Estados Unidos bombardea una instalación militar en el puerto de La Habana, y Cuba responde rompiendo relaciones diplomáticas",
+      "resumen": "Esta mañana contamos que el Caribe se ofrecía a mediar. Horas antes, a las dos de la madrugada de Washington, las ocho de la mañana en Roma, aviones F-35 estadounidenses atacaron desde fuera del espacio aéreo cubano una instalación militar y un astillero naval en el puerto de La Habana. Trump dice que se lanzaron treinta y dos bombas guiadas contra depósitos de drones aéreos y submarinos, y que no hubo tropas en tierra. Según el gobierno cubano, hubo un herido y un pequeño incendio. Por la tarde, el canciller Bruno Rodríguez anunció la ruptura de relaciones, ordenó la salida de los diplomáticos estadounidenses y pidió una reunión urgente del Consejo de Seguridad de Naciones Unidas.",
+      "importa": "Es el ataque estadounidense más directo contra Cuba desde la invasión de Bahía de Cochinos, en mil novecientos sesenta y uno. Y cierra de golpe la etapa de relaciones diplomáticas que se había abierto en dos mil quince.",
+      "contexto": "Estados Unidos rompió relaciones con Cuba en enero de mil novecientos sesenta y uno, y en abril de ese año apoyó el fallido desembarco de exiliados en Bahía de Cochinos. Al año siguiente, la crisis de los misiles puso al mundo al borde de una guerra nuclear. Las embajadas recién volvieron a abrir en julio de dos mil quince, durante los gobiernos de Barack Obama y Raúl Castro. En Estados Unidos, la Resolución de Poderes de Guerra de mil novecientos setenta y tres obliga al presidente a informar al Congreso en cuarenta y ocho horas cuando usa la fuerza sin su autorización.",
+      "fuentes": [
+        {
+          "n": "CBS News",
+          "u": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+        },
+        {
+          "n": "Al Jazeera",
+          "u": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+        },
+        {
+          "n": "The Times of Israel",
+          "u": "https://www.timesofisrael.com/cuba-breaks-off-diplomatic-ties-with-us-following-american-airstrikes"
+        },
+        {
+          "n": "NBC Miami",
+          "u": "https://www.nbcmiami.com/news/local/cuba/cuba-orders-u-s-diplomats-to-leave-as-it-severs-remaining-ties/3904795/"
+        },
+        {
+          "n": "Latin Times",
+          "u": "https://www.latintimes.com/cuba-cuts-ties-us-after-havana-airstrikes-603556"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "Separemos lo confirmado de lo afirmado. Que hubo un ataque en La Habana lo reconocen los dos gobiernos. Que ahí había drones ofensivos capaces de amenazar a Estados Unidos lo dice Washington, sin pruebas públicas por ahora. Cuba lo niega y dice que era una instalación de una empresa de las fuerzas armadas. Las fotos que difundió Trump no están verificadas."
+        },
+        {
+          "who": "A",
+          "text": "Y el escenario importa. El puerto de La Habana es el corazón histórico de la ciudad: en tiempos del imperio español, ahí se reunían las flotas que cruzaban a Sevilla. El canciller cubano dijo que la zona atacada está rodeada de unas seis mil personas. Que haya un solo herido es una buena noticia, aunque también es el dato del gobierno cubano, sin verificación independiente."
+        },
+        {
+          "who": "B",
+          "text": "Lo que se viene se juega en Washington. Senadores de los dos partidos preguntan por qué no se pidió autorización al Congreso, y el tres de enero cambia el control del Congreso. Trump dice que no espera más ataques inminentes, pero amenaza con uno mucho más fuerte si Cuba responde. Y dice que Rubio habló con dirigentes cubanos; La Habana lo desmiente."
+        },
+        {
+          "who": "A",
+          "text": "La ruptura de relaciones tiene un costo humano concreto: Cuba suspendió los vuelos que devolvían migrantes desde Estados Unidos, y miles de familias viven entre Miami y La Habana. Romper relaciones es una decisión de Estados, pero la pagan las familias separadas por noventa millas de mar."
+        }
+      ]
+    },
+    {
+      "id": "cuba-reacciones-italia",
+      "cat": "Europa",
+      "region": "Mundo, Unión Europea e Italia",
+      "titulo": "El mundo reacciona al ataque contra Cuba con condenas mayoritarias; el gobierno italiano pide respetar el derecho internacional y evitar la escalada",
+      "resumen": "Rusia habló de agresión no provocada y China de una grave violación del derecho internacional. Brasil condenó el ataque en los términos más firmes, México exigió respeto incondicional a la soberanía cubana, Francia dijo que viola el derecho internacional y Alemania que no ve pruebas suficientes para justificarlo. Colombia, en cambio, lo respaldó. En Italia, Palazzo Chigi pidió que las preocupaciones de Estados Unidos se resuelvan dentro del derecho internacional y que se evite otra acción militar; la prioridad son los cerca de seiscientos italianos que viven en la isla, de los que no hay noticias preocupantes. El canciller Antonio Tajani pidió a Washington que detenga los ataques, mientras Elly Schlein y Giuseppe Conte exigen una condena sin ambigüedades.",
+      "importa": "La reacción divide a los aliados de Estados Unidos y obliga a Europa a definir cuánto defiende el derecho internacional cuando quien lo tensiona es su principal socio.",
+      "contexto": "La Carta de Naciones Unidas, firmada en San Francisco en mil novecientos cuarenta y cinco, prohíbe en su artículo dos el uso de la fuerza contra otro Estado. Solo admite dos excepciones: la legítima defensa frente a un ataque armado y una autorización del Consejo de Seguridad. La idea venía de un fracaso: la Sociedad de las Naciones no había podido frenar las agresiones de los años treinta, como la invasión italiana de Etiopía en mil novecientos treinta y cinco.",
+      "fuentes": [
+        {
+          "n": "Al Jazeera",
+          "u": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba"
+        },
+        {
+          "n": "NPR (vía OPB)",
+          "u": "https://www.opb.org/article/2026/12/28/world-leaders-react-to-u-s-attack-on-cuba-predominantly-with-condemnation/"
+        },
+        {
+          "n": "Korea Times (con información de la agencia France-Presse)",
+          "u": "https://www.koreatimes.co.kr/world/20261229/world-condemns-trumps-strikes-on-cuba"
+        },
+        {
+          "n": "ANSA",
+          "u": "https://www.ansa.it/sito/notizie/politica/2026/12/28/palazzo-chigi-per-cuba-si-rispetti-il-diritto-internazionale-evitare-lescalation_c7652dba-7837-4c32-802e-f72513026926.html"
+        },
+        {
+          "n": "Agenzia Dire",
+          "u": "https://www.dire.it/28-12-2026/1303483-cuba-meloni-sicurezza-degli-italiani-priorita-evitare-lescalation/"
+        },
+        {
+          "n": "Open",
+          "u": "https://www.open.online/2026/12/28/attacco-usa-cuba-reazioni/"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "La posición italiana es un equilibrio fino. Palazzo Chigi no usa la palabra condena, pero pide respetar el derecho internacional, y a la vez apoya una transición democrática en Cuba. Tajani fue más lejos: pidió parar los ataques, aunque llamó dictadura al gobierno cubano. Es la Italia que quiere ser puente entre Washington y Bruselas."
+        },
+        {
+          "who": "B",
+          "text": "Y la oposición lo lee como debilidad frente a Trump. Ahí hay un dilema real: criticar a tu aliado principal tiene costo, pero callar debilita el argumento que Europa usa contra Rusia en Ucrania. Si el derecho internacional vale solo para los adversarios, pierde fuerza para todos."
+        },
+        {
+          "who": "A",
+          "text": "Un dato a seguir: no encontramos una declaración de la jefa de la diplomacia europea, Kaja Kallas. La comisaria Hadja Lahbib habló de proteger a los civiles, y Sudáfrica pidió una sesión especial de la Asamblea General de Naciones Unidas. Europa todavía no tiene una sola voz."
+        },
+        {
+          "who": "B",
+          "text": "Para profundizar, un clásico: Paz y guerra entre las naciones, de Raymond Aron, de mil novecientos sesenta y dos. Aron explica por qué el orden internacional convive siempre con la fuerza, y por qué el derecho entre Estados depende de que las potencias quieran respetarlo. Leído hoy, parece escrito para esta semana."
+        }
+      ]
+    },
+    {
+      "id": "hasina-frenada-frontera",
+      "cat": "Asia",
+      "region": "Bangladesh e India",
+      "titulo": "Actualización: Sheikh Hasina llega a la frontera con Bangladesh, encuentra los portones cerrados y promete volver a intentarlo",
+      "resumen": "La ex primera ministra viajó desde Calcuta y llegó al paso de Petrapole, del lado indio, en su primera aparición pública desde dos mil veinticuatro. Bangladesh mantuvo cerrada la frontera y, según varios medios, no la dejó entrar; ella volvió hacia India y dijo que intentará de nuevo el mes próximo. Hubo más de mil quinientos efectivos desplegados en Benapole, y un testigo de la agencia Reuters contó tres bombas caseras del lado bangladesí. La agencia France-Presse informa al menos un muerto y más de veinte heridos en choques en Gopalganj; medios indios elevan a cuatro las víctimas desde el domingo, entre ellas un policía.",
+      "importa": "El regreso frustrado no cierra la crisis: la deja abierta y sin fecha. Bangladesh insiste en que la única vía es la extradición, e India sigue sin decidir.",
+      "contexto": "Petrapole y Benapole están sobre la vieja ruta de Jessore, el principal paso terrestre entre los dos países. En mil novecientos setenta y uno, durante la guerra de independencia, por ese camino huyeron millones de refugiados hacia India, y el poeta Allen Ginsberg lo retrató en su poema Septiembre en la ruta de Jessore. Gopalganj, donde hoy hubo choques, es la tierra natal de la familia de Hasina: allí, en Tungipara, está enterrado su padre, Sheikh Mujibur Rahman.",
+      "fuentes": [
+        {
+          "n": "Arab News (con información de la agencia France-Presse)",
+          "u": "https://www.arabnews.pk/world/bangladesh-ex-pm-hasina-arrives-at-india-border-3011237"
+        },
+        {
+          "n": "Türkiye Today",
+          "u": "https://www.turkiyetoday.com/world/ousted-bangladesh-pm-hasina-reaches-border-risks-arrest-3235398"
+        },
+        {
+          "n": "Globe TV",
+          "u": "https://globetv.app/news/hasina-turned-back-at-petrapole-as-bangladesh-keeps-its-border-shut-6b32182ec0c26"
+        },
+        {
+          "n": "Particle",
+          "u": "https://particle.news/story/hasina-blocked-at-indiabangladesh-border-as-return-triggers-clashes"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Esta mañana nos preguntábamos si realmente iba a cruzar. La respuesta parece ser que fue hasta el límite, el punto cero, sin pisar Bangladesh. Eso le permite mostrarse valiente ante sus seguidores sin entregarse a una condena a muerte. Es política de símbolos, y en Gopalganj los símbolos movilizan."
+        },
+        {
+          "who": "B",
+          "text": "Ojo con las cifras: hay versiones distintas. Unos medios hablan de un muerto en Gopalganj, otros de cuatro desde el domingo. Lo que sí es concreto es el costo: el comercio por Petrapole está suspendido y los ferrocarriles cancelaron veintisiete servicios hasta fin de mes. Es el principal paso comercial entre los dos países."
+        },
+        {
+          "who": "A",
+          "text": "Y queda una pregunta para India. Mientras Hasina siga en su territorio y anuncie nuevos intentos, Nueva Delhi carga con un problema diplomático con un vecino de ciento setenta millones de personas. Tenerla es un riesgo; extraditarla, una traición a una aliada de quince años."
+        }
+      ]
+    },
+    {
+      "id": "ormuz-minas-petroleros",
+      "cat": "Medio Oriente",
+      "region": "Irán y el golfo Pérsico",
+      "titulo": "Irán dice que otros tres petroleros chocaron con minas y se incendiaron cerca del estrecho de Ormuz",
+      "resumen": "El ejército iraní afirmó que, entre el domingo a la noche y la madrugada del lunes, tres petroleros tocaron minas navales al este del estrecho y quedaron fuera de servicio. Según su versión, los barcos ignoraron advertencias, entraron en una zona restringida y habían apagado sus sistemas de identificación. No dio nombres de buques ni datos de víctimas, y no hay confirmación independiente. La Guardia Revolucionaria habla además de otros dos buques al oeste del estrecho. Trump, por su parte, escribió que Estados Unidos tiene el control total de Ormuz.",
+      "importa": "Por Ormuz pasa cerca de una quinta parte del petróleo que consume el mundo. Cada incidente sostiene el precio de la energía que pagamos en Europa.",
+      "contexto": "Las minas ya hicieron historia en este mar. En la llamada guerra de los petroleros, durante el conflicto entre Irán e Irak de los años ochenta, Estados Unidos escoltó buques kuwaitíes con su bandera. En abril de mil novecientos ochenta y ocho, la fragata estadounidense Samuel B. Roberts chocó con una mina iraní, y Washington respondió con la operación Mantis Religiosa, el mayor combate naval de su flota desde la Segunda Guerra Mundial. Una mina es un arma barata que puede paralizar una ruta carísima.",
+      "fuentes": [
+        {
+          "n": "Anadolu",
+          "u": "https://www.aa.com.tr/en/middle-east/iran-says-3-more-tankers-struck-sea-mines-caught-fire-east-of-strait-of-hormuz/4172841"
+        },
+        {
+          "n": "The Tribune (con información de la agencia ANI)",
+          "u": "https://www.tribuneindia.com/news/world/iran-claims-three-more-tankers-catch-fire-near-strait-of-hormuz-after-ignoring-maritime-warnings"
+        },
+        {
+          "n": "Al Jazeera (cobertura en vivo)",
+          "u": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "Hay que leer esto con cuidado. Es Irán quien anuncia que barcos ajenos chocaron con minas en una zona que Irán declara restringida. Sin nombres de buques ni banderas, no podemos verificarlo. Puede ser un hecho, una advertencia o las dos cosas: el mensaje es que pasar por ahí sin permiso iraní es peligroso."
+        },
+        {
+          "who": "A",
+          "text": "Y del otro lado, Trump dice tener el control total del estrecho. Dos relatos de control absoluto sobre la misma agua. El estrecho tiene apenas unos treinta y tres kilómetros en su parte más angosta; es uno de esos lugares donde la geografía decide la historia."
+        },
+        {
+          "who": "B",
+          "text": "En los mercados, el efecto fue mixto. El Brent llegó a casi noventa y dos dólares por la mañana, pero por la tarde bajaba hacia ochenta y ocho, porque también circulan esperanzas de un diálogo entre Washington y Teherán. Para Europa, el riesgo está en el gas y en el transporte marítimo, que encarecen todo lo demás."
+        }
+      ]
+    },
+    {
+      "id": "mercados-defensa-cuba",
+      "cat": "Economía",
+      "region": "Europa y Estados Unidos",
+      "titulo": "Milán y Europa cierran en alza empujadas por la defensa, mientras Wall Street abre en baja por Cuba y por la ley de chips",
+      "resumen": "La bolsa de Milán subió cuatro décimas, hasta unos cincuenta y un mil cuatrocientos puntos, con Leonardo a la cabeza, que ganó más de uno y medio por ciento por las compras de empresas de defensa tras el ataque a Cuba. Frankfurt subió más de medio punto y París algo más de dos décimas; Londres estuvo cerrada por feriado. En Nueva York, la apertura fue negativa: el índice de las quinientas mayores empresas cedía casi medio punto y el tecnológico Nasdaq algo más, con Nvidia y AMD perdiendo más de dos por ciento. Las navieras de cruceros cayeron entre tres y cinco por ciento, mientras subían Lockheed Martin y otras empresas de armamento.",
+      "importa": "Muestra cómo una decisión militar se traduce en minutos en ganadores y perdedores: defensa arriba, turismo y tecnología abajo.",
+      "contexto": "Cuando hay tensión, los inversores buscan lo que llaman activos refugio, como el oro o el dólar. Hoy pasó algo curioso: el dólar subió, pero el oro bajó más de uno por ciento. Se explica porque el oro no paga intereses, y con los bonos del Tesoro estadounidense a diez años rindiendo cerca del cinco por ciento, guardar oro tiene un costo de oportunidad alto. Ese concepto, lo que dejás de ganar por elegir otra cosa, es uno de los más útiles de la economía.",
+      "fuentes": [
+        {
+          "n": "Money.it",
+          "u": "https://www.money.it/piazza-affari-chiude-in-rialzo-28-12-2026"
+        },
+        {
+          "n": "Borse.it",
+          "u": "https://www.borse.it/articolo/ultime-notizie/chiusura-positiva-per-le-borse-ue-lattacco-usa-a-cuba-spinge-la-difesa-occhi-sui-chip"
+        },
+        {
+          "n": "Reuters (vía Investing.com)",
+          "u": "https://www.investing.com/news/stock-market-news/wall-st-opens-lower-as-china-chips-bill-cuba-strikes-weigh-5104739"
+        },
+        {
+          "n": "Euronews (vía Yahoo Finance)",
+          "u": "https://finance.yahoo.com/markets/articles/wall-street-slips-dollar-rises-144540292.html"
+        },
+        {
+          "n": "Al Jazeera",
+          "u": "https://aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "Lo de los cruceros tiene historia. Cuba fue destino de cruceros desde Estados Unidos hasta que, en junio de dos mil diecinueve, el primer gobierno de Trump los prohibió. Hoy la caída refleja otra cosa: el miedo a que todo el Caribe se vuelva zona de riesgo, justo en plena temporada alta."
+        },
+        {
+          "who": "A",
+          "text": "Y lo de Leonardo invita a pensar. Es la heredera de Finmeccanica, el gran grupo industrial público italiano. Que una empresa de defensa italiana suba por un ataque en el Caribe muestra que el mercado ya no ve guerras aisladas, sino una época de rearme general."
+        },
+        {
+          "who": "B",
+          "text": "Hay que relativizar: fue un día de pocos negocios, entre fiestas, y los movimientos son chicos. En Milán se negociaron montos muy bajos. Lo más importante no es el número de hoy sino la tendencia: el mercado empezó a ponerle precio a un mundo con más conflictos simultáneos."
+        }
+      ]
+    },
+    {
+      "id": "megaspeed-singapur-chips",
+      "cat": "Inteligencia artificial",
+      "region": "Singapur, China y Estados Unidos",
+      "titulo": "Singapur acusa a Megaspeed de lavado de dinero por servidores de Nvidia que habrían terminado en China",
+      "resumen": "La fiscalía de Singapur presentó dos cargos por lavado de dinero contra Megaspeed International, que según la prensa estadounidense fue uno de los mayores compradores de chips de Nvidia de la región. La acusación habla de quinientos setenta y seis servidores con chips de inteligencia artificial, por casi ciento sesenta y dos millones de dólares, vendidos en conspiración con otra empresa, Aperia. Según documentos citados por la agencia Bloomberg, parte de esos equipos terminó en manos de una firma de Shanghái. Megaspeed niega cualquier irregularidad y la próxima audiencia será el veintidós de febrero. Estados Unidos ya la había puesto en su lista negra en noviembre.",
+      "importa": "Es la primera causa penal contra esta empresa y muestra el agujero que la nueva ley estadounidense de chips, de la que hablamos esta mañana, quiere tapar: los desvíos a través de terceros países.",
+      "contexto": "Los servidores del caso usan el chip H800, una versión recortada que Nvidia diseñó para venderle a China cumpliendo las reglas de dos mil veintidós, y que Washington terminó prohibiendo en octubre de dos mil veintitrés. Singapur es un caso ideal para entender el comercio global: nació como puerto libre en mil ochocientos diecinueve y vive de ser intermediario. Esa misma vocación de nudo comercial lo vuelve atractivo para las triangulaciones.",
+      "fuentes": [
+        {
+          "n": "Malay Mail",
+          "u": "https://www.malaymail.com/news/singapore/2026/12/28/singapore-charges-megaspeed-with-financial-crimes-amid-probe-into-nvidia-ai-chips-diverted-to-china/248714"
+        },
+        {
+          "n": "Business Standard (con información de Bloomberg)",
+          "u": "https://www.business-standard.com/amp/world-news/singapore-charges-megaspeed-over-alleged-162-million-nvidia-chip-smuggling-126122801277_1.html"
+        },
+        {
+          "n": "Deccan Herald (con información de The New York Times)",
+          "u": "https://www.deccanherald.com/business/companies/singapore-charges-megaspeed-in-nvidia-chip-diversion-case-4269711"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "Esto se llama triangulación: un producto prohibido para un destino pasa por un tercer país que no tiene la prohibición. Singapur no aplica los controles de exportación de Estados Unidos, así que no puede juzgar el contrabando en sí; por eso la acusación es por lavado de dinero. Es el mismo camino que se usó para perseguir a Al Capone: por impuestos, no por sus otros delitos."
+        },
+        {
+          "who": "A",
+          "text": "Y hay que marcar lo que no está probado. Que los servidores terminaron en China surge de documentos citados por Bloomberg, no de una sentencia. La empresa niega todo y ni siquiera dijo cómo se va a declarar. En un caso tan politizado, conviene esperar al juicio."
+        },
+        {
+          "who": "B",
+          "text": "Para el negocio, el mensaje es claro: los chips de inteligencia artificial ya se tratan como material estratégico, casi como armamento. Eso encarece la cadena, suma controles y puede frenar a los centros de datos del sudeste asiático, una región que venía creciendo muy rápido gracias a la demanda china."
+        }
+      ]
+    },
+    {
+      "id": "corea-guia-agentes-privacidad",
+      "cat": "Inteligencia artificial",
+      "region": "Corea del Sur",
+      "titulo": "Corea del Sur publica una guía de privacidad para agentes de inteligencia artificial: la empresa responde por lo que haga su agente",
+      "resumen": "La Comisión de Protección de Información Personal de Corea del Sur presentó hoy una guía sobre cómo deben tratar los datos personales los agentes de inteligencia artificial, los programas que actúan solos en nombre de alguien. El punto central: cuando un agente actúa de forma autónoma, la empresa que lo usa sigue siendo legalmente responsable de los datos. La guía recomienda permisos limitados a cada tarea, supervisión humana para acciones de alto impacto, control de lo que el agente recuerda y defensas contra instrucciones escondidas en páginas web. No crea obligaciones nuevas: aplica la ley vigente, y la comisión dice que la reformará si no alcanza.",
+      "importa": "Es una de las primeras respuestas regulatorias concretas a la pregunta que planteamos esta mañana: quién responde cuando un programa actúa con nuestra identidad.",
+      "contexto": "La guía usa una distinción que Europa conoce bien: el responsable del tratamiento, que decide para qué y cómo se usan los datos, y el encargado, que los procesa por cuenta de otro. Esa idea ya estaba en la directiva europea de protección de datos de mil novecientos noventa y cinco y se consolidó en el reglamento general de dos mil dieciocho. Corea del Sur tiene desde dos mil once una de las leyes de datos más estrictas de Asia.",
+      "fuentes": [
+        {
+          "n": "Digest AI (con información de Unite.AI)",
+          "u": "https://digestai.news/story/south-koreas-pipc-issues-privacy-guidance-for-agentic-ai"
+        },
+        {
+          "n": "Digital Today (anuncio previo de la guía)",
+          "u": "https://www.digitaltoday.co.kr/en/view/136033/ai-agent-personal-data-protection-guidelines-to-be-released-this-year-access-controls-key"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Lo interesante es la lógica jurídica. La guía dice que el dueño del agente puede ser el responsable, y que el proveedor del modelo suele ser solo un encargado, salvo que entrene sus propios modelos con esos datos. Es la vieja figura del mandato: quien encarga una tarea responde por lo que hace su mandatario."
+        },
+        {
+          "who": "B",
+          "text": "Para las empresas es un costo, pero también reduce la incertidumbre, que es lo que más frena la inversión. Saber quién responde permite asegurar el riesgo y ponerle precio. Y como Corea exporta tecnología a todo el mundo, sus criterios pueden terminar influyendo en otros mercados."
+        },
+        {
+          "who": "A",
+          "text": "Para el marketing esto es muy práctico. Si una marca usa un agente que escribe a clientes, segmenta bases o publica en redes, la responsabilidad por esos datos es de la marca, no del software. Antes de automatizar, conviene definir qué puede tocar el agente, qué necesita aprobación humana y qué consentimiento tenés de cada contacto."
+        },
+        {
+          "who": "B",
+          "text": "Una aclaración: conocemos la guía por resúmenes de prensa especializada, no por el texto oficial completo. Los detalles finos pueden matizarse cuando se lea el documento original."
+        }
+      ]
+    },
+    {
+      "id": "milei-cuba-mar-a-lago",
+      "cat": "Argentina",
+      "region": "Argentina y Estados Unidos",
+      "titulo": "Milei respalda el ataque contra Cuba y viaja esta noche a Florida para la cena del Escudo de las Américas con Trump",
+      "resumen": "El presidente compartió en redes un mensaje de su asesor Santiago Caputo, que calificó de imperativo categórico la destrucción del régimen cubano, con un solo comentario: excelente. El domingo ya había publicado un texto titulado Cuba y la estupidez del socialismo. Fuentes de Defensa aclararon que no hay nada militar en carpeta, y cualquier envío de tropas al exterior necesita aprobación del Congreso. Milei sale esta noche hacia Palm Beach para la cena del Escudo de las Américas, una coalición de seguridad impulsada por la Casa Blanca, junto a los presidentes de Panamá, República Dominicana y Honduras; Chile no irá, y Brasil y Uruguay rechazaron la operación. En el frente interno, una nota de Infobae recoge denuncias de quince obras hídricas paralizadas mientras las inundaciones afectan a siete provincias.",
+      "importa": "Argentina queda entre los pocos países que aplauden el ataque, en contra de la mayoría de la región. Eso define su lugar en el mapa diplomático justo cuando el Caribe pide mediación.",
+      "contexto": "El imperativo categórico es una idea del filósofo Immanuel Kant, de mil setecientos ochenta y cinco: obrar solo según una regla que puedas querer que valga para todos, y tratar siempre a las personas como fines y nunca solo como medios. Es un principio moral universal, no una meta política. La relación de Argentina con Cuba tiene además un lazo íntimo: Ernesto Che Guevara nació en Rosario en mil novecientos veintiocho.",
+      "fuentes": [
+        {
+          "n": "Perfil",
+          "u": "https://www.perfil.com/politica/con-el-ataque-de-ee.uu.-a-cuba-milei-refuerza-su-alineamiento-con-trump-aHLR46B28DT6"
+        },
+        {
+          "n": "La Capital",
+          "u": "https://www.lacapital.com.ar/javier-milei-respaldo-el-ataque-cuba-y-hoy-viaja-estados-unidos-n10299862.html"
+        },
+        {
+          "n": "El Destape",
+          "u": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-lunes-28-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261228062958"
+        },
+        {
+          "n": "Infobae",
+          "u": "https://www.infobae.com/economia/2026/12/28/inundaciones-en-siete-provincias-denuncian-que-hay-15-obras-hidricas-paralizadas-y-casi-340000-millones-sin-ejecutar/"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Me detengo en la expresión de Caputo, porque es una lección de filosofía. Kant pensaba en reglas que cualquiera podría aplicar a cualquiera. Si bombardear a un gobierno que no te gusta fuera una regla universal, otros podrían usarla contra cualquiera. Usar a Kant para justificar un ataque unilateral es, como mínimo, una lectura muy libre."
+        },
+        {
+          "who": "B",
+          "text": "Desde la lógica del gobierno, el alineamiento con Washington es una apuesta económica: acuerdo comercial, inversiones y apoyo financiero. Tiene sentido como estrategia. El riesgo es quedar aislado de Brasil, uno de los principales socios comerciales de la Argentina, que hoy condenó el ataque en los términos más duros."
+        },
+        {
+          "who": "A",
+          "text": "Un detalle que muestra continuidad: en octubre, Argentina votó en Naciones Unidas contra la resolución que pide levantar el embargo a Cuba, que se aprobó con ciento treinta votos a favor y diecisiete en contra. No es un giro de hoy; es una línea sostenida."
+        },
+        {
+          "who": "B",
+          "text": "Sobre las inundaciones, cuidado: la cifra de obras paralizadas surge de denuncias recogidas por la prensa, no de un dato oficial. Pero la discusión es la que planteamos esta mañana: prevenir es más barato que reparar, y los fondos sin ejecutar son una decisión política."
+        }
+      ]
+    },
+    {
+      "id": "fico-putin-moscu",
+      "cat": "Europa",
+      "region": "Eslovaquia, Rusia y Unión Europea",
+      "titulo": "El primer ministro eslovaco, Robert Fico, visita a Putin en el Kremlin y critica las sanciones europeas",
+      "resumen": "Fico llegó a Moscú sin anuncio previo y fue recibido en el Kremlin en lo que Putin llamó una visita informal, la quinta reunión entre ambos desde febrero de dos mil veintidós. Le dijo a Putin que no considera correctas las sanciones de la Unión Europea y que Europa y Rusia se necesitan mutuamente. Eslovaquia impugna en la justicia la decisión europea de dejar de comprar gas ruso a fines de dos mil veintisiete, y según el centro de estudios CREA aumentó un cuarenta por ciento sus importaciones de gas ruso en los primeros diez meses del año. El líder opositor Michal Šimečka criticó el viaje.",
+      "importa": "Llega a cuatro días de que entre en vigor la prohibición europea del gas natural licuado ruso por mar, y muestra que la unidad europea frente a Moscú tiene grietas internas.",
+      "contexto": "Eslovaquia recibe gas ruso a través del gasoducto TurkStream, que cruza el mar Negro, porque el tránsito por Ucrania terminó el primero de enero de dos mil veinticinco, cuando Kiev no renovó el contrato. Para entender la mirada centroeuropea, vale leer el ensayo de Milan Kundera de mil novecientos ochenta y tres, Un Occidente secuestrado: allí describe a Europa central como una región culturalmente occidental arrastrada al Este por la geopolítica.",
+      "fuentes": [
+        {
+          "n": "Euronews",
+          "u": "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow"
+        },
+        {
+          "n": "Brussels Signal (con información de Reuters)",
+          "u": "https://brusselssignal.eu/2026/12/slovak-prime-minister-meets-putin-in-kremlin-for-talks-on-ukraine-and-energy/"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "El argumento de Fico es económico: un país sin salida al mar, con industria pesada, depende de energía barata. Pero el dato de CREA es incómodo: Eslovaquia aumentó sus compras justo cuando la Unión intenta reducirlas. Y su coalición perdió la mayoría en noviembre: tiene setenta y cinco de ciento cincuenta bancas."
+        },
+        {
+          "who": "A",
+          "text": "Kundera escribía con dolor que Europa central había sido secuestrada por Moscú. Que hoy un líder eslovaco vaya voluntariamente al Kremlin habría sido difícil de imaginar en mil novecientos ochenta y nueve, cuando la Revolución de Terciopelo celebró el regreso a Europa. La historia no siempre avanza en línea recta."
+        },
+        {
+          "who": "B",
+          "text": "Y hay que leerlo junto a Cuba. Fico critica las sanciones mientras Europa debate cómo responder a un ataque de su aliado estadounidense. La Unión aprobó un préstamo de noventa mil millones de euros para Ucrania, del que Eslovaquia, Chequia y Hungría se quedaron afuera. La política exterior común se vuelve cada vez más a varias velocidades."
+        }
+      ]
+    },
+    {
+      "id": "notre-dame-vitrales-tabouret",
+      "cat": "Cultura",
+      "region": "Francia",
+      "titulo": "Notre-Dame presenta sus nuevos vitrales contemporáneos, de la artista Claire Tabouret, en medio de una batalla judicial",
+      "resumen": "La catedral de París mostró seis nuevos vitrales diseñados por la pintora francesa Claire Tabouret y fabricados por el taller Simon-Marq, de Reims. Representan escenas de Pentecostés en turquesa, amarillo, rosa y rojo, y cada uno mide unos siete metros de alto por cuatro de ancho. Costaron alrededor de cuatro millones de euros, pagados por el Estado francés, dueño de la catedral. Reemplazan vitrales del siglo diecinueve que sobrevivieron al incendio de dos mil diecinueve, y por eso asociaciones de patrimonio los impugnaron en la justicia y la Academia de Bellas Artes criticó la decisión. El gobierno responde que los nuevos se pueden desmontar.",
+      "importa": "Reabre una pregunta clásica: restaurar es devolver un edificio a su pasado, o dejar que cada época deje su huella.",
+      "contexto": "Los vitrales retirados son obra de la gran restauración que dirigió Eugène Viollet-le-Duc a mediados del siglo diecinueve, impulsada en parte por el éxito de la novela de Victor Hugo de mil ochocientos treinta y uno. Irónicamente, se exhibirán en el castillo de Pierrefonds, que el propio Viollet-le-Duc reconstruyó para Napoleón tercero. Mezclar arte nuevo con catedrales góticas tiene precedentes: Marc Chagall hizo vitrales para la catedral de Reims en los años setenta.",
+      "fuentes": [
+        {
+          "n": "Euronews",
+          "u": "https://www.euronews.com/2026/12/28/first-look-notre-dame-cathedral-in-paris-reveals-its-new-contemporary-stained-glass-window"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Viollet-le-Duc también fue polémico en su tiempo: diseñó una aguja nueva, agregó detalles inventados y sostenía que restaurar era devolver un edificio a un estado completo que quizás nunca existió. Sus críticos, como el inglés John Ruskin, pensaban lo contrario: que había que conservar las huellas del tiempo. Hoy se discute lo mismo con otros nombres."
+        },
+        {
+          "who": "B",
+          "text": "Hay un punto institucional interesante: el Estado es dueño de la catedral desde la ley de separación de la Iglesia y el Estado de mil novecientos cinco. Por eso la decisión es pública y se puede discutir en tribunales. Que los vitrales sean desmontables es una forma elegante de no cerrar la discusión."
+        },
+        {
+          "who": "A",
+          "text": "Aclaro que por ahora la información viene de una sola fuente. Pero vale la pena ir a verlos con la mirada de la historia: las catedrales nunca fueron obras terminadas, sino conversaciones de siglos entre artistas. La pregunta es si esta conversación fue respetuosa o una interrupción."
+        }
+      ]
+    }
+  ],
+  "breves": [
+    {
+      "titulo": "Google limita la ayuda de Gemini para romper sistemas de cifrado",
+      "texto": "Google DeepMind anunció salvaguardas para que sus modelos Gemini no ayuden a quebrar la criptografía de uso común, y actualizó su política de usos prohibidos. Según el resumen publicado, Anthropic y OpenAI ya habían puesto límites parecidos este mes.",
+      "fuente": {
+        "n": "Digest AI",
+        "u": "https://digestai.news/story/gemini-adds-safeguards-to-prevent-misuse-for-breaking-cryptographic-sc"
+      }
+    },
+    {
+      "titulo": "La inteligencia artificial llega a los tribunales de India",
+      "texto": "India tiene más de cincuenta millones de causas pendientes. Herramientas como Adalat AI, que transcribe audiencias, ya se usan en casi seis mil quinientas salas en doce estados, según un informe de la BBC resumido por Digest AI.",
+      "fuente": {
+        "n": "Digest AI (con información de la BBC)",
+        "u": "https://digestai.news/story/can-ai-help-indian-courts-clear-more-than-50-million-pending-cases"
+      }
+    },
+    {
+      "titulo": "The Guardian estrena un podcast sobre la psicosis de los chatbots",
+      "texto": "La serie Black Box: The Chatbots, conducida por el periodista Michael Safi, investiga casos de personas que, conversando con asistentes de inteligencia artificial, llegaron a creer que habían hecho grandes descubrimientos.",
+      "fuente": {
+        "n": "Digest AI",
+        "u": "https://digestai.news/story/the-guardian-launches-podcast-investigating-ai-chatbot-psychosis"
+      }
+    },
+    {
+      "titulo": "Prysmian compra el negocio de fibra óptica del grupo neerlandés TKH",
+      "texto": "La empresa italiana de cables pagará unos doscientos veinticinco millones de euros en efectivo, y espera cerrar la operación en el primer semestre de dos mil veintisiete.",
+      "fuente": {
+        "n": "Reuters (vía Business Recorder)",
+        "u": "https://www.brecorder.com/news/40455634/european-shares-muted-as-energy-gains-offset-tech-losses"
+      }
+    }
+  ],
+  "cierre": [
+    {
+      "who": "A",
+      "text": "Para esta noche, una novela que hoy se lee distinto: Nuestro hombre en La Habana, de Graham Greene, de mil novecientos cincuenta y ocho. Un vendedor de aspiradoras inglés es reclutado como espía y, para cobrar, inventa informes y manda dibujos de piezas de aspiradora como si fueran instalaciones militares secretas. Es una sátira genial sobre cómo los servicios de inteligencia creen lo que quieren creer. Y la película de Carol Reed, con Alec Guinness, también vale la pena."
+    },
+    {
+      "who": "B",
+      "text": "Eso es todo por esta tarde. Mañana temprano, nueva edición. Buenas noches."
+    }
+  ]
+}
