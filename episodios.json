@@ -1,5 +1,15 @@
 [
  {
+  "id": "2026-12-28-tarde",
+  "titulo": "Lunes 28 de diciembre · tarde",
+  "descripcion": "Estados Unidos bombardea La Habana y Cuba rompe relaciones con Washington; Hasina llega a la frontera pero no logra entrar a Bangladesh, y en Europa las bolsas suben empujadas por la defensa · Actualización: Estados Unidos bombardea una instalación militar en el puerto de La Habana, y Cuba responde rompiendo relaciones diplomáticas · El mundo reacciona al ataque contra Cuba con condenas mayoritarias; el gobierno italiano pide respetar el derecho internacional y evitar la escalada · Actualización: Sheikh Hasina llega a la frontera con Bangladesh, encuentra los portones cerrados y promete volver a intentarlo · Irán dice que otros tres petroleros chocaron con minas y se incendiaron cerca del estrecho de Ormuz · Milán y Europa cierran en alza empujadas por la defensa, mientras Wall Street abre en baja por Cuba y por la ley de chips · Singapur acusa a Megaspeed de lavado de dinero por servidores de Nvidia que habrían terminado en China · Corea del Sur publica una guía de privacidad para agentes de inteligencia artificial: la empresa responde por lo que haga su agente · Milei respalda el ataque contra Cuba y viaja esta noche a Florida para la cena del Escudo de las Américas con Trump · El primer ministro eslovaco, Robert Fico, visita a Putin en el Kremlin y critica las sanciones europeas · Notre-Dame presenta sus nuevos vitrales contemporáneos, de la artista Claire Tabouret, en medio de una batalla judicial",
+  "url": "https://gabrielaledesmaarg-sketch.github.io/la-mesa-podcast/audio/la-mesa-2026-12-28-tarde.mp3",
+  "bytes": 12183971,
+  "segundos": 1522,
+  "pubDate": "Mon, 28 Dec 2026 18:35:00 +0100",
+  "orden": "2026-12-28 18:35"
+ },
+ {
   "id": "2026-12-28",
   "titulo": "Lunes 28 de diciembre · mañana",
   "descripcion": "Hasina intenta volver a Bangladesh con una orden de arresto esperándola, Serbia elige a un químico del movimiento estudiantil y el Caribe se ofrece a mediar entre Washington y La Habana · Hoy es el día anunciado para el regreso de Sheikh Hasina a Bangladesh, y la fiscalía promete arrestarla apenas cruce la frontera · Serbia elige presidente a Radomir Saičić, el candidato del movimiento estudiantil, con cerca del ochenta y siete por ciento de los votos · La Comunidad del Caribe se ofrece a mediar entre Estados Unidos y Cuba, mientras Trump dice que decidirá en las próximas semanas si usa la fuerza · Israel mata al jefe militar de Hezbollah cerca de Beirut y bombardea el valle de la Bekaa, y el presidente libanés habla de escalada peligrosa · Rusia mata al menos a trece personas en Ucrania tras la tregua de Navidad, y Zelensky advierte de un ataque masivo antes de Año Nuevo · Trump dice que no firmará la ley que endurece la exportación de chips de inteligencia artificial a China, pero la dejará convertirse en ley · Los agentes de inteligencia artificial empiezan a iniciar sesión por nosotros, y bancos y estafadores ya reaccionan · El ébola ya mató a más de siete mil personas en el Congo, y la Organización Mundial de la Salud pide una tregua humanitaria · Los mercados cierran un año agitado: Wall Street gana cerca de ocho por ciento, pero con inflación alta y una Reserva Federal que sube tasas · Meloni cierra el año como el gobierno más largo de la historia republicana y apunta a elecciones en mayo con una ley electoral cuestionada · El Paraná crece más de lo previsto en Corrientes, con más de diez mil afectados en el Litoral, y el Congreso deja leyes clave para febrero",
@@ -188,15 +198,5 @@
   "segundos": 1519,
   "pubDate": "Sat, 19 Dec 2026 07:20:00 +0100",
   "orden": "2026-12-19 07:20"
- },
- {
-  "id": "2026-12-18-tarde",
-  "titulo": "Viernes 18 de diciembre · tarde",
-  "descripcion": "Irán le pide indemnizaciones a cinco países árabes mientras Catar sigue mediando, Ucrania vuelve a golpear el puente de Crimea, las Bolsas cierran la semana en alza y Milei habla de crecimiento en plena recesión técnica · Actualización: Irán exige indemnizaciones a cinco países árabes por la guerra, mientras Catar asegura que sigue mediando con Estados Unidos · Ucrania vuelve a atacar el puente de Crimea, símbolo de la anexión rusa, días después de que Putin defendiera la guerra · La Unión Europea busca abrir antes de fin de año los últimos capítulos de negociación con Ucrania y Moldavia · Las Bolsas europeas cierran la semana en alza, Fincantieri vuela con un contrato de la Marina de Estados Unidos y Wall Street sigue subiendo · Actualización: Milei dice en Miami que la Argentina sigue creciendo, pese a la recesión técnica, y el riesgo país baja con la renovación del respaldo de Estados Unidos · Actualización: el jefe de la Organización Mundial de la Salud pide una tregua en el Congo para frenar el peor brote de ébola de su historia · Hablarle a la máquina: Anthropic lanza el dictado por voz en todas las aplicaciones y Meta ofrece voces en tiempo real para agentes · La francesa Mistral lanza dos modelos abiertos para disputarle a China el terreno de la inteligencia artificial de código abierto · Bayona estrena en Netflix Más allá de la sociedad, la serie documental sobre lo que vivieron los sobrevivientes de los Andes al volver a casa",
-  "url": "https://gabrielaledesmaarg-sketch.github.io/la-mesa-podcast/audio/la-mesa-2026-12-18-tarde.mp3",
-  "bytes": 10981920,
-  "segundos": 1372,
-  "pubDate": "Fri, 18 Dec 2026 18:36:00 +0100",
-  "orden": "2026-12-18 18:36"
  }
 ]
