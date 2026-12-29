@@ -1,0 +1,469 @@
+{
+ "fecha": "2026-12-29",
+ "hora": "07:04",
+ "turno": "mañana",
+ "hosts": {
+  "A": "Martina",
+  "B": "Tomás"
+ },
+ "titular": "Cuba llega hoy al Consejo de Seguridad y el Congreso estadounidense prepara su pelea con Trump; Putin admite ante Finlandia que el misil era ruso, y Taiwán responde a Trump: no somos China",
+ "intro": [
+  {
+   "who": "A",
+   "text": "Buen día. Es martes veintinueve de diciembre y esto es La Mesa. Soy Martina."
+  },
+  {
+   "who": "B",
+   "text": "Y yo Tomás. Hoy: el día después del ataque a Cuba, con reunión de urgencia en Naciones Unidas; Putin pide disculpas a Finlandia por un misil; Taiwán le contesta a Trump; el último presupuesto de Meloni se vota hoy en el Senado; y Nvidia quiere fabricar también la inteligencia artificial, no solo los chips."
+  }
+ ],
+ "notas": [
+  {
+   "id": "cuba-dia-despues-onu-congreso",
+   "cat": "América",
+   "region": "Cuba y Estados Unidos",
+   "titulo": "El día después del ataque a La Habana: Cuba rompe relaciones, el Consejo de Seguridad se reúne hoy y los demócratas preparan una votación para frenar a Trump",
+   "resumen": "El bombardeo estadounidense de la madrugada del lunes alcanzó una instalación militar y un astillero en la bahía de La Habana. Trump dijo que destruyó un programa de drones y misiles; las autoridades cubanas informaron daños materiales y un herido. El canciller Bruno Rodríguez anunció la ruptura de relaciones, la expulsión de los diplomáticos estadounidenses y la suspensión de los vuelos de deportados. El Consejo de Seguridad de Naciones Unidas se reúne de urgencia hoy a las diez de Nueva York, las cuatro de la tarde en Italia, a pedido de Rusia y China. En Washington, los demócratas, que toman el control de las dos cámaras el tres de enero, anunciaron una resolución para prohibir nuevas hostilidades contra Cuba.",
+   "importa": "Es la primera acción militar directa de Estados Unidos contra Cuba en más de sesenta años, y abre un choque entre la Casa Blanca y el nuevo Congreso sobre quién decide ir a la guerra.",
+   "contexto": "Estados Unidos rompió relaciones con Cuba el tres de enero de mil novecientos sesenta y uno, y las restableció recién en julio de dos mil quince, con Obama y Raúl Castro. En el medio estuvieron la invasión de Bahía de Cochinos y la crisis de los misiles de mil novecientos sesenta y dos. La ley de poderes de guerra, aprobada en mil novecientos setenta y tres tras Vietnam, obliga al presidente a informar al Congreso en cuarenta y ocho horas y a retirar las tropas en sesenta días si no recibe autorización.",
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "u": "https://www.infobae.com/cuba/2026/12/28/cuba-rompio-relaciones-diplomaticas-con-estados-unidos-tras-la-operacion-militar-en-la-habana/"
+    },
+    {
+     "n": "Eje Central",
+     "u": "https://www.ejecentral.com.mx/nuestro-eje/cuba-rompe-relaciones-diplomaticas-con-eu-tras-bombardeo-en-la-habana-estas-son-las-medidas-contra-washington"
+    },
+    {
+     "n": "The Tribune (ANI)",
+     "u": "https://www.tribuneindia.com/news/cuba-military-strikes/unsc-to-hold-emergency-meeting-on-cuba-after-us-strikes-guterres-calls-for-restraint"
+    },
+    {
+     "n": "ABC News",
+     "u": "https://abcnews.com/Politics/reckless-warmongering-congress-demands-answers-cuba-strikes/story?id=139210370"
+    },
+    {
+     "n": "Axios",
+     "u": "https://www.axios.com/2026/12/28/cuba-democrats-trump-war-powers-congress-jeffries"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Hay una coincidencia de fechas que parece escrita por un novelista. El tres de enero de mil novecientos sesenta y uno, Eisenhower rompió con La Habana. Y el tres de enero que viene asume el Congreso que promete frenar esta escalada. La historia no se repite, pero a veces rima."
+    },
+    {
+     "who": "B",
+     "text": "Lo jurídico es clave. Según la oposición, el secretario de Estado Marco Rubio dijo a los líderes del Congreso que no hacía falta una amenaza inminente, solo una amenaza. Y el propio Trump admitió que no encontraron ninguna declaración cubana de que fueran a atacar. Eso debilita el argumento de legítima defensa que exige el derecho internacional."
+    },
+    {
+     "who": "A",
+     "text": "Separemos hechos de versiones. Que existía un programa de drones y misiles es la afirmación de Washington, todavía sin pruebas públicas. Que hubo un solo herido lo dice el gobierno cubano. Lo verificado es el ataque, la ruptura y la condena del secretario general de Naciones Unidas, que habló de violación del derecho internacional."
+    },
+    {
+     "who": "B",
+     "text": "Y el límite del Congreso es real pero acotado. Una resolución conjunta tiene fuerza de ley, pero Trump puede vetarla, y para superar el veto se necesitan dos tercios, o sea votos republicanos. Algunos, como Thomas Massie, ya criticaron el ataque. Hay que ver si son más que un puñado."
+    }
+   ]
+  },
+  {
+   "id": "finlandia-misil-ruso-putin",
+   "cat": "Europa",
+   "region": "Finlandia y Rusia",
+   "titulo": "Putin admite ante el presidente finlandés que el misil derribado sobre Finlandia era ruso, y lo atribuye a una falla técnica",
+   "resumen": "En una llamada pedida por el Kremlin, Vladimir Putin le dijo al presidente de Finlandia, Alexander Stubb, que el misil crucero derribado el veintitrés de diciembre era ruso y que entró por una falla técnica. Según Stubb, Putin pidió disculpas y prometió una investigación. Cazas finlandeses lo habían derribado sobre la región de Ostrobotnia del Norte; Stubb dijo que probablemente estaba armado. Putin también reconoció que un avión de carga ruso entró unos minutos en el espacio aéreo finlandés, pero negó una denuncia de Polonia sobre un dron. Finlandia decidirá su respuesta junto con sus socios de la Unión Europea y de la OTAN.",
+   "importa": "Es raro que el Kremlin admita un error ante un país de la OTAN. Baja la tensión inmediata, pero confirma lo cerca que está la guerra de Ucrania de las fronteras de la alianza.",
+   "contexto": "Finlandia comparte con Rusia unos mil trescientos cuarenta kilómetros de frontera. Peleó contra la Unión Soviética en la Guerra de Invierno de mil novecientos treinta y nueve y en la Guerra de Continuación, y después eligió la neutralidad, al punto de que la palabra finlandización pasó a describir a un país pequeño que se autolimita para no irritar a un vecino grande. Esa época terminó en abril de dos mil veintitrés, cuando entró a la OTAN.",
+   "fuentes": [
+    {
+     "n": "The Spokesman-Review (The Washington Post)",
+     "u": "https://www.spokesman.com/stories/2026/dec/28/putin-admits-russian-missile-strayed-into-finland-/"
+    },
+    {
+     "n": "Kyiv Post",
+     "u": "https://www.kyivpost.com/post/94119"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Para entender el alma finlandesa recomiendo El soldado desconocido, de Väinö Linna, de mil novecientos cincuenta y cuatro. Cuenta la Guerra de Continuación desde los soldados rasos, con humor y amargura. Explica por qué en Finlandia la defensa del territorio es casi una cuestión de identidad, y por qué un misil sobre su suelo pesa tanto."
+    },
+    {
+     "who": "B",
+     "text": "Desde la estrategia, la disculpa es un gesto calculado. Putin reconoce el error con Finlandia, pero niega lo de Polonia y, en paralelo, dice estar listo para nuevas relaciones con los europeos. Es una forma de mostrarse razonable con algunos países y duro con otros, justo cuando Europa discute sanciones."
+    },
+    {
+     "who": "A",
+     "text": "Y hay que decir qué no sabemos. La falla técnica es la explicación rusa. Que el misil iba armado es la evaluación de Stubb. La investigación rusa no tiene plazos, y Finlandia pidió cooperar con sus propias autoridades. Las autoridades de frontera de los dos países se reúnen hoy."
+    }
+   ]
+  },
+  {
+   "id": "ormuz-iran-condiciones-petroleros",
+   "cat": "Medio Oriente",
+   "region": "Irán y el golfo Pérsico",
+   "titulo": "Irán dice que tres petroleros más chocaron con minas cerca de Ormuz y rechaza negociar mientras siga el bloqueo estadounidense",
+   "resumen": "El ejército iraní afirmó que tres petroleros chocaron con minas y se incendiaron entre la noche del domingo y la madrugada del lunes, al este del estrecho de Ormuz, porque entraron a una zona restringida con los sistemas de identificación apagados. No dio nombres ni datos de víctimas, y los distintos medios iraníes dan cifras que se superponen. El portavoz de la cancillería, Esmaeil Baghaei, dijo que Irán no negociará mientras no se levanten las sanciones y el bloqueo naval de Estados Unidos. Según Axios, el vicepresidente JD Vance y el secretario del Tesoro, Scott Bessent, habían ofrecido conversaciones directas.",
+   "importa": "Por Ormuz pasaba, antes de la guerra, cerca de una quinta parte del petróleo del mundo. Hoy el tránsito está muy por debajo de lo normal y eso sostiene los precios y la inflación global.",
+   "contexto": "No es la primera guerra de petroleros en el golfo. Entre mil novecientos ochenta y cuatro y mil novecientos ochenta y ocho, durante la guerra entre Irán e Irak, cientos de buques fueron atacados, y Estados Unidos terminó escoltando petroleros kuwaitíes con su bandera. En abril de mil novecientos ochenta y ocho, la fragata Samuel B. Roberts chocó con una mina iraní, y Washington respondió con su mayor combate naval de superficie desde la Segunda Guerra Mundial.",
+   "fuentes": [
+    {
+     "n": "The Express Tribune (Reuters)",
+     "u": "https://tribune.com.pk/story/2647794/iran-says-3-more-tankers-struck-sea-mines-caught-fire-east-of-strait-of-hormuz"
+    },
+    {
+     "n": "Straits",
+     "u": "https://straits.live/briefs/2026-12-28"
+    },
+    {
+     "n": "Angel One",
+     "u": "https://www.angelone.in/news/commodities/crude-oil-prices-slip-below-90-as-iran-rules-out-talks-and-strait-of-hormuz-attacks-continue-december-28-2026"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Las minas son el arma del débil frente al fuerte: baratas, difíciles de detectar y enormemente disuasivas, porque ninguna aseguradora quiere cubrir un barco que puede volar. No hace falta hundir muchos buques para paralizar el comercio; alcanza con subir el costo del seguro hasta que no conviene pasar."
+    },
+    {
+     "who": "A",
+     "text": "Ojo con las cifras. Todo lo que sabemos de estos incendios viene del ejército y la Guardia Revolucionaria de Irán, que además tienen interés en mostrar que controlan el estrecho. No hay confirmación independiente de los nombres de los barcos, y algunos reportes podrían ser el mismo hecho contado dos veces."
+    },
+    {
+     "who": "B",
+     "text": "En la negociación, cada lado pone como condición previa lo que el otro quiere obtener. Irán exige levantar el bloqueo antes de hablar; Washington ofrece hablar sin tocar el bloqueo. Es un clásico juego de quién cede primero, y mientras tanto el costo lo pagan los consumidores de todo el mundo en el surtidor."
+    }
+   ]
+  },
+  {
+   "id": "taiwan-responde-trump-china",
+   "cat": "Asia",
+   "region": "Taiwán, China y Estados Unidos",
+   "titulo": "Taiwán le responde a Trump después de que dijera que la isla es China: Taiwán es Taiwán",
+   "resumen": "Según Axios, durante las fiestas Trump envió a legisladores republicanos un mensaje contra la ley que endurece la exportación de chips a China, en el que advertía que provocaría una tercera guerra mundial y escribía que Taiwán es China. El domingo repitió en redes que casi todos los chips se fabrican en China, y aclaró entre paréntesis: Taiwán. El lunes, la cancillería taiwanesa respondió que Taiwán no forma parte de la República Popular China y que esas afirmaciones dañan la cooperación con Estados Unidos en la cadena de suministro de inteligencia artificial. Tras dichos parecidos el dieciocho de diciembre, un funcionario estadounidense había dicho que la política hacia Taiwán no cambió.",
+   "importa": "Taiwán fabrica la gran mayoría de los chips más avanzados del mundo. Si el presidente de Estados Unidos lo describe como parte de China, Pekín puede leerlo como una luz verde y los mercados como un riesgo.",
+   "contexto": "Desde mil novecientos cuarenta y nueve, cuando los nacionalistas perdieron la guerra civil y se replegaron a la isla, hay dos gobiernos que se dicen China. En mil novecientos setenta y dos, con el comunicado de Shanghái, Estados Unidos reconoció que los chinos de ambos lados sostienen que hay una sola China, sin decir que estuviera de acuerdo. Esa fórmula calculada, conocida como ambigüedad estratégica, sostiene la paz en el estrecho desde hace medio siglo.",
+   "fuentes": [
+    {
+     "n": "Taipei Times",
+     "u": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/28/2003870227"
+    },
+    {
+     "n": "UPI",
+     "u": "https://www.upi.com/Top_News/World-News/2026/12/28/taiwan-defends-sovereignty-china-president-trump-remarks/4931798487758/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "En diplomacia, los verbos son política. Reconocer no es lo mismo que aceptar, y el comunicado de Shanghái fue redactado palabra por palabra para que cada parte leyera lo que necesitaba. Por eso un mensaje de texto presidencial que borra esa ambigüedad puede tener más peso que un discurso."
+    },
+    {
+     "who": "B",
+     "text": "Hay una lectura económica. Trump usa el argumento de Taiwán para oponerse a una ley de control de chips que el Congreso aprobó casi por unanimidad. Si los chips son chinos, restringir su venta a China suena absurdo. Es retórica al servicio de una pelea comercial interna, aunque tenga consecuencias externas."
+    },
+    {
+     "who": "A",
+     "text": "Lo verificado es el mensaje público del domingo y la respuesta oficial taiwanesa. El texto a los republicanos lo conocemos por Axios, citado por la prensa taiwanesa. Y la fuente taiwanesa no menciona ninguna reacción oficial de Pekín, que conviene seguir en los próximos días."
+    }
+   ]
+  },
+  {
+   "id": "italia-presupuesto-senado-ucrania",
+   "cat": "Europa",
+   "region": "Italia",
+   "titulo": "Italia: el último presupuesto de la legislatura se vota hoy en el Senado, y el gobierno decide cómo seguir ayudando a Ucrania",
+   "resumen": "El gobierno de Giorgia Meloni puso la cuestión de confianza sobre la ley de presupuesto en el Senado, y la votación final está prevista para hoy al mediodía. Es el quinto presupuesto de este gobierno y el último antes de las elecciones generales. Incluye, solo para dos mil veintisiete, una baja del impuesto a la renta del cuarenta y tres al treinta y tres por ciento para ingresos de entre cincuenta y cincuenta y cinco mil euros, una jubilación anticipada con sesenta y cuatro años de edad, cien euros mensuales para madres trabajadoras con dos hijos o más y un bono único de trescientos euros para mayores de setenta y cinco con jubilaciones bajas. La oposición habla de propinas electorales. Además, el Consejo de Ministros analiza hoy un decreto para prorrogar a dos mil veintisiete el envío de material a Ucrania.",
+   "importa": "Si no se aprueba antes del treinta y uno, Italia entra en lo que se llama ejercicio provisorio. Y el decreto sobre Ucrania mide la unidad de una coalición donde la Liga resiste los envíos de armas.",
+   "contexto": "El ejercicio provisorio está previsto en el artículo ochenta y uno de la Constitución italiana: si el Parlamento no aprueba el presupuesto a tiempo, el Estado puede gastar por doceavos, mes a mes, por un máximo de cuatro meses. La cuestión de confianza es una herramienta del sistema parlamentario: el gobierno ata su supervivencia a una votación, lo que anula las enmiendas y obliga a la mayoría a cerrar filas.",
+   "fuentes": [
+    {
+     "n": "Sky TG24",
+     "u": "https://tg24.sky.it/politica/2026/12/28/legge-bilancio-2027-fiducia-senato"
+    },
+    {
+     "n": "Milano Finanza",
+     "u": "https://www.milanofinanza.it/news/manovra-2027-rush-finale-per-l-approvazione-definitiva-al-senato-202612281223205423"
+    },
+    {
+     "n": "Il Politico Web",
+     "u": "https://www.ilpoliticoweb.it/manovra-senato-decreto-ucraina-29-dicembre/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "La palabra clave es por un año. Muchas medidas valen solo para dos mil veintisiete, justo el año electoral. En economía política esto tiene nombre: ciclo político presupuestario, la tendencia de los gobiernos a gastar más o cobrar menos antes de votar. Pasa en Italia, en Argentina y en casi todas las democracias."
+    },
+    {
+     "who": "A",
+     "text": "La oposición lo llama mancette, propinas, y el gobierno responde que baja impuestos sin recortar la salud. Ambos tienen parte del argumento. Lo verificable es el monto para salud: según el Cinco Estrellas, las regiones pedían bastante más de lo asignado. Esa brecha es la que va a sentir quien espera un turno médico."
+    },
+    {
+     "who": "B",
+     "text": "Sobre Ucrania, el detalle es fino. Según la agencia AGI, la mayoría acordó que no habrá armas nuevas hasta después de las elecciones. Es decir, se prorroga el marco legal pero se congela la decisión política. El texto del decreto todavía no es público, así que conviene esperar a leerlo."
+    }
+   ]
+  },
+  {
+   "id": "mercados-cuba-no-es-iran",
+   "cat": "Economía",
+   "region": "Mercados globales",
+   "titulo": "Los mercados se encogen de hombros ante Cuba: Asia sube, Wall Street apenas bajó y el petróleo sigue mirando a Ormuz",
+   "resumen": "Las bolsas asiáticas subieron este martes: Tokio ganó siete décimas, Seúl más de uno por ciento y Taiwán casi dos por ciento, empujada por las tecnológicas. El lunes, Wall Street había cerrado con bajas leves, de dos décimas en el índice de las quinientas mayores empresas y cuatro décimas en el Nasdaq, con caídas de las navieras de cruceros y las aerolíneas. El barril de Brent ronda los noventa dólares, según la fuente. El yen tocó su nivel más débil desde julio, el oro está apenas arriba de tres mil seiscientos dólares la onza y el bono del Tesoro a diez años rinde alrededor del cinco por ciento.",
+   "importa": "Muestra cómo los inversores distinguen entre crisis: el ataque a Cuba casi no movió los precios, mientras que la guerra con Irán sigue empujando la energía, la inflación y las tasas.",
+   "contexto": "Un analista del banco suizo Pictet lo resumió así: Cuba no es Irán. Los mercados reaccionan a lo que cambia la oferta de bienes clave. Cuba no produce petróleo ni chips relevantes; Irán puede cerrar el paso de una enorme parte del crudo mundial. Por eso un conflicto con más impacto mediático puede tener menos impacto económico, como pasó en mil novecientos setenta y tres, cuando lo que sacudió al mundo no fue una batalla sino el embargo petrolero árabe.",
+   "fuentes": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba"
+    },
+    {
+     "n": "AP (vía WSLS)",
+     "u": "https://www.wsls.com/business/2026/12/29/asian-shares-advance-despite-losses-in-us-technology-stocks-after-strikes-on-cuba/"
+    },
+    {
+     "n": "Bloomberg (vía Swissinfo)",
+     "u": "https://www.swissinfo.ch/eng/asian-stocks-advance-as-concerns-about-cuba-ease:-markets-wrap/92608019"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "El dato que más me preocupa no es la bolsa sino el bono a diez años cerca del cinco por ciento. Esa tasa es el piso de las hipotecas y del crédito a empresas en todo el mundo. La Reserva Federal volvió a subir tasas en diciembre por la inflación que trajo la guerra con Irán."
+    },
+    {
+     "who": "A",
+     "text": "Y el yen débil tiene su lado humano: Japón está más barato que nunca para el turista europeo, pero más caro para los japoneses que importan energía y alimentos. Las monedas cuentan la historia de un país mejor que muchos discursos."
+    },
+    {
+     "who": "B",
+     "text": "Una advertencia: son días de pocas operaciones, entre Navidad y Año Nuevo, y los movimientos pueden exagerarse. Además, las cifras del Brent varían hasta dos dólares según la hora y la fuente. Lo importante es la tendencia: el riesgo que el mercado sí está pagando es Ormuz, no el Caribe."
+    }
+   ]
+  },
+  {
+   "id": "nvidia-modelos-frontera",
+   "cat": "Inteligencia artificial",
+   "region": "Estados Unidos",
+   "titulo": "Nvidia, el gran fabricante de chips, dice que quiere ser también una empresa de modelos de inteligencia artificial de primera línea",
+   "resumen": "Jensen Huang, el jefe de Nvidia, dijo en el podcast No Priors que la compañía va a ser una empresa de modelos de frontera, es decir, de los sistemas más avanzados. Nvidia ya desarrolla cinco familias de modelos abiertos, para robots, autos autónomos, biología, simulación física y lenguaje, y la idea es que socios como Perplexity, Mistral y Cognition los adapten a usos específicos. Según la prensa especializada, la próxima generación de su modelo de lenguaje, Nemotron cuatro, llegaría a comienzos de dos mil veintisiete. Huang admitió que en el corto plazo no espera superar a los grandes laboratorios en modelos de uso general.",
+   "importa": "Si el principal vendedor de chips compite con sus propios clientes, cambia el equilibrio de poder de toda la industria de la inteligencia artificial.",
+   "contexto": "En economía esto se llama integración vertical: controlar varias etapas de la cadena, del insumo al producto final. Henry Ford lo llevó al extremo en su planta de River Rouge, donde entraba mineral de hierro por un lado y salían autos por el otro. Un modelo abierto, por su parte, es uno cuyos pesos, los números que definen cómo funciona, se publican para que cualquiera lo descargue y lo adapte.",
+   "fuentes": [
+    {
+     "n": "TechPowerUp",
+     "u": "https://www.techpowerup.com/356171/nvidia-plans-top-tier-ai-models-leaves-the-specializing-to-partners"
+    },
+    {
+     "n": "Crypto Briefing",
+     "u": "https://cryptobriefing.com/nvidia-plans-frontier-ai-model-company/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "El negocio es claro. Nvidia regala modelos abiertos que funcionan mejor en sus chips, y así vende más chips. Es la estrategia de la hojita de afeitar al revés: no regalás la máquina para vender repuestos, regalás el software para vender el hardware. Y se protege de que sus grandes clientes diseñen chips propios."
+    },
+    {
+     "who": "A",
+     "text": "Para el marketing y los creadores de contenido, la novedad concreta es que habrá más modelos abiertos de buena calidad. Eso permite que una agencia entrene una versión propia con el tono de una marca, sin depender de una sola plataforma ni mandar datos de clientes afuera. Más control, aunque también más trabajo técnico."
+    },
+    {
+     "who": "B",
+     "text": "Con cautela: los plazos de Nemotron cuatro vienen de la prensa especializada, no de un anuncio formal, y la fecha de la entrevista varía según la fuente. Una declaración de intenciones de un empresario no es un producto. Habrá que medirlo cuando los modelos estén disponibles y se puedan comparar."
+    }
+   ]
+  },
+  {
+   "id": "china-ley-inteligencia-artificial-primera-lectura",
+   "cat": "Inteligencia artificial",
+   "region": "China",
+   "titulo": "Actualización: el proyecto de ley china de inteligencia artificial tiene ochenta y un artículos y pasó su primera lectura, pero el texto completo sigue sin publicarse",
+   "resumen": "El Comité Permanente de la Asamblea Popular Nacional, el órgano legislativo chino, hizo el lunes la primera lectura del proyecto de ley general de inteligencia artificial, enviado por el gobierno. Según el resumen de la agencia oficial Xinhua, tiene seis capítulos y ochenta y un artículos, establece una supervisión por niveles según el riesgo y reglas especiales para la llamada inteligencia artificial clave, y fija responsabilidad legal para quien no cumpla obligaciones de seguridad. No se definió qué es inteligencia artificial clave ni hay montos de sanciones. En China, una ley suele pasar por tres lecturas antes de votarse.",
+   "importa": "China y la Unión Europea serían los dos grandes bloques con una ley integral de inteligencia artificial, mientras Estados Unidos sigue sin una norma federal general.",
+   "contexto": "Hasta ahora China regulaba por partes: reglas para la inteligencia artificial generativa desde agosto de dos mil veintitrés y normas de etiquetado de contenido sintético desde septiembre de dos mil veinticinco. La Unión Europea eligió el camino opuesto con su ley de inteligencia artificial, vigente desde agosto de dos mil veinticuatro, que clasifica los usos según su nivel de riesgo. El enfoque por niveles chino se parece en la forma, aunque el control estatal es mucho mayor.",
+   "fuentes": [
+    {
+     "n": "Resultsense",
+     "u": "https://www.resultsense.com/news/2026-12-28-china-draft-ai-law-first-reading/"
+    },
+    {
+     "n": "N Globe",
+     "u": "https://nglobenews.com/es/article/china-draft-ai-law-first-reading-npc-81-articles-2026-12-28"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Lo más interesante es la responsabilidad legal. Hasta ahora, si un sistema causaba daño, no estaba claro quién respondía. Fijar responsabilidad baja la incertidumbre para invertir, aunque también sube el costo de cumplir. Es el eterno equilibrio entre promover una industria y controlarla, y China quiere ambas cosas a la vez."
+    },
+    {
+     "who": "A",
+     "text": "Para quien hace marketing con clientes en China, ya rige la obligación de etiquetar el contenido generado con inteligencia artificial. Esta ley podría ampliar esas exigencias, pero todavía no lo sabemos. Lo prudente es no dar nada por sentado hasta leer el texto completo."
+    },
+    {
+     "who": "B",
+     "text": "Y separemos hechos de interpretación. Lo confirmado por Xinhua es la fecha, la cantidad de artículos y los grandes títulos. Que esto sea parte de la estrategia china para fijar estándares globales es una lectura de los analistas. La sesión termina el treinta y uno; ahí sabremos si publican el texto para comentarios."
+    }
+   ]
+  },
+  {
+   "id": "milei-mar-a-lago-escudo-americas",
+   "cat": "Argentina",
+   "region": "Argentina y Estados Unidos",
+   "titulo": "Milei cena esta noche con Trump en Mar-a-Lago por el Escudo de las Américas, mientras varios presidentes de la región se excusan",
+   "resumen": "Javier Milei viajó el lunes por la noche a Florida con el canciller Pablo Quirno para la cena de líderes del Escudo de las Américas, que Trump ofrece hoy en Mar-a-Lago, y vuelve el miércoles. El Escudo es una alianza de seguridad impulsada por Washington contra los carteles y para limitar la influencia de China e Irán en la región. Confirmaron su presencia los presidentes de Panamá y de República Dominicana; Ecuador, Perú, Paraguay, Colombia y Costa Rica mandan vicepresidentes o ministros, en varios casos por inundaciones o por el fenómeno de El Niño. La cancillería argentina respaldó la posición de Milei sobre Cuba, pero no se analiza apoyo militar, que necesitaría aprobación del Congreso.",
+   "importa": "Argentina queda entre los aliados más visibles de Trump en el momento más tenso con Cuba, mientras buena parte de América Latina toma distancia.",
+   "contexto": "La idea de que el continente es zona de influencia de Washington viene de la doctrina Monroe, de mil ochocientos veintitrés, resumida en la frase América para los americanos. En mil novecientos cuatro, el corolario de Theodore Roosevelt agregó el derecho a intervenir. Argentina tuvo su propia versión del alineamiento en los noventa, cuando el canciller Guido Di Tella habló de relaciones carnales con Estados Unidos y el país envió buques a la guerra del Golfo.",
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "u": "https://www.infobae.com/politica/2026/12/29/javier-milei-viaja-a-estados-unidos-para-respaldar-a-trump-en-medio-de-la-ofensiva-contra-cuba/"
+    },
+    {
+     "n": "Ámbito",
+     "u": "https://www.ambito.com/mundo/desplante-presidentes-la-convocatoria-donald-trump-reunion-del-escudo-las-americas-mar-a-lago-n6359772"
+    },
+    {
+     "n": "BAE Negocios",
+     "u": "https://www.baenegocios.com/politica/en-medio-de-la-tension-con-cuba-milei-viaja-a-eeuu-para-encontrarse-con-trump/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Desde el interés económico, el gobierno apuesta a que la cercanía con Washington se traduzca en apoyo financiero e inversiones. Tiene lógica: Estados Unidos pesa mucho en el Fondo Monetario. El riesgo es atar la política exterior a un solo líder y a decisiones que, como el ataque a Cuba, buena parte del mundo considera ilegales."
+    },
+    {
+     "who": "A",
+     "text": "La foto de esta noche va a decir mucho por las sillas vacías. Que Ecuador, Perú, Colombia o Paraguay manden segundas líneas, por más razones válidas que tengan, muestra que la región prefiere no quedar pegada a un bombardeo. La diplomacia también se hace con ausencias."
+    },
+    {
+     "who": "B",
+     "text": "Un dato a separar: las fuentes no coinciden sobre si el presidente de Honduras asiste, ni sobre los horarios. Lo firme es la presencia de Milei, la declaración de la cancillería y la próxima cumbre del Escudo, prevista para fines de enero en Medellín, Colombia."
+    }
+   ]
+  },
+  {
+   "id": "sudan-etiopia-consejo-seguridad",
+   "cat": "África",
+   "region": "Sudán y Etiopía",
+   "titulo": "Sudán acusa a Etiopía de agresión ante Naciones Unidas, y se queja de que el Consejo de Seguridad lo discutió a puertas cerradas",
+   "resumen": "El Consejo de Seguridad se reunió de urgencia el lunes, a pedido de Sudán, por la tensión en la frontera con Etiopía. A último momento, la sesión pasó de pública a cerrada, y el embajador sudanés, Al Harith Idriss, expresó una profunda decepción. Sudán denuncia drones etíopes sobre aldeas del estado de Gedaref, una concentración militar cerca de Metema y ataques de los paramilitares de las Fuerzas de Apoyo Rápido desde territorio etíope. Etiopía lo niega, acusa al ejército sudanés de armar a insurgentes y pide un alto el fuego inmediato.",
+   "importa": "Una guerra abierta entre Sudán y Etiopía sumaría un segundo frente a la peor crisis humanitaria del mundo y desestabilizaría todo el Cuerno de África.",
+   "contexto": "Sudán vive desde abril de dos mil veintitrés una guerra entre el ejército del general Abdel Fattah al Burhan y las Fuerzas de Apoyo Rápido de Mohamed Hamdan Dagalo, conocido como Hemedti. Con Etiopía hay además viejas disputas: la zona agrícola de Al Fashaga, cuya frontera se trazó en tiempos coloniales, y la gran represa etíope sobre el Nilo Azul, que Sudán y Egipto ven como una amenaza a su agua.",
+   "fuentes": [
+    {
+     "n": "Sudan Tribune",
+     "u": "https://sudantribune.com/article/322883"
+    },
+    {
+     "n": "Sudan Tribune",
+     "u": "https://sudantribune.com/article/322825"
+    },
+    {
+     "n": "The Rio Times",
+     "u": "https://www.riotimesonline.com/un-security-council-meets-sudan-ethiopia-border-crisis/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "El Nilo es una de las claves de la historia africana. Heródoto escribió que Egipto era un don del río, y esa dependencia explica por qué cualquier obra aguas arriba, en Etiopía, se vive en Sudán y en Egipto como una cuestión de supervivencia. El conflicto fronterizo de hoy tiene ese telón de fondo."
+    },
+    {
+     "who": "B",
+     "text": "Lo de la sesión cerrada no es un detalle. Una reunión pública obliga a cada país a fijar posición frente a cámaras; una cerrada permite negociar sin costos. Para Sudán, que quería exponer a Etiopía, fue una derrota diplomática. Para otros miembros, quizás fue la manera de no echar nafta al fuego."
+    },
+    {
+     "who": "A",
+     "text": "Y hay que ser claros: las acusaciones de cada lado no están verificadas de forma independiente. La fuente principal es un medio sudanés. Lo comprobable es el pedido formal de Sudán, la negativa etíope por escrito y la decisión del Consejo de discutirlo en privado."
+    }
+   ]
+  },
+  {
+   "id": "museos-2027-pergamo-bayeux",
+   "cat": "Cultura",
+   "region": "Europa, Asia y América",
+   "titulo": "Lo que viene en dos mil veintisiete: vuelve el altar de Pérgamo en Berlín y el tapiz de Bayeux estrena museo por los mil años de Guillermo el Conquistador",
+   "resumen": "The Art Newspaper eligió las aperturas de museos más esperadas del año próximo. En Berlín, el Museo de Pérgamo reabre parcialmente el cuatro de junio y vuelve a mostrar el altar de Pérgamo después de más de doce años, aunque la renovación seguirá hasta dos mil treinta y siete. En Bayeux, Francia, el tapiz tendrá una nueva galería en octubre, por el milenio del nacimiento de Guillermo el Conquistador. También abren en marzo el Centro Pompidou Francilien, en Massy, que guardará unas ciento cincuenta mil obras, y el museo antropológico de Ciudad de Panamá, cerrado desde dos mil trece; y en la segunda mitad del año, un museo de arte en Shenzhen diseñado por Ole Scheeren.",
+   "importa": "Los museos son también política cultural: deciden qué pasado se muestra, quién lo cuenta y dónde se guarda el patrimonio.",
+   "contexto": "El altar de Pérgamo se construyó en el siglo segundo antes de Cristo en Pérgamo, en la actual Turquía, y fue excavado y llevado a Berlín por arqueólogos alemanes a fines del siglo diecinueve. Su friso muestra la batalla entre los dioses y los gigantes. El tapiz de Bayeux, en realidad un bordado de unos setenta metros, narra como una historieta medieval la conquista normanda de Inglaterra en mil sesenta y seis.",
+   "fuentes": [
+    {
+     "n": "The Art Newspaper",
+     "u": "https://www.theartnewspaper.com/2026/12/28/the-most-exciting-museum-openings-in-2027"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "El tapiz de Bayeux es propaganda de los vencedores, y aun así es una fuente histórica extraordinaria. Muestra barcos, comidas, armas y hasta el cometa Halley, que pasó en mil sesenta y seis y fue leído como un presagio. Es un buen recordatorio de que toda narración tiene un punto de vista, también la periodística."
+    },
+    {
+     "who": "B",
+     "text": "Desde lo económico, el Pompidou Francilien es casi más depósito que museo: la mayor parte del edificio es para guardar, conservar y restaurar. Es un dato poco glamoroso pero central. La mayoría de las obras de los grandes museos nunca se exhiben, y mantenerlas cuesta mucho dinero público."
+    },
+    {
+     "who": "A",
+     "text": "Y el Pérgamo abre un debate que va a crecer: ¿dónde debe estar el patrimonio sacado de su lugar de origen en tiempos imperiales? Es la misma pregunta que rodea a los mármoles del Partenón en Londres. No hay una respuesta única, pero conviene escuchar a los dos lados."
+    }
+   ]
+  }
+ ],
+ "breves": [
+  {
+   "titulo": "Ucrania teme un ataque masivo antes de la tregua de Año Nuevo",
+   "texto": "La inteligencia militar ucraniana advierte que Rusia prepara un ataque con unos setenta misiles y cientos de drones contra la energía y el agua. La tregua de cuarenta y ocho horas va de la noche del treinta de diciembre a la del primero de enero.",
+   "fuente": {
+    "n": "The Kyiv Independent",
+    "u": "https://kyivindependent.com/russia-preparing-another-massive-strike-ukraines-military-intelligence-warns-as-new-year-ceasefire-approaches/"
+   }
+  },
+  {
+   "titulo": "Disturbios en Tel Aviv de partidarios de Netanyahu",
+   "texto": "Miles de seguidores del ex primer ministro protestaron contra el nuevo gobierno de Gadi Eisenkot, en funciones desde el diez de diciembre. La policía informó más de treinta agentes heridos y alrededor de cien detenidos; Netanyahu pidió no usar la violencia.",
+   "fuente": {
+    "n": "Al Jazeera",
+    "u": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv"
+   }
+  },
+  {
+   "titulo": "SK hynix adelanta la producción de memoria para inteligencia artificial",
+   "texto": "La surcoreana empezó a fabricar en serie su memoria de alto ancho de banda de nueva generación, con unos veinte por ciento más de eficiencia energética, antes de lo previsto. No dijo quiénes son sus clientes.",
+   "fuente": {
+    "n": "SK hynix",
+    "u": "https://news.skhynix.com/en/mass-production-hbm4e/"
+   }
+  },
+  {
+   "titulo": "Argentina: riesgo país en alza y dólar blue en récord nominal",
+   "texto": "El lunes el riesgo país subió a setecientos noventa y cuatro puntos, el Merval cayó dos por ciento y el dólar blue cerró en mil setecientos veinte pesos. Las consultoras estiman una inflación anual de alrededor del treinta y uno por ciento para dos mil veintiséis.",
+   "fuente": {
+    "n": "Infobae",
+    "u": "https://www.infobae.com/economia/2026/12/28/los-activos-argentinos-acompanaron-la-cautela-externa-subio-el-riesgo-pais-y-cayeron-las-acciones/"
+   }
+  },
+  {
+   "titulo": "Murió el pintor colombiano David Manzur",
+   "texto": "Tenía noventa y siete años y murió en Barichara, Santander. Pasó de la abstracción a una figuración inspirada en Velázquez y Zurbarán, y sus caballos son de sus imágenes más reconocibles.",
+   "fuente": {
+    "n": "El Tiempo",
+    "u": "https://www.eltiempo.com/cultura/arte-y-teatro/david-manzur-referente-de-la-pintura-colombiana-murio-en-barichara-a-los-97-anos-3611702"
+   }
+  }
+ ],
+ "cierre": [
+  {
+   "who": "A",
+   "text": "Para hoy, una película que vuelve a ser actual: Trece días, de dos mil, sobre la crisis de los misiles de mil novecientos sesenta y dos. Cuenta cómo el gobierno de Kennedy buscó una salida entre la presión militar y la diplomacia. Ayuda a entender que, en las crisis, el tiempo para pensar es el recurso más escaso."
+  },
+  {
+   "who": "B",
+   "text": "Eso es todo por esta mañana. A la tarde, nueva edición, con lo que pase en el Consejo de Seguridad. Que tengan un muy buen martes."
+  }
+ ]
+}
