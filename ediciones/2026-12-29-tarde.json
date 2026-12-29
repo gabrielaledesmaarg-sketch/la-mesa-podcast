@@ -1,0 +1,203 @@
+{
+  "fecha": "2026-12-29",
+  "hora": "18:45",
+  "turno": "tarde",
+  "hosts": {"A": "Martina", "B": "Tomás"},
+  "titular": "En Naciones Unidas, Washington defiende el ataque a Cuba y hasta sus aliados le piden pruebas; Europa no logra la unanimidad, Feijóo va a la investidura en España y el presupuesto de Meloni ya es ley",
+  "intro": [
+    {"who": "A", "text": "Buenas tardes. Es martes veintinueve de diciembre y esto es La Mesa, edición de la tarde. Soy Martina."},
+    {"who": "B", "text": "Y yo Tomás. Esta tarde: Cuba en el Consejo de Seguridad, donde hasta los aliados de Washington piden pruebas; España a un paso de un gobierno de Feijóo; el presupuesto italiano ya es ley; y Anthropic apaga una prueba que recolectaba datos de los equipos de sus usuarios."}
+  ],
+  "notas": [
+    {
+      "id": "cuba-consejo-seguridad-aliados",
+      "cat": "América",
+      "region": "Cuba, Estados Unidos y Naciones Unidas",
+      "titulo": "Actualización: en el Consejo de Seguridad, Estados Unidos defiende el ataque a Cuba y hasta sus aliados le piden pruebas",
+      "resumen": "El Consejo de Seguridad de Naciones Unidas se reunió de urgencia por el bombardeo estadounidense a La Habana. El secretario general, António Guterres, dijo que el ataque viola el derecho internacional y pidió máxima moderación para evitar errores de cálculo. El embajador estadounidense, Mike Waltz, respondió que Trump protegió a su país de una amenaza militar creciente frente a sus costas. Rusia lo calificó de premeditado, no provocado e ilegal, y China preguntó quién está socavando la paz. No hubo votación ni resolución. Según Reuters, dos funcionarios estadounidenses dijeron que sus servicios de inteligencia no creían que Cuba pudiera lanzar un ataque con drones contra Estados Unidos.",
+      "importa": "El argumento de legítima defensa queda en duda incluso entre aliados de Washington, como el Reino Unido, Alemania y Australia, y eso pesa en su credibilidad aunque Estados Unidos tenga poder de veto en el Consejo.",
+      "contexto": "La Carta de Naciones Unidas, firmada en San Francisco en mil novecientos cuarenta y cinco, prohíbe el uso de la fuerza salvo con autorización del Consejo o en legítima defensa ante un ataque armado, según su artículo cincuenta y uno. La defensa preventiva tiene un antecedente clásico: el caso Caroline, de mil ochocientos treinta y siete, cuando tropas británicas atacaron un barco estadounidense en el río Niágara. Años después, el secretario de Estado Daniel Webster fijó que esa necesidad debía ser instantánea, abrumadora y sin otra opción. Esa vara se sigue citando hoy.",
+      "fuentes": [
+        {"n": "Euronews", "u": "https://www.euronews.com/2026/12/29/un-chief-guterres-says-us-strikes-on-cuba-violated-international-law"},
+        {"n": "Time", "u": "https://time.com/article/2026/12/29/-we-can-t-support-it-world-leaders-including-u-s-allies-continue-to-criticize-strikes-on-cuba/"},
+        {"n": "The Hill", "u": "https://thehill.com/homenews/administration/6305223-live-updates-trump-cuba-strike/amp/"},
+        {"n": "TimesLive (Reuters)", "u": "https://www.timeslive.co.za/news/world/2026-12-29-watch-china-russia-condemn-us-strikes-on-cuba-at-security-council-meeting/"}
+      ],
+      "debate": [
+        {"who": "B", "text": "La palabra clave es pruebas. El canciller británico, Ed Miliband, dijo que no vieron evidencia que justifique el ataque según el derecho internacional, y por eso no pueden apoyarlo. Alemania dijo algo parecido. Cuando tus aliados no compran tu argumento, el costo no es militar sino de credibilidad, y eso tarda años en reconstruirse."},
+        {"who": "A", "text": "El contraste con mil novecientos sesenta y dos es llamativo. En la crisis de los misiles, el embajador Adlai Stevenson mostró en ese mismo Consejo las fotos aéreas de las bases soviéticas en Cuba. Fue una escena célebre: la prueba sobre la mesa. Hoy la discusión es justamente que esa prueba pública no apareció."},
+        {"who": "B", "text": "No todos critican. El presidente de Colombia, Abelardo de la Espriella, respaldó el ataque. Y Trump le contestó a Macron preguntando por qué le importa a Francia algo que pasa a noventa millas de la costa estadounidense. El mapa de apoyos se parece menos a una alianza occidental y más a afinidades entre gobiernos."},
+        {"who": "A", "text": "Separemos hechos de versiones. Lo verificado es lo que se dijo en el Consejo y que no hubo votación. Lo de la inteligencia estadounidense es una filtración de dos funcionarios anónimos a Reuters, que el gobierno no confirmó. Y el veto de Washington hace casi imposible una resolución que lo condene."}
+      ]
+    },
+    {
+      "id": "europa-cuba-eslovaquia-fico",
+      "cat": "Europa",
+      "region": "Unión Europea y Eslovaquia",
+      "titulo": "Europa pide moderación por Cuba, pero sin unanimidad: Eslovaquia se baja de la declaración común y Fico está en Moscú",
+      "resumen": "La jefa de la diplomacia europea, Kaja Kallas, publicó una declaración respaldada por veintiséis de los veintisiete países: expresa preocupación por la acción militar contra Cuba, pide máxima moderación y recuerda que la Carta de Naciones Unidas debe respetarse en toda circunstancia. El texto no nombra a Estados Unidos ni usa la palabra condena, y pide además la liberación de los presos políticos cubanos. Eslovaquia no lo firmó; según la prensa europea, porque no señalaba explícitamente a Washington. Su primer ministro, Robert Fico, llamó al ataque agresión militar y violación flagrante del derecho internacional, y se reunió con Putin en Moscú. Por separado, Macron y el primer ministro irlandés, Micheál Martin, dijeron que el ataque viola el derecho internacional.",
+      "importa": "La política exterior europea exige unanimidad, así que un solo país puede impedir que la Unión hable con una sola voz, justo cuando la relación con Washington está bajo tensión.",
+      "contexto": "En política exterior, la Unión Europea decide casi siempre por unanimidad: en la práctica, cada país tiene un veto. El Tratado de Ámsterdam, de mil novecientos noventa y siete, creó la abstención constructiva, que permite a un país no sumarse sin bloquear a los demás, pero se usa poco. Cuando falta un país, la salida habitual es una declaración de la jefa de la diplomacia con el respaldo de la mayoría, como pasó ahora.",
+      "fuentes": [
+        {"n": "EU Reporter", "u": "https://www.eureporter.co/world/us/2026/12/29/eu-calls-for-restraint-after-us-strikes-on-cuba-as-slovakia-breaks-ranks/"},
+        {"n": "Brussels Signal", "u": "https://brusselssignal.eu/2026/12/eu-avoids-condemning-us-strike-on-cuba-as-slovakia-refuses-to-sign/"},
+        {"n": "Kyiv Post", "u": "https://www.kyivpost.com/post/94177"}
+      ],
+      "debate": [
+        {"who": "A", "text": "Hay una paradoja. Eslovaquia no bloqueó por cercanía con Washington, sino al revés: quería un texto más duro. Y lo hizo mientras su primer ministro estaba con Putin. La misma regla de unanimidad que Hungría usó tantas veces para frenar sanciones contra Rusia sirve ahora para otra causa."},
+        {"who": "B", "text": "Desde lo práctico, una declaración que no nombra a nadie dice poco. Es el lenguaje del mínimo común denominador: preocupación, moderación, derecho internacional. Europa depende de Estados Unidos para su defensa y es su principal socio comercial, y eso pesa en cada adjetivo."},
+        {"who": "A", "text": "Para profundizar en esta tensión entre principios y alianzas, recomiendo el ensayo de Robert Kagan publicado en español como Poder y debilidad, de dos mil tres. Escrito después de la guerra de Irak, sostiene que Europa mira el mundo desde las reglas y Estados Unidos desde la fuerza. Se puede discutir, pero ordena el debate."},
+        {"who": "B", "text": "Un dato a marcar: el motivo eslovaco lo reportan medios europeos sin citar una fuente oficial de Bratislava. Lo firme es que la declaración salió con veintiséis respaldos y que Fico, en sus redes, habló de violación flagrante del derecho internacional."}
+      ]
+    },
+    {
+      "id": "espana-feijoo-investidura",
+      "cat": "Europa",
+      "region": "España",
+      "titulo": "España: el rey propone a Feijóo para presidir el Gobierno, y con el apoyo de Vox tendría mayoría absoluta",
+      "resumen": "Tras dos días de consultas con los partidos, el rey Felipe sexto propuso al líder del Partido Popular, Alberto Núñez Feijóo, como candidato a presidente del Gobierno. Lo anunció la presidenta del Congreso, Cayetana Álvarez de Toledo. El Partido Popular ganó ciento treinta y tres bancas en las elecciones del veintinueve de noviembre. Con Vox, cuyo líder, Santiago Abascal, le confirmó al rey su apoyo, y con Unión del Pueblo Navarro, sumaría ciento ochenta y seis diputados, diez más que la mayoría absoluta. El Partido Socialista votará en contra. Todavía no hay fecha para el debate de investidura.",
+      "importa": "Cierra la etapa de Pedro Sánchez, hoy en funciones, y abre un gobierno que dependerá de los votos de Vox, un partido de derecha radical, en la cuarta economía de la zona euro.",
+      "contexto": "El artículo noventa y nueve de la Constitución de mil novecientos setenta y ocho regula la investidura: el rey propone un candidato a través de la presidencia del Congreso, y este necesita mayoría absoluta en la primera votación o simple en la segunda. Si en dos meses nadie la consigue, se repiten las elecciones, como ocurrió en dos mil dieciséis y en dos mil diecinueve. Feijóo sabe ganar: gobernó Galicia de dos mil nueve a dos mil veintidós con cuatro mayorías absolutas seguidas.",
+      "fuentes": [
+        {"n": "El Independiente", "u": "https://www.elindependiente.com/espana/2026/12/29/felipe-vi-propone-a-feijoo-para-que-se-someta-al-debate-de-investidura-para-ser-presidente-del-gobierno/"},
+        {"n": "La Región", "u": "https://www.laregion.es/espana/feijoo-candidato-investidura-votos-necesarios-mayoria_1_20261229-4546154.html"},
+        {"n": "Actualidad Valencia", "u": "https://actualidadvalencia.com/felipe-vi-feijoo-investidura-psoe-voto-contra/"}
+      ],
+      "debate": [
+        {"who": "A", "text": "España tardó en conocer los gobiernos de coalición. Desde la Transición, el primero a nivel nacional llegó recién en dos mil veinte, entre socialistas y Unidas Podemos. Ahora la pregunta es si Vox entrará al gabinete o solo dará sus votos desde afuera, algo que las fuentes todavía no aclaran."},
+        {"who": "B", "text": "Con ciento ochenta y seis votos, la investidura parece asegurada; lo difícil viene después. Gobernar exige aprobar presupuestos, y cada ley será una negociación. La socialista Francina Armengol criticó la oscuridad de las conversaciones entre el Partido Popular y Vox, y preguntó qué planean para jubilaciones, salud y vivienda."},
+        {"who": "A", "text": "Para mirar la democracia española con perspectiva, recomiendo Anatomía de un instante, de Javier Cercas. Reconstruye el intento de golpe del veintitrés de febrero de mil novecientos ochenta y uno, cuando guardias civiles tomaron el Congreso, y muestra lo frágil y lo sólida que resultó esa democracia joven."},
+        {"who": "B", "text": "Una precisión: según la prensa española, Feijóo pidió que el debate sea en la semana del once al quince de enero, pero es un pedido, no una fecha fijada. La presidenta del Congreso dijo que quiere hacerlo cuanto antes, porque el país no puede seguir con un gobierno en funciones."}
+      ]
+    },
+    {
+      "id": "italia-presupuesto-aprobado-condoni",
+      "cat": "Europa",
+      "region": "Italia",
+      "titulo": "Actualización: el presupuesto italiano ya es ley, con ciento siete votos a favor en el Senado",
+      "resumen": "El Senado aprobó de forma definitiva la ley de presupuesto para dos mil veintisiete, con ciento siete votos a favor y sesenta en contra, después de la cuestión de confianza. Mueve unos veintiséis mil millones de euros. Además de las medidas que contamos a la mañana, incluye la exención del impuesto automotor para los autos menos potentes y un procedimiento extraordinario para cerrar los pedidos pendientes de las amnistías de construcciones irregulares de mil novecientos ochenta y cinco, mil novecientos noventa y cuatro y dos mil tres. Meloni negó que el gobierno recorte fondos para la salud. Sobre el decreto de ayuda a Ucrania que analizaba el Consejo de Ministros, a esta hora no encontramos confirmación de lo que se decidió.",
+      "importa": "Define cuántos impuestos pagan y cuándo se jubilan millones de italianos en pleno año electoral, y reabre un debate de cuarenta años sobre las amnistías a la construcción ilegal.",
+      "contexto": "Italia tuvo tres grandes condoni edilizi, amnistías para obras hechas sin permiso: en mil novecientos ochenta y cinco, con el gobierno de Bettino Craxi, y en mil novecientos noventa y cuatro y dos mil tres, con gobiernos de Silvio Berlusconi. Los críticos dicen que premian a quien no cumple y alientan nuevas obras ilegales a la espera del próximo perdón. Sus defensores responden que regularizan situaciones antiguas y permiten recaudar.",
+      "fuentes": [
+        {"n": "Euronews Italia", "u": "https://it.euronews.com/2026/12/29/legge-di-bilancio-2027-approvata-in-senato-ci-sono-il-taglio-irpef-le-pensioni-a-64-anni-e"},
+        {"n": "Fanpage", "u": "https://www.fanpage.it/live/manovra-2027-diretta-voto-finale-senato-legge-di-bilancio-ultime-news-29-dicembre/"},
+        {"n": "Teleborsa", "u": "https://www.teleborsa.it/News/2026/12/29/piazza-affari-chiude-in-rialzo-in-un-europa-cauta-e-con-volumi-sottili-135.html"}
+      ],
+      "debate": [
+        {"who": "A", "text": "El abusivismo edilicio tiene hasta su propio cine. Las manos sobre la ciudad, de Francesco Rosi, de mil novecientos sesenta y tres, con Rod Steiger, retrata la especulación inmobiliaria en Nápoles y ganó el León de Oro en Venecia. Más de sesenta años después, sigue siendo actualísima."},
+        {"who": "B", "text": "En economía, una amnistía repetida crea un problema de incentivos: si todos esperan la próxima, cumplir la ley deja de convenir. Se llama riesgo moral. El gobierno la justifica por la recaudación y por destrabar expedientes que los municipios tienen frenados desde hace décadas."},
+        {"who": "A", "text": "La oposición fue dura. Angelo Bonelli, de la Alianza Verdes e Izquierda, dijo que es un presupuesto escrito para quien ya tiene mucho y pagado por quien tiene menos. La confederación sindical de origen católico lo definió como defensivo. Son lecturas políticas; las cifras de cada medida se pueden verificar en el texto de la ley."},
+        {"who": "B", "text": "Un dato para quien vive en Milán: los bonos italianos a diez años rinden alrededor del cuatro coma treinta y cinco por ciento, y la diferencia con los alemanes ronda los ciento siete puntos. Los mercados recibieron la ley con calma, y la Bolsa de Milán subió hoy por séptimo día seguido."}
+      ]
+    },
+    {
+      "id": "ormuz-marinero-indio-derecho-del-mar",
+      "cat": "Medio Oriente",
+      "region": "Estrecho de Ormuz e India",
+      "titulo": "Muere un marinero indio por un ataque con drones en Ormuz, e India exige que vuelva la navegación libre",
+      "resumen": "El marinero indio Tudar Bellarmine Fernando murió por las heridas sufridas en un ataque con drones contra el buque Ocean Freedom, con bandera de Antigua y Barbuda, en el estrecho de Ormuz. El barco fue desviado al puerto de Khor Fakkan, en Emiratos Árabes Unidos, y los otros dieciséis tripulantes indios están a salvo. La cancillería india dijo que estos ataques deben cesar y que hay que restablecer cuanto antes la navegación libre por las aguas internacionales. Ninguna fuente atribuyó el ataque a un autor concreto. En paralelo, Trump afirmó que Estados Unidos tiene el control total del estrecho, y el canciller iraní, Abbas Araghchi, llamó a Washington una amenaza urgente para la paz mundial tras el ataque a Cuba.",
+      "importa": "Las tripulaciones de países que no participan de la guerra pagan su costo, e India, uno de los grandes proveedores de marinos del mundo, ahora presiona por el fin de los ataques.",
+      "contexto": "La Convención de Naciones Unidas sobre el Derecho del Mar, de mil novecientos ochenta y dos, creó el derecho de paso en tránsito: los barcos de cualquier país pueden cruzar los estrechos internacionales sin que el Estado costero lo impida. Irán firmó la convención pero nunca la ratificó, y sostiene que ese derecho no vale para quienes no son parte, como Estados Unidos, que tampoco la ratificó. Esa discusión jurídica de más de cuarenta años está hoy en el centro de la crisis.",
+      "fuentes": [
+        {"n": "Onmanorama", "u": "https://www.onmanorama.com/news/india/2026/12/29/indian-seafarer-killed-drone-attack-strait-of-hormuz.html"},
+        {"n": "Kuwait Times", "u": "https://kuwaittimes.com/article/56374/world/indian-sailor-killed-in-drone-attack-on-ship-in-strait-of-hormuz/"},
+        {"n": "The Wire", "u": "https://m.thewire.in/article/travel/matter-of-grave-concern-india-condemns-attack-on-vessel-in-strait-of-hormuz-killing-indian-seafarer"},
+        {"n": "Al Jazeera", "u": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz"}
+      ],
+      "debate": [
+        {"who": "B", "text": "Hay un costo menos visible: los seguros. Cada muerte en el mar hace subir las primas de riesgo de guerra, y algunos armadores directamente evitan la zona. Eso reduce el tránsito y sostiene el precio del petróleo, aunque hoy el Brent terminó algo más abajo, cerca de ochenta y ocho dólares."},
+        {"who": "A", "text": "Los marinos son los trabajadores olvidados del comercio mundial. Joseph Conrad, que navegó durante casi veinte años antes de ser novelista, los retrató como nadie. Para entender ese mundo recomiendo Tifón, de mil novecientos dos: un capitán obstinado y su tripulación frente a una tormenta en los mares de China."},
+        {"who": "B", "text": "Sobre el control total que reclama Trump, conviene contrastar: los ataques a barcos siguen y el tránsito está muy por debajo de lo normal. Las dos cosas pueden ser ciertas a la vez: dominio naval en superficie y, aun así, dificultad para frenar drones baratos."},
+        {"who": "A", "text": "Lo no verificado: no sabemos quién lanzó el dron. Un medio indio cita datos de la Organización Marítima Internacional sobre decenas de marinos muertos en la región desde marzo, pero no pudimos confirmarlos en la fuente original."}
+      ]
+    },
+    {
+      "id": "mercados-cierre-europa-tasas-cinco-por-ciento",
+      "cat": "Economía",
+      "region": "Europa y Estados Unidos",
+      "titulo": "Europa cierra tranquila, Milán sube por séptima vez seguida y Wall Street abre en baja con la tasa estadounidense a diez años arriba del cinco por ciento",
+      "resumen": "Con pocas operaciones antes de fin de año, la Bolsa de Milán ganó algo más de tres décimas y sumó su séptima suba consecutiva, empujada por petroleras como Eni y Saipem y por bancos como UniCredit. Fráncfort subió apenas, París quedó plana y Londres casi sin cambios. Wall Street abrió con bajas leves, por las dudas sobre la rentabilidad de la enorme inversión en inteligencia artificial y por la ley que restringe la venta de chips avanzados a China, que Trump dejará entrar en vigor sin firmarla. El rendimiento del bono del Tesoro a diez años superó el cinco por ciento, el oro bajó a su nivel más bajo en seis semanas y el euro cedió a alrededor de un dólar con seis centavos. Mañana se publican las minutas de la última reunión de la Reserva Federal.",
+      "importa": "Si endeudarse a diez años en dólares cuesta más del cinco por ciento, se encarecen hipotecas y préstamos en todo el mundo, y las acciones pierden atractivo frente a los bonos.",
+      "contexto": "Las minutas son el resumen detallado de las discusiones del comité que fija las tasas en la Reserva Federal, y se publican unas tres semanas después de cada reunión. Los inversores las leen buscando matices: cuántos querían subir más las tasas y qué temen. Y estos días se habla del rally de Papá Noel, la tendencia histórica de las bolsas a subir entre la última semana del año y los primeros días de enero, bautizada así por Yale Hirsch en su almanaque para inversores, en mil novecientos setenta y dos.",
+      "fuentes": [
+        {"n": "Teleborsa", "u": "https://www.teleborsa.it/News/2026/12/29/piazza-affari-chiude-in-rialzo-in-un-europa-cauta-e-con-volumi-sottili-135.html"},
+        {"n": "FIRSTonline", "u": "https://www.firstonline.info/borse-29-dicembre-europa-alla-chetichella-verso-fine-anno-nasdaq-frenato-da-chip-e-cuba-a-milano-bene-oil-e-banche/"},
+        {"n": "Borse.it", "u": "https://www.borse.it/articolo/ultime-notizie/chiusura-cauta-per-le-borse-ue-in-attesa-dei-verbali-fed-milano-al-settimo-rialzo-di-fila-con-i-petroliferi"},
+        {"n": "Reuters (vía Yahoo Finance)", "u": "https://finance.yahoo.com/markets/stocks/articles/wall-st-opens-lower-ai-143406668.html"},
+        {"n": "Invezz", "u": "https://invezz.com/news/2026/12/29/nasdaq-opens-lower-as-chip-export-curbs-rising-treasury-yields-weigh-on-wall-street/"}
+      ],
+      "debate": [
+        {"who": "B", "text": "La relación entre bonos y acciones funciona como una balanza. Si un bono del Tesoro, considerado muy seguro, paga más del cinco por ciento, ¿para qué arriesgarse con acciones caras? Por eso sufren más las tecnológicas, cuyo precio depende de ganancias futuras que, con tasas altas, valen menos hoy."},
+        {"who": "A", "text": "El oro cuenta otra historia. Según la prensa financiera italiana, está más de un treinta y cinco por ciento por debajo de su récord de enero. Es un recordatorio de que ni el refugio clásico es eterno: con un dólar fuerte y tasas altas, guardar un metal que no paga intereses tiene un costo."},
+        {"who": "B", "text": "Sobre la Reserva Federal, el mercado asigna más de un ochenta por ciento de probabilidad a una nueva suba de tasas en enero. Las minutas pueden confirmar o enfriar esa apuesta. Y una advertencia: con tan pocas operaciones, los movimientos de estos días dicen poco sobre la tendencia del año próximo."}
+      ]
+    },
+    {
+      "id": "anthropic-umber-finch-prueba-datos",
+      "cat": "Inteligencia artificial",
+      "region": "Estados Unidos",
+      "titulo": "Anthropic apaga una prueba oculta que recolectaba datos de los equipos de usuarios de Claude, tras una ola de críticas",
+      "resumen": "Anthropic desactivó un módulo de su aplicación de escritorio de Claude, llamado Umber Finch, que formaba parte de una prueba contra el fraude. Según el aviso de la empresa citado por The Rundown, funcionó del quince al veintisiete de diciembre en menos del diez por ciento de las cuentas personales, y recolectó identificadores del dispositivo y datos del equipo, de seguridad y de red. La empresa dice que borrará lo recolectado y que también apagó pruebas parecidas en sus aplicaciones para teléfonos. El módulo salió a la luz por el análisis de un desarrollador independiente; un responsable de Anthropic dijo que el objetivo eran las granjas de cuentas y la reventa no autorizada del servicio, y que no se leyeron conversaciones.",
+      "importa": "La confianza es el principal activo de un asistente al que la gente le entrega trabajo y datos sensibles, y el caso abre la pregunta de qué puede hacer una aplicación en tu computadora sin avisarte.",
+      "contexto": "Lo que hacía el módulo se conoce como huella digital del dispositivo: combinar muchos datos del equipo para identificarlo sin necesidad de cookies. En Europa, el Reglamento General de Protección de Datos, vigente desde dos mil dieciocho, exige recolectar solo lo necesario y explicar con claridad qué se toma y para qué. Y la directiva de privacidad electrónica, la de las cookies, pide consentimiento para acceder a información guardada en el equipo del usuario, salvo lo estrictamente necesario para el servicio.",
+      "fuentes": [
+        {"n": "The Rundown AI", "u": "https://www.therundown.ai/news/anthropic-claude-desktop-hidden-data-collection-test"},
+        {"n": "Beebom", "u": "https://gadgets.beebom.com/news/anthropic-removes-umber-finch-system-scanner-tool-from-claude-desktop"},
+        {"n": "BleepingComputer", "u": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"}
+      ],
+      "debate": [
+        {"who": "B", "text": "El problema de negocio es real: hay quienes revenden cuentas o arman granjas, y eso cuesta dinero. Pero la solución eligió el camino que más daña la confianza: recolectar mucho y avisar poco. El análisis independiente habló de ciento treinta y seis campos de información, aunque eso es lo que el módulo podía pedir, no necesariamente lo que envió."},
+        {"who": "A", "text": "Para quienes trabajan en marketing, la lección es directa. La huella digital del dispositivo es una técnica que la industria publicitaria también usa para seguir usuarios a medida que desaparecen las cookies. Este caso muestra el costo reputacional de hacerlo sin transparencia. Antes de sumar una herramienta de medición, conviene preguntar qué datos toma y si el usuario lo sabe."},
+        {"who": "B", "text": "Separemos lo confirmado: las fechas, el alcance de menos del diez por ciento y el borrado vienen del aviso oficial, según la prensa especializada. Que no se leyeron chats lo afirma la empresa. Y el desarrollador que lo descubrió sostiene que el código sigue en la versión para Mac y podría reactivarse; eso no está verificado."}
+      ]
+    },
+    {
+      "id": "demanda-estados-laboratorios-ia-declaraciones",
+      "cat": "Inteligencia artificial",
+      "region": "Estados Unidos",
+      "titulo": "Siete investigadores declaran bajo juramento contra OpenAI, Anthropic y Meta en una demanda de cuatro estados que busca frenar los modelos más avanzados",
+      "resumen": "Los fiscales generales de Rhode Island, Kentucky, New Hampshire y Nuevo México presentaron declaraciones juradas de siete investigadores que trabajan o trabajaron este año en grandes empresas de inteligencia artificial. Respaldan una demanda presentada en diciembre contra OpenAI, Anthropic y Meta, que pide prohibir el desarrollo y lanzamiento de modelos avanzados hasta que haya una revisión de seguridad independiente. Las declaraciones denuncian revisiones de seguridad salteadas, protecciones débiles contra el espionaje y compromisos incumplidos. OpenAI y Anthropic rechazan las acusaciones; Anthropic dijo que coincide en que hace falta una fuerte supervisión estatal, pero no con la demanda. Meta no hizo comentarios.",
+      "importa": "Es el intento judicial más ambicioso hasta ahora de poner límites a los grandes laboratorios en Estados Unidos, donde no hay una ley federal general de inteligencia artificial.",
+      "contexto": "La demanda usa dos figuras antiguas del derecho. Una es la molestia pública, que permite a los gobiernos actuar contra algo que daña a la comunidad, y que en los últimos años se usó en los juicios contra fabricantes y distribuidores de opioides. La otra es la actividad ultrapeligrosa, que viene del caso inglés Rylands contra Fletcher, de mil ochocientos sesenta y ocho, por un embalse que inundó una mina vecina: quien hace algo excepcionalmente riesgoso responde por los daños aunque no haya sido negligente.",
+      "fuentes": [
+        {"n": "Claims Journal (Bloomberg)", "u": "https://www.claimsjournal.com/news/national/2026/12/29/342039.htm"}
+      ],
+      "debate": [
+        {"who": "B", "text": "En términos económicos, la demanda busca que las empresas internalicen un costo, es decir, que paguen por un riesgo que hoy recae sobre toda la sociedad. Es la lógica de un impuesto a la contaminación. La dificultad es medir un daño que todavía no ocurrió, y eso a un juez le cuesta mucho más que medir humo."},
+        {"who": "A", "text": "Hay un eco con la energía nuclear. En mil novecientos cincuenta y siete, Estados Unidos aprobó la ley Price-Anderson, con reglas especiales de responsabilidad para la industria atómica, porque nadie quería asegurar un riesgo enorme y poco probable. La inteligencia artificial avanzada plantea una pregunta parecida: quién paga si algo sale muy mal."},
+        {"who": "B", "text": "Lo que hay son acusaciones, no hechos probados. Según la nota, los periodistas no pudieron verificar las afirmaciones ni saber cómo eligieron los fiscales a los declarantes. OpenAI, por ejemplo, niega que un investigador haya sido castigado por sus críticas y dice que lo ascendieron en octubre. Por ahora es una sola fuente periodística."},
+        {"who": "A", "text": "Para marcas y creadores que trabajan con estas herramientas, lo práctico no cambia mañana: nadie sabe si un juez frenará algo. Pero el caso recuerda que conviene no depender de un solo proveedor y tener guardados los flujos de trabajo y las instrucciones que funcionan, por si hay que cambiar de herramienta."}
+      ]
+    },
+    {
+      "id": "argentina-riesgo-pais-mar-a-lago",
+      "cat": "Argentina",
+      "region": "Argentina y Estados Unidos",
+      "titulo": "Actualización: el riesgo país vuelve a superar los ochocientos puntos mientras Milei se prepara para la cena con Trump",
+      "resumen": "El riesgo país, el índice que calcula el banco JP Morgan, subió otra vez y llegó a unos ochocientos tres puntos a media mañana, el nivel más alto desde el diecisiete de diciembre. Los bonos en dólares bajaron alrededor de dos décimas y las acciones de empresas argentinas en Wall Street abrieron en baja. Infobae lo atribuye a la aversión al riesgo global, a la suba de la tasa estadounidense y a dudas locales sobre vencimientos de deuda, reservas y el escenario electoral de dos mil veintisiete. El ministro Luis Caputo anunció un préstamo de doscientos cincuenta millones de dólares del fondo regional Fonplata antes de los pagos de enero. Milei llegó a Palm Beach a primera hora; la recepción en Mar-a-Lago está prevista para las veinte, hora argentina, con los presidentes de Panamá, República Dominicana, Honduras y Trinidad y Tobago.",
+      "importa": "Un riesgo país alto encarece el crédito para el Estado y las empresas justo cuando el país enfrenta pagos de deuda en enero.",
+      "contexto": "El riesgo país mide cuánto más que Estados Unidos debe pagar Argentina para endeudarse. Ochocientos puntos significan ocho puntos porcentuales de tasa por encima de los bonos del Tesoro estadounidense, que hoy rinden cerca del cinco por ciento. Para dimensionarlo: en la crisis de dos mil dos el índice superó los siete mil puntos, y en los mejores momentos de las últimas dos décadas estuvo por debajo de quinientos.",
+      "fuentes": [
+        {"n": "Infobae", "u": "https://www.infobae.com/economia/2026/12/29/el-riesgo-pais-de-argentina-sube-por-tercer-dia-consecutivo-y-vuelve-a-superar-los-800-puntos/"},
+        {"n": "iProfesional", "u": "https://www.iprofesional.com/finanzas/473635-como-cotizan-hoy-29-de-diciembre-el-merval-adrs-bonos-y-riesgo-pais"},
+        {"n": "La Gaceta", "u": "https://www.lagaceta.com.ar/nota/1168923/politica/milei-vuelve-maralago-para-cena-trump-lideres-region.html"},
+        {"n": "QZ Noticias", "u": "https://www.qznoticias.com/el-pais/milei-arribo-a-florida-y-esta-noche-compartira-una-cena-con-trump-en-la-cumbre-del-escudo-de-las-americas"}
+      ],
+      "debate": [
+        {"who": "B", "text": "Fíjense la conexión con Wall Street. Cuando sube la tasa estadounidense, el dinero sale de los países emergentes y vuelve al Tesoro. Argentina, con pocas reservas, siente ese viento primero. No todo es política local, aunque las dudas internas amplifican el efecto."},
+        {"who": "A", "text": "La cena de esta noche tiene su simbolismo. Mar-a-Lago, la mansión de Palm Beach construida en los años veinte para la heredera Marjorie Merriweather Post, se volvió una especie de corte informal donde se hace diplomacia. Que la foto incluya a pocos presidentes de la región también es un mensaje."},
+        {"who": "B", "text": "Datos a separar: Infobae habla del tercer día seguido de suba y iProfesional, del segundo. Y la Casa Rosada no confirmó ninguna reunión a solas entre Milei y Trump. Lo firme es la agenda: recepción, foto de familia, cena y regreso el miércoles por la noche a Buenos Aires."}
+      ]
+    }
+  ],
+  "breves": [
+    {"titulo": "Zelenski vuelve a advertir sobre un gran ataque ruso antes de la tregua de Año Nuevo", "texto": "Es su tercera advertencia en una semana: dijo que, según su inteligencia, Rusia preparó unos setenta misiles, un dato que no se puede verificar. La tregua empieza el miércoles a las diez de la noche, hora de Italia, y dura cuarenta y ocho horas.", "fuente": {"n": "Euronews", "u": "https://euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns"}},
+    {"titulo": "Trump dejará que la ley de chips contra China entre en vigor sin su firma", "texto": "La norma prohíbe licencias para exportar a empresas chinas los chips más avanzados de Nvidia, y la Cámara de Representantes la aprobó por trescientos treinta y uno a cero. Trump la había llamado hostil e insultante.", "fuente": {"n": "The Rundown AI", "u": "https://www.therundown.ai/news/trump-china-ai-chip-export-bill-unsigned"}},
+    {"titulo": "Corea del Sur: posible filtración de datos de casi cuatrocientos mil extranjeros", "texto": "El Ministerio de Justicia dijo que unos trescientos noventa y ocho mil registros de ciudadanos extranjeros podrían haber quedado expuestos por ataques informáticos al sitio de inmigración. El alcance real todavía no está confirmado.", "fuente": {"n": "The Rio Times", "u": "https://www.riotimesonline.com/asia-intelligence-brief-tuesday-december-29-2026/"}},
+    {"titulo": "Pakistán cierra su año más violento desde dos mil quince", "texto": "Según el diario Dawn, citado por The Rio Times, dos mil veintiséis fue el sexto año seguido de aumento de la violencia armada en el país.", "fuente": {"n": "The Rio Times", "u": "https://www.riotimesonline.com/asia-intelligence-brief-tuesday-december-29-2026/"}}
+  ],
+  "cierre": [
+    {"who": "A", "text": "Para esta noche, un clásico que hoy parece escrito a propósito: Nuestro hombre en La Habana, de Graham Greene, de mil novecientos cincuenta y ocho, o la película de Carol Reed con Alec Guinness. Un vendedor de aspiradoras reclutado por el espionaje británico inventa informes y hace pasar dibujos de aspiradoras por instalaciones militares secretas. Una sátira brillante sobre lo que pasa cuando nadie pide pruebas."},
+    {"who": "B", "text": "Eso es todo por esta tarde. Mañana temprano, nueva edición. Buenas noches."}
+  ]
+}
