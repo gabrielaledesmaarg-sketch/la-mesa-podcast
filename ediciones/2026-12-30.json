@@ -1,0 +1,402 @@
+{
+ "fecha": "2026-12-30",
+ "hora": "07:06",
+ "turno": "mañana",
+ "hosts": {
+  "A": "Martina",
+  "B": "Tomás"
+ },
+ "titular": "Trump dice que Rubio le lleva sus condiciones a La Habana y Milei lo respalda sentado a su lado en Mar-a-Lago; Google admite el robo de código de dos modelos Gemini y Ucrania recupera setecientos prisioneros el día que empieza la tregua de Año Nuevo",
+ "intro": [
+  {
+   "who": "A",
+   "text": "Buen día. Es miércoles treinta de diciembre y esto es La Mesa. Soy Martina."
+  },
+  {
+   "who": "B",
+   "text": "Y yo Tomás. Hoy: Trump asegura que negocia todos los días con Cuba, aunque La Habana lo niega; Milei, en primera fila en Mar-a-Lago; Google revela que le robaron código de dos modelos de inteligencia artificial; y un canje de prisioneros en Ucrania justo cuando arranca la tregua de Año Nuevo."
+  }
+ ],
+ "notas": [
+  {
+   "id": "cuba-rubio-condiciones",
+   "cat": "América",
+   "region": "Cuba y Estados Unidos",
+   "titulo": "Trump dice que Rubio habla con La Habana todos los días para entregar sus condiciones, pero no dice cuáles son y Cuba niega cualquier contacto",
+   "resumen": "En la cena del Escudo de las Américas, en Mar-a-Lago, Donald Trump dijo que el secretario de Estado, Marco Rubio, fue enviado a entregar las condiciones de Washington y que habla con funcionarios cubanos a diario y a toda hora. Agregó que las conversaciones avanzan muy bien y que quiere ver una Cuba libre. Ni Trump ni Rubio dijeron cuáles son esas condiciones ni con quién hablan. El canciller cubano, Bruno Rodríguez, negó cualquier comunicación antes, durante o después del ataque del lunes, y Cuba mantiene la ruptura de relaciones. Brasil, Canadá y México pidieron evitar más acciones militares.",
+   "importa": "Si hay un canal de negociación real, el ataque podría ser una herramienta de presión y no el comienzo de una guerra. Pero hoy solo existe la palabra de una de las partes, y la otra la desmiente.",
+   "contexto": "Estados Unidos ya le impuso condiciones a Cuba una vez. La Enmienda Platt, de mil novecientos uno, le daba a Washington el derecho a intervenir en la isla y quedó incorporada a la primera Constitución cubana. De ahí salió, en mil novecientos tres, el arriendo de la base de Guantánamo. La enmienda se derogó en mil novecientos treinta y cuatro, pero la base sigue en pie y en la memoria política cubana esa palabra, condiciones, todavía pesa.",
+   "fuentes": [
+    {
+     "n": "Investing.com (Reuters)",
+     "u": "https://www.investing.com/news/economy-news/trump-signals-progress-in-cuba-talks-says-rubio-presenting-us-terms-5107005"
+    },
+    {
+     "n": "Just The News",
+     "u": "https://justthenews.com/government/diplomacy/trump-says-rubio-has-been-dispatched-deliver-us-terms-cuba-after-strikes"
+    },
+    {
+     "n": "CiberCuba",
+     "u": "https://en.cibercuba.com/noticias/2026-12-30-u1-e199894-s27061-nid349606-trump-revela-contactos-diarios-rubio-habana-advierte"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "En teoría de negociación esto se llama diplomacia coercitiva: golpeás una vez y después ofrecés una salida. El problema es la credibilidad. Según Reuters, los propios servicios de inteligencia estadounidenses consideraban anticuados los drones cubanos. Si la amenaza que justificó el ataque era menor, la negociación queda más cerca de una exigencia que de un acuerdo."
+    },
+    {
+     "who": "A",
+     "text": "Y hay un dato que circula sin confirmar. Un medio cubano del exilio cita a The New York Times: Rubio habría hablado con un nieto de Raúl Castro, Raúl Guillermo Rodríguez Castro. La Habana lo niega. También se dice que las condiciones incluirían presos políticos, reformas económicas y desarme, pero eso viene de fuentes anónimas."
+    },
+    {
+     "who": "B",
+     "text": "Lo verificado es más corto: hubo un ataque, el embajador Mike Waltz dijo en Naciones Unidas que no hubo víctimas, aunque Cuba reportó un herido; Cuba rompió relaciones y Trump dice que negocia. Todo lo demás, por ahora, son versiones."
+    },
+    {
+     "who": "A",
+     "text": "Un detalle simbólico: Trump lo dijo en una cena con líderes latinoamericanos, buscando respaldo regional. Pero los dos países más grandes de la región, Brasil y México, no están en ese grupo y le piden lo contrario."
+    }
+   ]
+  },
+  {
+   "id": "milei-mar-a-lago-cuba",
+   "cat": "Argentina",
+   "region": "Argentina y Estados Unidos",
+   "titulo": "Sentado al lado de Trump en Mar-a-Lago, Milei respalda todas sus acciones contra Cuba, en una cena donde faltó la mitad de los presidentes invitados",
+   "resumen": "Javier Milei fue el primer líder al que Trump le dio la palabra en la cena del Escudo de las Américas. Dijo que es inaceptable que la dictadura cubana siga existiendo, ofreció su firme apoyo a las acciones de Trump en Cuba y recordó que en los años setenta Cuba financió y entrenó a guerrilleros en Argentina. De catorce presidentes invitados, siete no viajaron: Colombia, Perú, Ecuador, Paraguay, Chile, Costa Rica y Honduras mandaron vicepresidentes, ministros o embajadores. Sí estuvieron Nayib Bukele, José Raúl Mulino, Luis Abinader, Rodrigo Paz y Kamla Persad-Bissessar. Milei vuelve hoy a Buenos Aires.",
+   "importa": "Argentina queda entre los aliados más explícitos de Washington en un tema que divide a la región y a Europa, y eso puede pesar en su relación con Brasil, su principal socio comercial.",
+   "contexto": "La relación de Argentina con Cuba tiene una marca personal: Ernesto Che Guevara nació en Rosario en mil novecientos veintiocho. Durante décadas, la política exterior argentina osciló entre el alineamiento con Washington y la búsqueda de autonomía, como la tercera posición de Perón en la Guerra Fría. Milei eligió el alineamiento más estrecho desde las relaciones carnales de los años noventa, la frase del canciller Guido Di Tella.",
+   "fuentes": [
+    {
+     "n": "La Nación",
+     "u": "https://lanacion.com.ar/politica/sentado-al-lado-de-trump-milei-le-dio-un-nuevo-apoyo-a-la-intervencion-norteamericana-en-cuba-nid29122026"
+    },
+    {
+     "n": "El Cronista",
+     "u": "https://www.cronista.com/economia-politica/sillas-vacias-en-mar-a-lago-y-la-promesa-de-milei-a-trump-en-el-escudo-de-las-americas/"
+    },
+    {
+     "n": "A24",
+     "u": "https://www.a24.com/mundo/milei-respaldo-todas-las-acciones-trump-contra-cuba-y-califico-al-gobierno-la-isla-como-una-dictadura-asesina-n1630626"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Las sillas vacías llaman la atención, pero hay que ser justos: según El Cronista, la mayoría de esas ausencias se anunciaron antes del bombardeo, por El Niño o por temas internos. No conviene leerlas como una protesta. El mismo diario señala que el presidente chileno, José Antonio Kast, había pedido prudencia y vía diplomática con Cuba."
+    },
+    {
+     "who": "B",
+     "text": "Para Milei, la apuesta tiene lógica económica: el respaldo financiero de Washington fue clave este año. Pero en los mercados la cena no movió la aguja. El riesgo país volvió a rondar los ochocientos puntos por la suba de la tasa estadounidense, no por política exterior. La lealtad se cobra, si se cobra, en otro momento."
+    },
+    {
+     "who": "A",
+     "text": "En Argentina, la reacción sigue líneas conocidas. Martín Menem dijo que le parece fantástico lo que hace Trump; la oposición lo critica. Y Milei llevó la discusión a la política local: publicó un video de Axel Kicillof cantando una canción sobre el Che."
+    },
+    {
+     "who": "B",
+     "text": "Un dato para seguir: la próxima reunión del Escudo será en Medellín, el veintisiete y veintiocho de enero. Ahí se verá si esta alianza es una coalición con agenda propia o una foto de fin de año."
+    }
+   ]
+  },
+  {
+   "id": "google-robo-codigo-gemini",
+   "cat": "Inteligencia artificial",
+   "region": "Estados Unidos",
+   "titulo": "Google revela que un atacante le robó código de dos de sus modelos Gemini, y la acción de Alphabet cae más de uno y medio por ciento",
+   "resumen": "Google informó que, entre el veinticuatro y el veinticinco de diciembre, un atacante usó las credenciales de un empleado para entrar a un entorno aislado de pruebas en su nube y copió código de dos modelos: Gemini cuatro Hydrogen, pensado para agentes y desarrollo complejo, y Gemini cuatro Carbon, con capacidades avanzadas de ciberseguridad y acceso restringido. La empresa dice que no hubo acceso a datos de clientes ni de entrenamiento, y no confirmó si se llevaron los llamados pesos del modelo. Alphabet lo reportó al regulador bursátil como incidente grave. Según el Financial Times, interviene la policía federal estadounidense, que no lo confirmó. La acción cerró en baja de uno coma seis por ciento.",
+   "importa": "Es, según expertos citados por la prensa, el primer robo público de código en un laboratorio líder de inteligencia artificial, y pone a prueba la idea de que estos modelos son secretos industriales bien protegidos.",
+   "contexto": "Un modelo de inteligencia artificial tiene dos partes: el código que lo hace funcionar y los pesos, miles de millones de números que guardan lo aprendido en el entrenamiento. Robar solo el código es grave; robar los pesos es llevarse el producto terminado. El espionaje industrial tiene historia: en mil setecientos ochenta y nueve, Samuel Slater emigró de Inglaterra a Estados Unidos con los diseños de las hilanderas memorizados, cuando exportarlos estaba prohibido. En Inglaterra lo llamaron Slater el traidor.",
+   "fuentes": [
+    {
+     "n": "Invezz",
+     "u": "https://invezz.com/news/2026/12/29/alphabet-stock-falls-as-google-reveals-theft-of-code-from-two-gemini-ai-models/"
+    },
+    {
+     "n": "TradingKey",
+     "u": "https://www.tradingkey.com/analysis/stocks/us-stocks/262364785-google-gemini-code-theft-fbi-investigation-tradingkey"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "En negocios, el valor de estos laboratorios está en dos cosas: el talento y los modelos. Si alguien copia los pesos, se ahorra cientos de millones de dólares de entrenamiento. Por eso el mercado castigó a Alphabet aunque el daño concreto todavía no se conoce. La incertidumbre también tiene precio."
+    },
+    {
+     "who": "A",
+     "text": "Hay que separar lo que se sabe de lo que no. Se sabe que entraron con credenciales de un empleado y que hubo copia de código. No se sabe quién fue ni si se llevaron los pesos. Que intervenga la policía federal lo dice el Financial Times, sin confirmación oficial."
+    },
+    {
+     "who": "B",
+     "text": "Y llega en una semana rara para Google: hace tres días anunció que Gemini va a rechazar pedidos para romper sistemas de cifrado muy usados. Es decir, la empresa intenta que sus modelos no se usen para atacar, mientras descubre que ella misma fue atacada."
+    },
+    {
+     "who": "A",
+     "text": "La lección es vieja: el eslabón débil suele ser humano. Una contraseña robada abrió la puerta, no un genio informático. Pasa en bancos, en ministerios y ahora en los laboratorios más sofisticados del mundo."
+    }
+   ]
+  },
+  {
+   "id": "mercados-cierre-anio-tasas",
+   "cat": "Economía",
+   "region": "Estados Unidos y Europa",
+   "titulo": "Wall Street baja por segundo día con la tasa a diez años arriba del cinco por ciento, y Milán y Fráncfort cierran hoy su año bursátil",
+   "resumen": "El martes, el Nasdaq cayó seis décimas, hasta unos veinticuatro mil novecientos treinta y seis puntos, y el índice de las quinientas mayores empresas bajó tres décimas. El Dow Jones quedó casi plano. Alphabet fue el mayor lastre por el robo de código de Gemini. El rendimiento del bono del Tesoro a diez años superó el cinco por ciento, y el petróleo estadounidense sigue por debajo de los ochenta dólares el barril. En Europa, la Bolsa de Milán, que el lunes cerró arriba de los cincuenta y un mil puntos, y la de Fráncfort tienen hoy su última sesión del año; el viernes los mercados europeos cierran por Año Nuevo.",
+   "importa": "Una tasa larga por encima del cinco por ciento encarece hipotecas, créditos a empresas y deuda de países emergentes como Argentina, y le quita atractivo a las acciones frente a los bonos.",
+   "contexto": "Cuando sube el rendimiento de un bono, baja su precio: si salen bonos nuevos que pagan más, los viejos valen menos. El diez años estadounidense había tocado el cinco por ciento en octubre de dos mil veintitrés por primera vez desde dos mil siete. Lo que se espera en esta época tiene nombre: el rally de Papá Noel, la tendencia de las bolsas a subir en los últimos días de diciembre, bautizada por Yale Hirsch en su Almanaque del Inversor, en mil novecientos setenta y dos.",
+   "fuentes": [
+    {
+     "n": "Invezz",
+     "u": "https://invezz.com/news/2026/12/29/nasdaq-closed-lower-as-ai-trade-concerns-treasury-yields-and-cuba-strikes-weigh/"
+    },
+    {
+     "n": "Finviz (Schaeffer's)",
+     "u": "https://finviz.com/news/436643/santa-claus-rally-slowed-by-chip-headwinds-cuba-strike"
+    },
+    {
+     "n": "Anadolu",
+     "u": "https://aa.com.tr/en/europe/european-stocks-close-higher-despite-mounting-geopolitical-tensions/4173950"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Lo interesante es que el petróleo baja pese a Cuba y a Ormuz. El mercado leyó el ataque como un hecho acotado. Lo que sí preocupa es la tasa: con el Tesoro pagando más del cinco por ciento sin riesgo, muchos inversores se preguntan para qué arriesgar en acciones caras de inteligencia artificial."
+    },
+    {
+     "who": "A",
+     "text": "Y este año Milán fue de las bolsas más fuertes de Europa, con bancos y petroleras. Pero conviene no leer demasiado en estas sesiones de fin de año: hay poco volumen, muchos operadores de vacaciones y cualquier movimiento parece más grande de lo que es."
+    },
+    {
+     "who": "B",
+     "text": "Exacto. Con poco volumen, el rally de Papá Noel es más estadística que ley. Este año viene flojo: dos bajas seguidas en Wall Street. Lo que va a contar de verdad es enero, cuando vuelvan los grandes fondos y se vea si la tasa sigue arriba del cinco."
+    },
+    {
+     "who": "A",
+     "text": "Para Argentina, la tasa estadounidense es un dato central: el próximo vencimiento de deuda es el nueve de enero, y el Tesoro ya tiene depositada buena parte del pago, según la prensa económica local."
+    }
+   ]
+  },
+  {
+   "id": "ucrania-canje-tregua-anio-nuevo",
+   "cat": "Europa",
+   "region": "Ucrania y Rusia",
+   "titulo": "Setecientos soldados ucranianos vuelven hoy a casa en un canje de prisioneros, el mismo día que empieza la tregua de Año Nuevo",
+   "resumen": "El negociador ucraniano David Arajamia anunció que setecientos prisioneros de guerra volverán hoy, treinta de diciembre, en un nuevo canje con Rusia. Dijo que él y Kyrylo Budanov, jefe de la oficina presidencial, participarán de las negociaciones. Hoy también empieza la segunda de tres treguas cortas acordadas con mediación estadounidense, que va hasta el uno de enero; la tercera será del cinco al siete de enero, por la Navidad ortodoxa. Volodímir Zelenski había advertido que Rusia preparaba un ataque masivo antes de esta tregua. Hace menos de dos semanas se hizo el mayor canje de la guerra, con mil dos prisioneros.",
+   "importa": "Los canjes son hoy el único terreno donde Rusia y Ucrania cumplen acuerdos concretos, y las treguas cortas son una prueba de confianza para una negociación más amplia.",
+   "contexto": "El trato a los prisioneros de guerra está regulado por la Tercera Convención de Ginebra, de mil novecientos cuarenta y nueve, que obliga a liberarlos al terminar las hostilidades. Las treguas por fiestas tienen un antecedente famoso: la Navidad de mil novecientos catorce, cuando soldados británicos y alemanes salieron de las trincheras en el frente occidental, intercambiaron regalos y hasta jugaron al fútbol. Fue espontánea y no se repitió.",
+   "fuentes": [
+    {
+     "n": "The Kyiv Independent",
+     "u": "https://kyivindependent.com/700-ukrainian-pows-to-return-home-in-dec-30-exchange-top-negotiator-says/"
+    },
+    {
+     "n": "The Kyiv Independent",
+     "u": "https://kyivindependent.com/russia-preparing-massive-strikes-on-ukraine-ahead-of-new-years-ceasefire-zelensky-says/"
+    },
+    {
+     "n": "United24 Media",
+     "u": "https://united24media.com/war-in-ukraine/ukraine-and-russia-set-next-stage-of-massive-prisoner-swap-for-december-30-with-700-soldiers-25632"
+    },
+    {
+     "n": "LIGA.net",
+     "u": "https://news.liga.net/en/politics/news/undermine-americas-efforts-russia-attacks-ukraine-between-ceasefires-because-it-does-not-respect-the-usa-zelenskyy"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "La diferencia con mil novecientos catorce es enorme. Aquella tregua fue de abajo hacia arriba, de soldados que se cansaron. Esta es de arriba hacia abajo, negociada por gobiernos con Estados Unidos en el medio. Es menos romántica, pero puede ser más duradera si se cumple."
+    },
+    {
+     "who": "B",
+     "text": "Zelenski acusa a Rusia de atacar entre una tregua y otra para humillar los esfuerzos estadounidenses, y critica que Washington alivió sanciones en lugar de endurecerlas. Desde la economía, las sanciones son la principal palanca: sin costo adicional, Moscú no tiene apuro por ceder."
+    },
+    {
+     "who": "A",
+     "text": "Una precisión: el ataque masivo que temía Zelenski es una advertencia de inteligencia ucraniana. Al cierre de esta edición no tenemos confirmado si ocurrió en las últimas horas. Lo confirmado es el canje anunciado y el calendario de treguas."
+    },
+    {
+     "who": "B",
+     "text": "Y un número para dimensionar: según el defensor del pueblo ucraniano, desde dos mil veintidós volvieron casi once mil prisioneros. Cada canje es una buena noticia para miles de familias, aunque no cambie el mapa de la guerra."
+    }
+   ]
+  },
+  {
+   "id": "demon-slayer-pelicula-ia-sony",
+   "cat": "Inteligencia artificial",
+   "region": "Japón y mundo",
+   "titulo": "Sony baja una película de Demon Slayer hecha con inteligencia artificial por un fan: ciento tres minutos, millones de vistas y menos de dos días en línea",
+   "resumen": "Un creador conocido como Ezjie publicó el veintiséis de diciembre una película de ciento tres minutos que imagina el final del manga Demon Slayer. La hizo en unos cinco días, con unos mil quinientos clips generados con herramientas de video como Kling, música hecha con Suno, voces en japonés y subtítulos. Según TheWrap, superó los diecisiete millones de vistas en X; en YouTube pasó el millón. Sony Music Entertainment, dueña de Aniplex, la productora del animé, pidió bajarla en ambas plataformas por infracción de derechos de autor. El autor lo llamó una lección cara y admitió que usó un mundo y personajes que no eran suyos.",
+   "importa": "Muestra que una sola persona ya puede producir un largometraje en días, y que la barrera ya no es técnica sino legal: la propiedad intelectual.",
+   "contexto": "Demon Slayer, o Kimetsu no Yaiba, es el manga de Koyoharu Gotouge publicado en la revista Weekly Shōnen Jump entre dos mil dieciséis y dos mil veinte. Su película Tren Infinito, de dos mil veinte, superó a El viaje de Chihiro como la más taquillera de la historia de Japón. Allí existe una larga tradición de obras de fans, los doujinshi, que las editoriales suelen tolerar mientras sean pequeñas y no compitan con el original. Una película de una hora y media sobre un final todavía no adaptado al cine ya es otra cosa.",
+   "fuentes": [
+    {
+     "n": "TheWrap",
+     "u": "https://www.thewrap.com/creative-content/movies/ai-generated-demon-slayer-movie-sony-copyright-takedown/"
+    },
+    {
+     "n": "Kotaku",
+     "u": "https://kotaku.com/103-minute-ai-generated-demon-slayer-movie-earns-over-a-million-views-before-being-nuked-by-sony-2001014169"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Para la industria, el dato económico es el costo: un largometraje animado tradicional lleva años y decenas de millones de dólares. Este se hizo en cinco días con créditos de software. Los estudios no van a competir en precio; van a defender lo único escaso que les queda, los personajes y los mundos que la gente ya ama."
+    },
+    {
+     "who": "A",
+     "text": "Y para el marketing y los creadores, la lección es clara. La inteligencia artificial sirve para producir rápido, pero la audiencia vino por Demon Slayer, no por la técnica. Si construís sobre una marca ajena, el dueño puede borrarte en un día. Lo que vale es tener mundo, personajes y voz propios."
+    },
+    {
+     "who": "B",
+     "text": "Ojo con una diferencia en las cifras: los diecisiete millones son de X y el millón de YouTube, según medios distintos. Y Sony no explicó públicamente su decisión: los voceros no respondieron o no quisieron comentar."
+    },
+    {
+     "who": "A",
+     "text": "Lo que se discute en el fondo es viejo: qué es homenaje y qué es apropiación. Las editoriales japonesas toleran a los fans porque alimentan la pasión por la obra. La inteligencia artificial rompe ese equilibrio, porque un fan ya puede producir algo que compite con el estudio."
+    }
+   ]
+  },
+  {
+   "id": "sudan-etiopia-consejo-guterres",
+   "cat": "África",
+   "region": "Sudán y Etiopía",
+   "titulo": "Actualización: Guterres ofrece mediar entre Sudán y Etiopía, mientras Jartum denuncia ataques con drones lanzados desde territorio etíope",
+   "resumen": "Tras la reunión a puertas cerradas del Consejo de Seguridad, el secretario general de Naciones Unidas, António Guterres, expresó profunda preocupación por los ataques transfronterizos de las Fuerzas de Apoyo Rápido, con fuerzas terrestres y drones, contra el estado sudanés de Gedaref. Pidió un cese inmediato de las hostilidades y moderación a todos, incluidos los actores externos, y ofreció sus buenos oficios junto con la Unión Africana. El ejército sudanés cerró el paso fronterizo de Gallabat y, según fuentes citadas por la prensa regional, denunció ciento siete drones lanzados a la vez contra cinco ciudades. Etiopía niega cualquier participación.",
+   "importa": "La guerra civil sudanesa, que ya provocó una de las peores crisis humanitarias del mundo, corre el riesgo de convertirse en un conflicto entre dos Estados del Cuerno de África.",
+   "contexto": "La frontera entre Sudán y Etiopía se trazó con un tratado de mil novecientos dos entre el Reino Unido, entonces potencia en Sudán, y el emperador etíope Menelik segundo. La zona más disputada es el triángulo de Al Fashaga, tierras muy fértiles cultivadas durante décadas por agricultores etíopes pero reconocidas como sudanesas. A eso se suma la gran represa etíope sobre el Nilo Azul, que Sudán y Egipto ven como una amenaza para su agua.",
+   "fuentes": [
+    {
+     "n": "Sudan Tribune",
+     "u": "https://sudantribune.com/article/322883"
+    },
+    {
+     "n": "Sudan Tribune (en árabe)",
+     "u": "https://sudantribune.com/article/322880"
+    },
+    {
+     "n": "Al-Quds",
+     "u": "https://alquds.com/en/posts/532575-un-security-council-holds-emergency-session-on-tensions-at-the-sudanese"
+    },
+    {
+     "n": "Modern Ghana",
+     "u": "https://www.modernghana.com/news/1557265/sudan-declares-ethiopia-aggressor-state-calls.amp"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "La queja sudanesa por la sesión cerrada tiene peso simbólico. Su embajador dijo que una agresión cometida a plena luz del día no debería tratarse a puertas cerradas. En diplomacia, lo público y lo privado no es un detalle: una sesión abierta obliga a cada país a fijar posición frente a cámaras."
+    },
+    {
+     "who": "B",
+     "text": "Hay que marcar lo no verificado. Lo de los ciento siete drones lo atribuye la prensa a fuentes del ejército, sin confirmación independiente. Y que Etiopía esté detrás es la acusación de Jartum; Adís Abeba lo niega y pide un alto el fuego. Lo que sí confirmó Naciones Unidas es la preocupación por ataques desde el otro lado de la frontera."
+    },
+    {
+     "who": "A",
+     "text": "La frase de Guterres sobre actores externos es clave. La guerra de Sudán tiene padrinos: varios países de la región son acusados de armar a uno u otro bando. Por eso un conflicto que empezó entre dos generales sudaneses se volvió regional."
+    },
+    {
+     "who": "B",
+     "text": "Y tiene costo económico más allá de Sudán: por el mar Rojo pasa buena parte del comercio entre Asia y Europa. Más inestabilidad en esa zona encarece seguros y fletes, algo que termina pagando también el consumidor europeo."
+    }
+   ]
+  },
+  {
+   "id": "gaza-setenta-y-cinco-mil-hospitales",
+   "cat": "Medio Oriente",
+   "region": "Gaza e Israel",
+   "titulo": "Gaza supera los setenta y cinco mil muertos según su Ministerio de Salud, y dos hospitales se quedan sin generadores principales",
+   "resumen": "El Ministerio de Salud de Gaza, que depende de Hamás, informó que el número de muertos desde el inicio de la guerra llegó a setenta y cinco mil. Los ataques siguen pese al alto el fuego: el ejército israelí reportó treinta y tres incidentes entre fines de noviembre y el veintidós de diciembre, y dice que actúa contra milicianos. Los generadores principales dejaron de funcionar en el hospital de los Mártires de Al Aqsa, en Deir el Balah, y en el complejo Nasser, en Jan Yunis, por falta de combustible y repuestos. Mientras tanto, el nuevo primer ministro israelí, Gadi Eisenkot, busca darle más peso a la Junta de Paz que supervisa la reconstrucción.",
+   "importa": "El alto el fuego frenó la guerra abierta, pero no la muerte ni el colapso sanitario, y la reconstrucción depende de un desarme de Hamás que todavía no ocurre.",
+   "contexto": "La Junta de Paz nació del plan de Trump para Gaza y fue respaldada por el Consejo de Seguridad de Naciones Unidas en noviembre de dos mil veinticinco. Las cifras del ministerio gazatí son usadas por agencias de Naciones Unidas, aunque Israel las cuestiona porque no distinguen entre civiles y combatientes. Varios estudios independientes, en cambio, sugieren que podrían quedarse cortas, porque no cuentan a los desaparecidos bajo los escombros.",
+   "fuentes": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail"
+    },
+    {
+     "n": "Kuwait Times",
+     "u": "https://kuwaittimes.com/article/56352/world/middle-east/gaza-martyrs-reach-75000/"
+    },
+    {
+     "n": "Long War Journal",
+     "u": "https://www.longwarjournal.org/archives/2026/12/new-israeli-pm-moves-to-empower-gaza-board-of-peace-idf-reports-33-ceasefire-violations-nov-25-to-dec-22.php"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Las cifras redondas tienen un efecto extraño: setenta y cinco mil es un número que se vuelve abstracto. Por eso las agencias contaron quién fue: un hombre de cuarenta y dos años muerto por disparos en el norte de Gaza. La historia enseña que las guerras se recuerdan por los nombres, no por las estadísticas."
+    },
+    {
+     "who": "B",
+     "text": "Hay que separar fuentes. La cifra es del ministerio gazatí, controlado por Hamás; los incidentes los reporta el ejército israelí. Cada parte cuenta lo suyo. Lo que coinciden en describir organismos humanitarios es la falta de combustible y repuestos para hospitales."
+    },
+    {
+     "who": "A",
+     "text": "En lo político hay un cambio: Eisenkot, un exjefe del ejército, reemplazó a Netanyahu este mes. Su ministro de Defensa, Avigdor Liberman, le dio a Hamás un ultimátum de noventa días para desarmarse. El tono sigue siendo duro, pero la apuesta por la Junta de Paz es nueva."
+    },
+    {
+     "who": "B",
+     "text": "Y el dinero de la reconstrucción, que es enorme, quedó atado al desarme verificado. Es una condición lógica para los donantes, pero crea un círculo: sin reconstrucción no hay alivio, y sin desarme no hay reconstrucción."
+    }
+   ]
+  }
+ ],
+ "breves": [
+  {
+   "titulo": "DeepSeek entrenó su nuevo modelo también con chips chinos de Huawei",
+   "texto": "El laboratorio chino DeepSeek dijo que su modelo V cuatro punto uno Flash se entrenó combinando procesadores de Nvidia y de Huawei, los Ascend. Es un paso de China para depender menos de los chips estadounidenses, cuya venta Washington restringe cada vez más.",
+   "fuente": {
+    "n": "The Next Web",
+    "u": "https://thenextweb.com/news/deepseek-huawei-nvidia-chips-v4-1-flash-1214"
+   }
+  },
+  {
+   "titulo": "Google prohíbe usar Gemini para debilitar sistemas de cifrado",
+   "texto": "Google actualizó sus reglas y sus modelos más recientes para rechazar pedidos que busquen romper los sistemas de cifrado más usados, tras conversaciones con el gobierno estadounidense. Advirtió que puede haber algunos rechazos innecesarios mientras ajusta los filtros.",
+   "fuente": {
+    "n": "TechCrunch",
+    "u": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+   }
+  },
+  {
+   "titulo": "Ébola en una isla del río Congo",
+   "texto": "En la isla de Kisanga, cerca de Kisangani, en República Democrática del Congo, dos personas fallecidas dieron positivo de ébola. Los vecinos hablan de treinta muertes en un mes, pero los análisis solo explican una parte.",
+   "fuente": {
+    "n": "CrispNG (Africanews)",
+    "u": "https://crispng.com/africa-evening-wrap-december-28-2026/"
+   }
+  },
+  {
+   "titulo": "Médicos Sin Fronteras suspende su centro de salud en Pieri, Sudán del Sur",
+   "texto": "La organización suspendió desde el veinticuatro de diciembre la atención en Pieri, en el estado de Jonglei, porque el personal y los vecinos huyeron. El centro había atendido más de treinta mil casos este año.",
+   "fuente": {
+    "n": "CrispNG (Africanews)",
+    "u": "https://crispng.com/africa-evening-wrap-december-28-2026/"
+   }
+  },
+  {
+   "titulo": "La inteligencia artificial dispara las exportaciones de Hong Kong",
+   "texto": "Las exportaciones de Hong Kong crecieron un cuarenta y tres por ciento en noviembre, impulsadas por la inteligencia artificial, según el South China Morning Post. El diario advierte que los cambios en la política comercial son un riesgo.",
+   "fuente": {
+    "n": "South China Morning Post",
+    "u": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379551/ai-lifts-hong-kong-exports-43-november-though-shifting-trade-policies-pose-risks?pgtype=live"
+   }
+  }
+ ],
+ "cierre": [
+  {
+   "who": "A",
+   "text": "Para hoy, ya que hablamos de Demon Slayer y de la película que destronó: El viaje de Chihiro, de Hayao Miyazaki, de dos mil uno, ganadora del Oscar a mejor película animada. Miyazaki dibuja a mano cada detalle y una vez dijo que la animación hecha por máquinas era un insulto a la vida misma. Verla hoy es la mejor manera de pensar qué hace único a un creador."
+  },
+  {
+   "who": "B",
+   "text": "Eso es todo por esta mañana. A la tarde, nueva edición. Que tengan un muy buen miércoles."
+  }
+ ]
+}
