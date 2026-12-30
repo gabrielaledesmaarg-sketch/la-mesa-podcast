@@ -1,0 +1,320 @@
+{
+ "fecha": "2026-12-30",
+ "hora": "18:39",
+ "turno": "tarde",
+ "hosts": {
+  "A": "Martina",
+  "B": "Tomás"
+ },
+ "titular": "Rusia lanza un ataque masivo horas antes de la tregua de Año Nuevo mientras vuelven los primeros trescientos cincuenta prisioneros; Milán cierra el año como la segunda bolsa de Europa, Argentina termina su año financiero con el riesgo país en ochocientos y el jefe de inteligencia artificial de Meta pide disculpas por un audio filtrado",
+ "intro": [
+  {
+   "who": "A",
+   "text": "Buenas tardes. Es miércoles treinta de diciembre y esto es La Mesa, edición de la tarde. Soy Martina."
+  },
+  {
+   "who": "B",
+   "text": "Y yo Tomás. Esta tarde: el ataque ruso más grande de las últimas semanas, justo antes de la tregua; Milán y Buenos Aires cierran su año bursátil; y en inteligencia artificial, el audio filtrado del jefe de Meta, un préstamo gigante para los chips de OpenAI y una cita en el Congreso para los grandes de la industria."
+  }
+ ],
+ "notas": [
+  {
+   "id": "ucrania-ataque-canje-tregua-tarde",
+   "cat": "Europa",
+   "region": "Ucrania y Rusia",
+   "titulo": "Actualización: Rusia lanza un ataque masivo con misiles y drones horas antes de la tregua, y vuelven a casa los primeros trescientos cincuenta prisioneros ucranianos",
+   "resumen": "Según la Fuerza Aérea ucraniana, durante la noche Rusia lanzó quince misiles balísticos, cuarenta misiles de crucero y trescientos cincuenta drones de largo alcance. En Kiev, un misil impactó un edificio de servicios sociales y hubo al menos un muerto; en Brovary, cerca de la capital, murió otra persona. En Krivói Rog, la ciudad natal de Zelenski, hubo un apagón total y el alcalde informó que más de doscientos mineros quedaron atrapados bajo tierra durante horas. Las tres centrales nucleares ucranianas tuvieron que bajar su producción. Más tarde se hizo la primera etapa del canje: trescientos cincuenta prisioneros por lado en la frontera con Bielorrusia, y mañana se espera la segunda. La tregua de Año Nuevo empieza esta noche a las once y un minuto, hora de Kiev.",
+   "importa": "Muestra el patrón de esta guerra: los acuerdos humanitarios avanzan mientras los ataques a la energía siguen, en pleno invierno. La tregua de esta noche será la prueba de si las pausas cortas pueden sostenerse.",
+   "contexto": "Atacar la infraestructura civil para quebrar la moral de una población tiene una larga historia. Durante el Blitz, entre mil novecientos cuarenta y mil novecientos cuarenta y uno, Alemania bombardeó Londres durante meses y la ciudad no se rindió. Al terminar la Segunda Guerra Mundial, el propio estudio oficial estadounidense sobre los bombardeos estratégicos concluyó que la moral civil no se quiebra fácilmente con bombas. Krivói Rog, además, es el corazón de una cuenca de hierro que alimenta la industria del acero ucraniana desde el siglo diecinueve.",
+   "fuentes": [
+    {
+     "n": "The Kyiv Independent",
+     "u": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
+    },
+    {
+     "n": "The Kyiv Independent",
+     "u": "https://kyivindependent.com/ukraine-russia-swap-350-pows-each-in-first-stage-of-new-years-exchange/"
+    },
+    {
+     "n": "Havana Times (Democracy Now)",
+     "u": "https://havanatimes.org/news/international-news-briefs-for-wednesday-december-30-2026/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Lo que se confirmó a la mañana como advertencia, a la tarde ya es un hecho: hubo ataque masivo. Pero conviene mirar los números de la propia Fuerza Aérea: derribaron o bloquearon casi todos los drones y la mayoría de los misiles de crucero. Los balísticos son otra historia: pasaron casi todos. Ahí está el punto débil de la defensa ucraniana."
+    },
+    {
+     "who": "B",
+     "text": "Y el blanco no es casual. Golpear la energía en diciembre tiene un costo económico enorme: sin electricidad no hay calefacción, no hay minas, no hay fábricas. Rusia usa la infraestructura como palanca de negociación. Del otro lado, Ucrania también ataca: en la región rusa de Kursk, las autoridades rusas hablan de diez muertos por drones ucranianos."
+    },
+    {
+     "who": "A",
+     "text": "Un dato a separar: Trump escribió que habló con Putin y que el canje total será de setecientos dos prisioneros por lado antes de Año Nuevo. La cifra oficial que manejan Kiev y Minsk es setecientos por lado. La diferencia es mínima, pero es la palabra de Trump frente a la de los gobiernos que hacen el canje."
+    },
+    {
+     "who": "B",
+     "text": "Lo importante para seguir: el canciller ruso, Serguéi Lavrov, dijo el lunes que Rusia no aceptará un alto el fuego permanente. Así que estas treguas son pausas, no el comienzo del fin. Si esta noche se cumple, suma confianza; si no, la diplomacia de las fiestas vuelve a cero."
+    }
+   ]
+  },
+  {
+   "id": "milan-cierre-anio-bursatil",
+   "cat": "Economía",
+   "region": "Italia, Europa y Estados Unidos",
+   "titulo": "Milán cierra su año bursátil con una suba de casi quince por ciento, segunda en Europa, mientras Wall Street abre plana y espera las minutas de la Reserva Federal",
+   "resumen": "La Bolsa de Milán, que mañana no opera, cerró su última sesión del año con una suba de diecinueve centésimas, en cincuenta y un mil seiscientos ochenta y tres puntos. En el año ganó cerca del quince por ciento, solo detrás de Ámsterdam en Europa. La petrolera de servicios Saipem fue la estrella del año, con más de ciento veinte por ciento de suba, y hoy anunció un contrato de tres mil millones de dólares en África. Fráncfort también cerró su año, con una suba anual cercana al ocho y medio por ciento. En Nueva York, las bolsas abrieron casi sin cambios: el bono a diez años sigue arriba del cinco por ciento y el petróleo cae más del dos por ciento. A las ocho de la noche, hora de Roma, se publican las minutas de la última reunión de la Reserva Federal.",
+   "importa": "Para quien vive en Italia, un año fuerte de la bolsa local contrasta con una economía que crece poco: el índice está dominado por bancos y energía, que ganan con tasas y petróleo altos.",
+   "contexto": "La Bolsa de Milán nació en mil ochocientos ocho, en el Reino de Italia creado por Napoleón, y desde mil novecientos treinta y dos funciona en el Palacio Mezzanotte, en la Piazza Affari. Frente al edificio está desde dos mil diez una escultura de Maurizio Cattelan: una mano de mármol con todos los dedos cortados menos el del medio, que el artista tituló Amor. Muchos la leen como un comentario sobre las finanzas después de la crisis de dos mil ocho. Las minutas, por su parte, son el resumen de lo que discutieron los miembros de la Reserva Federal y se publican unas tres semanas después de cada reunión.",
+   "fuentes": [
+    {
+     "n": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/borsa-milano-chiude-a-019-con-inwit-e-saipem-in-luce_a72e1421-2cb3-44f2-80c5-ecb34249a944.html"
+    },
+    {
+     "n": "FIRSTonline",
+     "u": "https://www.firstonline.info/borse-30-dicembre-piazza-affari-al-top-deuropa-nel-2026-con-un-rialzo-annuo-del-15-milano-ha-fatto-meglio-di-nasdaq-e-sp/"
+    },
+    {
+     "n": "La Voce d'Italia (askanews)",
+     "u": "https://lavoceditalia.com/2026/12/30/851276/borsa-italiana-sigla-il-2026-con-un-148-del-ftse-mib/"
+    },
+    {
+     "n": "MLQ",
+     "u": "https://mlq.ai/news/stoxx-600-edges-up-into-year-end-as-rs-group-sinks-77-on-cyberattack/"
+    },
+    {
+     "n": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    },
+    {
+     "n": "Invezz",
+     "u": "https://invezz.com/news/2026/12/30/nasdaq-futures-attempt-rebound-5-things-to-know-before-wall-street-opens/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Milán le ganó en el año a los grandes índices de Nueva York, que suben alrededor del siete por ciento. Pero ojo con la lectura: una bolsa no es la economía. El índice milanés está cargado de bancos, que ganan más con tasas altas, y de energía, que gana con el petróleo caro. Es más un termómetro sectorial que un retrato de Italia."
+    },
+    {
+     "who": "A",
+     "text": "Y hay otra señal menos alegre: según la Borsa Italiana, la capitalización llegó a un récord, pero el número de empresas cotizantes se achica, porque muchas son compradas y salen del mercado. Piazza Affari es más rica y más chica a la vez."
+    },
+    {
+     "who": "B",
+     "text": "En Nueva York, el dato es el bono: subió nueve sesiones seguidas, la racha más larga desde dos mil diecisiete. En diciembre la Reserva Federal subió la tasa y dejó abierta la puerta a más subas. Las minutas de esta noche dirán qué tan dividido está el comité. Hoy, por el hackeo a Google, suben las empresas de ciberseguridad."
+    },
+    {
+     "who": "A",
+     "text": "Un apunte para quienes viven acá: en Italia, mañana la bolsa está cerrada, igual que en Argentina. Y el petróleo cae hoy por una suba inesperada de inventarios en Estados Unidos, no porque se hayan calmado Cuba u Ormuz."
+    }
+   ]
+  },
+  {
+   "id": "argentina-ultima-rueda-riesgo-pais",
+   "cat": "Argentina",
+   "region": "Argentina",
+   "titulo": "Argentina cierra su año financiero con el riesgo país en ochocientos un puntos, el dólar estable y la bolsa en leve baja",
+   "resumen": "En la última rueda del año en Buenos Aires, el riesgo país bajó dos puntos, a ochocientos uno. El dólar oficial del Banco Nación cerró en mil seiscientos cincuenta y cinco pesos para la venta y el dólar blue en mil setecientos setenta. El índice Merval cayó cuatro décimas, aunque gana un ocho por ciento en diciembre, y los bonos en dólares subieron entre seis y nueve por ciento en el mes. El año fue una montaña rusa: el riesgo país empezó debajo de seiscientos, tocó un mínimo de cuatrocientos dos en julio y un máximo de mil noventa y cuatro a fines de noviembre. Mañana los bancos y la bolsa no operan; vuelven el lunes cuatro de enero.",
+   "importa": "El riesgo país define cuánto le cuesta a Argentina pedir prestado. Con el próximo vencimiento de deuda el nueve de enero, cerrar el año en ochocientos, y no en mil, le da algo de aire al gobierno.",
+   "contexto": "El riesgo país es la diferencia entre lo que paga un bono argentino y lo que paga un bono del Tesoro estadounidense, medida en puntos básicos: ochocientos puntos significan ocho puntos porcentuales más de interés por año. El índice lo calcula el banco JP Morgan desde los años noventa. En la crisis de dos mil uno superó los cinco mil puntos y se volvió una palabra cotidiana en Argentina, algo que casi no pasa en otros países. Un dato para comparar: hoy el riesgo de Italia frente a Alemania ronda los ciento diez puntos.",
+   "fuentes": [
+    {
+     "n": "Diario Río Negro",
+     "u": "https://www.rionegro.com.ar/economia/riesgo-pais-y-dolar-hoy-el-indice-baja-a-801-puntos-en-la-ultima-rueda-del-ano-4854043/"
+    },
+    {
+     "n": "iProfesional",
+     "u": "https://www.iprofesional.com/finanzas/473771-como-cotizan-hoy-30-de-diciembre-el-merval-adrs-bonos-y-riesgo-pais"
+    },
+    {
+     "n": "Ámbito",
+     "u": "https://www.ambito.com/finanzas/los-bonos-operan-estables-y-el-riesgo-pais-supera-los-800-puntos-la-ultima-rueda-del-ano-n6360918"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "El número del año es el salto de cuatrocientos a más de mil puntos entre julio y noviembre. Eso muestra lo frágil que es la confianza: el país duplicó su costo de endeudamiento en pocos meses. Diciembre trajo alivio, con la renovación del canje de monedas con el Tesoro estadounidense y un desembolso del Fondo Monetario Internacional."
+    },
+    {
+     "who": "A",
+     "text": "Y hay que separar mercado y vida cotidiana. Según la prensa local, la inflación del año rondaría el treinta por ciento y el desempleo está en ocho coma tres. El gobierno promete que dos mil veintisiete será de crecimiento; los indicadores de actividad, por ahora, muestran debilidad."
+    },
+    {
+     "who": "B",
+     "text": "Un detalle técnico: la brecha entre el dólar oficial y el contado con liquidación es de apenas cinco y medio por ciento. Para la historia argentina reciente, es una brecha muy baja, y es uno de los logros que el gobierno muestra. La pregunta es si se sostiene sin que suba la tasa en Estados Unidos."
+    },
+    {
+     "who": "A",
+     "text": "Y el contexto externo no ayuda: con el bono estadounidense arriba del cinco por ciento, el dinero tiene un refugio seguro que paga bien. Para atraer inversores, Argentina tiene que ofrecer mucho más. Por eso el dato de esta noche de la Reserva Federal también se mira desde Buenos Aires."
+    }
+   ]
+  },
+  {
+   "id": "meta-wang-audio-disculpas",
+   "cat": "Inteligencia artificial",
+   "region": "Estados Unidos",
+   "titulo": "El jefe de inteligencia artificial de Meta pide disculpas por un audio filtrado en el que decía que las máquinas superarán a los humanos haciendo negocios",
+   "resumen": "Alexandr Wang, de veintinueve años, jefe de inteligencia artificial de Meta, pidió disculpas el martes en la red social X después de que The New York Times publicara fragmentos de una charla privada del verano pasado con fundadores de empresas emergentes. En la grabación, Wang decía que la inteligencia artificial será mejor que los humanos para crear empresas y ganar dinero, que unos pocos laboratorios podrían controlar la economía mundial y usaba un insulto despectivo. En su disculpa calificó su lenguaje de tonto y equivocado, pero dijo que los fragmentos fueron sacados de contexto. El fondo que organizó el encuentro, Greenoaks, dice que la charla era confidencial y que fue grabada de forma ilegal.",
+   "importa": "Choca con el mensaje público de Mark Zuckerberg, que presenta la inteligencia artificial como una herramienta para potenciar a los trabajadores, en una empresa que despidió a unas ocho mil personas en mayo.",
+   "contexto": "El miedo a que las máquinas reemplacen a los trabajadores tiene nombre propio: los luditas, tejedores ingleses que entre mil ochocientos once y mil ochocientos dieciséis destruyeron telares mecánicos en Nottingham y otras regiones. En mil novecientos treinta, en plena Gran Depresión, el economista John Maynard Keynes escribió el ensayo Las posibilidades económicas de nuestros nietos, donde popularizó la expresión desempleo tecnológico. Keynes era optimista: creía que sus nietos trabajarían quince horas por semana. Leerlo hoy es un buen ejercicio para separar profecía de análisis.",
+   "fuentes": [
+    {
+     "n": "Fortune",
+     "u": "https://fortune.com/2026/12/30/alexandr-wang-meta-apology-humans-so-stupid-leaked-audio/"
+    },
+    {
+     "n": "Yahoo News (Fox Business)",
+     "u": "https://www.yahoo.com/news/us/articles/meta-ai-chief-apologizes-dumb-015725624.html"
+    },
+    {
+     "n": "Havana Times (Democracy Now)",
+     "u": "https://havanatimes.org/news/international-news-briefs-for-wednesday-december-30-2026/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Lo interesante no es el insulto, que él mismo reconoce como un error, sino la distancia entre el discurso público y el privado. Las empresas tecnológicas venden la inteligencia artificial como una ayuda para el trabajador. En privado, algunos de sus líderes hablan de reemplazo. Esa doble narrativa es lo que más daña la confianza."
+    },
+    {
+     "who": "B",
+     "text": "Desde los negocios, la idea de que pocos laboratorios dominen la economía tiene una base: entrenar modelos de frontera cuesta tanto que solo un puñado de empresas puede hacerlo. Meta planea invertir entre ciento treinta y cinco mil y ciento cuarenta y cinco mil millones de dólares este año. Ese nivel de gasto crea barreras de entrada enormes."
+    },
+    {
+     "who": "A",
+     "text": "Y para el marketing hay una lección clara: hoy no existe lo privado. Una charla confidencial puede convertirse en titular meses después. Para las marcas y los creadores, la coherencia entre lo que se dice en público y en privado ya no es una cuestión ética solamente: es gestión de reputación."
+    },
+    {
+     "who": "B",
+     "text": "Hay que marcar lo que está en disputa. Wang y Greenoaks dicen que le pidieron ser provocador y que los fragmentos están fuera de contexto; el Times publicó el audio. Sin escuchar los cuarenta y cinco minutos completos, no podemos juzgar el sentido total de lo que dijo."
+    }
+   ]
+  },
+  {
+   "id": "oracle-broadcom-chips-openai",
+   "cat": "Inteligencia artificial",
+   "region": "Estados Unidos",
+   "titulo": "Oracle podría pedirle prestados hasta quince mil setecientos millones de dólares a Broadcom para comprar los chips propios de OpenAI",
+   "resumen": "Oracle informó un préstamo de hasta quince mil setecientos millones de dólares de un proveedor, y Broadcom informó uno del mismo monto. Según el sitio especializado The Information, es la misma operación: Broadcom le prestaría a Oracle para que compre Jalapeño, el chip que Broadcom diseñó junto con OpenAI. Ninguno de los dos documentos menciona a la otra empresa, así que el vínculo surge de la prensa, no de una confirmación oficial. Según el Financial Times, citado por la prensa especializada, los bancos piden plazos más cortos para financiar la expansión de OpenAI.",
+   "importa": "Muestra que la carrera de la inteligencia artificial ya no se financia solo con ganancias, sino con deuda entre las mismas empresas que se venden entre sí, algo que los analistas miran con lupa.",
+   "contexto": "Cuando un proveedor le presta dinero a su cliente para que le compre sus propios productos, se llama financiamiento del vendedor. Tiene un antecedente incómodo: a fines de los años noventa, empresas de telecomunicaciones como Lucent y Nortel prestaron miles de millones a sus clientes para que compraran sus equipos. Cuando estalló la burbuja de las puntocom, en dos mil, muchos de esos clientes quebraron y los proveedores se hundieron con ellos.",
+   "fuentes": [
+    {
+     "n": "Invezz",
+     "u": "https://invezz.com/news/2026/12/30/nasdaq-futures-attempt-rebound-5-things-to-know-before-wall-street-opens/"
+    },
+    {
+     "n": "AI Affairs",
+     "u": "https://www.aiaffairs.com/markets/oracle-openai-jalapeno-chips-16-billion-loan/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Para entender el negocio: OpenAI quiere depender menos de Nvidia y diseñó su propio chip con Broadcom. Oracle construye los centros de datos donde corren esos modelos. Si Broadcom presta para que Oracle compre, las tres empresas quedan atadas entre sí. Funciona mientras la demanda crezca; si se frena, el riesgo se contagia."
+    },
+    {
+     "who": "A",
+     "text": "El paralelo con Lucent sirve como advertencia, no como profecía. La diferencia es que hoy la demanda de cómputo para inteligencia artificial es real y medible. La pregunta de fondo es si los ingresos de los usuarios finales alcanzarán para pagar toda esta infraestructura."
+    },
+    {
+     "who": "B",
+     "text": "Y un dato que merece atención: según la prensa financiera, los prestamistas pidieron plazos de tres años en lugar de cinco. Cuando los bancos acortan los plazos, es porque ven más riesgo. No es una alarma, pero sí una señal de que el entusiasmo tiene límites."
+    },
+    {
+     "who": "A",
+     "text": "Para los creadores y las agencias, esto parece lejano, pero no lo es: el costo de esa infraestructura termina en el precio de las suscripciones y de las herramientas que usan todos los días. Si la deuda aprieta, las herramientas gratuitas o baratas pueden dejar de serlo."
+    }
+   ]
+  },
+  {
+   "id": "congreso-directores-ia-ciberataques",
+   "cat": "Inteligencia artificial",
+   "region": "Estados Unidos",
+   "titulo": "Altman, Zuckerberg, Pichai, Musk y Amodei declararán ante el Congreso en febrero, mientras varios estados declaran emergencia por ciberataques asistidos por inteligencia artificial",
+   "resumen": "Cinco directores de empresas tecnológicas aceptaron declarar el nueve de febrero ante la Comisión de Energía y Comercio de la Cámara de Representantes sobre los riesgos de la inteligencia artificial avanzada: Sam Altman, de OpenAI; Mark Zuckerberg, de Meta; Sundar Pichai, de Google; Elon Musk y Dario Amodei, de Anthropic. Lo anunció el próximo presidente demócrata de esa comisión. El senador Bernie Sanders también invitó a seis empresas a declarar en el Senado. El contexto es una ola de ciberataques: Wyoming declaró la emergencia y movilizó a la Guardia Nacional tras ataques asistidos por inteligencia artificial contra sus sistemas, como antes hicieron Kansas, Maryland y Misuri.",
+   "importa": "Con los demócratas a punto de tomar el control de la Cámara, la regulación de la inteligencia artificial pasa a ser un tema central de la agenda de dos mil veintisiete.",
+   "contexto": "Las audiencias con los jefes de una industria entera tienen un antecedente célebre: en abril de mil novecientos noventa y cuatro, siete directores de tabacaleras juraron ante una subcomisión de Energía y Comercio que no creían que la nicotina fuera adictiva. La imagen de los siete con la mano levantada se volvió un símbolo de negación corporativa y abrió el camino a demandas millonarias. La historia está contada en la película El informante, de Michael Mann, de mil novecientos noventa y nueve.",
+   "fuentes": [
+    {
+     "n": "Havana Times (Democracy Now)",
+     "u": "https://havanatimes.org/news/international-news-briefs-for-wednesday-december-30-2026/"
+    },
+    {
+     "n": "AI Affairs",
+     "u": "https://www.aiaffairs.com/government/five-tech-ceos-house-ai-safety-hearing/"
+    },
+    {
+     "n": "Cowboy State Daily",
+     "u": "https://cowboystatedaily.com/2026/12/28/wyoming-declares-state-of-emergency-over-cyberattacks-puts-national-guard-on-call/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "La comparación con el tabaco es tentadora, pero tiene límites. En mil novecientos noventa y cuatro había décadas de evidencia médica sobre el daño. Con la inteligencia artificial, muchos riesgos son nuevos y discutidos. Lo que sí se repite es la escena: una industria poderosa frente a legisladores que quieren mostrar que la controlan."
+    },
+    {
+     "who": "B",
+     "text": "Lo concreto son los ciberataques. Cuando cuatro estados declaran emergencia en un mes, el costo ya no es teórico: sistemas de pago de empleados públicos caídos, datos personales expuestos. Eso cambia la discusión, de la inteligencia artificial como promesa a la inteligencia artificial como amenaza operativa."
+    },
+    {
+     "who": "A",
+     "text": "Un cuidado con las palabras: que los ataques fueron asistidos por inteligencia artificial lo dicen las autoridades y la prensa, pero no se publicaron detalles técnicos que muestren cómo. Es posible, y hay antecedentes, pero conviene no darlo por probado en cada caso."
+    },
+    {
+     "who": "B",
+     "text": "Para el negocio, una audiencia así suele mover más la reputación que la ley. Pero si los demócratas impulsan una carta de derechos frente a la inteligencia artificial, como propone Hakeem Jeffries, las reglas sobre datos y transparencia podrían afectar también a las herramientas de publicidad y de contenido."
+    }
+   ]
+  }
+ ],
+ "breves": [
+  {
+   "titulo": "Chile extiende el cierre de la mina de Anglo American que contaminó el río Mapocho",
+   "texto": "El cierre de la mina de cobre Los Bronces se extendió hasta el quince de enero, y el gobierno chileno presentó una denuncia penal contra ejecutivos de la empresa. Anglo American dice que compensará a los vecinos y a los usuarios de agua afectados en Santiago, sin dar montos.",
+   "fuente": {
+    "n": "TimesLIVE (Reuters)",
+    "u": "https://www.timeslive.co.za/news/business/2026-12-27-chilean-court-orders-extension-of-shutdown-at-anglo-americans-copper-mine/"
+   }
+  },
+  {
+   "titulo": "Stellantis vende su parte en una fábrica de baterías a Samsung",
+   "texto": "El grupo automotor vendió a la coreana Samsung SDI su participación en StarPlus Energy, la sociedad de baterías que compartían en Estados Unidos. La acción bajó seis décimas en Milán.",
+   "fuente": {
+    "n": "ANSA",
+    "u": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/borsa-milano-chiude-a-019-con-inwit-e-saipem-in-luce_a72e1421-2cb3-44f2-80c5-ecb34249a944.html"
+   }
+  },
+  {
+   "titulo": "Sospechas de información privilegiada en apuestas sobre el ataque a Cuba",
+   "texto": "Según un informe de Betting Intelligence citado por Democracy Now, más de sesenta cuentas nuevas en Polymarket ganaron más de ciento cuarenta mil dólares apostando a un ataque estadounidense antes de que ocurriera. No hay una investigación oficial confirmada.",
+   "fuente": {
+    "n": "Havana Times (Democracy Now)",
+    "u": "https://havanatimes.org/news/international-news-briefs-for-wednesday-december-30-2026/"
+   }
+  },
+  {
+   "titulo": "Un juez cuestiona la venta de acceso anticipado a los mensajes de Trump",
+   "texto": "Un juez federal de Nueva York escribió que probablemente viola la Constitución que la empresa de medios de Trump venda a clientes de Wall Street acceso más rápido a los mensajes del presidente. La demanda seguirá en enero.",
+   "fuente": {
+    "n": "Havana Times (Democracy Now)",
+    "u": "https://havanatimes.org/news/international-news-briefs-for-wednesday-december-30-2026/"
+   }
+  }
+ ],
+ "cierre": [
+  {
+   "who": "A",
+   "text": "Para esta noche, ya que hablamos de Alexandr Wang y del miedo a que las máquinas nos reemplacen: el ensayo Las posibilidades económicas de nuestros nietos, de John Maynard Keynes, de mil novecientos treinta. Son pocas páginas y se lee en una noche. Keynes imaginaba un futuro de abundancia con semanas de quince horas de trabajo; leerlo hoy ayuda a separar las profecías tecnológicas de los datos."
+  },
+  {
+   "who": "B",
+   "text": "Eso es todo por esta tarde. Mañana temprano, nueva edición. Buenas noches."
+  }
+ ]
+}
