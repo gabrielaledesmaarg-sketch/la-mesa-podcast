@@ -1,5 +1,15 @@
 [
  {
+  "id": "2026-12-30-tarde",
+  "titulo": "Miércoles 30 de diciembre · tarde",
+  "descripcion": "Rusia lanza un ataque masivo horas antes de la tregua de Año Nuevo mientras vuelven los primeros trescientos cincuenta prisioneros; Milán cierra el año como la segunda bolsa de Europa, Argentina termina su año financiero con el riesgo país en ochocientos y el jefe de inteligencia artificial de Meta pide disculpas por un audio filtrado · Actualización: Rusia lanza un ataque masivo con misiles y drones horas antes de la tregua, y vuelven a casa los primeros trescientos cincuenta prisioneros ucranianos · Milán cierra su año bursátil con una suba de casi quince por ciento, segunda en Europa, mientras Wall Street abre plana y espera las minutas de la Reserva Federal · Argentina cierra su año financiero con el riesgo país en ochocientos un puntos, el dólar estable y la bolsa en leve baja · El jefe de inteligencia artificial de Meta pide disculpas por un audio filtrado en el que decía que las máquinas superarán a los humanos haciendo negocios · Oracle podría pedirle prestados hasta quince mil setecientos millones de dólares a Broadcom para comprar los chips propios de OpenAI · Altman, Zuckerberg, Pichai, Musk y Amodei declararán ante el Congreso en febrero, mientras varios estados declaran emergencia por ciberataques asistidos por inteligencia artificial",
+  "url": "https://gabrielaledesmaarg-sketch.github.io/la-mesa-podcast/audio/la-mesa-2026-12-30-tarde.mp3",
+  "bytes": 8595164,
+  "segundos": 1074,
+  "pubDate": "Wed, 30 Dec 2026 18:39:00 +0100",
+  "orden": "2026-12-30 18:39"
+ },
+ {
   "id": "2026-12-30",
   "titulo": "Miércoles 30 de diciembre · mañana",
   "descripcion": "Trump dice que Rubio le lleva sus condiciones a La Habana y Milei lo respalda sentado a su lado en Mar-a-Lago; Google admite el robo de código de dos modelos Gemini y Ucrania recupera setecientos prisioneros el día que empieza la tregua de Año Nuevo · Trump dice que Rubio habla con La Habana todos los días para entregar sus condiciones, pero no dice cuáles son y Cuba niega cualquier contacto · Sentado al lado de Trump en Mar-a-Lago, Milei respalda todas sus acciones contra Cuba, en una cena donde faltó la mitad de los presidentes invitados · Google revela que un atacante le robó código de dos de sus modelos Gemini, y la acción de Alphabet cae más de uno y medio por ciento · Wall Street baja por segundo día con la tasa a diez años arriba del cinco por ciento, y Milán y Fráncfort cierran hoy su año bursátil · Setecientos soldados ucranianos vuelven hoy a casa en un canje de prisioneros, el mismo día que empieza la tregua de Año Nuevo · Sony baja una película de Demon Slayer hecha con inteligencia artificial por un fan: ciento tres minutos, millones de vistas y menos de dos días en línea · Actualización: Guterres ofrece mediar entre Sudán y Etiopía, mientras Jartum denuncia ataques con drones lanzados desde territorio etíope · Gaza supera los setenta y cinco mil muertos según su Ministerio de Salud, y dos hospitales se quedan sin generadores principales",
@@ -188,15 +198,5 @@
   "segundos": 1595,
   "pubDate": "Mon, 21 Dec 2026 07:04:00 +0100",
   "orden": "2026-12-21 07:04"
- },
- {
-  "id": "2026-12-20-tarde",
-  "titulo": "Domingo 20 de diciembre · tarde",
-  "descripcion": "Irán cierra sus oficinas públicas para ahorrar energía, Crimea vuelve a quedarse sin trenes y Argentina entra en una semana de paro, presupuesto y cadena nacional · Actualización sobre Irán: el gobierno cierra todas sus oficinas el martes para ahorrar energía, asume un nuevo ministro de Petróleo y una explosión cerca de Teherán abre sospechas · Actualización sobre Ucrania: Rusia suspende otra vez los trenes por el puente de Crimea tras un nuevo ataque, mientras se acercan las treguas de Navidad · Se recalienta la guerra entre Arabia Saudita y los hutíes: los rebeldes denuncian diez muertos en Saná y un dron golpea una planta de gas en Yeda · Argentina entra en una semana de alto voltaje: paro de cuatro horas el lunes, presupuesto en Diputados y cadena nacional de Milei el martes, y veredicto por la muerte de Maradona · Un estudio interno de OpenAI muestra que sus propios investigadores no saben bien qué decisiones toman los agentes de inteligencia artificial que usan · Con los mercados cerrados por el domingo, la semana financiera arranca mañana con Anthropic entrando al índice Nasdaq cien, un mes después de salir a la bolsa · Australia investiga un ataque informático contra su Ministerio del Interior, días después de que hackers paralizaran las ventas en línea de su mayor supermercado · SpaceX intenta esta noche algo nunca hecho: recuperar entero un cohete orbital, atrapando con la torre tanto la primera etapa como la nave · La Bombonera despide esta noche a Carlos Tevez con Messi, Buffon, Batistuta y una fiesta de cumbia y folclore",
-  "url": "https://gabrielaledesmaarg-sketch.github.io/la-mesa-podcast/audio/la-mesa-2026-12-20-tarde.mp3",
-  "bytes": 11324020,
-  "segundos": 1415,
-  "pubDate": "Sun, 20 Dec 2026 18:40:00 +0100",
-  "orden": "2026-12-20 18:40"
  }
 ]
