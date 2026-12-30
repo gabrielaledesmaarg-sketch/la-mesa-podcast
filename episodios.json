@@ -1,5 +1,15 @@
 [
  {
+  "id": "2026-12-30",
+  "titulo": "Miércoles 30 de diciembre · mañana",
+  "descripcion": "Trump dice que Rubio le lleva sus condiciones a La Habana y Milei lo respalda sentado a su lado en Mar-a-Lago; Google admite el robo de código de dos modelos Gemini y Ucrania recupera setecientos prisioneros el día que empieza la tregua de Año Nuevo · Trump dice que Rubio habla con La Habana todos los días para entregar sus condiciones, pero no dice cuáles son y Cuba niega cualquier contacto · Sentado al lado de Trump en Mar-a-Lago, Milei respalda todas sus acciones contra Cuba, en una cena donde faltó la mitad de los presidentes invitados · Google revela que un atacante le robó código de dos de sus modelos Gemini, y la acción de Alphabet cae más de uno y medio por ciento · Wall Street baja por segundo día con la tasa a diez años arriba del cinco por ciento, y Milán y Fráncfort cierran hoy su año bursátil · Setecientos soldados ucranianos vuelven hoy a casa en un canje de prisioneros, el mismo día que empieza la tregua de Año Nuevo · Sony baja una película de Demon Slayer hecha con inteligencia artificial por un fan: ciento tres minutos, millones de vistas y menos de dos días en línea · Actualización: Guterres ofrece mediar entre Sudán y Etiopía, mientras Jartum denuncia ataques con drones lanzados desde territorio etíope · Gaza supera los setenta y cinco mil muertos según su Ministerio de Salud, y dos hospitales se quedan sin generadores principales",
+  "url": "https://gabrielaledesmaarg-sketch.github.io/la-mesa-podcast/audio/la-mesa-2026-12-30.mp3",
+  "bytes": 10387791,
+  "segundos": 1298,
+  "pubDate": "Wed, 30 Dec 2026 07:06:00 +0100",
+  "orden": "2026-12-30 07:06"
+ },
+ {
   "id": "2026-12-29-tarde",
   "titulo": "Martes 29 de diciembre · tarde",
   "descripcion": "En Naciones Unidas, Washington defiende el ataque a Cuba y hasta sus aliados le piden pruebas; Europa no logra la unanimidad, Feijóo va a la investidura en España y el presupuesto de Meloni ya es ley · Actualización: en el Consejo de Seguridad, Estados Unidos defiende el ataque a Cuba y hasta sus aliados le piden pruebas · Europa pide moderación por Cuba, pero sin unanimidad: Eslovaquia se baja de la declaración común y Fico está en Moscú · España: el rey propone a Feijóo para presidir el Gobierno, y con el apoyo de Vox tendría mayoría absoluta · Actualización: el presupuesto italiano ya es ley, con ciento siete votos a favor en el Senado · Muere un marinero indio por un ataque con drones en Ormuz, e India exige que vuelva la navegación libre · Europa cierra tranquila, Milán sube por séptima vez seguida y Wall Street abre en baja con la tasa estadounidense a diez años arriba del cinco por ciento · Anthropic apaga una prueba oculta que recolectaba datos de los equipos de usuarios de Claude, tras una ola de críticas · Siete investigadores declaran bajo juramento contra OpenAI, Anthropic y Meta en una demanda de cuatro estados que busca frenar los modelos más avanzados · Actualización: el riesgo país vuelve a superar los ochocientos puntos mientras Milei se prepara para la cena con Trump",
@@ -188,15 +198,5 @@
   "segundos": 1415,
   "pubDate": "Sun, 20 Dec 2026 18:40:00 +0100",
   "orden": "2026-12-20 18:40"
- },
- {
-  "id": "2026-12-20",
-  "titulo": "Domingo 20 de diciembre · mañana",
-  "descripcion": "Irán dice que hay minas en Ormuz pero las pruebas apuntan a drones, Japón aprueba su mayor rearme desde la posguerra, Ucrania asfixia el puente terrestre a Crimea e Italia lleva su presupuesto al recinto · La Guardia Revolucionaria dice que dos petroleros más chocaron con minas en Ormuz, pero un análisis de doscientos ataques no encuentra ninguna mina · Ucrania dice haber cortado casi noventa por ciento del tráfico por el puente terrestre hacia Crimea, mientras Rusia sigue golpeando barcos y ciudades · Japón aprueba su mayor rearme desde la posguerra: un plan de defensa una vez y media más grande y una decisión sobre submarinos nucleares para dos mil veintisiete · El presupuesto italiano llega hoy al recinto de la Cámara: jubilación anticipada a los sesenta y cuatro, regularización de viejas construcciones ilegales y pelea por las hidroeléctricas · Ocho cancilleres, entre ellos el italiano, piden en Berlín libertad de navegación en Ormuz y el mar Rojo; Irán califica la reunión de provocadora · Wall Street cierra la semana con tres subas seguidas, Japón sube su tasa al nivel más alto en treinta y un años y el petróleo ronda los noventa dólares · Milei cierra el año con victorias en el Congreso y la inflación más baja de su gestión, pero con la desocupación en alza y la economía en recesión técnica · Eisenkot dice que las tropas israelíes se quedarán en Gaza mucho tiempo y Hamas lo acusa de ignorar la tregua; Netanyahu, ahora opositor, llama a protestar · Meta quiere usar lo que le contamos a su inteligencia artificial para afinar los anuncios de Facebook e Instagram, y libera un modelo abierto que corre en una sola placa de video · Estados Unidos prepara una norma para que los chips de inteligencia artificial se puedan apagar a distancia si llegan a China, y suma cuarenta y siete empresas a su lista negra · América Latina despide el año con poco crecimiento: la comisión económica de Naciones Unidas baja su previsión, Chile entra en números negativos y Lula elige a un banquero como ministro de Hacienda",
-  "url": "https://gabrielaledesmaarg-sketch.github.io/la-mesa-podcast/audio/la-mesa-2026-12-20.mp3",
-  "bytes": 14074818,
-  "segundos": 1759,
-  "pubDate": "Sun, 20 Dec 2026 07:03:00 +0100",
-  "orden": "2026-12-20 07:03"
  }
 ]
