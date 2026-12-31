@@ -1,0 +1,488 @@
+{
+  "fecha": "2026-12-31",
+  "hora": "18:45",
+  "turno": "tarde",
+  "hosts": {
+    "A": "Martina",
+    "B": "Tomás"
+  },
+  "titular": "Trump evalúa volver a atacar a Irán y el petróleo salta casi un seis por ciento en el último día del año; Naciones Unidas se queda sin secretario general elegido, Putin promete la victoria y Anthropic enfrenta una demanda por privacidad mientras Musk lanza Grok cinco",
+  "intro": [
+    {
+      "who": "A",
+      "text": "Buenas tardes. Es jueves treinta y uno de diciembre y esto es La Mesa, edición de la tarde. Soy Martina."
+    },
+    {
+      "who": "B",
+      "text": "Y yo Tomás. Esta tarde: Washington evalúa nuevos ataques contra Irán y el petróleo se dispara; los mercados cierran el año con Europa por delante de Wall Street; Naciones Unidas termina el año sin elegir a su nuevo secretario general; y en inteligencia artificial, una demanda colectiva contra Anthropic y el lanzamiento de Grok cinco."
+    }
+  ],
+  "notas": [
+    {
+      "id": "iran-ataques-petroleo",
+      "cat": "Medio Oriente",
+      "region": "Irán, Estados Unidos y el Golfo",
+      "titulo": "Trump evalúa una nueva ronda de ataques contra Irán y el petróleo sube casi un seis por ciento",
+      "resumen": "Según el New York Times y el sitio Axios, el presidente Donald Trump está considerando retomar ataques militares de gran escala contra Irán, aunque todavía no tomó una decisión. El miércoles reunió a su equipo de seguridad en Mar-a-Lago. Washington está frustrado por los ataques iraníes contra barcos comerciales en el estrecho de Ormuz y porque Teherán no respondió a una propuesta de negociación directa. El canciller iraní, Abbas Araghchi, dijo que sus fuerzas armadas están listas para enfrentar cualquier nueva agresión. El barril de Brent subió más de un cinco por ciento, cerca de los ochenta y nueve dólares.",
+      "importa": "La guerra que empezó el veintiocho de febrero entre Estados Unidos e Israel contra Irán podría volver a su fase más intensa, y eso impacta directamente en el precio de la energía, la inflación y las tasas en todo el mundo, también en Italia.",
+      "contexto": "El estrecho de Ormuz es el paso marítimo más sensible del mundo: por ahí circula cerca de una quinta parte del petróleo del planeta. Ya hubo una guerra de los petroleros entre mil novecientos ochenta y cuatro y mil novecientos ochenta y ocho, durante la guerra entre Irán e Irak. En mil novecientos ochenta y siete Estados Unidos empezó a escoltar petroleros kuwaitíes con su bandera, y en mil novecientos ochenta y ocho, después de que una fragata estadounidense chocara con una mina iraní, respondió con un ataque naval de un día contra Irán.",
+      "fuentes": [
+        {
+          "n": "Euronews",
+          "u": "https://www.euronews.com/2026/12/31/oil-prices-jump-more-than-5-as-crude-heads-for-biggest-annual-gain-in-five-years"
+        },
+        {
+          "n": "AFP vía Insider Paper",
+          "u": "https://insiderpaper.com/trump-mulling-new-attacks-on-iran-axios-and-nyt/"
+        },
+        {
+          "n": "Newsmax vía Yahoo",
+          "u": "https://www.yahoo.com/news/politics/articles/report-trump-weighs-renewed-major-011648790.html"
+        },
+        {
+          "n": "Bloomberg",
+          "u": "https://www.bloomberg.com/news/articles/2026-12-31/trump-weighs-fresh-round-of-major-strikes-on-iran-nyt-says"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Primero, separar hechos de anuncios. Lo confirmado es que hubo una reunión y se discuten opciones militares. No sabemos si habrá ataques, cuándo ni de qué tamaño. Y hay un dato a tomar con pinzas: el ejército iraní dice que trece barcos chocaron con minas, pero expertos citados por la agencia France Presse creen que Irán usa drones y misiles."
+        },
+        {
+          "who": "B",
+          "text": "El mercado no espera la confirmación: se cubre. El petróleo ya subía cerca de un cuarenta y seis por ciento en el año, y hoy suma otro salto. Para Europa es inflación importada: el barril se paga en dólares, y si encarece, sube el transporte, la industria y la factura de la luz."
+        },
+        {
+          "who": "A",
+          "text": "Y adentro del gobierno de Trump no hay unanimidad. Según la prensa, el secretario del Tesoro, Scott Bessent, teme por los precios de la nafta y los mercados, y el vicepresidente JD Vance llegó a escribir que la guerra les costó las elecciones de mitad de mandato. Es una discusión entre presión militar y costo político."
+        },
+        {
+          "who": "B",
+          "text": "La pregunta de fondo es si atacar acerca o aleja la negociación. Washington dice que busca llevar a Irán a la mesa; Teherán dice que no negocia bajo amenaza. Ninguna de las dos lecturas se puede verificar todavía."
+        }
+      ]
+    },
+    {
+      "id": "mercados-cierre-2026",
+      "cat": "Economía",
+      "region": "Europa y Estados Unidos",
+      "titulo": "Europa cierra dos mil veintiséis con su cuarto año seguido de ganancias y supera otra vez a Wall Street, que abre en baja",
+      "resumen": "El índice europeo Stoxx seiscientos terminó el año con una suba de casi el doce por ciento, aunque hoy cerró prácticamente plano. Es el segundo año consecutivo en que la bolsa europea le gana al índice Standard and Poor's quinientos de Estados Unidos, algo que pasó solo cuatro veces en cuarenta años. Milán, Fráncfort y Zúrich no operaron hoy. París fue la excepción negativa del año, con una caída cercana al tres por ciento. En Wall Street, las acciones abrieron en baja por el salto del petróleo y la suba de los rendimientos de los bonos. El cobre subió cerca de un ocho por ciento porque desde mañana rige un arancel de Estados Unidos del quince por ciento al cobre refinado importado.",
+      "importa": "El año cierra con un mapa nuevo: la energía fue el sector ganador en Europa, con una suba de más del cuarenta por ciento, mientras la guerra con Irán, la inflación y las subas de tasas marcan el arranque de dos mil veintisiete.",
+      "contexto": "En los mercados al cobre le dicen Doctor Cobre, porque se usa en casi todo, desde cables hasta autos, y su precio sirve como termómetro de la economía. Los aranceles al cobre se apoyan en la sección doscientos treinta y dos de una ley comercial de Estados Unidos de mil novecientos sesenta y dos, que permite restringir importaciones por razones de seguridad nacional. Esa herramienta casi no se usaba hasta que Trump la aplicó al acero y al aluminio en dos mil dieciocho.",
+      "fuentes": [
+        {
+          "n": "Reuters vía Business Recorder",
+          "u": "https://www.brecorder.com/news/40456196/european-shares-end-2026-with-fourth-straight-annual-gain"
+        },
+        {
+          "n": "Euronews",
+          "u": "https://www.euronews.com/2026/12/31/oil-prices-jump-more-than-5-as-crude-heads-for-biggest-annual-gain-in-five-years"
+        },
+        {
+          "n": "Yahoo Finance",
+          "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+        },
+        {
+          "n": "Upstox",
+          "u": "https://upstox.com/news/market-news/us-stocks/wall-street-opens-in-red-amid-renewed-tensions-in-the-middle-east-nasdaq-100-dow-jones-and-s-and-p-head-for-gains-in-2026/article-205913/"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "Un concepto clave del día: el rendimiento del bono a diez años de Estados Unidos, que superó el cinco por ciento. Es la tasa de referencia para casi todo: hipotecas, préstamos a empresas y el valor de las acciones. Cuando sube, el dinero futuro vale menos hoy, y las empresas tecnológicas, que prometen ganancias lejanas, sufren más."
+        },
+        {
+          "who": "A",
+          "text": "Lo de Francia merece una mirada. Es la segunda economía de la zona euro y terminó el año con su bolsa en baja y su costo de endeudamiento en máximos de veinticinco años. Es un recordatorio de que la estabilidad política también cotiza en los mercados."
+        },
+        {
+          "who": "B",
+          "text": "Y el arancel al cobre es un ejemplo de manual de cómo se trasladan los costos. Lo paga el importador estadounidense, pero termina en el precio de cables, motores y aire acondicionado. Ya está previsto que suba al treinta por ciento dentro de un año."
+        },
+        {
+          "who": "A",
+          "text": "Para ser precisos: las cifras de Wall Street son de la mañana neoyorquina, no del cierre. El balance final del año en Estados Unidos lo vamos a tener mañana."
+        }
+      ]
+    },
+    {
+      "id": "onu-sin-secretario-general",
+      "cat": "Justicia internacional",
+      "region": "Naciones Unidas",
+      "titulo": "Guterres termina su mandato y, por primera vez, Naciones Unidas no tiene sucesor elegido",
+      "resumen": "Hoy termina el segundo mandato de António Guterres como secretario general de Naciones Unidas, y el Consejo de Seguridad no logró ponerse de acuerdo sobre quién lo reemplaza. Desde mañana y hasta el veintiocho de febrero asumirá de forma interina Catherine Pollard, una funcionaria de carrera de Guyana, que no podrá ser candidata. Desde julio hubo once votaciones informales sin resultado. Las dos favoritas son la costarricense Rebeca Grynspan y Lana Nusseibeh, de los Emiratos Árabes Unidos. Según la prensa, Estados Unidos y Rusia se oponen a Grynspan, y el Reino Unido, a Nusseibeh.",
+      "importa": "Sin un secretario general con mandato pleno, Naciones Unidas pierde peso justo cuando hay guerras abiertas en Ucrania, Medio Oriente y una crisis entre Estados Unidos y Cuba.",
+      "contexto": "La Carta de Naciones Unidas dice que el secretario general lo nombra la Asamblea General a recomendación del Consejo de Seguridad, donde los cinco miembros permanentes tienen derecho a veto. Hubo un solo antecedente de interinato: en septiembre de mil novecientos sesenta y uno murió el sueco Dag Hammarskjöld en un accidente aéreo en la actual Zambia, y el birmano U Thant asumió como secretario general interino. Nunca una mujer encabezó la organización.",
+      "fuentes": [
+        {
+          "n": "Consejo de Relaciones Exteriores",
+          "u": "https://www.cfr.org/articles/a-caretaker-secretary-general-wont-end-the-uns-leadership-deadlock"
+        },
+        {
+          "n": "Pollar",
+          "u": "https://pollar.news/en/event/guterres-ends-un-term"
+        },
+        {
+          "n": "ABC News",
+          "u": "https://abcnews.com/US/wireStory/agreed-secretary-general-dec-31-deadline-nears-138656632"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Hammarskjöld fue un secretario general muy activo, que se involucró a fondo en la crisis del Congo, y murió en esa misión. Su diario íntimo, publicado después como Marcas en el camino, es un libro de reflexión espiritual muy leído. Ayuda a entender qué se espera de ese cargo: una autoridad moral, no solo un administrador."
+        },
+        {
+          "who": "B",
+          "text": "Y el bloqueo muestra cómo funciona el veto en la práctica. No hace falta votar en contra en público: alcanza con desalentar a una candidata en las votaciones informales. Lo llamativo es que ni Estados Unidos ni Rusia explicaron públicamente su rechazo a Grynspan, que es economista y una alta funcionaria de Naciones Unidas en temas de comercio y desarrollo."
+        },
+        {
+          "who": "A",
+          "text": "Hay que marcar que esas oposiciones salen de fuentes diplomáticas, no de declaraciones oficiales. Lo confirmado es el resultado: no hay acuerdo. Las razones de cada país, por ahora, son reconstrucciones."
+        },
+        {
+          "who": "B",
+          "text": "Hay una ironía: Pollard va a ser la primera mujer al frente de Naciones Unidas, aunque sea de forma interina. El debate sobre una secretaria general sigue abierto, pero ahora atrapado en la pelea entre potencias."
+        }
+      ]
+    },
+    {
+      "id": "putin-mensaje-ano-nuevo",
+      "cat": "Europa",
+      "region": "Rusia y Ucrania",
+      "titulo": "Actualización: en su mensaje de Año Nuevo, Putin llama héroes a sus soldados y promete que juntos van a vencer",
+      "resumen": "Vladimir Putin dio su tradicional mensaje de Año Nuevo, que se emitió primero en el extremo oriente ruso y recorre once husos horarios. Llamó héroes a los soldados que combaten en Ucrania, agradeció el apoyo de la población a lo que el Kremlin llama operación militar especial y cerró con la frase juntos venceremos. Esta mañana contamos que el Kremlin habla de una posible ronda de negociaciones en enero; el mensaje, en cambio, estuvo centrado en la guerra. Hoy se cumplen veintisiete años de su llegada al poder.",
+      "importa": "El tono del mensaje, dirigido al público interno, sugiere que Moscú llega a las negociaciones de enero sin preparar a su población para concesiones.",
+      "contexto": "El treinta y uno de diciembre de mil novecientos noventa y nueve, Borís Yeltsin renunció por sorpresa en un mensaje televisado en el que pidió perdón a los rusos por las esperanzas que no se cumplieron, y dejó a Putin como presidente interino. Desde entonces, el mensaje de fin de año es también un aniversario de su poder. El mensaje del líder antes de las campanadas del Kremlin es una tradición que viene de la época soviética.",
+      "fuentes": [
+        {
+          "n": "Meduza",
+          "u": "https://meduza.io/en/news/2026/12/31/putin-tells-russian-troops-together-we-will-win-in-new-year-s-address"
+        },
+        {
+          "n": "The Moscow Times",
+          "u": "https://www.themoscowtimes.com/2026/12/31/in-new-years-address-putin-thanks-russians-for-nationwide-support-of-war-a812649"
+        },
+        {
+          "n": "Xinhua",
+          "u": "https://english.news.cn/20261231/59da1d7181164edcb11a1713f02adaa0/c.html"
+        },
+        {
+          "n": "TASS",
+          "u": "https://tass.com/politics/2243951"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Para entender la Rusia que recibió Putin, recomiendo El fin del Homo sovieticus, de Svetlana Alexiévich, premio Nobel de Literatura de dos mil quince. Es un coro de voces de gente común sobre los años noventa: la caída, la pobreza, la nostalgia. Explica por qué un discurso de orden y victoria todavía encuentra eco."
+        },
+        {
+          "who": "B",
+          "text": "En términos de negociación, el mensaje funciona como señal. Un líder que promete victoria a su población se ata las manos: cualquier acuerdo tiene que poder venderse como triunfo. Eso no impide negociar, pero limita lo que Moscú puede ceder en la mesa."
+        },
+        {
+          "who": "A",
+          "text": "Hay que ser cuidadosos con la interpretación. Un mensaje de Año Nuevo es ritual y propaganda, no un documento de negociación. Lo que importará son los hechos de enero: si hay reunión, quién va y qué se pone sobre la mesa."
+        },
+        {
+          "who": "B",
+          "text": "Y se espera que el presidente ucraniano, Volodímir Zelenski, dé su propio mensaje esta noche. Las dos narrativas van a ser opuestas, y ninguna reemplaza lo que pase en el frente y en la diplomacia."
+        }
+      ]
+    },
+    {
+      "id": "grok-cinco-anthropic-seguridad",
+      "cat": "Inteligencia artificial",
+      "region": "Estados Unidos",
+      "titulo": "Actualización: Musk lanza Grok cinco en prueba y revela un acuerdo de Tesla con Anthropic, cuyo jefe promete priorizar la seguridad aunque eso frene sus modelos",
+      "resumen": "Después del informe del New York Times que contamos esta mañana, Elon Musk dijo que Tesla firmó la semana pasada un acuerdo de largo plazo para usar la inteligencia artificial de Anthropic. Musk calificó el informe de medias verdades y dijo que fue él quien cortó el acceso por una disputa sobre datos. El miércoles a la noche abrió Grok cinco en versión de prueba para algunos usuarios, y aseguró que supera a los modelos públicos en pruebas internas de ingeniería, sin mostrar resultados. Por su parte, Dario Amodei, jefe de Anthropic, dijo que su empresa evitó ser vulnerada por ciberataques y que en enero pasará más investigadores a seguridad, aunque eso haga más lento el desarrollo. La acción de Anthropic caía hoy cerca de un seis por ciento.",
+      "importa": "La seguridad informática se volvió un tema central de la industria después del robo de código de Google que contamos esta mañana, y los inversores la leen como un costo que puede frenar la carrera de los modelos.",
+      "contexto": "El economista británico Charles Goodhart planteó en mil novecientos setenta y cinco una idea que hoy se cita mucho en inteligencia artificial y que suele resumirse así: cuando una medida se convierte en objetivo, deja de ser una buena medida. Por eso las pruebas internas que una empresa elige para sí misma valen poco hasta que otros las verifican. Otro concepto del día es el período de bloqueo: después de salir a bolsa, los empleados y primeros inversores no pueden vender sus acciones durante un tiempo, y cuando ese plazo vence suele aumentar la oferta.",
+      "fuentes": [
+        {
+          "n": "Yahoo Finance (Amodei y Grok cinco)",
+          "u": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-as-ceo-prioritizes-security-and-musk-releases-grok-5-beta-155117857.html"
+        },
+        {
+          "n": "Yahoo Finance (acuerdo con Tesla)",
+          "u": "https://finance.yahoo.com/technology/article/musk-reveals-long-term-tesla-deal-with-anthropic-after-report-spacex-secretly-used-its-ai-to-train-grok-185059921.html"
+        },
+        {
+          "n": "The Next Web",
+          "u": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+        },
+        {
+          "n": "GuruFocus",
+          "u": "https://www.gurufocus.com/news/9276989/ant-shares-fall-as-spacex-dispute-over-model-access-widens"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "En lo económico se suman tres factores: la caída general de la tecnología, la promesa de gastar más en seguridad y el vencimiento de bloqueos: el cinco de enero hasta trescientos tres millones de acciones de Anthropic quedan habilitadas para venderse. Aun así, la acción sigue cerca de un setenta y cinco por ciento arriba de su precio de salida a bolsa."
+        },
+        {
+          "who": "A",
+          "text": "Sobre Grok cinco, la prudencia manda. Que un fundador diga que su modelo es el mejor en pruebas propias, sin publicar números, es una promesa comercial, no un hecho. Habrá que esperar evaluaciones independientes."
+        },
+        {
+          "who": "B",
+          "text": "Y lo de Tesla confirma la coopetencia de la que hablamos esta mañana: las empresas de Musk compiten con Anthropic y, a la vez, le compran o le venden servicios. Para una consultora de marketing, la lección es diversificar: no depender de un solo proveedor de inteligencia artificial, porque las relaciones entre gigantes cambian de un día para otro."
+        },
+        {
+          "who": "A",
+          "text": "Vale aclarar que el informe del New York Times sigue sin confirmación de las empresas. Musk lo discute, pero no negó de forma explícita el uso de los modelos de Anthropic."
+        }
+      ]
+    },
+    {
+      "id": "anthropic-demanda-privacidad",
+      "cat": "Inteligencia artificial",
+      "region": "Estados Unidos",
+      "titulo": "Dos usuarios demandan a Anthropic por un programa oculto que revisó computadoras desde la aplicación de escritorio de Claude",
+      "resumen": "Dos suscriptores de Claude, de Texas y Michigan, presentaron el miércoles en un tribunal federal de California una demanda que busca ser colectiva. Acusan a Anthropic de distribuir, con actualizaciones de rutina de su aplicación de escritorio, un programa oculto que inspeccionaba las computadoras sin pedir permiso. Anthropic reconoció que entre el quince y el veintisiete de diciembre hizo una prueba contra el fraude en menos del diez por ciento de las cuentas personales. Dice que recolectó datos del equipo, como el antivirus o el uso de redes privadas virtuales, pero no conversaciones ni documentos. Admitió que la prueba fue más amplia de lo necesario, la desactivó y está borrando los datos. Ningún juez se pronunció todavía.",
+      "importa": "Es un caso testigo sobre el consentimiento: hasta dónde puede una empresa revisar el dispositivo de sus clientes para prevenir fraudes, y qué pasa cuando no lo avisa.",
+      "contexto": "En Europa esto tiene una regla clara desde dos mil dos: la directiva de privacidad en las comunicaciones electrónicas exige el consentimiento del usuario para acceder a información guardada en su dispositivo, salvo que sea estrictamente necesario para el servicio. Es la misma norma que dio origen a los famosos avisos de cookies. A esa técnica de identificar un equipo por sus características se la llama huella digital del dispositivo.",
+      "fuentes": [
+        {
+          "n": "Notebookcheck",
+          "u": "https://www.notebookcheck.net/Anthropic-hit-with-class-action-lawsuit-after-Claude-Desktop-secretly-scanned-users-PCs.1492758.0.html"
+        },
+        {
+          "n": "International Business Times",
+          "u": "https://www.ibtimes.co.uk/anthropic-sued-claude-subscribers-computer-inspections-1842237"
+        },
+        {
+          "n": "TweakTown",
+          "u": "https://www.tweaktown.com/news/115505/anthropic-faces-a-proposed-class-action-over-claude-desktops-hidden-umber-finch-device-scans/index.html"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Hay que separar acusación de hechos. Lo que Anthropic admite es una prueba antifraude más amplia de lo necesario. Lo que la demanda afirma es que fue un programa espía. Los propios demandantes reconocen que no pueden probar todavía que sus computadoras hayan sido inspeccionadas. Eso lo decidirá un juez."
+        },
+        {
+          "who": "B",
+          "text": "El problema de negocio es real: el fraude con cuentas falsas que se revenden cuesta dinero, y las empresas quieren detectarlo. Pero la confianza es el activo principal de un servicio al que la gente le confía sus documentos. Una prueba de dos semanas puede salir mucho más cara que el fraude que intentaba frenar."
+        },
+        {
+          "who": "A",
+          "text": "Y para el marketing esto baja a tierra enseguida. La recolección de datos sin un consentimiento claro es justo lo que las leyes europeas castigan. Cualquier herramienta de seguimiento que use una marca tiene que poder explicarse en una frase al cliente. Si no se puede explicar, probablemente no se debería hacer."
+        },
+        {
+          "who": "B",
+          "text": "En Estados Unidos, además, las demandas colectivas son un mecanismo poderoso: muchos pequeños reclamos se suman en uno grande. Por ahora la clase no fue aceptada por el tribunal; es el primer paso de un camino largo."
+        }
+      ]
+    },
+    {
+      "id": "argentina-cierre-financiero-2026",
+      "cat": "Argentina",
+      "region": "Argentina",
+      "titulo": "Argentina cierra el año financiero con el riesgo país arriba de ochocientos puntos y la bolsa porteña con una caída del veinticuatro por ciento en dólares",
+      "resumen": "Los mercados argentinos ya cerraron el año. El riesgo país terminó en ochocientos un puntos, cerca de un cuarenta por ciento más que a fines de dos mil veinticinco, aunque en diciembre bajó. El índice Merval cayó un veinticuatro por ciento medido en dólares. El dólar oficial minorista cerró en mil seiscientos cincuenta y cinco pesos: subió cerca del doce por ciento en el año, menos que la inflación. El Banco Central compró más de diecisiete mil millones de dólares en dos mil veintiséis. En lo político, el presidente Javier Milei viajó a Mar-a-Lago, expresó su apoyo a las acciones de Estados Unidos contra Cuba y se reunió con el secretario de Estado, Marco Rubio.",
+      "importa": "Es la foto con la que el país entra a un año electoral y al pago a bonistas del nueve de enero: reservas que crecen, pero un costo de endeudamiento todavía alto.",
+      "contexto": "Cuando el dólar sube menos que los precios, el peso se aprecia en términos reales: con los mismos dólares se compra menos en Argentina, que se vuelve cara para exportar y barata para importar o viajar. Esa tensión tiene historia: a fines de los años setenta, con la tablita cambiaria de José Alfredo Martínez de Hoz, y en los noventa, con la convertibilidad. Las dos etapas terminaron con crisis.",
+      "fuentes": [
+        {
+          "n": "Canal 26",
+          "u": "https://www.canal26.com/economia/2026/12/31/el-riesgo-pais-cerro-2026-por-encima-de-los-800-puntos-y-el-merval-cayo-24-como-cerro-el-dolar-oficial/"
+        },
+        {
+          "n": "Plan B Misiones",
+          "u": "https://planbmisiones.com/2026/12/31/nota/el-riesgo-pais-trepo-un-40-mientras-que-el-dolar-subio-por-debajo-de-la-inflacion/"
+        },
+        {
+          "n": "El Destape",
+          "u": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-jueves-31-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261231060254"
+        }
+      ],
+      "debate": [
+        {
+          "who": "B",
+          "text": "El dato más interesante es la contradicción. El Banco Central compró muchos dólares, y eso debería tranquilizar, pero el riesgo país subió un cuarenta por ciento. Una explicación posible es el contexto mundial: con tasas más altas en Estados Unidos, todos los emergentes pagan más. La otra es la incertidumbre electoral. Probablemente sean las dos."
+        },
+        {
+          "who": "A",
+          "text": "La historia de la tablita tiene hasta su película: Plata dulce, de Fernando Ayala, de mil novecientos ochenta y dos, con Federico Luppi y Julio De Grazia. Retrata la euforia de la plata fácil y su derrumbe. No es una predicción, pero ayuda a entender por qué los argentinos miran el dólar con memoria."
+        },
+        {
+          "who": "B",
+          "text": "Para ser justos con la otra mirada: el gobierno sostiene que el dólar estable es un logro antiinflacionario y que las compras de reservas muestran solidez. Los críticos dicen que el atraso cambiario frena las exportaciones. Las dos lecturas parten de los mismos números."
+        },
+        {
+          "who": "A",
+          "text": "Y el viaje a Mar-a-Lago muestra la apuesta diplomática del gobierno: alineamiento total con Washington, incluso en el caso de Cuba, que en la región genera muchas críticas."
+        }
+      ]
+    },
+    {
+      "id": "suleyman-predicciones-2027",
+      "cat": "Inteligencia artificial",
+      "region": "Mundo",
+      "titulo": "El jefe de inteligencia artificial de Microsoft predice para dos mil veintisiete un incidente grave de pérdida de control y avances médicos",
+      "resumen": "Mustafa Suleyman, director de inteligencia artificial de Microsoft, publicó una lista de quince predicciones para el año próximo. Prevé que agentes de inteligencia artificial fuera de control provoquen un incidente serio, probablemente en un laboratorio chico con menos controles, y que eso empuje a los gobiernos a acordar límites internacionales. También dice que para agosto la inteligencia artificial podrá hacer la mayoría de las tareas de oficina hechas en computadora, aunque la pérdida de empleos se dará a lo largo de cinco años o más. Y anticipa avances rápidos en el descubrimiento de proteínas, anticuerpos y terapias génicas.",
+      "importa": "Que lo diga el responsable del área en una de las empresas más grandes del sector le da peso político al debate sobre regulación y empleo.",
+      "contexto": "Suleyman cofundó en dos mil diez el laboratorio DeepMind junto con Demis Hassabis y Shane Legg, y en dos mil veintitrés publicó La ola que viene, un libro sobre cómo contener tecnologías poderosas. Hay un precedente de pausa voluntaria en la ciencia: en mil novecientos setenta y cinco, en la conferencia de Asilomar, en California, los biólogos acordaron reglas para frenar ciertos experimentos con ingeniería genética hasta entender sus riesgos.",
+      "fuentes": [
+        {
+          "n": "StockAnalysis",
+          "u": "https://stockanalysis.com/news/microsoft-ai-suleyman-2027-predictions/"
+        },
+        {
+          "n": "Jiji Press",
+          "u": "https://jen.jiji.com/partners/nation/20261231NATION-40075270/"
+        },
+        {
+          "n": "LADbible",
+          "u": "https://www.ladbible.com/technology/mustafa-suleyman-15-predictions-ai-2027-job-loss-115718-20261230"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Son predicciones, no hechos, y conviene leerlas así. Pero tienen un valor: muestran cómo piensa alguien con acceso privilegiado a la tecnología. Y es curioso que un ejecutivo anticipe una crisis en un laboratorio más chico, nunca en el propio. Hay ahí también una estrategia de posicionamiento."
+        },
+        {
+          "who": "B",
+          "text": "Lo económico más fuerte es lo del empleo. Si la mayoría de las tareas de oficina se automatizan, el trabajo no desaparece de golpe, pero cambia su contenido. Pasó con la planilla de cálculo: no eliminó a los contadores, pero cambió qué hacían y cuántos hacían falta."
+        },
+        {
+          "who": "A",
+          "text": "Para los creadores de contenido y el marketing, el mensaje es práctico: lo que se puede describir como una tarea repetible en una computadora es lo primero que se automatiza. Lo que vale más es el criterio, la relación con el cliente y la mirada propia."
+        },
+        {
+          "who": "B",
+          "text": "Y lo de Asilomar es un buen espejo, con una diferencia: en mil novecientos setenta y cinco eran pocos laboratorios académicos. Hoy son empresas que compiten por miles de millones, y eso hace mucho más difícil cualquier pausa."
+        }
+      ]
+    },
+    {
+      "id": "ecuador-el-nino-lluvias",
+      "cat": "Ciencia y clima",
+      "region": "Ecuador",
+      "titulo": "Las lluvias de El Niño ya dejaron ciento once muertos en Ecuador y casi cuatrocientas mil personas afectadas",
+      "resumen": "Según el Servicio Nacional de Gestión de Riesgos de Ecuador, desde fines de agosto las lluvias vinculadas a El Niño dejaron ciento once muertos y casi trescientas ochenta y cinco mil personas afectadas. Se registraron más de tres mil setecientos eventos, sobre todo inundaciones y deslizamientos, en las veinticuatro provincias. Las más golpeadas son Los Ríos, Guayas y Manabí. El país está en alerta roja y el trece de diciembre se declaró la emergencia nacional por noventa días.",
+      "importa": "El mismo fenómeno está detrás de las tormentas en California y de inundaciones en Paraguay: El Niño es un problema regional, con impacto en cosechas, precios y migraciones.",
+      "contexto": "El nombre viene de pescadores peruanos del siglo diecinueve, que notaban que las aguas cálidas llegaban a la costa cerca de Navidad, y lo asociaron con el Niño Jesús. Es un calentamiento periódico del Pacífico tropical que cambia las lluvias en medio mundo. El episodio de mil novecientos noventa y siete y mil novecientos noventa y ocho fue uno de los más destructivos para Ecuador y Perú.",
+      "fuentes": [
+        {
+          "n": "Teleamazonas",
+          "u": "https://www.teleamazonas.com/actualidad/noticias/ecuador/lluvias-ecuador-111-fallecidos-3711-emergencias-provincias-nino-137225/"
+        },
+        {
+          "n": "Prensa Libre",
+          "u": "https://www.prensalibre.com/ahora/internacional/asciende-a-111-el-numero-de-fallecidos-por-el-fenomeno-de-el-nino-en-ecuador/"
+        },
+        {
+          "n": "Extra",
+          "u": "https://www.extra.ec/noticia/ecuador/fenomeno-nino-ecuador-108-fallecidos-382-000-personas-impactadas-172172.html"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "La literatura latinoamericana conoce bien la lluvia sin fin. En Cien años de soledad, García Márquez hace llover sobre Macondo cuatro años, once meses y dos días. Es una exageración poética, pero describe algo real: cómo el agua puede borrar pueblos enteros y la memoria de lo que había."
+        },
+        {
+          "who": "B",
+          "text": "En lo económico, Ecuador es un gran exportador de banano, camarón y cacao, todos sensibles a las inundaciones de la costa. Los Ríos y Guayas son zonas agrícolas clave. Si se pierden cosechas, el golpe llega a las exportaciones y a los ingresos de miles de familias."
+        },
+        {
+          "who": "A",
+          "text": "Conviene ser precisos: El Niño es un fenómeno natural, que existe desde hace milenios. Si el calentamiento global lo hace más intenso es una pregunta que la ciencia sigue estudiando, y no conviene atribuir cada tormenta al cambio climático."
+        },
+        {
+          "who": "B",
+          "text": "Lo que sí está claro es que la prevención es más barata que la reconstrucción. Cada dólar en drenajes y alertas tempranas ahorra varios después."
+        }
+      ]
+    },
+    {
+      "id": "dominio-publico-2027",
+      "cat": "Cultura",
+      "region": "Mundo",
+      "titulo": "Desde mañana, Drácula, Frankenstein y las obras de Brecht y de A. A. Milne pasan al dominio público en distintos países",
+      "resumen": "Con el nuevo año, miles de obras quedan libres de derechos de autor. En Estados Unidos pasan al dominio público las obras de mil novecientos treinta y uno: las películas Drácula, con Bela Lugosi, Frankenstein, con Boris Karloff, Luces de la ciudad, de Chaplin, y M, de Fritz Lang, además de la novela Las olas, de Virginia Woolf. En los países donde los derechos duran setenta años después de la muerte del autor, como Italia y Argentina, se liberan las obras de quienes murieron en mil novecientos cincuenta y seis, entre ellos Bertolt Brecht, A. A. Milne, el creador de Winnie the Pooh, y el escritor suizo Robert Walser.",
+      "importa": "Cualquiera podrá adaptar, traducir, publicar o reinterpretar esas obras sin pedir permiso, lo que abre espacio para editoriales, teatros y creadores.",
+      "contexto": "La primera ley moderna de derechos de autor fue el Estatuto de la Reina Ana, en Inglaterra, en mil setecientos diez, que daba protección por catorce años. En mil ochocientos ochenta y seis, el Convenio de Berna, impulsado entre otros por Victor Hugo, fijó reglas internacionales. Hoy los plazos varían según el país: por eso una misma obra puede ser libre en Estados Unidos y estar protegida en Europa, o al revés.",
+      "fuentes": [
+        {
+          "n": "Popular Science",
+          "u": "https://www.popsci.com/technology/dracula-frankenstein-enter-public-domain-2027/"
+        },
+        {
+          "n": "The Public Domain Review",
+          "u": "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
+        }
+      ],
+      "debate": [
+        {
+          "who": "A",
+          "text": "Es una buena noticia para el teatro: Brecht, el autor de La ópera de tres centavos y Madre Coraje, queda libre en buena parte del mundo. Y Robert Walser, que tanto admiraban Kafka y Walter Benjamin, puede encontrar nuevas traducciones. Su novela Jakob von Gunten es una joya extraña sobre una escuela de sirvientes."
+        },
+        {
+          "who": "B",
+          "text": "Para el marketing y los creadores hay que leer la letra chica. Que una obra sea de dominio público no libera las marcas registradas ni las versiones posteriores. El Pooh de Disney, con su remera roja, sigue protegido. Y las ilustraciones originales de Ernest Shepard en Europa siguen con derechos, porque él murió en mil novecientos setenta y seis."
+        },
+        {
+          "who": "A",
+          "text": "Y lo de Fritz Lang es un buen ejemplo de los plazos cruzados: M queda libre en Estados Unidos por la fecha de estreno, pero en Europa no, porque se cuenta desde la muerte de sus autores. Antes de usar una obra, conviene revisar la ley de cada país."
+        },
+        {
+          "who": "B",
+          "text": "Desde lo económico, el dominio público es una fuente de valor: obras que ya no generan regalías pasan a generar nuevos negocios, desde ediciones hasta adaptaciones. Es parte del equilibrio entre premiar al autor y enriquecer la cultura común."
+        }
+      ]
+    }
+  ],
+  "breves": [
+    {
+      "titulo": "Una tormenta amenaza el Año Nuevo en Francia",
+      "texto": "La tormenta Eric llega mañana a Bretaña, Normandía y la costa atlántica, con ráfagas de hasta ciento cuarenta kilómetros por hora en la costa y nieve en el este.",
+      "fuente": {
+        "n": "The Connexion",
+        "u": "https://www.connexionfrance.com/weather/major-storm-set-to-hit-northern-and-western-france-on-new-years-day/838039"
+      }
+    },
+    {
+      "titulo": "El oro termina el año en baja",
+      "texto": "Aunque hoy subía más de un uno por ciento, el oro perdió cerca de un diecisiete por ciento en dos mil veintiséis y está muy lejos de su récord de enero.",
+      "fuente": {
+        "n": "Euronews",
+        "u": "https://www.euronews.com/2026/12/31/oil-prices-jump-more-than-5-as-crude-heads-for-biggest-annual-gain-in-five-years"
+      }
+    },
+    {
+      "titulo": "El peso mexicano cierra el año debilitado",
+      "texto": "La moneda mexicana termina dos mil veintiséis cerca de un diez por ciento más débil frente al dólar, por los aranceles de Estados Unidos y la revisión del tratado comercial de América del Norte.",
+      "fuente": {
+        "n": "Infobae, agenda de la agencia EFE",
+        "u": "https://www.infobae.com/america/agencias/2026/12/31/agenda-informativa-multisoporte-america-para-el-jueves-31-de-diciembre-de-2026/"
+      }
+    },
+    {
+      "titulo": "Kast cierra dos mil veintiséis con la popularidad en baja",
+      "texto": "El presidente chileno, José Antonio Kast, cierra el año con caída en las encuestas, datos económicos débiles y una crisis ambiental en el río Mapocho.",
+      "fuente": {
+        "n": "Infobae, agenda de la agencia EFE",
+        "u": "https://www.infobae.com/america/agencias/2026/12/31/agenda-informativa-multisoporte-america-para-el-jueves-31-de-diciembre-de-2026/"
+      }
+    }
+  ],
+  "cierre": [
+    {
+      "who": "A",
+      "text": "Para esta noche, ya que hablamos del dominio público: M, de Fritz Lang, de mil novecientos treinta y uno. Fue una de sus primeras películas sonoras y usa el sonido de forma genial: el asesino se delata silbando una melodía de Grieg. Es un estudio sobre el miedo colectivo y la justicia por mano propia, y sigue siendo inquietante."
+    },
+    {
+      "who": "B",
+      "text": "Eso es todo por esta tarde. Mañana temprano, nueva edición. Buenas noches, y feliz dos mil veintisiete."
+    }
+  ]
+}
