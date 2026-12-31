@@ -1,5 +1,15 @@
 [
  {
+  "id": "2026-12-31",
+  "titulo": "Jueves 31 de diciembre · mañana",
+  "descripcion": "La Reserva Federal anticipa más subas de tasas y Wall Street cierra en baja; el Kremlin habla de negociar en enero, Cuba dice que sus drones nunca fueron una amenaza y un informe sacude a la inteligencia artificial: SpaceX habría entrenado a Grok con los modelos de Anthropic · La Reserva Federal anticipa más subas de tasas para dos mil veintisiete y Wall Street cierra en baja · El Kremlin habla de una nueva ronda de negociaciones en enero, en plena tregua de Año Nuevo · Díaz-Canel dice que los drones que Washington mostró para justificar su ataque a La Habana nunca fueron una amenaza · Un informe del New York Times dice que ingenieros de SpaceX usaron los modelos de Anthropic para entrenar a Grok durante más de un año · Bangladesh lanza un operativo nacional de seguridad tras el fallido regreso de la ex primera ministra Sheikh Hasina · Lituania asume mañana la presidencia del Consejo de la Unión Europea, con la seguridad y Ucrania como prioridades · Argentina encara dos mil veintisiete con vencimientos por más de veintiocho mil millones de dólares, y el primer gran pago llega el nueve de enero · Estados Unidos roza los diez mil casos de sarampión, en su peor año desde mil novecientos noventa y uno · Dune Parte Tres llega hoy a los cines de China, pese a la polémica por un vestuario inspirado en el Dalái Lama",
+  "url": "https://gabrielaledesmaarg-sketch.github.io/la-mesa-podcast/audio/la-mesa-2026-12-31.mp3",
+  "bytes": 10035034,
+  "segundos": 1254,
+  "pubDate": "Thu, 31 Dec 2026 07:04:00 +0100",
+  "orden": "2026-12-31 07:04"
+ },
+ {
   "id": "2026-12-30-tarde",
   "titulo": "Miércoles 30 de diciembre · tarde",
   "descripcion": "Rusia lanza un ataque masivo horas antes de la tregua de Año Nuevo mientras vuelven los primeros trescientos cincuenta prisioneros; Milán cierra el año como la segunda bolsa de Europa, Argentina termina su año financiero con el riesgo país en ochocientos y el jefe de inteligencia artificial de Meta pide disculpas por un audio filtrado · Actualización: Rusia lanza un ataque masivo con misiles y drones horas antes de la tregua, y vuelven a casa los primeros trescientos cincuenta prisioneros ucranianos · Milán cierra su año bursátil con una suba de casi quince por ciento, segunda en Europa, mientras Wall Street abre plana y espera las minutas de la Reserva Federal · Argentina cierra su año financiero con el riesgo país en ochocientos un puntos, el dólar estable y la bolsa en leve baja · El jefe de inteligencia artificial de Meta pide disculpas por un audio filtrado en el que decía que las máquinas superarán a los humanos haciendo negocios · Oracle podría pedirle prestados hasta quince mil setecientos millones de dólares a Broadcom para comprar los chips propios de OpenAI · Altman, Zuckerberg, Pichai, Musk y Amodei declararán ante el Congreso en febrero, mientras varios estados declaran emergencia por ciberataques asistidos por inteligencia artificial",
@@ -188,15 +198,5 @@
   "segundos": 1355,
   "pubDate": "Mon, 21 Dec 2026 18:34:00 +0100",
   "orden": "2026-12-21 18:34"
- },
- {
-  "id": "2026-12-21",
-  "titulo": "Lunes 21 de diciembre · mañana",
-  "descripcion": "El Líbano se tensa con un muerto en las protestas de Hezbolá, Naciones Unidas busca hoy un jefe interino, Italia vota la confianza al presupuesto y Argentina amanece con paro de cuatro horas · Un muerto en las protestas de Hezbolá en Beirut, y el primer ministro desafía al grupo a llevar a referéndum la prohibición de sus armas · Más barcos alcanzados en Ormuz mientras Irán busca rutas nuevas para vender su petróleo pese al bloqueo de Estados Unidos · El Consejo de Seguridad intenta hoy nombrar un secretario general interino, a diez días de que termine el mandato de Guterres · Italia vota hoy la confianza al presupuesto: perdón para cuatro millones de trámites de construcción, más impuesto a las compras de acciones y cambios en la jubilación · Argentina amanece con un paro de cuatro horas de la central obrera y otro de veinticuatro horas de los estatales, antes de una semana con presupuesto y cadena nacional · El Senado de Estados Unidos aprueba por unanimidad nuevos controles a la exportación de chips de inteligencia artificial, tras el escándalo de procesadores de Nvidia desviados a China · Una marcha convocada por Netanyahu, ahora en la oposición, termina en disturbios en Tel Aviv, y el primer ministro Eisenkot dice que no cederá ante la violencia · Un barco chileno con destino a Malvinas enfría la relación entre Milei y Kast y hace caer una cumbre energética · OpenAI dice que un modelo suyo demostró parte de uno de los siete problemas del milenio, y Google anuncia avances en seis problemas abiertos; los matemáticos todavía no lo revisaron · El jefe de inteligencia artificial de Microsoft pide más impuestos ante un desplazamiento masivo de empleos, y una encuesta muestra que la mayoría de los estadounidenses teme una crisis · SpaceX suspende a último momento el intento de atrapar entero su cohete Starship por una fuga en el sistema de combustible",
-  "url": "https://gabrielaledesmaarg-sketch.github.io/la-mesa-podcast/audio/la-mesa-2026-12-21.mp3",
-  "bytes": 12760963,
-  "segundos": 1595,
-  "pubDate": "Mon, 21 Dec 2026 07:04:00 +0100",
-  "orden": "2026-12-21 07:04"
  }
 ]
