@@ -1,0 +1,491 @@
+{
+  "breves": [
+    {
+      "fuente": {
+        "n": "CNBC",
+        "u": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
+      },
+      "texto": "Google informó al regulador bursátil de Estados Unidos que el robo de código de dos modelos Gemini, revelado esta semana, es un hecho material para sus inversores, aunque no explicó por qué.",
+      "titulo": "Google considera material el robo de código de Gemini"
+    },
+    {
+      "fuente": {
+        "n": "The Decoder",
+        "u": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/"
+      },
+      "texto": "Según The Decoder, las empresas que usan Claude Opus cinco punto seis verán guardados sus pedidos y respuestas durante treinta días, aun con acuerdos de retención cero. Un dato a revisar para quien trabaja con información de clientes.",
+      "titulo": "Anthropic limita la retención cero de datos en su modelo más nuevo"
+    },
+    {
+      "fuente": {
+        "n": "The Standard",
+        "u": "https://www.thestandard.com.hk/world/article/352726/Greek-government-bans-ministers-from-testifying-in-court-over-wiretapping-scandal"
+      },
+      "texto": "El gobierno griego no autorizó a sus ministros a declarar en el juicio por espionaje telefónico, alegando seguridad nacional, a meses de las elecciones parlamentarias.",
+      "titulo": "Grecia impide que sus ministros declaren por el caso de las escuchas"
+    },
+    {
+      "fuente": {
+        "n": "The Standard",
+        "u": "https://www.thestandard.com.hk/world/article/352738/N-Koreas-Kim-vows-to-prioritize-China-ties-and-expand-nuclear-forces-in-2027"
+      },
+      "texto": "El líder norcoreano dijo que fortalecer los lazos con China será su prioridad exterior el año próximo, días después de pedir que se amplíe el arsenal nuclear.",
+      "titulo": "Kim Jong Un pone a China como prioridad para dos mil veintisiete"
+    },
+    {
+      "fuente": {
+        "n": "The Standard",
+        "u": "https://www.thestandard.com.hk/world/article/352729/Unrelenting-storms-set-to-slam-California"
+      },
+      "texto": "Se esperan lluvias intensas, vientos violentos y nieve en las montañas, en un episodio vinculado al fenómeno de El Niño.",
+      "titulo": "California se prepara para una semana de tormentas"
+    }
+  ],
+  "cierre": [
+    {
+      "text": "Para hoy, ya que hablamos de Dune y del Cáucaso: Hadjí Murat, la novela corta de Tolstói, publicada después de su muerte, en mil novecientos doce. Cuenta la historia de un guerrero que se pasa al bando ruso en la época del imán Shamil. Se lee en una tarde y es una lección sobre imperios y lealtades.",
+      "who": "A"
+    },
+    {
+      "text": "Eso es todo por esta mañana. A la tarde, nueva edición. Que tengan un muy buen último día del año, y feliz dos mil veintisiete.",
+      "who": "B"
+    }
+  ],
+  "fecha": "2026-12-31",
+  "hora": "07:04",
+  "hosts": {
+    "A": "Martina",
+    "B": "Tomás"
+  },
+  "intro": [
+    {
+      "text": "Buen día. Es jueves treinta y uno de diciembre, último día del año, y esto es La Mesa. Soy Martina.",
+      "who": "A"
+    },
+    {
+      "text": "Y yo Tomás. Hoy: la Reserva Federal avisa que vienen más subas de tasas; el Kremlin habla de una nueva ronda de negociaciones en enero; Cuba responde por los drones que Washington usó para justificar su ataque; y un informe dice que SpaceX entrenó a su inteligencia artificial con los modelos de un competidor.",
+      "who": "B"
+    }
+  ],
+  "notas": [
+    {
+      "cat": "Economía",
+      "contexto": "Un banco central sube la tasa de interés para enfriar la economía: el crédito se encarece, se gasta menos y los precios dejan de correr. El caso más famoso es el de Paul Volcker, que a fines de los años setenta y principios de los ochenta llevó las tasas de Estados Unidos cerca del veinte por ciento para cortar una inflación de dos dígitos. Funcionó, pero con una recesión dura y una crisis de deuda en América Latina, que tenía préstamos atados a esas tasas.",
+      "debate": [
+        {
+          "text": "Lo llamativo es el giro. Durante años se habló de cuándo bajarían las tasas, y ahora la discusión es cuánto más van a subir. Las minutas no son una decisión nueva, pero confirman el tono: la Reserva Federal prefiere arriesgar crecimiento antes que dejar que la inflación se instale.",
+          "who": "B"
+        },
+        {
+          "text": "Y el recuerdo de Volcker pesa. Para los banqueros centrales, los años setenta son el gran fantasma: subir tarde y poco salió carísimo. Pero conviene separar el dato de la interpretación: las minutas dicen que una mayoría ve necesarias más subas, no fijan cuántas ni cuándo.",
+          "who": "A"
+        },
+        {
+          "text": "Exacto, y el mercado lo leyó como una mala noticia sumada a otra: las dudas sobre la inteligencia artificial, que fue el motor de las subas bursátiles. Para Argentina el canal es directo: cuando Estados Unidos paga más por su deuda, a los países emergentes les cuesta más conseguir dólares.",
+          "who": "B"
+        },
+        {
+          "text": "Que es justamente lo que vamos a ver más adelante, con los vencimientos argentinos de enero. Las tasas de Washington se sienten en Buenos Aires.",
+          "who": "A"
+        }
+      ],
+      "fuentes": [
+        {
+          "n": "The Standard (minutas)",
+          "u": "https://www.thestandard.com.hk/finance/article/352736/"
+        },
+        {
+          "n": "The Standard (mercados)",
+          "u": "https://www.thestandard.com.hk/finance/article/352742/"
+        },
+        {
+          "n": "Greenleaf Trust",
+          "u": "https://greenleaftrust.com/news/fomc-update-unanimous-raise-two-hikes-signaled-for-2027/"
+        },
+        {
+          "n": "KBTX",
+          "u": "https://www.kbtx.com/2026/12/09/federal-reserve-lifts-key-interest-rate-signals-more-hikes-come/?outputType=amp"
+        }
+      ],
+      "id": "fed-minutas-subas-2027",
+      "importa": "Tasas más altas en Estados Unidos encarecen el crédito en todo el mundo y fortalecen al dólar, lo que golpea sobre todo a los países endeudados en esa moneda, como Argentina.",
+      "region": "Estados Unidos",
+      "resumen": "La Reserva Federal publicó ayer las minutas de su reunión del ocho y nueve de diciembre. Muestran que una mayoría sólida de sus funcionarios ve necesarias nuevas subas de tasas en dos mil veintisiete, porque la inflación sigue alta. En esa reunión el banco central ya había subido la tasa por unanimidad y había señalado dos subas más para el año próximo. Las acciones de Wall Street bajaron el miércoles, también por dudas sobre las empresas de inteligencia artificial. Hoy es la última rueda del año.",
+      "titulo": "La Reserva Federal anticipa más subas de tasas para dos mil veintisiete y Wall Street cierra en baja"
+    },
+    {
+      "cat": "Europa",
+      "contexto": "Las treguas de Navidad tienen una historia simbólica fuerte: en mil novecientos catorce, en el frente occidental de la Primera Guerra Mundial, soldados británicos y alemanes salieron de las trincheras e intercambiaron regalos. Fue espontáneo y no frenó la guerra. Hay otro dato cultural: Ucrania pasó por ley en dos mil veintitrés su Navidad al veinticinco de diciembre, alejándose del calendario juliano que sigue la Iglesia ortodoxa rusa, que la celebra el siete de enero.",
+      "debate": [
+        {
+          "text": "La palabra clave es podría. Ushakov habla de una ronda posible en enero, no de una fecha cerrada. Y la frase de Trump sobre la sensación que le dio Putin es una impresión personal, no un compromiso verificable.",
+          "who": "A"
+        },
+        {
+          "text": "Desde lo práctico, las treguas cortas sirven para canjes de prisioneros y para medir si los dos lados cumplen. Pero el Kremlin ya dijo que no quiere extenderlas. Eso sugiere que Moscú las ve como gestos, no como el primer paso de un alto el fuego permanente.",
+          "who": "B"
+        },
+        {
+          "text": "Y el historial de este mes obliga a la prudencia: antes de cada pausa hubo ataques masivos. Desde Kiev lo leen como presión militar para negociar desde la fuerza; desde Moscú, como respuesta a ataques ucranianos. Son dos relatos, y ninguno está verificado de forma independiente.",
+          "who": "A"
+        },
+        {
+          "text": "Lo que sí es un hecho es que Estados Unidos sigue como mediador central. Enero dirá si hay sustancia o solo calendario.",
+          "who": "B"
+        }
+      ],
+      "fuentes": [
+        {
+          "n": "The Standard (Kremlin)",
+          "u": "https://www.thestandard.com.hk/world/article/352722/US-working-on-new-round-of-Russia-Ukraine-peace-talks-in-January-Kremlin-says"
+        },
+        {
+          "n": "The Standard (Trump)",
+          "u": "https://www.thestandard.com.hk/world/article/352731/Trump-says-Putin-gave-him-strong-feeling-that-he-wants-to-end-Ukraine-war"
+        },
+        {
+          "n": "NV",
+          "u": "https://english.nv.ua/nation/ceasefire-and-talks-peskov-issues-new-statement-on-trilateral-format-50669935.html"
+        },
+        {
+          "n": "Free Press Journal",
+          "u": "https://freepressjournal.in/world/russia-welcomes-us-mediation-eyes-fresh-trilateral-ukraine-peace-talks-after-christmas-new-year-holiday-ceasefires"
+        }
+      ],
+      "id": "ucrania-negociaciones-enero",
+      "importa": "Es la primera señal concreta de una agenda de negociación para dos mil veintisiete, aunque las posiciones de fondo, sobre todo los territorios, siguen muy lejos.",
+      "region": "Rusia y Ucrania",
+      "resumen": "El asesor del Kremlin Yuri Ushakov dijo el miércoles que en enero podría haber una nueva ronda de negociaciones entre Rusia y Ucrania coordinada por Estados Unidos, tras una llamada entre Vladimir Putin y Donald Trump. Trump dijo que Putin le dio una fuerte sensación de que quiere terminar la guerra. Al mismo tiempo, el Kremlin rechazó extender el alto el fuego después de las fiestas. La tregua de Año Nuevo es la segunda de tres pausas navideñas, y llegó después de un día de ataques mortales y de un canje de prisioneros.",
+      "titulo": "El Kremlin habla de una nueva ronda de negociaciones en enero, en plena tregua de Año Nuevo"
+    },
+    {
+      "cat": "América",
+      "contexto": "La Carta de las Naciones Unidas, de mil novecientos cuarenta y cinco, prohíbe el uso de la fuerza entre Estados, con dos excepciones: que lo autorice el Consejo de Seguridad o que sea en legítima defensa ante un ataque armado. Para la defensa anticipada, los juristas todavía citan el caso Caroline, de mil ochocientos treinta y siete: la necesidad debe ser instantánea, abrumadora y sin otra opción. En mil novecientos sesenta y dos, durante la crisis de los misiles, Kennedy eligió hablar de cuarentena naval y no de bloqueo, justamente porque un bloqueo era un acto de guerra.",
+      "debate": [
+        {
+          "text": "Acá conviene explicar el concepto. La legítima defensa no habilita a atacar cualquier capacidad militar del otro, sino a responder a un ataque o a frenar uno inminente. Tener drones no alcanza; hay que demostrar que iban a usarse. Esa es la prueba que, según los expertos citados por la prensa, Washington no mostró.",
+          "who": "B"
+        },
+        {
+          "text": "Y la ironía histórica es enorme. En mil novecientos sesenta y dos había misiles nucleares soviéticos en la isla, una amenaza mucho más clara, y aun así Kennedy cuidó las formas legales. Recomiendo Trece días, la película de dos mil, para ver cómo se discutió eso dentro de la Casa Blanca.",
+          "who": "A"
+        },
+        {
+          "text": "Para ser justos con la otra mirada: el gobierno de Trump sostiene que la amenaza era real y que no iba a esperar a un ataque. Esa evaluación de inteligencia no es pública, así que no se puede verificar en ningún sentido.",
+          "who": "B"
+        },
+        {
+          "text": "Por eso hay que separar tres cosas: el ataque ocurrió, Cuba niega la amenaza y la legalidad está en disputa. Lo demás, por ahora, es interpretación.",
+          "who": "A"
+        }
+      ],
+      "fuentes": [
+        {
+          "n": "The Standard (Díaz-Canel)",
+          "u": "https://www.thestandard.com.hk/world/article/352733/Cuba-president-says-drones-never-posed-threat-to-US"
+        },
+        {
+          "n": "The Standard (Trump)",
+          "u": "https://www.thestandard.com.hk/world/article/352553/Trump-calls-Cuba-direct-threat-to-US-after-ordering-overnight-strikes-on-Havana"
+        },
+        {
+          "n": "AP vía WRAL",
+          "u": "https://www.wral.com/news/ap/66c0a-experts-see-us-attack-on-cuba-as-a-violation-of-international-law/"
+        },
+        {
+          "n": "PBS NewsHour",
+          "u": "https://pbs.org/newshour/world/heres-why-experts-say-the-u-s-attack-on-cuba-violates-international-law"
+        },
+        {
+          "n": "Al Jazeera",
+          "u": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us"
+        }
+      ],
+      "id": "cuba-drones-derecho-internacional",
+      "importa": "La discusión ya no es solo militar sino legal: si la amenaza no era inminente, el argumento de la legítima defensa se debilita, y eso pesa en la Organización de las Naciones Unidas y en la región.",
+      "region": "Cuba y Estados Unidos",
+      "resumen": "El presidente cubano Miguel Díaz-Canel afirmó el miércoles que los drones que Estados Unidos presentó para justificar su ataque a La Habana nunca representaron un peligro para su país. Trump había calificado a Cuba como una amenaza directa tras ordenar los bombardeos nocturnos. Varios expertos en derecho internacional consultados por la agencia Associated Press consideran que el ataque viola el derecho internacional. En mayo ya se había informado que Cuba tenía unos trescientos drones militares; La Habana no negó tenerlos, pero dijo que no tenía planes agresivos.",
+      "titulo": "Díaz-Canel dice que los drones que Washington mostró para justificar su ataque a La Habana nunca fueron una amenaza"
+    },
+    {
+      "cat": "Inteligencia artificial",
+      "contexto": "La destilación es una idea que popularizaron Geoffrey Hinton y dos colegas de Google en un artículo de dos mil quince: un modelo grande enseña a uno más chico con sus propias respuestas, como un maestro que dicta apuntes. En enero de dos mil veinticinco, OpenAI acusó a la china DeepSeek de algo parecido. La diferencia ahora es que el caso involucra a dos empresas que además son socias comerciales.",
+      "debate": [
+        {
+          "text": "El dato económico es fuerte: según los documentos de salida a bolsa de Anthropic, podría pagarle a SpaceX hasta ciento veinte mil quinientos millones de dólares hasta dos mil veintinueve por usar su centro de cómputo en Memphis. Es lo que en negocios se llama coopetencia: cliente y rival a la vez. Un conflicto así pone a prueba contratos de ese tamaño.",
+          "who": "B"
+        },
+        {
+          "text": "Hay que marcar qué está confirmado. El informe se basa en fuentes anónimas; ni SpaceX ni Anthropic lo confirmaron, y Musk discute el encuadre aunque admite que cortó y restableció el acceso. Que hubo un conflicto parece claro; su escala, no.",
+          "who": "A"
+        },
+        {
+          "text": "Y para el marketing y los creadores esto baja a tierra rápido. Muchas agencias usan una herramienta para generar textos y otra para entrenar asistentes propios. Las condiciones de uso importan: mezclar resultados de un modelo para alimentar a otro puede violar contratos. Lo valioso, cada vez más, son los datos propios.",
+          "who": "B"
+        },
+        {
+          "text": "Es una vieja discusión con ropa nueva: quién es dueño de una copia. Vale la pena leer La obra de arte en la época de su reproductibilidad técnica, de Walter Benjamin. Escrito en mil novecientos treinta y cinco, parece pensado para hoy.",
+          "who": "A"
+        }
+      ],
+      "fuentes": [
+        {
+          "n": "Reuters vía Yahoo Finance",
+          "u": "https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html"
+        },
+        {
+          "n": "Stocktwits vía Yahoo Finance",
+          "u": "https://finance.yahoo.com/technology/ai/articles/spacex-reportedly-cut-off-anthropic-172042752.html"
+        },
+        {
+          "n": "Benzinga",
+          "u": "https://www.benzinga.com/trading-ideas/movers/26/12/64511982/spacex-stock-falls-on-report-engineers-trained-grok-with-anthropics-ai"
+        },
+        {
+          "n": "International Business Times",
+          "u": "https://www.ibtimes.com/spacex-used-anthropic-claude-train-grok-3811442"
+        },
+        {
+          "n": "The Decoder",
+          "u": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/"
+        }
+      ],
+      "id": "spacex-grok-anthropic-destilacion",
+      "importa": "Pone en evidencia una relación rara: Anthropic le paga a SpaceX por capacidad de cómputo, y al mismo tiempo compiten en inteligencia artificial. También reabre el debate sobre quién es dueño de lo que produce un modelo.",
+      "region": "Estados Unidos",
+      "resumen": "Según el New York Times, que cita a empleados y ex empleados, ingenieros de SpaceX usaron los modelos Claude, de Anthropic, para ayudar a entrenar a Grok, la inteligencia artificial de Elon Musk. La técnica se llama destilación y está prohibida por las condiciones de uso de Anthropic. Anthropic habría cortado el acceso en noviembre y luego lo restableció en parte, con derecho a auditar el uso. Musk calificó el informe de medias verdades y dijo que los ejemplos usados fueron una cantidad ínfima. Las acciones de SpaceX cayeron cerca de un tres por ciento el miércoles.",
+      "titulo": "Un informe del New York Times dice que ingenieros de SpaceX usaron los modelos de Anthropic para entrenar a Grok durante más de un año"
+    },
+    {
+      "cat": "Asia",
+      "contexto": "Hasina gobernó entre dos mil nueve y dos mil veinticuatro, hasta que una revuelta encabezada por estudiantes la obligó a huir a la India en agosto de ese año. En noviembre de dos mil veinticinco fue condenada a muerte en ausencia por la represión de esas protestas. Es hija de Sheikh Mujibur Rahman, el padre de la independencia de mil novecientos setenta y uno, asesinado en mil novecientos setenta y cinco: la política del país sigue marcada por esas dinastías.",
+      "debate": [
+        {
+          "text": "Bangladesh es una historia de independencia dolorosa: nació en mil novecientos setenta y uno tras una guerra brutal contra Pakistán. Para entenderla recomiendo la novela A Golden Age, de Tahmima Anam, publicada en dos mil siete, que cuenta esa guerra a través de una madre y sus hijos.",
+          "who": "A"
+        },
+        {
+          "text": "En lo político, la palabra terrorismo pesa. El gobierno la usa para describir a los seguidores de Hasina que intentan desafiarlo; sus partidarios hablan de persecución. Ese lenguaje puede justificar detenciones masivas, y las organizaciones de derechos humanos suelen pedir que se distinga entre violencia y protesta.",
+          "who": "B"
+        },
+        {
+          "text": "Y queda el papel de la India, que la recibió y no la extraditó pese a la condena. Para Nueva Delhi es una aliada histórica; para Daca, una prófuga. No sabemos aún cómo intentó volver ni quién lo permitió: eso no está claro en las fuentes.",
+          "who": "A"
+        },
+        {
+          "text": "Económicamente, cualquier parate en las fábricas textiles se siente en las marcas europeas. Es un recordatorio de lo frágil que es producir lejos y barato.",
+          "who": "B"
+        }
+      ],
+      "fuentes": [
+        {
+          "n": "Taipei Times",
+          "u": "https://www.taipeitimes.com/News/world/archives/2026/12/31/2003870403"
+        },
+        {
+          "n": "Khaleej Times",
+          "u": "https://www.khaleejtimes.com/asia/bangladesh-unrest-ex-pm-sheikh-hasina"
+        },
+        {
+          "n": "Kathmandu Post",
+          "u": "https://kathmandupost.com/world/2026/12/27/hasina-supporters-take-to-streets-as-bangladesh-tightens-border-security"
+        },
+        {
+          "n": "Deccan Herald",
+          "u": "https://www.deccanherald.com/world/asia/bangladesh-remains-tense-as-overnight-clashes-injure-17-ahead-of-sheikh-hasinas-planned-return-4269576"
+        }
+      ],
+      "id": "bangladesh-hasina-operativo",
+      "importa": "Bangladesh tiene más de ciento setenta millones de habitantes y es uno de los grandes exportadores textiles del mundo; su inestabilidad afecta a la región y a las cadenas de producción de ropa que llegan a Europa.",
+      "region": "Bangladesh",
+      "resumen": "Las autoridades de Bangladesh lanzaron un operativo de seguridad en todo el país, con el ejército, la policía y los servicios de inteligencia, después del intento fallido de Sheikh Hasina de volver desde la India. Los choques del lunes dejaron al menos diecisiete muertos y casi doscientos heridos, y en lo que va de diciembre murieron casi treinta personas. El ministro del Interior, Salahuddin Ahmed, dijo que el objetivo es eliminar el terrorismo. Hubo cientos de detenidos.",
+      "titulo": "Bangladesh lanza un operativo nacional de seguridad tras el fallido regreso de la ex primera ministra Sheikh Hasina"
+    },
+    {
+      "cat": "Europa",
+      "contexto": "La última vez que Lituania presidió el Consejo fue en la segunda mitad de dos mil trece. En la cumbre de Vilna de noviembre de ese año, el presidente ucraniano Víktor Yanukóvich se negó a firmar el acuerdo de asociación con la Unión Europea, y eso encendió las protestas del Maidán en Kiev. Lituania, además, fue la primera república soviética en declarar su independencia, el once de marzo de mil novecientos noventa.",
+      "debate": [
+        {
+          "text": "Conviene aclarar qué es y qué no es. La presidencia rotativa no es la Comisión ni el presidente del Consejo Europeo. Es el país que coordina las reuniones de ministros y busca acuerdos. Su poder está en la agenda: qué se discute primero y qué se deja para después.",
+          "who": "B"
+        },
+        {
+          "text": "Y la historia le da un peso simbólico enorme. Que la presidencia de dos mil trece terminara con el Maidán, y que la de dos mil veintisiete ponga la adhesión de Ucrania en el centro, cierra un círculo. Vilna, además, fue durante siglos parte de la mancomunidad polaco lituana, una de las grandes potencias de Europa oriental.",
+          "who": "A"
+        },
+        {
+          "text": "Lo más concreto es el presupuesto. Ahí se decide cuánto va a defensa, cuánto a agricultura y cuánto a las regiones más pobres. Para Italia, que recibe fondos de cohesión y aporta mucho, es una negociación de dinero real, no de declaraciones.",
+          "who": "B"
+        },
+        {
+          "text": "La duda es cuánto puede empujar un país chico. La adhesión de Ucrania necesita unanimidad, y algunos socios siguen frenándola. Las prioridades marcan intención, no resultados.",
+          "who": "A"
+        }
+      ],
+      "fuentes": [
+        {
+          "n": "LRT",
+          "u": "https://www.lrt.lt/en/news-in-english/19/3140295/eu-security-and-ukraine-s-accession-to-top-lithuania-s-2027-presidency-agenda"
+        },
+        {
+          "n": "Euronews",
+          "u": "https://euronews.com/2026/12/08/security-competitiveness-and-ukraine-lithuanias-agenda-for-europe"
+        },
+        {
+          "n": "Evropeiska Pravda",
+          "u": "https://www.eurointegration.com.ua/eng/news/2026/12/10/7251867/"
+        },
+        {
+          "n": "Ministerio de Finanzas de Lituania",
+          "u": "https://finmin.lrv.lt/en/news/lithuanian-presidency-of-the-council-of-the-eu-focus-on-the-new-eu-budget-support-for-ukraine-european-competitiveness-and-modernisation-of-the-tax-system-hVLN"
+        }
+      ],
+      "id": "lituania-presidencia-consejo-ue",
+      "importa": "La presidencia rotativa fija la agenda de las reuniones de ministros. Que la tenga un país fronterizo con Rusia y Bielorrusia le da otro tono a los debates sobre defensa y sobre Ucrania, y el presupuesto define los fondos que recibe Italia.",
+      "region": "Unión Europea",
+      "resumen": "Desde el uno de enero y durante seis meses, Lituania presidirá el Consejo de la Unión Europea, en reemplazo de Irlanda. Vilna puso como prioridades la seguridad, el camino de Ucrania hacia la adhesión y la competitividad europea. También le toca conducir buena parte de la negociación del nuevo presupuesto de largo plazo del bloque y una modernización del sistema tributario.",
+      "titulo": "Lituania asume mañana la presidencia del Consejo de la Unión Europea, con la seguridad y Ucrania como prioridades"
+    },
+    {
+      "cat": "Argentina",
+      "contexto": "Los bonos que pagan cada nueve de enero y nueve de julio nacieron en la reestructuración de deuda de dos mil veinte. El riesgo país mide cuánto más que Estados Unidos paga Argentina por endeudarse: ochocientos puntos son ocho puntos porcentuales extra por año. El trasfondo histórico pesa: el default de dos mil uno fue, en su momento, el más grande de la historia, y desde entonces el mercado le cobra a Argentina un recargo por desconfianza.",
+      "debate": [
+        {
+          "text": "La pregunta del mercado es de dónde salen los dólares. Hay tres caminos: reservas propias, nueva deuda o préstamos de bancos. Cada uno tiene un costo. Si el gobierno logra que los bonistas reinviertan lo que cobran, el pago casi no se siente. Si no, salen dólares del sistema justo cuando la Reserva Federal endurece las condiciones.",
+          "who": "B"
+        },
+        {
+          "text": "Y hay un factor político. En los años electorales argentinos la tentación de gastar choca con la necesidad de pagar. No es nuevo: la historia económica del país es, en buena parte, la historia de esa tensión, desde la crisis de la Baring en mil ochocientos noventa.",
+          "who": "A"
+        },
+        {
+          "text": "Para ser equilibrados: el gobierno dice que tiene el pago asegurado, y hasta ahora cumplió todos los vencimientos. Los críticos señalan que las reservas siguen justas. Las dos cosas pueden ser ciertas a la vez.",
+          "who": "B"
+        },
+        {
+          "text": "El nueve de enero será la primera prueba del año. Lo vamos a seguir de cerca.",
+          "who": "A"
+        }
+      ],
+      "fuentes": [
+        {
+          "n": "Perfil",
+          "u": "https://www.perfil.com/economia/el-gobierno-pago-usd-332-millones-al-fmi-en-navidad-y-enfrenta-vencimientos-por-mas-de-usd-28.000-millones-en-2027-aOa0i0I6FMaL"
+        },
+        {
+          "n": "iProfesional",
+          "u": "https://www.iprofesional.com/finanzas/473331-gobierno-pago-332-millones-de-dolares-al-fmi-y-venceran-28000-millones-de-dolares-en-2027"
+        },
+        {
+          "n": "Perfil (swap con China)",
+          "u": "https://www.perfil.com/noticias/amp/economia/el-gobierno-aclaro-que-no-utilizara-el-swap-con-china-para-pagar-la-deuda-de-enero-de-donde-saldran-los-dolares-aBs0t7t7Gs8U.phtml"
+        },
+        {
+          "n": "Swissinfo",
+          "u": "https://www.swissinfo.ch/spa/argentina-asegura-saber-c%c3%b3mo-pagar-el-abultado-vencimiento-de-deuda-de-enero-de-2027/92591170"
+        },
+        {
+          "n": "El Cronista",
+          "u": "https://www.cronista.com/economia-politica/el-desafio-de-caputo-en-2027-de-donde-saldran-los-dolares-para-pagar-la-deuda-en-pleno-ano-electoral/"
+        }
+      ],
+      "id": "argentina-vencimientos-2027",
+      "importa": "De cómo se paguen esos vencimientos depende que Argentina pueda volver a endeudarse a tasas razonables, y eso influye en el dólar, la inflación y la actividad en pleno año de elecciones.",
+      "region": "Argentina",
+      "resumen": "El gobierno le pagó trescientos treinta y dos millones de dólares al Fondo Monetario Internacional el día de Navidad. Para dos mil veintisiete enfrenta vencimientos de deuda por más de veintiocho mil millones de dólares, en un año electoral. El primer gran pago a bonistas es el nueve de enero. El gobierno aseguró que sabe cómo pagarlo y aclaró que no usará el intercambio de monedas con China para hacerlo. Mientras tanto, el riesgo país volvió a acercarse a los ochocientos puntos.",
+      "titulo": "Argentina encara dos mil veintisiete con vencimientos por más de veintiocho mil millones de dólares, y el primer gran pago llega el nueve de enero"
+    },
+    {
+      "cat": "Ciencia y salud",
+      "contexto": "La vacuna contra el sarampión existe desde mil novecientos sesenta y tres, gracias al trabajo de John Enders. Estados Unidos había declarado eliminada la enfermedad en el año dos mil. Es uno de los virus más contagiosos que se conocen: una persona infectada puede contagiar a entre doce y dieciocho personas sin vacunar, por eso hace falta vacunar a cerca del noventa y cinco por ciento de la población para cortar su circulación.",
+      "debate": [
+        {
+          "text": "Hay algo trágico en esto: una enfermedad que los abuelos conocían bien y que los padres jóvenes nunca vieron. Esa falta de memoria es parte del problema. Cuando nadie recuerda el daño, el miedo se traslada a la vacuna.",
+          "who": "A"
+        },
+        {
+          "text": "Y el concepto clave es la inmunidad de grupo. No alcanza con que la mayoría esté vacunada: con un virus tan contagioso, una baja de pocos puntos en la cobertura abre la puerta a brotes. Es un problema de bien público: cada decisión individual afecta a los demás.",
+          "who": "B"
+        },
+        {
+          "text": "Italia tiene experiencia en esto. En dos mil diecisiete, después de brotes de sarampión, hizo obligatorias diez vacunas para inscribirse en la escuela. Fue polémico, pero la cobertura subió.",
+          "who": "A"
+        },
+        {
+          "text": "En Estados Unidos el debate es más político. Los datos oficiales sobre los casos son claros; las causas de la baja en la vacunación se discuten mucho más.",
+          "who": "B"
+        }
+      ],
+      "fuentes": [
+        {
+          "n": "Taipei Times",
+          "u": "https://www.taipeitimes.com/News/world/archives/2026/12/31/2003870403"
+        },
+        {
+          "n": "Axios",
+          "u": "https://www.axios.com/2026/12/11/measels-cases-worst-since-1991"
+        },
+        {
+          "n": "AJMC",
+          "u": "https://www.ajmc.com/view/us-measles-cases-top-9200-as-kindergarten-mmr-coverage-slips"
+        },
+        {
+          "n": "Chief Healthcare Executive",
+          "u": "https://www.chiefhealthcareexecutive.com/view/measles-cases-near-10-000-in-u-s-in-2026-and-concerns-rise-with-holidays"
+        }
+      ],
+      "id": "sarampion-estados-unidos-record",
+      "importa": "El sarampión es un termómetro de la confianza en las vacunas. Que vuelva con esta fuerza en el país más rico del mundo es una advertencia para todos los sistemas de salud, también los europeos.",
+      "region": "Estados Unidos",
+      "resumen": "Los Centros para el Control y la Prevención de Enfermedades de Estados Unidos contabilizan nueve mil novecientos treinta y cuatro casos confirmados de sarampión en el año, con veintitrés muertes. Wisconsin y Pensilvania tienen la mayor cantidad, y solo cinco estados no registraron casos. El mes pasado el país perdió el estatus de haber eliminado la transmisión continua del virus. La cobertura de la vacuna en los chicos que empiezan la escuela viene bajando.",
+      "titulo": "Estados Unidos roza los diez mil casos de sarampión, en su peor año desde mil novecientos noventa y uno"
+    },
+    {
+      "cat": "Cultura",
+      "contexto": "El Dalái Lama vive exiliado en la India desde mil novecientos cincuenta y nueve, y para Pekín es un separatista. En mil novecientos noventa y siete, las películas Kundun, de Martin Scorsese, y Siete años en el Tíbet, con Brad Pitt, provocaron represalias chinas contra Disney y contra el propio actor. Dune, la novela de Frank Herbert de mil novecientos sesenta y cinco, ya era en sí misma una reflexión sobre imperios, religión y recursos.",
+      "debate": [
+        {
+          "text": "Herbert construyó Dune con materiales muy concretos: el desierto, el islam, el petróleo convertido en especia. Una de sus fuentes fue un libro de Lesley Blanch sobre el imán Shamil, que resistió al imperio ruso en el Cáucaso. Es una obra sobre colonialismo, y por eso cada detalle de vestuario se lee políticamente.",
+          "who": "A"
+        },
+        {
+          "text": "Y el cálculo económico es evidente. China es uno de los mayores mercados de cine del mundo. Cancelar la gala fue una señal; dejar que la película se estrene igual permite que todos cobren. Es una forma de sanción que no rompe el negocio.",
+          "who": "B"
+        },
+        {
+          "text": "Lo que no sabemos es si hubo cortes o cambios en la versión que se exhibe en China. Eso no aparece en las fuentes, y conviene no suponerlo.",
+          "who": "A"
+        },
+        {
+          "text": "Para las marcas la lección es clara: en mercados sensibles, una frase en una entrevista puede costar más que una campaña entera.",
+          "who": "B"
+        }
+      ],
+      "fuentes": [
+        {
+          "n": "Taipei Times",
+          "u": "https://www.taipeitimes.com/News/world/archives/2026/12/31/2003870403"
+        },
+        {
+          "n": "Al Jazeera",
+          "u": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy"
+        },
+        {
+          "n": "Euronews",
+          "u": "https://www.euronews.com/2026/12/21/chinese-premiere-of-dune-part-three-cancelled-after-costume-designer-credits-dalai-lama"
+        },
+        {
+          "n": "South China Morning Post",
+          "u": "https://scmp.com/news/china/politics/article/3378741/dune-part-3-distributor-apologises-amid-dalai-lama-robe-row"
+        }
+      ],
+      "id": "dune-china-dalai-lama",
+      "importa": "Muestra cuánto pesa el mercado chino en las decisiones de Hollywood, y cómo un comentario sobre una prenda puede convertirse en un conflicto político.",
+      "region": "China",
+      "resumen": "La tercera película de Dune empezó hoy su exhibición general en China. Hace casi dos semanas se había cancelado su estreno de gala en el país, y también las funciones anticipadas, después de que la diseñadora de vestuario dijera que una túnica del personaje de Timothée Chalamet estaba inspirada en el Dalái Lama. La distribuidora pidió disculpas. Ahora la película se estrena igual, sin ceremonia.",
+      "titulo": "Dune Parte Tres llega hoy a los cines de China, pese a la polémica por un vestuario inspirado en el Dalái Lama"
+    }
+  ],
+  "titular": "La Reserva Federal anticipa más subas de tasas y Wall Street cierra en baja; el Kremlin habla de negociar en enero, Cuba dice que sus drones nunca fueron una amenaza y un informe sacude a la inteligencia artificial: SpaceX habría entrenado a Grok con los modelos de Anthropic",
+  "turno": "mañana"
+}
