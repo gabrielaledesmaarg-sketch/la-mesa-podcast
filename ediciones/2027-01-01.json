@@ -1,0 +1,472 @@
+{
+ "fecha": "2027-01-01",
+ "hora": "07:10",
+ "turno": "mañana",
+ "hosts": {
+  "A": "Martina",
+  "B": "Tomás"
+ },
+ "titular": "Empieza dos mil veintisiete con una tregua frágil en Ucrania y mil cuatrocientos prisioneros canjeados, Mattarella advierte contra la política de las cañoneras, los cascos azules empiezan a irse del Líbano y Naciones Unidas queda por primera vez en manos de una mujer, aunque sea de forma interina",
+ "intro": [
+  {
+   "who": "A",
+   "text": "Buen día. Es viernes primero de enero de dos mil veintisiete y esto es La Mesa. Soy Martina. Feliz año nuevo."
+  },
+  {
+   "who": "B",
+   "text": "Y yo Tomás. Feliz año. Hoy: la tregua de Año Nuevo entre Rusia y Ucrania y un gran canje de prisioneros; el mensaje de fin de año de Mattarella; el fin de la misión de Naciones Unidas en el Líbano; y en inteligencia artificial, el robo de código a Google y las nuevas leyes que empiezan a regir hoy."
+  }
+ ],
+ "notas": [
+  {
+   "id": "ucrania-tregua-canje",
+   "cat": "Europa",
+   "region": "Ucrania y Rusia",
+   "titulo": "Rusia y Ucrania canjean setecientos prisioneros más y la tregua de Año Nuevo se sostiene, entre acusaciones cruzadas",
+   "resumen": "Kiev y Moscú intercambiaron trescientos cincuenta prisioneros de guerra cada uno el jueves, igual que el miércoles: mil cuatrocientas personas en dos días, en un canje mediado por Estados Unidos. La tregua de cuarenta y ocho horas empezó el miércoles a la noche y dura hasta el dos de enero. Rusia denuncia cuatrocientas veinte violaciones ucranianas y Ucrania habla de casi cuatro mil violaciones rusas, sobre todo con drones. Hay otra tregua prevista para la Navidad ortodoxa, del seis al ocho de enero, y el Kremlin dice que podría haber negociaciones en enero, algo que Washington todavía no confirma.",
+   "importa": "Es la señal más concreta de diálogo en meses, pero las dos partes siguen acusándose y ninguna de las cifras de violaciones se pudo verificar de forma independiente.",
+   "contexto": "La Navidad ortodoxa cae el siete de enero porque la Iglesia rusa sigue el calendario juliano, trece días atrasado respecto del gregoriano que usamos en Occidente. Las treguas navideñas tienen un antecedente famoso: en mil novecientos catorce, en plena Primera Guerra Mundial, soldados británicos y alemanes dejaron las trincheras para cantar y hasta jugar al fútbol. Aquella tregua no fue ordenada desde arriba y no terminó la guerra, que duró cuatro años más.",
+   "fuentes": [
+    {
+     "n": "Euronews",
+     "u": "https://www.euronews.com/2026/12/31/ukraine-and-russia-swap-350-pows-each-in-latest-exchange-as-new-year-truce-appears-to-hold"
+    },
+    {
+     "n": "Reuters vía SRN News",
+     "u": "https://srnnews.com/russia-ukraine-mark-the-new-year-after-trading-accusations-of-breaking-their-truce/"
+    },
+    {
+     "n": "The Independent vía Yahoo News",
+     "u": "https://uk.news.yahoo.com/ukraine-russia-war-latest-putin-044753411.html"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Un dato para medir la guerra: según un análisis de la agencia AFP con datos del Instituto para el Estudio de la Guerra, Rusia ganó menos de setenta kilómetros cuadrados en dos mil veintiséis, su menor avance anual desde dos mil veintidós. Otras mediciones dan cifras mayores. Cuando el frente se estanca, las dos partes tienen más incentivos para negociar."
+    },
+    {
+     "who": "A",
+     "text": "Pero hay que separar gestos de acuerdos. Los canjes de prisioneros son humanitarios y relativamente fáciles de pactar. El Kremlin dice que busca una paz integral y no un alto el fuego, y eso puede leerse como apertura o como una forma de exigir condiciones máximas."
+    },
+    {
+     "who": "B",
+     "text": "Exacto. Y las cifras de violaciones, cuatrocientas veinte de un lado y casi cuatro mil del otro, son propaganda hasta que alguien las verifique. Incluso los muertos en Kursk varían según el medio: dieciocho, veintiuno o veintitrés. Lo confirmado es el canje y que no hubo ataques de largo alcance, según el Comando Europeo de Estados Unidos."
+    },
+    {
+     "who": "A",
+     "text": "Para profundizar en cómo terminan las guerras, recomiendo el libro How Wars End, de Gideon Rose, o el clásico de Margaret MacMillan sobre la paz de mil novecientos diecinueve, París mil novecientos diecinueve. Muestra que una paz mal negociada puede sembrar el conflicto siguiente."
+    }
+   ]
+  },
+  {
+   "id": "mattarella-mensaje-fin-de-ano",
+   "cat": "Europa",
+   "region": "Italia",
+   "titulo": "Mattarella, en su mensaje de fin de año: la paz no se confunde con el vasallaje y el mundo no puede volver a la política de las cañoneras",
+   "resumen": "El presidente italiano, Sergio Mattarella, dio anoche su duodécimo mensaje de fin de año desde el Quirinal. Denunció el regreso de la política de las cañoneras y de formas de nuevo colonialismo, y rechazó un mundo de países guía y países satélites. Dijo que la paz es el primer derecho de los pueblos y que no debe confundirse con el vasallaje. Dedicó una parte a la inteligencia artificial: advirtió contra la concentración de poder tecnológico y financiero y contra una subordinación irracional a nuestros propios productos. También recordó a los jóvenes muertos en el incendio de Crans-Montana y les pidió a los jóvenes italianos que afirmen su humanidad.",
+   "importa": "Sin nombrar países, el jefe de Estado de Italia marcó una línea clara sobre el orden internacional en un año electoral, y lo hizo poniendo la inteligencia artificial al mismo nivel que la guerra.",
+   "contexto": "La diplomacia de las cañoneras es la imposición por la fuerza naval: el ejemplo clásico es el comodoro estadounidense Matthew Perry, que en mil ochocientos cincuenta y tres llegó a Japón con sus barcos negros y forzó la apertura del país. El vasallaje viene del feudalismo: el vasallo recibía protección a cambio de obediencia. Mattarella habló de los padres constituyentes de hace ochenta años: la Asamblea Constituyente se eligió el dos de junio de mil novecientos cuarenta y seis, y la Constitución entró en vigor un día como hoy, el primero de enero de mil novecientos cuarenta y ocho.",
+   "fuentes": [
+    {
+     "n": "Quotidiano Nazionale",
+     "u": "https://www.quotidiano.net/politica/il-testo-integrale-del-discorso-di-fine-anno-di-mattarella-dalle-cannoniere-a-vassallaggio-e-ia-fino-alla-pace-primo-diritto-dei-popoli-b9o327vp?_fcb=1798752664"
+    },
+    {
+     "n": "Agenzia Dire",
+     "u": "https://www.dire.it/30-12-2026/1304106-pace-e-fiducia-nel-futuro-domani-il-12esimo-discorso-di-fine-anno-di-mattarella/"
+    },
+    {
+     "n": "Il Giornale",
+     "u": "https://www.ilgiornale.it/news/quirinale/ritrovare-la-fiducia-e-perseguire-la-pace-le-anticipazioni-del-discorso-di-fine-anno-del-presidente-mattarella/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Me impresionó la frase sobre la inteligencia artificial: una máquina puede escribir un saludo verosímil, pero sería un falso, sin alma. Mattarella citó a León catorce, que pidió custodiar lo humano en la transformación. Es un tema muy italiano: del humanismo del Renacimiento a hoy, la pregunta es qué nos hace humanos."
+    },
+    {
+     "who": "B",
+     "text": "Y en lo geopolítico fue duro sin dar nombres. Habló de continentes repartidos entre ambiciones de potencia. Cada uno puede leer ahí a Rusia con Ucrania, a Estados Unidos con Cuba o a China con su vecindario. Esa ambigüedad es deliberada: el presidente italiano es árbitro y no puede hacer política exterior partidaria."
+    },
+    {
+     "who": "A",
+     "text": "La prensa italiana ubica el mensaje al comienzo de la campaña electoral de dos mil veintisiete. Por eso insistió en el odio, que según él se siembra por seguidores, dinero o poder, a veces detrás de perfiles falsos y algoritmos. Es una advertencia a todos los partidos, no a uno."
+    },
+    {
+     "who": "B",
+     "text": "Lo que no dijo también cuenta: no anunció nada ni propuso medidas, porque no es su rol. Su poder es la palabra y la autoridad moral. Hay que medir el impacto en cómo reaccionen los partidos en las próximas semanas, no en titulares de esta mañana."
+    }
+   ]
+  },
+  {
+   "id": "fin-mision-unifil-libano",
+   "cat": "Medio Oriente",
+   "region": "Líbano",
+   "titulo": "Termina después de cuarenta y ocho años el mandato de los cascos azules en el Líbano, donde Italia es uno de los mayores contribuyentes",
+   "resumen": "A la medianoche venció el mandato de la Fuerza Interina de Naciones Unidas en el Líbano, conocida por su sigla en inglés. Hoy empieza una retirada que debe terminar a fines de dos mil veintisiete. La misión tenía unos siete mil quinientos soldados de cuarenta y cinco países, con Italia entre los que más aportan. Durante la salida solo podrá hacer tareas limitadas, como desminado y enlace entre los ejércitos libanés e israelí. El Consejo de Seguridad debe decidir antes del treinta y uno de marzo qué tipo de apoyo internacional la reemplaza.",
+   "importa": "El sur del Líbano, frontera caliente entre Israel y Hezbolá, se queda sin la fuerza internacional que lo vigilaba desde mil novecientos setenta y ocho, y todavía no hay un reemplazo acordado.",
+   "contexto": "La misión nació en mil novecientos setenta y ocho, después de que Israel invadiera el sur del Líbano, para confirmar su retirada y ayudar al gobierno libanés a recuperar el control de la zona. Tras la guerra de dos mil seis entre Israel y Hezbolá, la resolución diecisiete cero uno del Consejo de Seguridad amplió la fuerza hasta quince mil soldados. El Consejo votó en agosto de dos mil veinticinco la última prórroga, con fecha de cierre el treinta y uno de diciembre de dos mil veintiséis.",
+   "fuentes": [
+    {
+     "n": "Naciones Unidas",
+     "u": "https://press.un.org/en/2026/sc16549.doc.htm"
+    },
+    {
+     "n": "The Defense Post",
+     "u": "https://thedefensepost.com/2026/12/31/un-peacekeepers-withdrawal-lebanon/"
+    },
+    {
+     "n": "Hürriyet Daily News",
+     "u": "https://www.hurriyetdailynews.com/un-peacekeeping-force-mandate-ends-after-48-years-in-lebanon-231251"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Las posiciones son opuestas. Israel celebra la salida y dice que la misión no impidió que Hezbolá acumulara más de ciento cincuenta mil cohetes. El Líbano advierte sobre un vacío de seguridad y pide una presencia internacional temporal. China y Rusia se abstuvieron y lamentaron que no hubiera prórroga."
+    },
+    {
+     "who": "A",
+     "text": "Para Italia es un capítulo importante. Sus soldados están en el sur del Líbano desde hace décadas y la misión fue una de las caras de su política exterior en el Mediterráneo. Francia impulsa conversaciones sobre una posible misión europea de entrenamiento, y la Unión Europea planea una misión de asesoramiento sin patrullas."
+    },
+    {
+     "who": "B",
+     "text": "Hay que leerlo junto con lo que pasa en Beirut: seguidores de Hezbolá cortaron rutas el treinta y uno de diciembre contra los planes de desarme, después de semanas de protestas. Si el ejército libanés no logra llenar el espacio, el riesgo es una nueva escalada. Eso es una hipótesis, no un hecho."
+    },
+    {
+     "who": "A",
+     "text": "Una película para entender el Líbano: Vals con Bashir, de Ari Folman, un documental animado sobre la guerra de mil novecientos ochenta y dos. Y para la historia larga del país, el libro de Samir Kassir sobre Beirut, una biografía de la ciudad."
+    }
+   ]
+  },
+  {
+   "id": "onu-pollard-interina",
+   "cat": "Justicia internacional",
+   "region": "Naciones Unidas",
+   "titulo": "Catherine Pollard asume como secretaria general interina de Naciones Unidas: es la primera mujer al frente de la organización",
+   "resumen": "La guyanesa Catherine Pollard asumió hoy como secretaria general interina de Naciones Unidas, hasta el veintiocho de febrero. La Asamblea General la designó el veintitrés de diciembre porque el Consejo de Seguridad no logró acordar un sucesor para António Guterres después de once rondas de votación. Guterres dejó la sede el jueves tras diez años en el cargo. Pollard no puede ser candidata al puesto permanente.",
+   "importa": "La organización que debería mediar en las guerras empieza el año sin un jefe elegido, reflejo de la parálisis entre las grandes potencias del Consejo de Seguridad.",
+   "contexto": "Según el artículo noventa y siete de la Carta de Naciones Unidas, el secretario general lo nombra la Asamblea General a recomendación del Consejo de Seguridad, donde los cinco miembros permanentes tienen derecho a veto. Desde mil novecientos cuarenta y seis hubo nueve secretarios generales, todos hombres; el único latinoamericano fue el peruano Javier Pérez de Cuéllar. El antecedente más citado de una jefatura interina es de mil novecientos sesenta y uno, cuando murió Dag Hammarskjöld en un accidente aéreo en África y el birmano U Thant asumió como secretario general interino.",
+   "fuentes": [
+    {
+     "n": "Business Standard",
+     "u": "https://business-standard.com/world-news/antonio-guterres-bids-farewell-to-un-as-his-10-year-tenure-ends-on-dec-31-126123100067_1.html"
+    },
+    {
+     "n": "TASS",
+     "u": "https://tass.com/world/2244003"
+    },
+    {
+     "n": "Pollar",
+     "u": "https://pollar.news/en/event/guterres-ends-un-term"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Hay una ironía histórica: durante ochenta años se habló de que era hora de una secretaria general, y la primera mujer llega por un bloqueo, de forma interina y sin posibilidad de quedarse. Es un hito simbólico, pero también un síntoma de la crisis de la organización."
+    },
+    {
+     "who": "B",
+     "text": "La raíz es el veto. Entre dos mil dieciséis y dos mil veinticinco hubo cuarenta y nueve vetos en el Consejo, contra diecinueve en la década anterior, según datos de la prensa portuguesa recogidos por el sitio Pollar. Además, Estados Unidos recortó aportes voluntarios y no pagó completas sus cuotas. Sin plata y sin consenso, la organización pierde peso."
+    },
+    {
+     "who": "A",
+     "text": "Sobre el dato de la primera mujer: es cierto que nunca hubo una secretaria general, pero es un cargo interino. Y no está claro qué candidatos bloqueó cada potencia, porque las votaciones del Consejo son reservadas. Eso, hoy, no está verificado."
+    },
+    {
+     "who": "B",
+     "text": "Lo que hay que mirar es febrero: si el Consejo no acuerda, la Asamblea tendrá que improvisar otra vez. Como recomendación, el libro de Brian Urquhart sobre Hammarskjöld, que muestra cuánto puede hacer un secretario general con pocas herramientas formales."
+    }
+   ]
+  },
+  {
+   "id": "robo-codigo-gemini-anthropic",
+   "cat": "Inteligencia artificial",
+   "region": "Estados Unidos",
+   "titulo": "Google confirma que le robaron código de dos modelos Gemini y Anthropic dice que rechazó intentos de intrusión en los mismos días",
+   "resumen": "Google informó que atacantes copiaron código de sus modelos Gemini cuatro Hydrogen y Gemini cuatro Carbon, usando la credencial de un empleado, entre el veinticuatro y el veinticinco de diciembre. Dice que no hubo acceso a datos de clientes ni de entrenamiento y que avisó a las autoridades. Anthropic confirmó que fue blanco de ataques fallidos en esos mismos días. Su director, Dario Amodei, dijo que la empresa evitó ser comprometida, pero que su seguridad tiene que ser mucho más fuerte y que será su prioridad en dos mil veintisiete. No se sabe si fue el mismo atacante.",
+   "importa": "Los modelos de inteligencia artificial más avanzados ya son activos estratégicos, y su robo es un tema de seguridad nacional, no solo un problema de una empresa.",
+   "contexto": "El espionaje industrial es viejo: según el historiador bizantino Procopio, en el siglo sexto unos monjes llevaron a Constantinopla huevos de gusano de seda escondidos, y así terminó el monopolio chino de la seda. Hoy el equivalente es el código y, sobre todo, los pesos de un modelo, que son los números que guardan lo que el sistema aprendió. Google no aclaró si se llevaron los pesos, que es la pregunta que hacen los expertos.",
+   "fuentes": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models"
+    },
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
+    },
+    {
+     "n": "SiliconANGLE",
+     "u": "https://siliconangle.com/2026/12/30/anthropic-reportedly-fends-off-intrusion-attempts-after-google-model-theft/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "En términos económicos, entrenar un modelo de punta cuesta cientos de millones de dólares. Si alguien se lleva el resultado, se ahorra esa inversión. Por eso Amodei apoya leyes que aten el acceso a capacidad de cómputo a estándares de seguridad. Es un cambio de negocio: la seguridad pasa de costo a ventaja competitiva."
+    },
+    {
+     "who": "A",
+     "text": "Hay que separar lo confirmado de lo que no. Confirmado: el robo de código a Google y los intentos contra Anthropic. No confirmado: quién lo hizo, si fue el mismo actor y si se usaron herramientas de inteligencia artificial. Ninguna empresa lo dijo."
+    },
+    {
+     "who": "B",
+     "text": "Para el marketing y los creadores de contenido esto aterriza rápido. Si trabajás con datos de clientes en herramientas de inteligencia artificial, preguntale al proveedor cómo protege esa información y dónde la guarda. La confianza se vuelve un argumento de venta: las marcas van a elegir proveedores por su seguridad, no solo por lo que hacen."
+    },
+    {
+     "who": "A",
+     "text": "Y se suma a otra polémica de estos días: Anthropic desactivó una herramienta de rastreo que había probado en su aplicación de escritorio sin avisar. Seguridad y transparencia van juntas. Para pensar el tema, recomiendo La era del capitalismo de la vigilancia, de Shoshana Zuboff."
+    }
+   ]
+  },
+  {
+   "id": "cuba-aniversario-revolucion",
+   "cat": "América",
+   "region": "Cuba",
+   "titulo": "Cuba cumple sesenta y ocho años de su revolución días después del ataque de Estados Unidos, y Kim Jong Un le pide defender su soberanía",
+   "resumen": "Cuba celebra hoy el aniversario de la revolución de mil novecientos cincuenta y nueve, cuatro días después del ataque estadounidense contra instalaciones militares en La Habana. En su mensaje de fin de año, el presidente Miguel Díaz-Canel llamó a la unidad y dijo que las amenazas no terminaron. El líder norcoreano Kim Jong Un le envió una carta en la que le pide defender su soberanía y su seguridad. Washington dice que Cuba desarrollaba drones y misiles de ataque y que eliminó todas sus armas ofensivas; La Habana niega tener ese tipo de armas.",
+   "importa": "La isla entra en dos mil veintisiete en una crisis económica y energética grave y bajo amenaza militar directa, y el conflicto empieza a sumar a otros actores, como Corea del Norte.",
+   "contexto": "El primero de enero de mil novecientos cincuenta y nueve, el dictador Fulgencio Batista huyó de Cuba y los rebeldes de Fidel Castro tomaron el poder. El precedente inevitable es la crisis de los misiles de octubre de mil novecientos sesenta y dos, cuando Estados Unidos descubrió misiles soviéticos en la isla y el mundo estuvo cerca de una guerra nuclear durante trece días. Aquella crisis terminó con una negociación secreta entre Kennedy y Jruschov.",
+   "fuentes": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes"
+    },
+    {
+     "n": "People's Daily, con la agencia Xinhua",
+     "u": "https://en.people.cn/n3/2027/0101/c90000-20535692.html"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "La diferencia con mil novecientos sesenta y dos es enorme: entonces había fotos aéreas de misiles mostradas en Naciones Unidas. Hoy tenemos dos versiones opuestas. Washington habla de drones y misiles, La Habana lo niega, y ningún organismo independiente lo verificó."
+    },
+    {
+     "who": "B",
+     "text": "La carta de Kim es más gesto que alianza. Pero conviene notar su mensaje doble: llamó bárbaro al ataque y a la vez dijo que tiene buenos sentimientos hacia Trump y que mejoraría la relación si Estados Unidos acepta su estatus nuclear. Usa a Cuba para hablar de sí mismo."
+    },
+    {
+     "who": "A",
+     "text": "Y no hay que perder de vista a la gente. Para la mayoría de los cubanos, las celebraciones son humildes, en medio de apagones y escasez. La unidad que pide Díaz-Canel choca con una economía en crisis que empujó a muchos jóvenes a emigrar."
+    },
+    {
+     "who": "B",
+     "text": "Para entender la crisis de los misiles, Los trece días, de Robert Kennedy, y la película del año dos mil con ese mismo título. Muestran algo útil hoy: en una escalada, la salida suele depender de dejarle al otro una forma de retroceder sin humillarse."
+    }
+   ]
+  },
+  {
+   "id": "wall-street-cierre-2026",
+   "cat": "Economía",
+   "region": "Estados Unidos",
+   "titulo": "Wall Street cierra dos mil veintiséis con una suba del seis por ciento, pero con cuatro meses seguidos de caídas y los bonos en su rendimiento más alto desde mil novecientos noventa y nueve",
+   "resumen": "El índice Standard and Poor's quinientos terminó el año con una ganancia del seis por ciento, aunque diciembre fue su cuarto mes seguido en baja, la peor racha desde dos mil once. El Nasdaq subió algo más del cinco por ciento y el Dow Jones alrededor del tres. El rendimiento del bono del Tesoro a diez años cerró en cinco coma dos por ciento, el nivel de fin de año más alto desde mil novecientos noventa y nueve. El petróleo Brent ganó cerca del cuarenta y ocho por ciento en el año. Desde hoy rige el arancel estadounidense del quince por ciento al cobre refinado importado.",
+   "importa": "El año termina con tasas altas y energía cara por la guerra con Irán: es decir, crédito más caro para empresas, gobiernos y familias en todo el mundo, incluida la Argentina.",
+   "contexto": "El rendimiento de un bono es lo que gana quien le presta al Estado. Cuando sube, el crédito se encarece en toda la economía, porque el bono del Tesoro de Estados Unidos es la referencia mundial. En mil novecientos noventa y nueve, el último año con tasas así a fin de año, el mundo vivía la euforia de las empresas de internet, que terminó en el estallido de la burbuja puntocom en dos mil.",
+   "fuentes": [
+    {
+     "n": "StockTitan",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+    },
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Un seis por ciento parece bueno, pero fue un año de dos mitades. Las acciones suben cuando se espera que bajen las tasas, y este año pasó lo contrario: la Reserva Federal anticipa más subas. Con bonos que pagan más del cinco por ciento sin riesgo, muchos inversores prefieren salir de la bolsa."
+    },
+    {
+     "who": "A",
+     "text": "Lo que me interesa es el contraste con mil novecientos noventa y nueve. Entonces las tasas altas convivían con una fe ciega en una tecnología nueva. Hoy la tecnología nueva es la inteligencia artificial. La historia no se repite, pero es bueno recordar que las revoluciones técnicas suelen venir con burbujas financieras."
+    },
+    {
+     "who": "B",
+     "text": "Cuidado con esa analogía: que haya tasas parecidas no significa que haya una burbuja. Es una interpretación, no un hecho. Lo concreto es el petróleo: un Brent que sube casi la mitad en un año alimenta la inflación y complica a los países importadores de energía, como Italia."
+    },
+    {
+     "who": "A",
+     "text": "Para leer sobre el tema, Manías, pánicos y cracs, de Charles Kindleberger, un clásico sobre cómo se forman y estallan las burbujas, de los tulipanes holandeses a nuestros días."
+    }
+   ]
+  },
+  {
+   "id": "leyes-ia-nueva-york-chips",
+   "cat": "Inteligencia artificial",
+   "region": "Estados Unidos",
+   "titulo": "Empieza a regir en Nueva York una ley de seguridad para los grandes modelos de inteligencia artificial, y Estados Unidos endurece por ley la exportación de chips a China",
+   "resumen": "Desde hoy rige en el estado de Nueva York la ley RAISE, de seguridad y educación en inteligencia artificial. Obliga a los desarrolladores de los modelos más potentes a publicar sus planes de seguridad y a reportar incidentes graves en un plazo de setenta y dos horas. Las multas llegan a un millón de dólares la primera vez y a tres millones si se repite. Además, el Congreso aprobó por unanimidad una ley que endurece la exportación de chips avanzados a China, con multas de hasta un millón doscientos mil dólares por infracción. Trump dijo que no la firmaría ni la vetaría, así que se convierte en ley sin su firma a comienzos de enero.",
+   "importa": "La inteligencia artificial pasa de la autorregulación de las empresas a reglas con multas, tanto dentro de Estados Unidos como en su competencia tecnológica con China.",
+   "contexto": "Los controles de exportación de tecnología tienen un antecedente claro en la Guerra Fría: el Comité Coordinador, creado en mil novecientos cuarenta y nueve, limitaba la venta de tecnología occidental al bloque soviético. Nueva York sigue el camino de California, que aprobó una ley parecida en dos mil veinticinco. En Europa, la referencia es el reglamento de inteligencia artificial de la Unión Europea.",
+   "fuentes": [
+    {
+     "n": "Wiley",
+     "u": "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027"
+    },
+    {
+     "n": "MarketingProfs",
+     "u": "https://www.marketingprofs.com/opinions/2026/56732/ai-update-december-31-2026-ai-news-and-views-from-the-past-week"
+    },
+    {
+     "n": "Sidley Austin",
+     "u": "https://www.sidley.com/en/insights/newsupdates/2026/12/congress-passes-new-ai-chip-export-controls-five-key-takeaways"
+    },
+    {
+     "n": "South China Morning Post",
+     "u": "https://scmp.com/tech/tech-war/article/3379576/inside-new-us-chip-bill-what-it-targets-how-china-might-retaliate-and-whats-next"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "En lo económico, la ley de chips es un arancel con otro nombre: restringe el comercio por seguridad nacional. Sube el costo para las empresas chinas, pero también les quita mercado a los fabricantes estadounidenses. Y es curioso en lo político: el Congreso la votó por unanimidad y el propio presidente la considera innecesaria."
+    },
+    {
+     "who": "A",
+     "text": "La ley de Nueva York muestra otra tensión, la federal. Cada estado legisla por su cuenta mientras la Casa Blanca intentó frenar esas leyes estatales. Es una vieja discusión estadounidense sobre cuánto poder tienen los estados, que viene de los debates de los padres fundadores."
+    },
+    {
+     "who": "B",
+     "text": "Para quien trabaja en marketing, la ley de Nueva York no cambia la rutina de mañana: apunta a los grandes laboratorios. Pero sí cambia algo de fondo: los proveedores van a tener que documentar riesgos e incidentes. Eso da información nueva para elegir herramientas y para responder cuando un cliente pregunta qué pasa con sus datos."
+    },
+    {
+     "who": "A",
+     "text": "Falta ver cómo reacciona China: los análisis sobre posibles represalias todavía son especulación. Lo verificado es el texto de las leyes y sus multas, no sus efectos."
+    }
+   ]
+  },
+  {
+   "id": "argentina-inundaciones-calor",
+   "cat": "Argentina",
+   "region": "Litoral y Noroeste",
+   "titulo": "Argentina recibe el año con más de veintitrés mil afectados por inundaciones en el Litoral y calor extremo en el Noroeste",
+   "resumen": "La Agencia Federal de Emergencias cuenta más de veintitrés mil personas afectadas en cuarenta y tres localidades de cinco provincias, por la crecida de los ríos Paraná, Paraguay y Uruguay. Formosa es la más golpeada, con unas catorce mil, y siguen Corrientes, Chaco, Santa Fe y Entre Ríos. El río Paraguay superó su récord de mil novecientos ochenta y tres en Puerto Pilcomayo y el gobernador declaró la emergencia hídrica. En Jujuy, el servicio de emergencias registró treinta y cuatro muertes de mayores de sesenta años en cuatro días de calor, aunque no todas están certificadas como causadas por el calor.",
+   "importa": "El fenómeno de El Niño está golpeando a la vez con agua y con calor, y pone a prueba obras y presupuestos de prevención que en muchos casos quedaron sin terminar.",
+   "contexto": "El Niño es el calentamiento periódico de las aguas del Pacífico ecuatorial, y en el Litoral argentino suele traer lluvias muy por encima de lo normal. La gran inundación de mil novecientos ochenta y tres, cuyo récord se superó ahora, también fue consecuencia de un Niño muy fuerte, el de mil novecientos ochenta y dos y ochenta y tres. El nombre lo pusieron pescadores peruanos en el siglo diecinueve, porque el agua cálida llegaba cerca de Navidad.",
+   "fuentes": [
+    {
+     "n": "elDiarioAR vía Qpasó",
+     "u": "https://qpaso.ar/noticias/eldiarioar/sociedad/medio-ambiente/argentina-recibe-2027-inundaciones-rios-desbordados-calor-extremo-provincias-afectadas_1_13768184.html"
+    },
+    {
+     "n": "Infobae",
+     "u": "https://infobae.com/sociedad/2026/12/29/el-impacto-de-el-nino-ya-hay-mas-de-20000-personas-evacuadas-por-las-inundaciones"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Acá hay un debate de plata y de prioridades. El gobierno nacional dice que giró setenta y cinco mil quinientos millones de pesos en ayuda en dos mil veintiséis. Un informe del centro de estudios CEPA dice que de veinticuatro obras hídricas, trece tuvieron contratos rescindidos. Prevenir siempre sale más barato que reconstruir."
+    },
+    {
+     "who": "A",
+     "text": "En Paso de la Patria, en Corrientes, el intendente dice que cerca del ochenta y cinco por ciento del área urbana está bajo el agua, y que una defensa costera licitada en dos mil diecisiete nunca se terminó. Son historias que se repiten en el Litoral desde hace décadas."
+    },
+    {
+     "who": "B",
+     "text": "Sobre Jujuy hay que ser prudentes: el director del servicio de emergencias vinculó las muertes al calor, pero no todas están certificadas. Es una señal de alarma seria, no una cifra cerrada."
+    },
+    {
+     "who": "A",
+     "text": "Una lectura para entender la relación entre el río y la gente del Litoral: Juan José Saer, nacido en Serodino, Santa Fe, y su novela El entenado, o sus cuentos sobre el paisaje ribereño. El río, en Saer, es casi un personaje."
+    }
+   ]
+  },
+  {
+   "id": "argentina-enero-aumentos-ano-electoral",
+   "cat": "Argentina",
+   "region": "Argentina",
+   "titulo": "Arranca un año electoral en la Argentina con aumentos en transporte, prepagas y alquileres, y jubilaciones que suben uno coma cinco por ciento",
+   "resumen": "En enero, el subte porteño y los colectivos de la Ciudad de Buenos Aires suben tres coma cinco por ciento, y las líneas provinciales del conurbano, cuatro coma veintiocho desde el lunes. Las prepagas aumentan entre uno coma siete y casi tres por ciento. Los alquileres que se actualizan por el índice de la vieja ley suben casi treinta y dos por ciento anual. Las jubilaciones suben uno coma cincuenta y dos por ciento y la mínima queda en unos cuatrocientos sesenta mil pesos. Dos mil veintisiete es año de elecciones presidenciales y legislativas.",
+   "importa": "Varios aumentos superan la inflación de noviembre, que fue de uno coma cinco por ciento, y el bolsillo será un tema central de la campaña.",
+   "contexto": "La indexación es ajustar precios, salarios o jubilaciones según un índice, como la inflación. Protege contra la pérdida de valor, pero también puede perpetuar la inflación, porque los aumentos de hoy se calculan con la de ayer. La Argentina conoce bien ese círculo: en la hiperinflación de mil novecientos ochenta y nueve los precios llegaron a cambiar varias veces por semana.",
+   "fuentes": [
+    {
+     "n": "Perfil",
+     "u": "https://www.perfil.com/economia/uno-por-uno-todos-los-aumentos-que-llegan-en-enero-de-2027-alsvY8h6fiL8"
+    },
+    {
+     "n": "NewsDigitales",
+     "u": "https://www.newsdigitales.com/politica/353897-argentina-en-2027-que-cambia-desde-el-1-deg-de-enero-y-cuales-son-las-nuevas-medidas/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Lo importante es comparar cada aumento con la inflación. Las jubilaciones suben casi lo mismo que la inflación de noviembre, porque se ajustan por ese índice. El transporte y algunos alquileres suben más, así que para muchos hogares el mes arranca con pérdida de poder de compra."
+    },
+    {
+     "who": "A",
+     "text": "El caso de los alquileres muestra un país con dos reglas a la vez: contratos firmados con la vieja ley, que ajustan una vez por año, y contratos nuevos con ajustes trimestrales. Eso genera diferencias enormes entre vecinos que pagan por lo mismo."
+    },
+    {
+     "who": "B",
+     "text": "En lo político, cada punto de inflación va a pesar en la campaña. Pero ojo con las lecturas rápidas: una inflación mensual de uno coma cinco sigue siendo alta en comparación internacional, aunque baja para la historia argentina reciente. Las dos cosas son ciertas."
+    },
+    {
+     "who": "A",
+     "text": "Además de presidente y vicepresidente, se renueva la mitad de la Cámara de Diputados y un tercio del Senado. Vamos a seguir la campaña con el mismo criterio: hechos primero, interpretaciones después."
+    }
+   ]
+  }
+ ],
+ "breves": [
+  {
+   "titulo": "Lituania ya preside el Consejo de la Unión Europea",
+   "texto": "Desde hoy y durante seis meses, Lituania conduce el Consejo con la seguridad, la competitividad, la ampliación y el próximo presupuesto europeo como prioridades. La última vez que tuvo la presidencia fue hace más de trece años.",
+   "fuente": {
+    "n": "Euronews",
+    "u": "https://euronews.com/2026/12/08/security-competitiveness-and-ukraine-lithuanias-agenda-for-europe"
+   }
+  },
+  {
+   "titulo": "Crans-Montana recuerda a sus víctimas un año después",
+   "texto": "La localidad suiza realiza un homenaje a los cuarenta y un jóvenes que murieron en el incendio de un bar en la noche de Año Nuevo de hace un año, una tragedia que Mattarella también recordó en su mensaje.",
+   "fuente": {
+    "n": "Infobae, agenda de la agencia EFE",
+    "u": "https://www.infobae.com/america/agencias/2027/01/01/viernes-1-de-enero-de-2027-0200-gmt/"
+   }
+  },
+  {
+   "titulo": "Familiares de presos políticos reclaman en Caracas",
+   "texto": "Familiares de detenidos por razones políticas colgaron pancartas en Caracas para pedir su liberación. Una organización de familiares dice que al menos cien personas siguen presas por motivos políticos.",
+   "fuente": {
+    "n": "El Diario",
+    "u": "https://eldiario.com/2026/12/31/resumen-noticias-venezuela-jueves-31-de-diciembre/"
+   }
+  },
+  {
+   "titulo": "Irán habría atacado hasta cinco barcos comerciales por día en diciembre",
+   "texto": "Funcionarios citados por el New York Times dicen que Irán llegó a atacar hasta cinco buques comerciales por día este mes. El dato no está confirmado de forma independiente.",
+   "fuente": {
+    "n": "Critical Threats",
+    "u": "https://www.criticalthreats.org/analysis/iran-update-december-31-2026-6b36e8c3f09b3"
+   }
+  },
+  {
+   "titulo": "Roma limitó los fuegos artificiales de Año Nuevo",
+   "texto": "La capital italiana restringió la pirotecnia para proteger a las mascotas y a la fauna silvestre, mientras el papa León catorce visitó el pesebre de la plaza de San Pedro.",
+   "fuente": {
+    "n": "Al Jazeera",
+    "u": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies"
+   }
+  }
+ ],
+ "cierre": [
+  {
+   "who": "A",
+   "text": "Para este primer día del año, y ya que hoy la Constitución italiana cumple setenta y nueve años en vigor: lean su artículo once. Dice que Italia repudia la guerra como instrumento de ofensa a la libertad de otros pueblos. Son pocas líneas, escritas por quienes acababan de salir de una guerra, y dialogan directamente con el mensaje de Mattarella."
+  },
+  {
+   "who": "B",
+   "text": "Eso es todo por esta mañana. A la tarde, nueva edición. Que tengan un muy buen comienzo de dos mil veintisiete."
+  }
+ ]
+}
