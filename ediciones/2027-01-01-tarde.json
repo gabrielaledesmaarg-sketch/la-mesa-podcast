@@ -1,0 +1,382 @@
+{
+ "fecha": "2027-01-01",
+ "hora": "18:40",
+ "turno": "tarde",
+ "hosts": {
+  "A": "Martina",
+  "B": "Tomás"
+ },
+ "titular": "Bancos europeos apagan sus servicios en línea por ciberataques, Zelensky, Xi Jinping y Milei marcan el tono del año, California obliga a mostrar las imágenes hechas con inteligencia artificial y Drácula y Brecht pasan al dominio público",
+ "intro": [
+  {
+   "who": "A",
+   "text": "Buenas tardes. Es viernes primero de enero de dos mil veintisiete y esto es La Mesa, edición de la tarde. Soy Martina."
+  },
+  {
+   "who": "B",
+   "text": "Y yo Tomás. Esta tarde: el apagón preventivo de la banca en línea en Italia y en otros países europeos por ciberataques; los mensajes de fin de año de Zelensky, Xi Jinping y Milei; en inteligencia artificial, la nueva regla de California sobre imágenes generadas y la primera ley integral de China; y las obras que desde hoy pasan al dominio público."
+  }
+ ],
+ "notas": [
+  {
+   "id": "bancos-europa-ciberataques",
+   "cat": "Europa",
+   "region": "Italia y Europa",
+   "titulo": "Bancos de media Europa cortan sus servicios en línea por ciberataques, y en Italia doscientas veintitrés entidades quedan sin aplicaciones hasta el lunes",
+   "resumen": "El consorcio informático CSE, con sede cerca de Bolonia, suspendió los servicios en línea de los doscientos veintitrés bancos que atiende desde las seis de la tarde del treinta y uno de diciembre hasta las siete de la mañana del cuatro de enero: unas ochenta y cinco horas. La medida llega después de un ataque en Navidad. Su director, Vittorio Lombardi, dijo que el ataque usó inteligencia artificial, que vino de Singapur y del Lejano Oriente y que no se robaron datos ni dinero, algo que nadie verificó de forma independiente. En bancos como Sanfelice mil ochocientos noventa y tres siguen funcionando los cajeros y los pagos con tarjeta. En Países Bajos, el banco público BNG, que procesa pagos de casi todos los municipios, confirmó un incidente, y también hubo problemas en Alemania, Malta, Bélgica y Francia.",
+   "importa": "Es una ola de ataques que las propias autoridades europeas vinculan con la velocidad que da la inteligencia artificial, y muestra cuánto depende el sistema de unos pocos proveedores compartidos.",
+   "contexto": "Italia inventó buena parte de la banca moderna: la palabra banco viene de las mesas de los cambistas medievales, y el Monte dei Paschi de Siena, fundado en mil cuatrocientos setenta y dos, es el banco en actividad más antiguo del mundo. Hoy la fragilidad no está en la bóveda sino en los proveedores informáticos. Los economistas lo llaman riesgo de concentración: si muchos dependen de un solo nodo, una falla ahí se propaga a todos.",
+   "fuentes": [
+    {
+     "n": "Security Affairs",
+     "u": "https://securityaffairs.com/206979/cyber-crime/cyberattacks-disrupt-services-of-european-banks.html"
+    },
+    {
+     "n": "Pollar, con Adnkronos, La Stampa e Il Sole 24 Ore",
+     "u": "https://pollar.news/en/event/cse-halts-italian-bank-apps"
+    },
+    {
+     "n": "Startup Fortune",
+     "u": "https://startupfortune.com/cse-takes-italian-bank-apps-offline-over-new-year-after-a-christmas-cyberattack/"
+    },
+    {
+     "n": "Gizmo Times",
+     "u": "https://www.gizmotimes.com/news/italy-cse-banking-services-cyberattack-new-year-shutdown/61722"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Los números son llamativos. El gobierno italiano contó mil cuatrocientos veintidós incidentes con impacto confirmado entre octubre y fines de diciembre, contra ciento treinta y siete un año antes. Y según el Banco Central Europeo, los bancos le reportaron noventa incidentes en dos mil veintiséis, el doble que el año anterior. Cerca del cuarenta por ciento de los incidentes graves viene de proveedores externos."
+    },
+    {
+     "who": "A",
+     "text": "Pero conviene separar. Que el ataque usó inteligencia artificial lo dice la propia empresa atacada, y es también una explicación cómoda. Lo verificado es el corte, su duración y los bancos que lo anunciaron. Todavía no hay una lista oficial completa de entidades afectadas, y algunos avisos a los clientes hablan solo de mantenimiento."
+    },
+    {
+     "who": "B",
+     "text": "Hay una lección de negocio. Cerrar ochenta y cinco horas en plenas fiestas es caro, pero más barato que un robo. Para cualquier empresa, también una marca, la pregunta es de qué proveedores dependés y qué pasa si uno se cae. Y cómo se lo contás a tus clientes, porque la falta de información es lo más criticado acá."
+    },
+    {
+     "who": "A",
+     "text": "Para ver esta historia con perspectiva larga, recomiendo El triunfo del dinero, de Niall Ferguson. Empieza justamente con los Medici en Florencia y muestra que cada innovación financiera trajo su propio tipo de crisis."
+    }
+   ]
+  },
+  {
+   "id": "ucrania-zelensky-kim",
+   "cat": "Europa",
+   "region": "Ucrania, Rusia y Corea del Norte",
+   "titulo": "Actualización sobre Ucrania: Zelensky despide el año con un balance de guerra y Kim Jong Un promete seguir apoyando a Rusia en dos mil veintisiete",
+   "resumen": "En su mensaje de fin de año, Volodímir Zelensky dijo que la guerra ya lleva mil setecientos setenta y un días. Contó tres mil setecientos treinta y ocho prisioneros liberados en dos mil veintiséis y casi doce mil desde la invasión a gran escala. Dijo que Ucrania abrió los seis bloques de negociación para entrar en la Unión Europea y que consiguió casi cien mil millones de euros de apoyo, y anunció que su capacidad de misiles balísticos pasará a uso regular el año próximo. Del otro lado, la agencia oficial norcoreana informó que Kim Jong Un le escribió a Putin para prometerle apoyo político inquebrantable y toda la ayuda posible. La tregua de Año Nuevo vence mañana.",
+   "importa": "Los mensajes de fin de año muestran que las dos partes se preparan para seguir, mientras la tregua y los canjes siguen siendo gestos limitados.",
+   "contexto": "La adhesión a la Unión Europea se negocia en treinta y cinco capítulos agrupados en seis bloques, desde el Estado de derecho hasta el medio ambiente. Abrirlos no significa cerrarlos: el bloque de los fundamentos es el primero que se abre y el último que se cierra. Del otro lado, Rusia y Corea del Norte firmaron en junio de dos mil veinticuatro un tratado de asociación estratégica integral que incluye asistencia militar mutua si uno de los dos es atacado, el vínculo más estrecho entre Moscú y Pionyang desde la Guerra Fría.",
+   "fuentes": [
+    {
+     "n": "Presidencia de Ucrania",
+     "u": "https://www.president.gov.ua/en/news/novorichne-privitannya-prezidenta-ukrayini-volodimira-zelens-108061"
+    },
+    {
+     "n": "The Korea Times, con Yonhap",
+     "u": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261231/n-koreas-kim-vows-unshakable-support-for-putin-ahead-of-new-year"
+    },
+    {
+     "n": "United24 Media",
+     "u": "https://united24media.com/war-in-ukraine/kim-jong-un-pledges-continued-military-support-for-russias-war-against-ukraine-in-2027-25713"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Las cifras de Zelensky hay que tomarlas como lo que son: su versión. Habló de un millón setecientas mil bajas rusas y de decenas de localidades recuperadas. Nada de eso está verificado de forma independiente, y contrasta con lo que contamos a la mañana: según otros análisis, el frente casi no se movió este año."
+    },
+    {
+     "who": "B",
+     "text": "Lo de Kim es más concreto. Según la agencia surcoreana Yonhap, los expertos leen esa ayuda posible como cooperación militar, incluido el envío de tropas. Una interpretación muy extendida es que a una economía aislada por sanciones, como la norcoreana, la guerra le da divisas, tecnología y energía. Por eso le conviene que siga."
+    },
+    {
+     "who": "A",
+     "text": "El otro eje es Europa. Abrir los seis bloques es un paso político fuerte, pero la historia pide paciencia: Turquía es candidata desde mil novecientos noventa y nueve y sus negociaciones están congeladas desde hace años. La adhesión es un maratón, no una carrera corta."
+    },
+    {
+     "who": "B",
+     "text": "Mañana termina la tregua. Hay que mirar si vuelven los ataques de largo alcance después del dos de enero y si se confirma la pausa de la Navidad ortodoxa, del seis al ocho. Para entender a Corea del Norte, recomiendo el libro de Andréi Lankov, The Real North Korea."
+    }
+   ]
+  },
+  {
+   "id": "xi-mensaje-2027",
+   "cat": "Asia",
+   "region": "China",
+   "titulo": "Xi Jinping anuncia un año de congreso del Partido y del centenario del ejército, y suaviza el tono sobre Taiwán",
+   "resumen": "En su mensaje de Año Nuevo, el presidente chino Xi Jinping dijo que la economía alcanzaría unos ciento cuarenta y ocho billones de yuanes en dos mil veintiséis, una cifra proyectada; según la agencia Xinhua, citada por Associated Press, equivale a un crecimiento de cuatro coma seis por ciento. Destacó la inteligencia artificial, los robots y los medicamentos innovadores como nuevos motores. Anunció que en dos mil veintisiete se reunirá el vigésimo primer congreso del Partido Comunista, donde se espera que obtenga un cuarto mandato, y recordó el centenario del ejército. Sobre Taiwán, pidió que más habitantes de la isla se sumen a la causa de la reunificación, sin dar plazos.",
+   "importa": "El congreso del Partido define quién y cómo gobierna la segunda economía del mundo, y cualquier cambio de tono sobre Taiwán se mira con lupa en Washington y en Taipéi.",
+   "contexto": "El Partido Comunista Chino celebró su primer congreso en Shanghái en mil novecientos veintiuno, con apenas un puñado de delegados, entre ellos un joven Mao Zedong. Desde los años ochenta se reúne cada cinco años. El ejército nació el primero de agosto de mil novecientos veintisiete con el levantamiento de Nanchang, y por eso su bandera lleva los caracteres chinos del ocho y el uno.",
+   "fuentes": [
+    {
+     "n": "Gobierno de China, texto completo",
+     "u": "https://english.www.gov.cn/news/202612/31/content_WS6b364107c6d00ca5f9a0f2e6.html"
+    },
+    {
+     "n": "Associated Press vía PBS",
+     "u": "https://www.pbs.org/newshour/world/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message"
+    },
+    {
+     "n": "The Eastern Herald",
+     "u": "https://easternherald.com/2026/12/31/xi-jinping-2027-new-year-message-party-congress-taiwan/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "El cambio de palabras es lo interesante. Hace un año Xi dijo que la reunificación era imparable; ahora invita. En la tradición política china el lenguaje oficial se mide al milímetro, un poco como los documentos del Vaticano. Pero un cambio de tono no es un cambio de política, y no anunció nada concreto."
+    },
+    {
+     "who": "B",
+     "text": "En lo económico, un cuatro coma seis por ciento es bueno para una economía de ese tamaño, pero es una cifra oficial y proyectada. Lo más revelador es la apuesta: inteligencia artificial, robots y medicamentos. China quiere pasar de fábrica del mundo a laboratorio del mundo, y esta misma semana envió al Parlamento su primera ley integral de inteligencia artificial."
+    },
+    {
+     "who": "A",
+     "text": "Xi también mencionó la reunión de noviembre en Shenzhen entre China, Estados Unidos y Rusia, que terminó con una declaración hacia la paz. Según Associated Press, ese texto no nombró ni a Ucrania ni a la guerra de Irán. Las grandes declaraciones a veces dicen más por lo que callan."
+    },
+    {
+     "who": "B",
+     "text": "Para entender cómo funciona por dentro el poder en China, recomiendo El Partido, de Richard McGregor, periodista que fue corresponsal en Pekín. Explica por qué el congreso importa más que cualquier elección."
+    }
+   ]
+  },
+  {
+   "id": "california-ley-procedencia-ia",
+   "cat": "Inteligencia artificial",
+   "region": "Estados Unidos",
+   "titulo": "Desde hoy, las grandes plataformas en California tienen que mostrar si una imagen o un video trae la marca de haber sido hecho con inteligencia artificial",
+   "resumen": "Empezó a regir una nueva etapa de la ley de transparencia de inteligencia artificial de California. Las redes sociales, los buscadores y los servicios de mensajería o de archivos con más de dos millones de usuarios por mes deben detectar los datos de procedencia incrustados en fotos y videos y mostrarle al usuario cuándo existen. Tampoco pueden borrarlos a sabiendas cuando es técnicamente posible conservarlos. Las plataformas que ofrecen modelos generativos para descargar no pueden distribuir sistemas que no marquen su contenido. Las multas son de cinco mil dólares por infracción, y cada día cuenta como una infracción distinta. Desde dos mil veintiocho, las cámaras y los teléfonos nuevos vendidos en California deberán incluir esa marca por defecto.",
+   "importa": "California es la casa de las grandes tecnológicas: lo que se exige allí suele terminar aplicándose en todo el mundo.",
+   "contexto": "Los datos de procedencia funcionan como una firma invisible que dice con qué cámara o con qué programa se creó un archivo y qué cambios tuvo. La idea de certificar el origen es vieja: las marcas de agua en el papel aparecieron en Fabriano, en Italia, a fines del siglo trece, para identificar al fabricante. Y desconfiar de las imágenes tampoco es nuevo: en la Unión Soviética de Stalin se borraba de las fotos a los dirigentes caídos en desgracia.",
+   "fuentes": [
+    {
+     "n": "OneTrust",
+     "u": "https://www.onetrust.com/blog/california-ai-transparency-act-requirements-deadlines-and-compliance-steps/"
+    },
+    {
+     "n": "Morgan Lewis",
+     "u": "https://www.morganlewis.com/pubs/2026/08/new-california-ai-disclosure-rules-become-operative"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "En lo económico, esto crea un mercado nuevo: el de la verificación. Alguien tiene que fabricar, leer y certificar esas firmas. Y es un ejemplo de lo que el politólogo David Vogel llamó efecto California: cuando un mercado grande fija un estándar exigente, las empresas lo adoptan en todas partes porque es más barato que tener dos versiones."
+    },
+    {
+     "who": "A",
+     "text": "Pero la ley tiene límites. Solo obliga a mostrar la información cuando el archivo ya trae la firma. Si alguien la borra antes de subirlo, o usa un modelo que no la pone, la plataforma no ve nada. Es una herramienta de transparencia, no una garantía contra las falsificaciones."
+    },
+    {
+     "who": "B",
+     "text": "Para el marketing y los creadores de contenido esto aterriza ya. Si usás imágenes generadas en campañas, asumí que pueden aparecer etiquetadas. Conviene decidirlo antes y contarlo con naturalidad: una marca que avisa que usó inteligencia artificial queda mejor que una a la que la delata la plataforma. Y revisá que tus herramientas de edición no borren esos datos."
+    },
+    {
+     "who": "A",
+     "text": "Detrás hay un debate viejo sobre la verdad de las imágenes. Lo recomiendo en un clásico: Sobre la fotografía, de Susan Sontag, escrito mucho antes de todo esto y que sigue explicando por qué creemos en lo que vemos."
+    }
+   ]
+  },
+  {
+   "id": "milei-mensaje-2027",
+   "cat": "Argentina",
+   "region": "Argentina",
+   "titulo": "Milei abre el año electoral: admite que la recuperación no llegó a todos, promete menos inflación y dice que ganará sin plan platita",
+   "resumen": "En un mensaje de fin de año publicado desde la Quinta de Olivos, el presidente Javier Milei reconoció que todavía hay millones de argentinos que esperan que la recuperación llegue de lleno a su casa, y pronosticó que dos mil veintisiete será mejor que dos mil veintiséis. Este viernes habló más de una hora en un programa de streaming de Año Nuevo: dijo que la inflación está claramente a la baja y que espera una recuperación de los salarios reales y de la demanda. Sostuvo que su partido puede superar el cuarenta por ciento en las elecciones de octubre sin recurrir al plan platita. También dijo que, con más control del Congreso, podría terminar sus reformas en seis meses.",
+   "importa": "Es el primer tono de campaña del año: el gobierno apuesta a que la baja de la inflación pese más que un bolsillo todavía golpeado.",
+   "contexto": "Plan platita es la expresión popular para el gasto público que un gobierno aumenta antes de una elección para mejorar el ánimo de los votantes. Los economistas lo estudian desde mil novecientos setenta y cinco, cuando William Nordhaus describió el ciclo político de la economía: estimular antes de votar y ajustar después. En la Argentina la práctica es tan conocida que tiene nombre propio.",
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "u": "https://www.infobae.com/politica/2027/01/01/milei-hablo-una-hora-en-un-streaming-de-ano-nuevo-elogio-a-pedro-rosenblat-y-aseguro-vamos-a-ganar-la-eleccion-sin-tener-que-hacer-plan-platita/"
+    },
+    {
+     "n": "La Nación",
+     "u": "https://www.lanacion.com.ar/politica/milei-publico-un-mensaje-de-fin-de-ano-se-que-todavia-hay-millones-que-esperan-que-la-recuperacion-nid31122026/"
+    },
+    {
+     "n": "El Día",
+     "u": "https://www.eldia.com/politica-y-economia/milei-salio-en-vivo-en-ano-nuevo-vaticino-menos-inflacion-y-crecimiento-en-2027-politica-y-economia_1798813707"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Vamos a las cifras, que son del propio gobierno. Milei dice que la pobreza bajó de cincuenta y siete a alrededor de treinta y dos por ciento, que hay superávit fiscal desde hace tres años y que la economía creció un siete por ciento desde que asumió. Parte de la oposición cuestiona cómo se miden algunas estadísticas. Son afirmaciones de campaña: hay que contrastarlas."
+    },
+    {
+     "who": "A",
+     "text": "Me interesa el gesto de admitir que la recuperación no llegó a todos. Es un cambio de registro para un presidente que suele hablar en superlativos. Y el escenario también dice algo: un streaming, no una cadena nacional. La campaña de este año se va a jugar en esas pantallas."
+    },
+    {
+     "who": "B",
+     "text": "Lo de ganar sin plan platita es una promesa verificable: se puede seguir mes a mes en el gasto público. Y ojo con el contexto que él mismo citó, petróleo caro y tasas altas en Estados Unidos. Eso encarece el crédito para la Argentina justo en un año en que necesita financiarse."
+    },
+    {
+     "who": "A",
+     "text": "Para entender por qué la Argentina vive en ciclos de euforia y crisis, recomiendo El ciclo de la ilusión y el desencanto, de Pablo Gerchunoff y Lucas Llach. Es una historia económica del país contada con claridad y sin trinchera."
+    }
+   ]
+  },
+  {
+   "id": "china-ley-ia-borrador",
+   "cat": "Inteligencia artificial",
+   "region": "China",
+   "titulo": "China lleva al Parlamento su primera ley integral de inteligencia artificial: ochenta y un artículos y gestión por niveles de riesgo",
+   "resumen": "El borrador de ley de inteligencia artificial del Consejo de Estado chino llegó al Comité Permanente de la Asamblea Popular Nacional para su primera lectura, en la sesión del veintiocho al treinta y uno de diciembre. Tiene seis capítulos y ochenta y un artículos. Crea un mecanismo nacional de coordinación, un sistema de gestión por niveles y categorías y obligaciones de seguridad durante toda la vida de un sistema, con responsabilidades legales si se incumplen. El texto completo todavía no se conoce públicamente y se espera una consulta de al menos treinta días. Por regla general, una ley china necesita tres lecturas antes de aprobarse.",
+   "importa": "Con Europa, que ya tiene su reglamento, y Estados Unidos, que legisla estado por estado, China completa el mapa de tres modelos distintos para gobernar la inteligencia artificial.",
+   "contexto": "China planificó esta ley hace casi una década: en dos mil diecisiete el Consejo de Estado se fijó la meta de tener leyes básicas de inteligencia artificial para dos mil veinticinco y un sistema más completo para dos mil treinta. Hasta ahora regulaba por partes, con normas específicas para algoritmos de recomendación, falsificaciones profundas y modelos generativos. Es la lógica de la planificación: primero se fija el rumbo y después se escribe la norma.",
+   "fuentes": [
+    {
+     "n": "Global Times",
+     "u": "https://www.globaltimes.cn/page/202612/1377019.shtml"
+    },
+    {
+     "n": "China Daily",
+     "u": "https://www.chinadaily.com.cn/a/202612/28/WS6b327c70e4b03ebf851a4d8f.html"
+    },
+    {
+     "n": "Chambers and Partners",
+     "u": "https://chambers.com/articles/a-milestone-for-ai-in-china-the-draft-ai-law-reaches-the-top-legislature"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Para los negocios, la palabra clave es previsibilidad. Un investigador citado por Global Times dijo que el valor del texto es dar un marco nacional unificado, y se habla de zonas de prueba para salud, conducción autónoma y finanzas. Es el mismo método que China usó con las zonas económicas especiales desde mil novecientos ochenta, empezando por Shenzhen: experimentar en un lugar y después extender."
+    },
+    {
+     "who": "A",
+     "text": "Hay que ser prudentes: los ochenta y un artículos todavía no se publicaron completos. Algunos resúmenes hablan de una categoría de inteligencia artificial crítica bajo control estatal, con poder de apagado de emergencia, pero eso hay que confirmarlo cuando se conozca el texto. Lo que tenemos son descripciones de medios oficiales."
+    },
+    {
+     "who": "B",
+     "text": "Para el marketing el efecto es indirecto, pero real. Los modelos chinos abiertos se usan cada vez más en herramientas de todo el mundo, y las marcas que trabajan con China van a tener que revisar qué obligaciones trae cada proveedor. El mapa regulatorio pasa a ser parte de la elección de herramientas."
+    },
+    {
+     "who": "A",
+     "text": "Para entender la carrera tecnológica entre China y Estados Unidos, recomiendo Superpotencias de la inteligencia artificial, de Kai-Fu Lee. Tiene algunos años, pero explica bien por qué China ve esta tecnología como un proyecto de Estado."
+    }
+   ]
+  },
+  {
+   "id": "anthropic-privacidad-escritorio",
+   "cat": "Inteligencia artificial",
+   "region": "Estados Unidos",
+   "titulo": "Actualización: Anthropic pide disculpas por una verificación oculta en su aplicación de escritorio y enfrenta una demanda colectiva",
+   "resumen": "Anthropic confirmó que entre el quince y el veintisiete de diciembre probó, en menos del diez por ciento de las cuentas individuales de su aplicación de escritorio, un componente que revisaba datos del equipo, como identificadores de hardware, sistema operativo, antivirus o uso de redes privadas virtuales. La empresa dice que buscaba prevenir fraudes, que no leyó conversaciones ni documentos, que ya borró los datos y que desactivó el código. Las cuentas de empresa quedaron fuera de la prueba. Un empleado de la compañía reconoció que debieron ser mucho más transparentes. Según el sitio Tom's Hardware, dos suscriptores presentaron el treinta de diciembre una demanda colectiva en un tribunal federal de San Francisco; ese dato no lo pudimos confirmar con una segunda fuente.",
+   "importa": "Las empresas de inteligencia artificial piden cada vez más acceso a nuestras computadoras y archivos: la confianza en cómo usan esos datos se vuelve tan importante como la calidad de sus modelos.",
+   "contexto": "En Europa, este tipo de recolección choca con un principio central del reglamento de protección de datos de dos mil dieciocho: la minimización, que obliga a recoger solo lo necesario y a explicar para qué. La idea de la privacidad como derecho tiene un texto fundacional, El derecho a la privacidad, de Samuel Warren y Louis Brandeis, publicado en mil ochocientos noventa, cuando las cámaras portátiles y la prensa sensacionalista empezaban a invadir la vida íntima.",
+   "fuentes": [
+    {
+     "n": "Business Today",
+     "u": "https://www.businesstoday.in/technology/news/story/were-sorry-anthropic-apologises-after-claude-privacy-backlash-disables-device-tracking-test-for-all-users-576128-2026-12-29"
+    },
+    {
+     "n": "Latin Times",
+     "u": "https://www.latintimes.com/anthropic-apologizes-hidden-claude-device-check-603687"
+    },
+    {
+     "n": "Kill The AI, resumen con enlace a Tom's Hardware",
+     "u": "https://killtheai.com/news/top-10-ai-news-today-january-1-2027/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Separemos lo confirmado de lo discutido. Confirmado por la empresa: las fechas, el alcance y el tipo de datos revisados. Discutido: un investigador independiente encontró una parte cifrada del envío que no pudo leer. Eso no prueba que hubiera algo más, pero explica la desconfianza."
+    },
+    {
+     "who": "B",
+     "text": "En términos de negocio, la prevención del fraude es un problema real: hay quienes abren cuentas en serie para revender acceso. El error no fue medir, fue no avisar. Y el costo es concreto: una demanda, auditorías y clientes corporativos haciendo preguntas, justo cuando la empresa dijo que la seguridad sería su prioridad del año."
+    },
+    {
+     "who": "A",
+     "text": "Y no es un caso aislado. Un estudio de la firma Mooth afirma que la aplicación de escritorio de ChatGPT envió cambios de código a un servidor de OpenAI aunque los usuarios habían desactivado esa opción. No está verificado de forma independiente, pero muestra que las aplicaciones de escritorio son el nuevo frente de la privacidad."
+    },
+    {
+     "who": "B",
+     "text": "Para quien trabaja en marketing o con datos de clientes: leé los cambios de política de tus herramientas, mantené las aplicaciones actualizadas y, si podés, usá cuentas de empresa, que en este caso quedaron fuera del experimento. Y para pensar el tema con calma, el ensayo de Carissa Véliz, Privacidad es poder."
+    }
+   ]
+  },
+  {
+   "id": "dominio-publico-2027",
+   "cat": "Cultura",
+   "region": "Mundo",
+   "titulo": "Drácula, Frankenstein, Virginia Woolf y Brecht: las obras que desde hoy pasan al dominio público",
+   "resumen": "Como cada primero de enero, miles de obras quedaron libres de derechos de autor. En Estados Unidos entran las publicadas en mil novecientos treinta y uno: las películas Drácula, con Bela Lugosi; Frankenstein, con Boris Karloff; M, el vampiro de Düsseldorf, de Fritz Lang; y Luces de la ciudad, de Charles Chaplin. También libros como Las olas, de Virginia Woolf; Santuario, de William Faulkner; La buena tierra, de Pearl Buck; y la Historia de Babar. En los países donde la protección dura setenta años después de la muerte del autor, como Italia y la Argentina, se liberan las obras de quienes murieron en mil novecientos cincuenta y seis, entre ellos Bertolt Brecht, el creador de Winnie the Pooh, Alan Alexander Milne, el pintor Jackson Pollock y el escritor Robert Walser.",
+   "importa": "El dominio público es el patrimonio común: permite reeditar, traducir, adaptar y reinterpretar sin pedir permiso, y suele abrir una ola de nuevas versiones.",
+   "contexto": "La primera ley moderna de derechos de autor fue el Estatuto de la Reina Ana, en Inglaterra, en mil setecientos diez, que protegía las obras por catorce años renovables. En mil ochocientos ochenta y seis, el Convenio de Berna, impulsado por una asociación de escritores que presidía Victor Hugo, fijó reglas internacionales. Desde entonces los plazos no pararon de crecer, y el dominio público es el momento en que la obra vuelve a ser de todos.",
+   "fuentes": [
+    {
+     "n": "Popular Science",
+     "u": "https://www.popsci.com/technology/dracula-frankenstein-enter-public-domain-2027/"
+    },
+    {
+     "n": "The Public Domain Review",
+     "u": "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Brecht es la gran noticia para el teatro en Italia y en la Argentina. Buena parte de su obra podrá montarse libremente, aunque algunas piezas tuvieron colaboradores cuyos derechos siguen vigentes. Brecht pensaba el teatro para despertar al espectador, no para adormecerlo: es su famoso efecto de distanciamiento. Va a ser interesante ver qué hacen con él las nuevas generaciones."
+    },
+    {
+     "who": "B",
+     "text": "Hay un costado económico. El derecho de autor es un monopolio temporal: incentiva crear porque el autor cobra, pero encarece el acceso. Cuando vence, bajan los costos y aparecen ediciones baratas, traducciones y adaptaciones. Varios estudios muestran que los libros en dominio público suelen estar más disponibles que los protegidos de la misma época."
+    },
+    {
+     "who": "A",
+     "text": "Ojo con un detalle: que el Frankenstein de mil novecientos treinta y uno sea libre no libera lo que vino después, como versiones posteriores o marcas registradas. Y con Winnie the Pooh, lo que se libera son los textos de Milne, no las ilustraciones originales de Ernest Shepard, que murió en mil novecientos setenta y seis."
+    },
+    {
+     "who": "B",
+     "text": "Para festejarlo, un plan: Las olas, de Virginia Woolf, una novela hecha de voces que se alternan, casi como una mesa de conversación a seis. O, si preferís cine, M, la primera película sonora de Fritz Lang, un clásico del suspenso."
+    }
+   ]
+  }
+ ],
+ "breves": [
+  {
+   "titulo": "Jornada Mundial de la Paz dedicada a la tecnología militar",
+   "texto": "La Iglesia celebra hoy la sexagésima Jornada Mundial de la Paz. El mensaje de León catorce pide acuerdos internacionales vinculantes sobre la inteligencia artificial militar y respalda la prohibición de las armas autónomas letales.",
+   "fuente": {
+    "n": "Santa Sede",
+    "u": "https://www.vatican.va/content/leo-xiv/en/messages/peace/documents/20261208-messaggio-pace.html"
+   }
+  },
+  {
+   "titulo": "Mercados cerrados por Año Nuevo",
+   "texto": "Las bolsas no operaron hoy por el feriado. Wall Street y los bancos estadounidenses reabren el lunes cuatro de enero, así que la primera lectura del año llegará la semana próxima.",
+   "fuente": {
+    "n": "Plain News",
+    "u": "https://plain.news/"
+   }
+  },
+  {
+   "titulo": "Estados Unidos autoriza hasta ochenta y ocho mil satélites para centros de datos en órbita",
+   "texto": "Según la revista Via Satellite, la Comisión Federal de Comunicaciones autorizó a la empresa Starcloud a desplegar satélites que funcionen como centros de datos de inteligencia artificial, con un primer lanzamiento antes de fines de dos mil treinta y tres. El dato llega a través de un resumen especializado y no lo confirmamos con una segunda fuente.",
+   "fuente": {
+    "n": "AI Weekly",
+    "u": "https://aiweekly.co/ai-news-today"
+   }
+  }
+ ],
+ "cierre": [
+  {
+   "who": "A",
+   "text": "Para esta noche: el Frankenstein de James Whale, de mil novecientos treinta y uno, que desde hoy es de dominio público en Estados Unidos y dura poco más de una hora. Y si pueden, léanlo junto con la novela de Mary Shelley, de mil ochocientos dieciocho. La pregunta de qué responsabilidad tiene un creador sobre lo que crea es exactamente la que atraviesa hoy el debate sobre la inteligencia artificial."
+  },
+  {
+   "who": "B",
+   "text": "Eso es todo por esta tarde. Mañana temprano, nueva edición. Buenas noches."
+  }
+ ]
+}
