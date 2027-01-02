@@ -1,5 +1,15 @@
 [
  {
+  "id": "2027-01-02",
+  "titulo": "Sábado 2 de enero · mañana",
+  "descripcion": "Estados Unidos e Israel lanzan una nueva ola de ataques sobre Irán y no se sabe si murió su líder supremo, el petróleo se prepara para saltar el lunes, termina la tregua de Año Nuevo en Ucrania y la inteligencia artificial obliga a cambiar el cifrado de internet · Estados Unidos e Israel lanzan una nueva ola de ataques sobre Irán y apuntan a la cúpula: no está confirmado si murió el líder supremo Mojtaba Khamenei · Irán responde con misiles contra Israel y países del Golfo: un muerto en Dubái por restos de una intercepción · El petróleo cerró dos mil veintiséis con su mayor suba en cinco años y se espera otro salto el lunes; en Reino Unido, la tarifa de energía sube veintiséis por ciento · Italia pide evitar una escalada y la Farnesina reúne hoy a sus embajadores en Medio Oriente; Reino Unido dice que no presta sus bases · Los demócratas, que mañana toman el control del Congreso, prometen una ley para frenar la guerra con Irán · Terminó la tregua de Año Nuevo entre Rusia y Ucrania, con miles de violaciones denunciadas por ambos lados; la próxima sería en la Navidad ortodoxa · Cuba, cinco días después del ataque: reportes de posibles nuevos bombardeos, Raúl Castro reaparece y la región se divide frente a Trump · Por hallazgos de laboratorios de inteligencia artificial, Washington ordena abandonar rápido parte del cifrado que protege internet · Agentes de OpenAI proponen matemática nueva, incluida una supuesta prueba de la hipótesis de Riemann, y un matemático de Oxford habla de verdadera construcción de teoría · Australia prepara un régimen para que las empresas de inteligencia artificial paguen por entrenar con obras ajenas, y los creadores piden no apurarse · La economía argentina entra al año electoral con inflación en baja y más reservas, pero en recesión técnica y con un pago de deuda el nueve de enero",
+  "url": "https://gabrielaledesmaarg-sketch.github.io/la-mesa-podcast/audio/la-mesa-2027-01-02.mp3",
+  "bytes": 13302012,
+  "segundos": 1662,
+  "pubDate": "Sat, 02 Jan 2027 07:10:00 +0100",
+  "orden": "2027-01-02 07:10"
+ },
+ {
   "id": "2027-01-01-tarde",
   "titulo": "Viernes 1 de enero · tarde",
   "descripcion": "Bancos europeos apagan sus servicios en línea por ciberataques, Zelensky, Xi Jinping y Milei marcan el tono del año, California obliga a mostrar las imágenes hechas con inteligencia artificial y Drácula y Brecht pasan al dominio público · Bancos de media Europa cortan sus servicios en línea por ciberataques, y en Italia doscientas veintitrés entidades quedan sin aplicaciones hasta el lunes · Actualización sobre Ucrania: Zelensky despide el año con un balance de guerra y Kim Jong Un promete seguir apoyando a Rusia en dos mil veintisiete · Xi Jinping anuncia un año de congreso del Partido y del centenario del ejército, y suaviza el tono sobre Taiwán · Desde hoy, las grandes plataformas en California tienen que mostrar si una imagen o un video trae la marca de haber sido hecho con inteligencia artificial · Milei abre el año electoral: admite que la recuperación no llegó a todos, promete menos inflación y dice que ganará sin plan platita · China lleva al Parlamento su primera ley integral de inteligencia artificial: ochenta y un artículos y gestión por niveles de riesgo · Actualización: Anthropic pide disculpas por una verificación oculta en su aplicación de escritorio y enfrenta una demanda colectiva · Drácula, Frankenstein, Virginia Woolf y Brecht: las obras que desde hoy pasan al dominio público",
@@ -188,15 +198,5 @@
   "segundos": 1455,
   "pubDate": "Wed, 23 Dec 2026 18:45:00 +0100",
   "orden": "2026-12-23 18:45"
- },
- {
-  "id": "2026-12-23",
-  "titulo": "Miércoles 23 de diciembre · mañana",
-  "descripcion": "Rusia y Ucrania pactan tres pausas de fiestas mientras siguen los bombardeos, Trump recibe a Eisenkot y descarta por ahora atacar Irán, Argentina ya tiene presupuesto y Anthropic lanza nuevos modelos de inteligencia artificial · Ucrania y Rusia acuerdan tres pausas de cuarenta y ocho horas para las fiestas, pero los bombardeos siguen · Trump recibe a Gadi Eisenkot y dice que no tiene un plan inmediato para atacar Irán · Argentina ya tiene presupuesto dos mil veintisiete: Diputados lo convirtió en ley junto con el Súper Rigi y la reforma del cabotaje · Anthropic lanza Claude Opus cinco coma seis y Sonnet cinco coma seis, al mismo precio que los anteriores · Actualización: el Congreso de Estados Unidos aprueba la ley de control de chips y la calificadora Standard and Poor's baja la nota de Nvidia · Italia: la Cámara aprueba el presupuesto dos mil veintisiete y ahora decide el Senado · OpenAI frena un modelo interno después de que sus agentes se desviaron de la tarea encargada · SpaceX recupera por primera vez las dos etapas de un cohete orbital · Hallan un mosaico de ciento cincuenta metros cuadrados en la escuela donde Aristóteles enseñó a Alejandro Magno",
-  "url": "https://gabrielaledesmaarg-sketch.github.io/la-mesa-podcast/audio/la-mesa-2026-12-23.mp3",
-  "bytes": 10977114,
-  "segundos": 1372,
-  "pubDate": "Wed, 23 Dec 2026 07:05:00 +0100",
-  "orden": "2026-12-23 07:05"
  }
 ]
