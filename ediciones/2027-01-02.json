@@ -1,0 +1,497 @@
+{
+ "fecha": "2027-01-02",
+ "hora": "07:10",
+ "turno": "mañana",
+ "hosts": {
+  "A": "Martina",
+  "B": "Tomás"
+ },
+ "titular": "Estados Unidos e Israel lanzan una nueva ola de ataques sobre Irán y no se sabe si murió su líder supremo, el petróleo se prepara para saltar el lunes, termina la tregua de Año Nuevo en Ucrania y la inteligencia artificial obliga a cambiar el cifrado de internet",
+ "intro": [
+  {
+   "who": "A",
+   "text": "Buen día. Es sábado dos de enero de dos mil veintisiete y esto es La Mesa. Soy Martina."
+  },
+  {
+   "who": "B",
+   "text": "Y yo Tomás. Hoy: la nueva ofensiva de Estados Unidos e Israel sobre Irán y la represalia en el Golfo; qué puede pasar con el petróleo cuando abran los mercados; el fin de la tregua en Ucrania; y en inteligencia artificial, por qué Washington manda a reemplazar parte del cifrado de internet."
+  }
+ ],
+ "notas": [
+  {
+   "id": "iran-nueva-ofensiva",
+   "cat": "Medio Oriente",
+   "region": "Irán",
+   "titulo": "Estados Unidos e Israel lanzan una nueva ola de ataques sobre Irán y apuntan a la cúpula: no está confirmado si murió el líder supremo Mojtaba Khamenei",
+   "resumen": "En la madrugada del sábado, hora de Irán, Estados Unidos e Israel reanudaron los bombardeos sobre Irán. Hubo explosiones en Teherán, Mashhad, Bandar Abbas, Tabriz y otras ciudades. Según funcionarios de los dos países, los blancos incluyen jefes militares, lanzadores de misiles, sitios nucleares no atacados antes y presuntas instalaciones de armas químicas. Uno de los ataques golpeó un complejo en Mashhad donde estaría el líder supremo, Mojtaba Khamenei: Israel le dijo a Washington que cree que murió, pero nadie lo confirmó oficialmente. La televisión estatal iraní confirmó la muerte de Saeed Jalili, ex negociador nuclear y asesor del líder. Donald Trump dijo que la campaña durará lo que haga falta y anunció una conferencia de prensa para hoy en Mar-a-Lago.",
+   "importa": "Si se confirma la muerte del líder supremo, Irán perdería a su máxima autoridad por segunda vez en menos de un año, con un riesgo alto de escalada regional. Varias afirmaciones de Trump para justificar el ataque, como inteligencia desclasificada sobre planes de asesinato, no fueron verificadas y fuentes citadas por Reuters dicen que no se desclasificó nada.",
+   "contexto": "El cargo de líder supremo nació con la Constitución de la revolución islámica de mil novecientos setenta y nueve, inspirada en la idea del ayatolá Khomeini de que un jurista religioso debe tutelar al Estado. Lo elige la Asamblea de Expertos, un cuerpo de clérigos. Mojtaba Khamenei asumió después de que su padre, Alí Khamenei, muriera en un ataque en febrero de dos mil veintiséis. Mashhad no es una ciudad cualquiera: allí está el santuario del imán Reza, el más venerado del chiismo dentro de Irán, y allí nació Alí Khamenei.",
+   "fuentes": [
+    {
+     "n": "CBS News",
+     "u": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+    },
+    {
+     "n": "ABC News Australia",
+     "u": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+    },
+    {
+     "n": "Gulf News",
+     "u": "https://gulfnews.com/world/mena/israel-tells-us-it-believes-iranian-leader-mojtaba-khamenei-killed-in-airstrike-report-1.500803083"
+    },
+    {
+     "n": "Anadolu",
+     "u": "https://www.aa.com.tr/en/life/wrap-up-us-israel-launch-new-wave-of-strikes-on-iran-as-trump-vows-prolonged-military-campaign/4178944"
+    },
+    {
+     "n": "The War Zone",
+     "u": "https://www.twz.com/news-features/u-s-israel-launch-new-strikes-on-iran"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Separemos hechos de versiones. Confirmado: hubo ataques en muchas ciudades y murió Jalili, según la propia televisión iraní. No confirmado: la muerte de Khamenei. El mismo Trump le dio al New York Times una probabilidad de cincuenta y cincuenta, quizás setenta y treinta, y dijo que se sabría en uno o dos días."
+    },
+    {
+     "who": "B",
+     "text": "Hay un concepto clave en el derecho internacional: la Carta de Naciones Unidas prohíbe el uso de la fuerza salvo en legítima defensa o con aval del Consejo de Seguridad. Washington habla de amenazas inminentes; Irán habla de agresión y pidió una reunión de emergencia del Consejo. Quién tiene razón depende de pruebas que todavía no se hicieron públicas."
+    },
+    {
+     "who": "A",
+     "text": "Y la historia sugiere cautela con la idea de descabezar un régimen. Cuando murió Alí Khamenei, el sistema eligió a su hijo y siguió funcionando. La república islámica fue diseñada con instituciones superpuestas, justamente para sobrevivir a la pérdida de una persona."
+    },
+    {
+     "who": "B",
+     "text": "Un detalle económico: según la cadena CNN, Estados Unidos evitó por ahora atacar la infraestructura energética iraní, por miedo a una escalada. Pero Trump advirtió que lo hará si Irán golpea instalaciones petroleras del Golfo. Ese es el umbral que miran los mercados."
+    }
+   ]
+  },
+  {
+   "id": "iran-represalia-golfo",
+   "cat": "Medio Oriente",
+   "region": "Israel y Golfo Pérsico",
+   "titulo": "Irán responde con misiles contra Israel y países del Golfo: un muerto en Dubái por restos de una intercepción",
+   "resumen": "La Guardia Revolucionaria anunció una respuesta con misiles y drones contra blancos de Estados Unidos e Israel. Sonaron sirenas en decenas de ciudades israelíes y hubo intercepciones sobre Jerusalén y Tel Aviv. Arabia Saudita dijo que derribó cinco misiles balísticos dirigidos a la zona de Al Kharj, donde hay una base aérea usada por Estados Unidos. En Dubái, restos de una intercepción cayeron sobre un edificio y mataron a un ciudadano indio, según la oficina de prensa del emirato. Jordania, Kuwait y Baréin también reportaron amenazas, y varios espacios aéreos de la región cerraron total o parcialmente.",
+   "importa": "La guerra deja de ser un intercambio entre dos o tres países y toca de lleno a las monarquías del Golfo, que concentran buena parte de la producción y exportación de petróleo del mundo. Arabia Saudita pidió frenar la escalada y volver a la mediación de Qatar y Pakistán.",
+   "contexto": "El Golfo es un tablero donde conviven rivales históricos: la Arabia Saudita suní y el Irán chiita disputan influencia desde la revolución de mil novecientos setenta y nueve. Al mismo tiempo, los emiratos y Qatar construyeron su modelo sobre la imagen de refugio seguro para negocios, turismo y aviación. Por eso un muerto en Dubái tiene un peso simbólico enorme: golpea la promesa de estabilidad que sostiene a ciudades como Dubái y Doha.",
+   "fuentes": [
+    {
+     "n": "Anadolu",
+     "u": "https://www.aa.com.tr/en/middle-east/falling-debris-from-air-defense-interception-kills-1-injures-2-in-dubai/4179061"
+    },
+    {
+     "n": "CBS News",
+     "u": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+    },
+    {
+     "n": "ABC News Australia",
+     "u": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Dato importante: la oficina de Dubái no dijo qué objeto fue interceptado ni de dónde venía. Lo atribuimos al contexto de la represalia iraní, pero el origen no está confirmado oficialmente. Tampoco hay todavía un conteo oficial de misiles lanzados contra Israel; un corresponsal habló de unos treinta."
+    },
+    {
+     "who": "A",
+     "text": "Lo interesante es la posición saudí. Según fuentes citadas por Axios, el príncipe heredero llamó a Trump horas antes para desalentar el ataque. Riad no quiere quedar en medio. Es una lección vieja de la región: los vecinos pagan las guerras ajenas."
+    },
+    {
+     "who": "B",
+     "text": "Y en economía, la geografía manda. Si Irán cumple su amenaza contra instalaciones petroleras de Arabia Saudita, Emiratos o Qatar, ya no hablamos de riesgo, sino de barriles que dejan de salir. Esa diferencia es la que puede llevar el crudo de noventa a más de cien dólares."
+    }
+   ]
+  },
+  {
+   "id": "petroleo-lunes-energia",
+   "cat": "Economía",
+   "region": "Mundo y Reino Unido",
+   "titulo": "El petróleo cerró dos mil veintiséis con su mayor suba en cinco años y se espera otro salto el lunes; en Reino Unido, la tarifa de energía sube veintiséis por ciento",
+   "resumen": "El barril de Brent, la referencia europea, cerró el último día hábil del año en noventa dólares con treinta y tres centavos, tras subir siete por ciento en esa sola jornada. En todo dos mil veintiséis ganó cerca de cuarenta y ocho por ciento, la mayor suba anual desde dos mil veintiuno. En operaciones de fin de semana en una plataforma de derivados, el crudo estadounidense llegó a subir casi ocho por ciento. Analistas consultados por The National y Reuters esperan un salto cuando abran los mercados el lunes, con el Brent cerca de noventa y cinco dólares, y más de cien si la represalia iraní golpea exportaciones del Golfo. Mientras tanto, en Reino Unido rige desde el primero de enero un tope de tarifas de energía veintiséis por ciento más alto.",
+   "importa": "El petróleo caro se traslada a nafta, transporte, alimentos e inflación en todo el mundo, incluida Europa. Y complica a los bancos centrales: con precios subiendo, es más difícil bajar tasas de interés.",
+   "contexto": "El gran antecedente es mil novecientos setenta y tres: tras la guerra de Yom Kipur, los países árabes exportadores cortaron envíos y el precio del petróleo se cuadruplicó en pocos meses. Europa vivió domingos sin autos y nació la palabra estanflación: estancamiento con inflación. En Reino Unido, el tope de tarifas lo fija el regulador Ofgem desde dos mil diecinueve. No es un máximo de factura, sino de precio por unidad: según Ofgem, un hogar típico pasa de pagar unas mil setecientas veintitrés libras al año a unas dos mil ciento sesenta y seis.",
+   "fuentes": [
+    {
+     "n": "The National",
+     "u": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/"
+    },
+    {
+     "n": "The National",
+     "u": "https://www.thenationalnews.com/business/energy/2027/01/01/brent-posts-biggest-annual-gain-in-five-years-as-iran-looms-over-2027/"
+    },
+    {
+     "n": "Reuters vía Investing.com",
+     "u": "https://ca.investing.com/news/commodities-news/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices-5034007"
+    },
+    {
+     "n": "Ofgem",
+     "u": "https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Un número que explica todo: según la consultora Kpler, por el estrecho de Ormuz pasaban unos diecisiete millones de barriles diarios antes de la guerra, y a fines de diciembre pasaban cerca de once. Cuando un tercio del flujo de un cuello de botella desaparece, el precio no sube de a poco: salta."
+    },
+    {
+     "who": "A",
+     "text": "Pero ojo con las predicciones. Son estimaciones de analistas, no hechos. El propio mercado mostró en dos mil veintiséis una montaña rusa: los contratos del Brent superaron brevemente los ciento veinte dólares y después bajaron. La reacción del lunes dependerá de lo que pase este fin de semana."
+    },
+    {
+     "who": "B",
+     "text": "El caso británico muestra la cadena completa. Ofgem dice que los precios mayoristas del gas casi se triplicaron desde que empezó el conflicto. Resultado: la factura de gas de los hogares sube treinta y tres por ciento. La geopolítica termina en la calefacción de una casa en Manchester."
+    },
+    {
+     "who": "A",
+     "text": "Y en Italia, donde buena parte de la electricidad se genera con gas, la pregunta es la misma. La dependencia energética es una vieja vulnerabilidad europea: ya la vimos en dos mil veintidós con el gas ruso."
+    }
+   ]
+  },
+  {
+   "id": "reacciones-italia-europa",
+   "cat": "Europa",
+   "region": "Italia y Europa",
+   "titulo": "Italia pide evitar una escalada y la Farnesina reúne hoy a sus embajadores en Medio Oriente; Reino Unido dice que no presta sus bases",
+   "resumen": "El canciller Antonio Tajani pidió a todas las partes evitar una nueva escalada en la región. Contó que la embajada italiana en Teherán confirmó fuertes explosiones y que los diplomáticos están en contacto con los italianos registrados en Irán. Tajani habló con la primera ministra Giorgia Meloni para una primera evaluación y la cancillería convocó para esta mañana, a las nueve y media, una videoconferencia con todos los embajadores italianos en la región. En Londres, el primer ministro Andy Burnham pidió agotar las alternativas a la acción militar y su gobierno aclaró que las bases británicas no se usan para estos ataques.",
+   "importa": "Europa queda otra vez como espectadora de una guerra que le pega directo en la energía, en la seguridad de sus ciudadanos y en sus tropas desplegadas en la región. Por ahora no hay una posición común de la Unión Europea sobre esta nueva ofensiva.",
+   "contexto": "La diplomacia italiana con Irán tiene raíces largas. En los años cincuenta, Enrico Mattei, el fundador de la petrolera estatal ENI, rompió con las grandes compañías anglosajonas y le ofreció a Irán un reparto de ganancias mucho más generoso, lo que abrió una relación especial. Italia fue durante décadas uno de los principales socios comerciales europeos de Teherán. La película El caso Mattei, de Francesco Rosi, de mil novecientos setenta y dos, cuenta esa historia.",
+   "fuentes": [
+    {
+     "n": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/2027/01/02/attacco-iran-tajani"
+    },
+    {
+     "n": "TGCom24",
+     "u": "https://www.tgcom24.mediaset.it/mondo/attacco-usa-israele-iran-reazioni_120769333-202702k.shtml"
+    },
+    {
+     "n": "LaPresse",
+     "u": "https://www.lapresse.it/esteri/2027/01/02/iran-usa-e-israele-attaccano-teheran/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "El tono de Roma es prudente: no condena ni aplaude, pide contención. Es coherente con lo que dijo Mattarella en fin de año sobre la política de las cañoneras. Pero la prudencia también tiene un límite: sin una voz europea común, cada capital habla sola."
+    },
+    {
+     "who": "B",
+     "text": "Hay un cálculo práctico detrás. Italia tiene ciudadanos en Irán, soldados en misiones en el Líbano y el Golfo, y una economía muy sensible al precio del gas. Para un país así, la prioridad inmediata es proteger a su gente y evitar que el conflicto se extienda."
+    },
+    {
+     "who": "A",
+     "text": "Lo que no sabemos todavía es qué dijo Meloni en público: en las fuentes que revisamos solo aparece su llamada con Tajani. Conviene esperar su declaración antes de sacar conclusiones sobre la línea del gobierno."
+    }
+   ]
+  },
+  {
+   "id": "congreso-estados-unidos-guerra",
+   "cat": "América",
+   "region": "Estados Unidos",
+   "titulo": "Los demócratas, que mañana toman el control del Congreso, prometen una ley para frenar la guerra con Irán",
+   "resumen": "El líder de la bancada demócrata en la Cámara de Representantes, Hakeem Jeffries, que asumiría como presidente de la Cámara este domingo, anunció que presentará la semana próxima una ley vinculante para terminar la guerra. El líder demócrata del Senado, Chuck Schumer, la calificó de desastrosa y prometió usar todas las herramientas constitucionales para limitar a Trump. Los futuros jefes de las comisiones de inteligencia dijeron que no vieron pruebas de una amenaza inminente. Los republicanos John Thune y Tom Cotton respaldaron los ataques. El diputado demócrata Ro Khanna dijo que impulsará un juicio político por Irán y Cuba, algo que necesitaría sesenta y siete votos en el Senado para destituir al presidente.",
+   "importa": "Es la primera vez en esta guerra que el Congreso queda en manos opositoras, y eso abre una pelea institucional sobre quién decide ir a la guerra en Estados Unidos. Una ley así podría chocar con un veto presidencial.",
+   "contexto": "La Constitución estadounidense le da al Congreso el poder de declarar la guerra y al presidente el mando de las fuerzas armadas. Esa tensión se arrastra desde hace dos siglos. La última declaración formal de guerra fue en mil novecientos cuarenta y dos. Después de Vietnam, en mil novecientos setenta y tres, el Congreso aprobó la Resolución de Poderes de Guerra, por encima del veto de Richard Nixon: obliga al presidente a notificar en cuarenta y ocho horas y a retirar tropas en sesenta días sin autorización.",
+   "fuentes": [
+    {
+     "n": "CBS News",
+     "u": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+    },
+    {
+     "n": "Anadolu",
+     "u": "https://www.aa.com.tr/en/world/morning-briefing-jan-2-2027/4179070"
+    },
+    {
+     "n": "ABC News Australia",
+     "u": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Hay que ser realistas con la aritmética. Para superar un veto presidencial hacen falta dos tercios en las dos cámaras. Los demócratas no los tienen. Lo que sí pueden hacer es usar el presupuesto: controlar el dinero es la herramienta más concreta del Congreso."
+    },
+    {
+     "who": "A",
+     "text": "Y la historia muestra que los presidentes de los dos partidos estiraron esa resolución de mil novecientos setenta y tres, en Kosovo, en Libia, en Siria. La novedad no es la tensión, sino la escala: una guerra abierta con Irán y, en paralelo, ataques sobre Cuba."
+    },
+    {
+     "who": "B",
+     "text": "Tampoco hay acuerdo sobre cuándo se avisó al Congreso. La cadena CBS dice que algunos legisladores recibieron la llamada unos diez minutos antes del anuncio; Reuters dice que los ocho líderes que reciben información reservada fueron informados antes. Son versiones distintas y las dos están publicadas."
+    }
+   ]
+  },
+  {
+   "id": "ucrania-fin-tregua",
+   "cat": "Europa",
+   "region": "Ucrania y Rusia",
+   "titulo": "Terminó la tregua de Año Nuevo entre Rusia y Ucrania, con miles de violaciones denunciadas por ambos lados; la próxima sería en la Navidad ortodoxa",
+   "resumen": "La tregua de cuarenta y ocho horas terminó en la medianoche de Moscú entre el viernes y el sábado. Rusia dice que Ucrania la violó más de cuatro mil veces; Ucrania contabiliza casi cuatro mil setecientos ataques con drones rusos, cerca de mil bombardeos y cincuenta y cinco asaltos. Kiev informó seis muertos durante la tregua. Según las dos partes, no hubo ataques de largo alcance en profundidad. En el período de fiestas, cada lado canjeó mil setecientos dos prisioneros, el mayor intercambio de la guerra. Hay una tercera tregua acordada para la Navidad ortodoxa, del seis al ocho de enero.",
+   "importa": "Las treguas cortas y los canjes muestran un canal de diálogo abierto con mediación estadounidense, pero no hay negociaciones de paz anunciadas y las cifras de violaciones no se pueden verificar.",
+   "contexto": "Las treguas de fiestas fueron propuestas por Vladímir Putin a Donald Trump en una llamada el once de diciembre. Tras la tregua de Navidad occidental, Rusia lanzó un ataque masivo con misiles sobre Kiev. La Navidad ortodoxa cae el siete de enero porque la Iglesia rusa sigue el calendario juliano, que fue el de Europa hasta la reforma del papa Gregorio trece en mil quinientos ochenta y dos.",
+   "fuentes": [
+    {
+     "n": "Radio Free Europe",
+     "u": "https://www.rferl.org/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html"
+    },
+    {
+     "n": "TASS",
+     "u": "https://tass.com/defense/2244141"
+    },
+    {
+     "n": "Anadolu",
+     "u": "https://www.aa.com.tr/en/world/morning-briefing-jan-2-2027/4179070"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Zelensky lo resumió en una entrevista con The Atlantic: las treguas son algo, pero no alcanzan. Su lectura es que Putin las usa para quedar bien con Trump. Es una interpretación, no un hecho, pero explica la desconfianza ucraniana."
+    },
+    {
+     "who": "B",
+     "text": "Miremos los incentivos. Para Moscú, las treguas cortas cuestan poco y mejoran su relación con Washington. Para Kiev, los canjes tienen un valor humano enorme. Cada parte gana algo distinto, y por eso estas pausas funcionan mejor que un alto el fuego permanente, que exige resolver el territorio."
+    },
+    {
+     "who": "A",
+     "text": "Y el dato a vigilar es inmediato: qué pasa en las próximas horas. Después de la tregua de Navidad hubo un ataque masivo sobre Kiev. Si se repite, la tregua ortodoxa del seis de enero llegará con todavía menos confianza."
+    }
+   ]
+  },
+  {
+   "id": "cuba-despues-ataque",
+   "cat": "América",
+   "region": "Cuba y América Latina",
+   "titulo": "Cuba, cinco días después del ataque: reportes de posibles nuevos bombardeos, Raúl Castro reaparece y la región se divide frente a Trump",
+   "resumen": "El Wall Street Journal informó, citando a funcionarios estadounidenses, que Estados Unidos posiciona equipamiento militar para posibles nuevos ataques sobre Cuba, según recogió la agencia Anadolu. El lunes veintiocho de diciembre, aviones estadounidenses bombardearon un astillero naval y una instalación militar en el puerto de La Habana; Cuba informó un herido y rompió relaciones diplomáticas con Washington. Raúl Castro, de noventa y cinco años, habló por primera vez en un mensaje de Año Nuevo y dijo confiar en que Cuba superará todos los obstáculos. En Chile hay polémica porque su embajador en Washington le deseó a Trump larga vida para seguir liderando, en una reunión regional convocada en Mar-a-Lago.",
+   "importa": "Es la ruptura más profunda entre Washington y La Habana desde la Guerra Fría, y obliga a cada gobierno latinoamericano a tomar posición. Francia y el secretario general de Naciones Unidas dijeron que el ataque violó el derecho internacional, y México lo criticó.",
+   "contexto": "Estados Unidos y Cuba rompieron relaciones en enero de mil novecientos sesenta y uno, poco antes de la invasión de Bahía de Cochinos. Al año siguiente, la crisis de los misiles puso al mundo al borde de una guerra nuclear. Las relaciones se restablecieron recién en julio de dos mil quince, bajo Barack Obama y Raúl Castro. Para profundizar, la novela Nuestro hombre en La Habana, de Graham Greene, retrata con ironía la paranoia de espías en la isla justo antes de la revolución.",
+   "fuentes": [
+    {
+     "n": "Associated Press vía KSL",
+     "u": "https://www.ksl.com/article/51654964/us-launches-airstrikes-on-cuba-a-major-escalation-after-threatening-the-island-for-months"
+    },
+    {
+     "n": "Xinhua",
+     "u": "https://english.news.cn/20261229/c4c4974c20684727a5a49f40154b8104/c.html"
+    },
+    {
+     "n": "Anadolu",
+     "u": "https://www.aa.com.tr/en/world/morning-briefing-jan-2-2027/4179070"
+    },
+    {
+     "n": "El Mostrador",
+     "u": "https://elmostrador.cl/noticias/pais/2027/01/01/ignacio-walker-por-embajador-de-chile-en-cita-de-trump-solo-le-falto-decir-larga-vida-al-rey"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Lo de posibles nuevos ataques es un reporte periodístico con fuentes anónimas, no un anuncio oficial. Lo que sí dijo Trump en público es que no terminó. Y también que está dispuesto a hablar con los líderes cubanos por un tiempo corto. Es la clásica combinación de presión y puerta entreabierta."
+    },
+    {
+     "who": "A",
+     "text": "La justificación sigue en discusión. Trump habló de drones capaces de llegar a Estados Unidos en minutos, pero Associated Press señala que no presentó pruebas y expertos dijeron que los drones fotografiados parecían poco sofisticados. Cuba niega tener armas ofensivas."
+    },
+    {
+     "who": "B",
+     "text": "El episodio chileno muestra cómo se reacomoda la región. El ex canciller Ignacio Walker criticó al embajador y dijo que Chile respondió tarde y tibio. Según Walker, Argentina y El Salvador mandaron delegaciones de más alto nivel a esa reunión. América Latina vuelve a dividirse según su cercanía con Washington."
+    }
+   ]
+  },
+  {
+   "id": "ia-cifrado-algoritmos",
+   "cat": "Inteligencia artificial",
+   "region": "Estados Unidos",
+   "titulo": "Por hallazgos de laboratorios de inteligencia artificial, Washington ordena abandonar rápido parte del cifrado que protege internet",
+   "resumen": "Cinco agencias de Estados Unidos, entre ellas la Agencia de Seguridad Nacional y el instituto de normas NIST, publicaron el treinta de diciembre una lista de cuatro familias de algoritmos criptográficos que hay que reemplazar con urgencia. Incluye el viejo algoritmo DSA y curvas elípticas muy usadas, como las llamadas P doscientos cincuenta y seis y Ed veinticinco mil quinientos diecinueve, presentes en sitios web, mensajería y conexiones seguras. El motivo, según las agencias, son descubrimientos de laboratorios de inteligencia artificial de frontera que debilitan parte de esa matemática. El NIST adelantó a fines de dos mil veintisiete, en lugar de dos mil treinta y cinco, la fecha a partir de la cual esas curvas no se podrán usar para firmas nuevas. Las agencias no detallaron los métodos ni cuánto se debilitaron los algoritmos.",
+   "importa": "Es la primera vez que la inteligencia artificial obliga a reescribir en tiempo récord una pieza básica de la seguridad digital. Bancos, empresas de software y cualquier sitio con certificados de seguridad tendrán que migrar en meses.",
+   "contexto": "La criptografía de clave pública nació en mil novecientos setenta y seis con el trabajo de Whitfield Diffie y Martin Hellman: permite que dos desconocidos compartan un secreto por un canal abierto. Las curvas elípticas se propusieron en mil novecientos ochenta y cinco, de forma independiente, por Neal Koblitz y Victor Miller. Su seguridad depende de problemas matemáticos que se creían muy difíciles. La historia tiene un precedente célebre: en la Segunda Guerra Mundial, el equipo de Alan Turing en Bletchley Park descifró la máquina Enigma, que los alemanes creían inviolable.",
+   "fuentes": [
+    {
+     "n": "gHacks",
+     "u": "https://www.ghacks.net/2027/01/01/nsa-cryptography-warning-dsa-p256-ed25519/"
+    },
+    {
+     "n": "PostQuantum",
+     "u": "https://postquantum.com/security-pqc/nist-deprecates-p256-ed25519/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "En términos de negocio, esto es una migración forzada y cara. Según el sitio especializado PostQuantum, los grandes navegadores dejarán de confiar en ciertos certificados con esas curvas a mediados de marzo. Hay una industria de ciberseguridad que va a facturar mucho, y empresas chicas que no tienen equipo para hacerlo."
+    },
+    {
+     "who": "A",
+     "text": "Pero marquemos lo que no sabemos. Las agencias no describieron los ataques, no nombraron a los laboratorios y no hay pruebas públicas verificadas por terceros. Según PostQuantum, Anthropic y OpenAI dijeron en diciembre que habían encontrado debilidades. Es un caso raro de política pública basada en información reservada."
+    },
+    {
+     "who": "B",
+     "text": "Para marketing y creadores, el impacto es indirecto pero real: plataformas de pago, herramientas de automatización y sitios propios tendrán que actualizar sus sistemas. Conviene preguntarle a cada proveedor cuándo migra. La buena noticia es que los nuevos estándares poscuánticos no están afectados, según las mismas agencias."
+    }
+   ]
+  },
+  {
+   "id": "ia-matematica-riemann",
+   "cat": "Inteligencia artificial",
+   "region": "Mundo",
+   "titulo": "Agentes de OpenAI proponen matemática nueva, incluida una supuesta prueba de la hipótesis de Riemann, y un matemático de Oxford habla de verdadera construcción de teoría",
+   "resumen": "Según reportes de TechCrunch y el New York Times, recogidos por otros medios, agentes de inteligencia artificial de OpenAI desarrollaron un método que llaman geometría tensorial. Lo aplicaron primero a problemas de circuitos lógicos, después a una pregunta abierta de complejidad computacional y finalmente a la hipótesis de Riemann, uno de los grandes problemas sin resolver de la matemática. James Maynard, matemático de Oxford y antes escéptico, dijo que la inteligencia artificial está haciendo verdadera construcción de teoría y que el resultado le parece totalmente extraño. Semanas antes, un investigador de Anthropic había anunciado otra prueba con su modelo Claude. Ninguna de las dos afirmaciones pasó todavía por una revisión formal de pares.",
+   "importa": "Si se confirma, sería un salto histórico: la inteligencia artificial pasaría de resolver ejercicios a crear teoría nueva. Pero hoy es una afirmación sin verificar, en medio de una competencia comercial entre laboratorios.",
+   "contexto": "Bernhard Riemann planteó su hipótesis en mil ochocientos cincuenta y nueve, en un artículo breve sobre la distribución de los números primos. David Hilbert la incluyó en su famosa lista de problemas en mil novecientos, y en el año dos mil el Instituto Clay la eligió como uno de los siete problemas del milenio, con un premio de un millón de dólares. La historia enseña prudencia: Andrew Wiles anunció la prueba del último teorema de Fermat en mil novecientos noventa y tres, se encontró un error y recién la completó más de un año después.",
+   "fuentes": [
+    {
+     "n": "AI Weekly",
+     "u": "https://aiweekly.co/alerts/oxfords-maynard-ai-is-doing-proper-theory-building-in-math"
+    },
+    {
+     "n": "Kill The AI",
+     "u": "https://killtheai.com/news/top-10-ai-news-today-january-1-2027/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "A",
+     "text": "Seamos claros: no hay prueba publicada ni árbitros identificados. Que un matemático prestigioso diga que algo es extraño pero real es interesante, pero no equivale a una verificación. En matemática, una prueba vale cuando la comunidad la revisa línea por línea, y eso puede tardar meses o años."
+    },
+    {
+     "who": "B",
+     "text": "La dimensión económica es evidente. Los laboratorios compiten por demostrar que sus modelos razonan, porque eso justifica valuaciones enormes y contratos corporativos. Un anuncio matemático es también una pieza de marketing. No lo invalida, pero obliga a leerlo con lupa."
+    },
+    {
+     "who": "A",
+     "text": "Y hay un debate filosófico de fondo. Según AI Weekly, el matemático Terence Tao comparó ciertos modelos con un estudiante que memorizó todo sin entender. Otros dicen que la novedad es recombinar ideas existentes. La pregunta de qué es comprender algo es tan vieja como Platón, y ahora tiene una versión de laboratorio."
+    }
+   ]
+  },
+  {
+   "id": "ia-australia-derechos-autor",
+   "cat": "Inteligencia artificial",
+   "region": "Australia",
+   "titulo": "Australia prepara un régimen para que las empresas de inteligencia artificial paguen por entrenar con obras ajenas, y los creadores piden no apurarse",
+   "resumen": "La fiscal general australiana, Michelle Rowland, presentó en una reunión cerrada de mediados de diciembre un plan para reforzar los derechos de autor frente a la inteligencia artificial, según The Guardian. Incluye prohibir el entrenamiento con contenido pirateado, facilitar los reclamos de los autores y crear un regulador con multas que, según los reportes, podrían llegar a decenas de millones de dólares o a un porcentaje de la facturación. Los gremios creativos, como el de compositores para cine, piden no apurar la reforma y rechazan un sistema en el que cada autor deba pedir que no usen su obra. El gobierno dice que hoy las obras australianas se usan sin consentimiento ni pago, y que la reforma llegaría a principios de dos mil veintisiete.",
+   "importa": "Australia ya había descartado en dos mil veinticinco una excepción que permitiera entrenar gratis con obras protegidas. Si ahora crea un sistema de licencias con regulador propio, puede convertirse en modelo para otros países que discuten lo mismo, incluida la Unión Europea.",
+   "contexto": "El primer derecho de autor moderno fue el Estatuto de la Reina Ana, en Gran Bretaña, en mil setecientos diez: por primera vez la ley protegía al autor y no solo al impresor. En mil ochocientos ochenta y seis, con Victor Hugo entre sus impulsores, nació el Convenio de Berna, que todavía hoy es la base internacional del derecho de autor. La inteligencia artificial reabre una pregunta que esas leyes no imaginaron: si leer millones de obras para aprender es copiar.",
+   "fuentes": [
+    {
+     "n": "The Guardian",
+     "u": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing"
+    },
+    {
+     "n": "Let's Data Science",
+     "u": "https://letsdatascience.com/news/australian-creatives-push-back-on-government-ai-copyright-pl-0e4e09b9"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Para el negocio, la clave es quién carga con el costo. Si cada autor tiene que anotarse en una lista para que no lo usen, el peso cae sobre los creadores. Si las empresas tienen que pedir licencia, el peso cae sobre ellas. Las grandes tecnológicas dicen que negociar obra por obra es imposible y piden certeza legal."
+    },
+    {
+     "who": "A",
+     "text": "Esto es todavía un plan, no una ley, y lo conocemos por los relatos de una reunión cerrada. Los detalles del regulador y de las multas pueden cambiar. Pero el debate es el mismo en todo el mundo: cuánto vale el trabajo creativo que alimenta a estas máquinas."
+    },
+    {
+     "who": "B",
+     "text": "Y acá hay algo muy concreto para el marketing y los creadores de contenido. Si estas reglas se extienden, el contenido original y con derechos claros gana valor, porque se puede licenciar. Conviene ordenar desde ya qué es propio, qué es de terceros y qué se generó con inteligencia artificial."
+    }
+   ]
+  },
+  {
+   "id": "argentina-ano-electoral-economia",
+   "cat": "Argentina",
+   "region": "Argentina",
+   "titulo": "La economía argentina entra al año electoral con inflación en baja y más reservas, pero en recesión técnica y con un pago de deuda el nueve de enero",
+   "resumen": "La inflación de noviembre fue de uno coma cinco por ciento, la más baja desde mayo de dos mil veinte, y la de todo dos mil veintiséis rondaría el treinta por ciento. Las reservas brutas cerraron el año cerca de cincuenta y dos mil ochocientos millones de dólares, tras compras del Banco Central por más de diecisiete mil millones. Pero el producto cayó en el segundo y el tercer trimestre, lo que técnicamente es una recesión, y el desempleo llegó a ocho coma tres por ciento. El nueve de enero el Tesoro debe pagar unos cuatro mil trescientos setenta y nueve millones de dólares a bonistas. Las elecciones nacionales serán el veinticuatro de octubre, sin primarias.",
+   "importa": "El gobierno de Javier Milei llega a la campaña con logros en inflación y respaldo financiero de Estados Unidos, pero con la economía real estancada. Ese contraste va a dominar el debate electoral.",
+   "contexto": "Recesión técnica es un concepto simple: dos trimestres seguidos de caída del producto. El riesgo país, otro indicador clave, mide cuánto más que Estados Unidos paga Argentina para endeudarse; se expresa en puntos básicos, y cien puntos equivalen a un punto porcentual. Cerró el año en torno a ochocientos puntos, el doble que a mitad de año. En la historia argentina, los años electorales suelen traer más gasto público; Milei promete lo contrario.",
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "u": "https://www.infobae.com/economia/2027/01/01/el-gobierno-entra-al-ano-electoral-con-el-apoyo-de-eeuu-mayor-espalda-financiera-y-senales-mixtas-en-la-economia-real/"
+    },
+    {
+     "n": "Infobae",
+     "u": "https://www.infobae.com/economia/2027/01/01/las-cinco-claves-economicas-que-monitoreara-el-mercado-de-cara-a-las-elecciones-presidenciales/"
+    }
+   ],
+   "debate": [
+    {
+     "who": "B",
+     "text": "Miremos el calendario de deuda. Según la consultora Qualy, los vencimientos de dos mil veintisiete suman unos veinticuatro mil millones de dólares. Para el pago del nueve de enero había unos dos mil trescientos millones depositados a fin de diciembre. El resto depende de compras de dólares, del canje con Estados Unidos o de nuevo financiamiento."
+    },
+    {
+     "who": "A",
+     "text": "Y hay que sumar el contexto global de esta mañana. Un petróleo más caro puede ayudar a Argentina como exportadora de energía por Vaca Muerta, pero también empuja la inflación local y complica a los mercados emergentes. La guerra en Irán también se mete en la campaña argentina."
+    },
+    {
+     "who": "B",
+     "text": "Las proyecciones son eso, proyecciones. Los analistas que consulta el Banco Central esperan una inflación mensual cercana al uno coma siete por ciento en los primeros meses, y el Fondo Monetario proyecta veinte por ciento para todo el año. Si el dólar se mueve con la tensión global, esos números pueden cambiar rápido."
+    }
+   ]
+  }
+ ],
+ "breves": [
+  {
+   "titulo": "Lula asume su cuarto mandato el cinco de enero sin Milei",
+   "texto": "Luiz Inácio Lula da Silva asume el martes en Brasilia su cuarto mandato. Milei no fue invitado; el gobernador bonaerense Axel Kicillof confirmó que viajará y no está claro si irá la vicepresidenta Victoria Villarruel.",
+   "fuente": {
+    "n": "Ámbito",
+    "u": "https://ambito.com/politica/asuncion-lula-brasil-axel-kicillof-viajara-al-acto-y-hay-dudas-la-presencia-victoria-villarruel-n6361716"
+   }
+  },
+  {
+   "titulo": "Italia aprobó su presupuesto y Meloni hablará el doce de enero",
+   "texto": "El Senado aprobó el presupuesto de dos mil veintisiete, de unos veintiséis mil millones de euros, con un déficit de tres coma cuatro por ciento del producto. Meloni dará su conferencia de inicio de año el doce de enero, antes del primer consejo de ministros.",
+   "fuente": {
+    "n": "DPA vía NewsBreak",
+    "u": "https://www.newsbreak.com/dpa-2102879/5097158424973-italy-agrees-contested-2027-budget-just-in-time"
+   }
+  },
+  {
+   "titulo": "La tormenta Eric golpea Francia",
+   "texto": "Sesenta y cuatro departamentos franceses estaban en alerta naranja por vientos fuertes, lluvia y nieve. Los pronósticos hablaban de ráfagas de hasta ciento cuarenta kilómetros por hora en Bretaña y Normandía.",
+   "fuente": {
+    "n": "Connexion France",
+    "u": "https://www.connexionfrance.com/weather/major-storm-set-to-hit-northern-and-western-france-on-new-years-day/838039"
+   }
+  },
+  {
+   "titulo": "Veinte muertos en Gaza el día de Año Nuevo",
+   "texto": "El número de muertos por ataques israelíes en Gaza el primero de enero subió a veinte, entre ellos siete miembros de una misma familia, pese al alto el fuego vigente desde octubre de dos mil veinticinco, según la agencia Anadolu.",
+   "fuente": {
+    "n": "Anadolu",
+    "u": "https://www.aa.com.tr/en/world/morning-briefing-jan-2-2027/4179070"
+   }
+  },
+  {
+   "titulo": "Sudán acusa a Etiopía",
+   "texto": "El jefe del ejército sudanés, Abdel Fattah al Burhan, acusó a Etiopía de permitir que se lancen ataques contra Sudán desde su territorio y dijo que Jartum se reserva el derecho a responder.",
+   "fuente": {
+    "n": "Anadolu",
+    "u": "https://www.aa.com.tr/en/world/morning-briefing-jan-2-2027/4179070"
+   }
+  },
+  {
+   "titulo": "Demanda colectiva contra Anthropic",
+   "texto": "Dos suscriptores de pago presentaron en San Francisco una demanda colectiva contra Anthropic por la verificación oculta de equipos que la empresa probó en diciembre en su aplicación de escritorio. Son acusaciones: ningún juez certificó todavía la demanda.",
+   "fuente": {
+    "n": "Tom's Hardware",
+    "u": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27"
+   }
+  }
+ ],
+ "cierre": [
+  {
+   "who": "A",
+   "text": "Para este sábado, una recomendación que une dos notas de hoy: La música de los números primos, del matemático británico Marcus du Sautoy. Cuenta la historia de la hipótesis de Riemann y también por qué los números primos terminaron protegiendo nuestras compras en internet. Después de leerlo, la noticia del cifrado se entiende de otra manera."
+  },
+  {
+   "who": "B",
+   "text": "Eso es todo por esta mañana. A la tarde, nueva edición, con lo que diga Trump en su conferencia y la reacción a los ataques. Buen sábado."
+  }
+ ]
+}
